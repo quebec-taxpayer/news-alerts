@@ -73,7 +73,8 @@ TAGS = {"2026-10-21": ["crown-corporations"],
  "2026-11-24": ["crown-corporations"],
  "2026-11-25": ["crown-corporations"],
  "2026-11-26": ["crown-corporations", "procurement"],
- "2026-11-27": ["crown-corporations"]}
+ "2026-11-27": ["crown-corporations"],
+ "2026-11-28": ["crown-corporations"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
  "2026-10-21": ("Lion Électrique : perquisition de la GRC et dossiers de l’AMF; nouveau Conseil des ministres; tarifs d’Hydro-Québec pour les centres de données.",
@@ -152,6 +153,8 @@ SUMMARY = {
                 "The Autorité des marchés publics reprimands Santé Québec Gaspésie over a $1.8M contract awarded without a call for tenders; the PQ wants to sit without the oath to the King; Longueuil will impose a new infrastructure tax; a third former Station 39 officer is charged."),
  "2026-11-27": ("La Cour suprême valide l’essentiel de la loi 21; Québec prépare un fonds d’infrastructure pour les villes; Québec et Investissement Québec risquent de perdre plus de 13 M$ avec un recycleur de plastique; le PQ lance une commission sur l’efficacité de l’État.",
                 "The Supreme Court upholds most of Bill 21; Quebec is preparing an infrastructure fund for cities; Quebec and Investissement Québec could lose more than $13M with a plastics recycler; the PQ launches a commission on state efficiency."),
+ "2026-11-28": ("Québec commande un audit de l’entente de Churchill Falls, que Terre-Neuve-et-Labrador refuse de renégocier; la Cour d’appel tranchera lundi sur le serment au roi; la STM réduit une partie de l’entretien du métro; la reprise de l’obstétrique à Notre-Dame-du-Lac est encore retardée.",
+                "Quebec orders an audit of the Churchill Falls agreement, which Newfoundland and Labrador refuses to renegotiate; the Court of Appeal will rule Monday on the oath to the King; the STM is cutting some metro maintenance; the return of obstetrics at Notre-Dame-du-Lac is delayed again."),
 }
 # Section headings that are not in "FR / EN" form: explicit (FR, EN) pairs, trivial translations only.
 HEADINGS = {

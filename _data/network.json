@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-27T15:27:49Z",
+ "generated": "2026-11-28T15:34:48Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 374,
+ "story_count": 384,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -3925,6 +3925,106 @@
      ]
     }
    ]
+  },
+  "2026-11-28": {
+   "post": "/2026/11/28/digest/",
+   "stories": [
+    {
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel",
+     "entities": [
+      "assemblee-nationale",
+      "cour-appel-quebec",
+      "cour-superieure",
+      "ian-demers",
+      "lawrence-david",
+      "lori-renee-weitzman",
+      "pq",
+      "qs",
+      "ruba-ghazal"
+     ]
+    },
+    {
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants",
+     "entities": [
+      "cour-supreme-canada",
+      "english-montreal-school-board",
+      "fae",
+      "mark-carney",
+      "pspp"
+     ]
+    },
+    {
+     "headline": "Baisse de l’entretien – La fiabilité du métro ne sera pas affectée, promet la STM",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-27/baisse-de-l-entretien/la-fiabilite-du-metro-ne-sera-pas-affectee-promet-la-stm.php",
+     "entities": [
+      "aref-salem",
+      "marie-claude-leonard",
+      "stm"
+     ]
+    },
+    {
+     "headline": "Budget 2027 – Y a-t-il trop d’élus à Montréal ?",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-27/budget-2027/y-a-t-il-trop-d-elus-a-montreal.php",
+     "entities": [
+      "soraya-martinez-ferrada"
+     ]
+    },
+    {
+     "headline": "Le coût du transport collectif augmentera dans la MRC de Drummond",
+     "url": "https://ici.radio-canada.ca/article/info/2303522/mobilibus-programme-regional-programme-aide-quebec",
+     "entities": [
+      "mrc-drummond",
+      "nathacha-tessier"
+     ]
+    },
+    {
+     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances",
+     "entities": [
+      "agpq",
+      "meganne-perry-melancon",
+      "ministere-famille",
+      "rgpq"
+     ]
+    },
+    {
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp",
+     "entities": [
+      "christine-frechette",
+      "hydro-quebec",
+      "ministere-finances-quebec",
+      "pspp",
+      "tony-wakeham"
+     ]
+    },
+    {
+     "headline": "La Caisse de dépôt licencie 14 employés",
+     "url": "https://www.journaldemontreal.com/2026/11/28/la-caisse-de-depot-licencie-14-employes",
+     "entities": [
+      "la-caisse"
+     ]
+    },
+    {
+     "headline": "La reprise du service d’obstétrique à Notre-Dame-du-Lac encore retardée",
+     "url": "https://ici.radio-canada.ca/article/info/2303565/sante-quebec-service-obstetrique-notre-dame-du-lac",
+     "entities": [
+      "ariane-boyer",
+      "sante-quebec-bsl"
+     ]
+    },
+    {
+     "headline": "Idées suicidaires, dépression, anxiété: la loi 2 responsable de la détérioration du bien-être des médecins au Québec, selon un sondage",
+     "url": "https://www.noovo.info/nouvelles/sante/article/idees-suicidaires-depression-anxiete-la-loi-2-responsable-de-la-deterioration-du-bien-etre-des-medecins-au-quebec-selon-un-sondage/",
+     "entities": [
+      "amc",
+      "caq",
+      "christian-dube"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -3936,7 +4036,7 @@
     "PSPP",
     "St-Pierre Plamondon"
    ],
-   "mentions": 84,
+   "mentions": 86,
    "stories": [
     {
      "date": "2026-10-21",
@@ -4357,6 +4457,16 @@
      "date": "2026-11-27",
      "headline": "Feuille de route des énergies fossiles: PSPP affirme ne pas avoir été informé",
      "url": "https://www.noovo.info/fils-de-presse/article/feuille-de-route-des-energies-fossiles-pspp-affirme-ne-pas-avoir-ete-informe/"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
     }
    ]
   },
@@ -4369,7 +4479,7 @@
     "Parti québécois",
     "péquiste"
    ],
-   "mentions": 51,
+   "mentions": 52,
    "stories": [
     {
      "date": "2026-10-21",
@@ -4625,6 +4735,11 @@
      "date": "2026-11-27",
      "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
      "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -4635,7 +4750,7 @@
    "aliases": [
     "HQ"
    ],
-   "mentions": 36,
+   "mentions": 37,
    "stories": [
     {
      "date": "2026-10-21",
@@ -4816,6 +4931,11 @@
      "date": "2026-11-27",
      "headline": "Accueil mitigé pour l’étude d’HQ sur l’éolien au Bas-Saint-Laurent",
      "url": "https://ici.radio-canada.ca/article/info/2303345/reactions-etude-hydro-quebec-effets-cumulatifs-eolien"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
     }
    ]
   },
@@ -5016,7 +5136,7 @@
     "CAQ",
     "caquiste"
    ],
-   "mentions": 25,
+   "mentions": 26,
    "stories": [
     {
      "date": "2026-10-21",
@@ -5142,6 +5262,11 @@
      "date": "2026-11-27",
      "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
      "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Idées suicidaires, dépression, anxiété: la loi 2 responsable de la détérioration du bien-être des médecins au Québec, selon un sondage",
+     "url": "https://www.noovo.info/nouvelles/sante/article/idees-suicidaires-depression-anxiete-la-loi-2-responsable-de-la-deterioration-du-bien-etre-des-medecins-au-quebec-selon-un-sondage/"
     }
    ]
   },
@@ -5152,7 +5277,7 @@
    "aliases": [
     "Carney"
    ],
-   "mentions": 22,
+   "mentions": 23,
    "stories": [
     {
      "date": "2026-10-26",
@@ -5263,6 +5388,11 @@
      "date": "2026-11-18",
      "headline": "Tramway de Gatineau : la publication du rapport de MIQ pourrait attendre",
      "url": "https://ici.radio-canada.ca/article/info/2301416/tramway-gatineau-rapport-infra-mobilite-quebec"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
     }
    ]
   },
@@ -5273,7 +5403,7 @@
    "aliases": [
     "Martinez Ferrada"
    ],
-   "mentions": 21,
+   "mentions": 22,
    "stories": [
     {
      "date": "2026-10-22",
@@ -5379,6 +5509,11 @@
      "date": "2026-11-26",
      "headline": "Jardin botanique – Montréal défend la reconstruction des serres pour 290 millions",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-25/jardin-botanique/montreal-defend-la-reconstruction-des-serres-pour-290-millions.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Budget 2027 – Y a-t-il trop d’élus à Montréal ?",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-27/budget-2027/y-a-t-il-trop-d-elus-a-montreal.php"
     }
    ]
   },
@@ -5492,7 +5627,7 @@
    "aliases": [
     "solidaires"
    ],
-   "mentions": 17,
+   "mentions": 18,
    "stories": [
     {
      "date": "2026-10-23",
@@ -5578,6 +5713,11 @@
      "date": "2026-11-25",
      "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
      "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -5769,6 +5909,180 @@
    ]
   },
   {
+   "id": "assemblee-nationale",
+   "name": "Assemblée nationale du Québec",
+   "type": "organization",
+   "aliases": [
+    "Assemblée nationale",
+    "National Assembly"
+   ],
+   "mentions": 15,
+   "stories": [
+    {
+     "date": "2026-10-27",
+     "headline": "Analyse, Le premier discours de PSPP au Salon bleu cause des maux de tête",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296016/discours-ouverture-pspp-assemblee-nationale-constitution-quebec"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Sommet Canada-Union européenne – Carney réplique à St-Pierre Plamondon : « C’est sa décision de laisser une chaise vide encore »",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-27/sommet-canada-union-europeenne/carney-replique-a-st-pierre-plamondon-c-est-sa-decision-de-laisser-une-chaise-vide-encore.php"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Crise de l’itinérance – Une feuille de route pour Paul St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/crise-de-l-itinerance/une-feuille-de-route-pour-paul-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
+    },
+    {
+     "date": "2026-11-07",
+     "headline": "La formation en éthique est optionnelle pour les nouveaux députés québécois",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298656/formation-ethique-nouveau-depute-assemblee-nationale"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Reconnaissance de Québec solidaire : rien n’a été déterminé, dit le PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2300353/quebec-solidaire-parti-reconnu-parlement"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "La CAQ appuie la demande de reconnaissance de QS comme groupe parlementaire",
+     "url": "https://ici.radio-canada.ca/article/info/2301179/caq-appuie-reconnaissance-qs-groupe-parlementaire-politique"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
+     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Assemblée nationale – Les députés nouvellement élus n’ont pas tous suivi la formation sur l’éthique",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-19/assemblee-nationale/les-deputes-nouvellement-elus-n-ont-pas-tous-suivi-la-formation-sur-l-ethique.php"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
+     "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "id": "cour-superieure",
+   "name": "Cour supérieure du Québec",
+   "type": "organization",
+   "aliases": [
+    "Cour supérieure",
+    "Superior Court"
+   ],
+   "mentions": 15,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
+     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
+     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
+     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
+     "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Un juge de la Cour supérieure demande sa réintégration",
+     "url": "https://ici.radio-canada.ca/article/info/2299668/juge-claude-villeneuve-fonctions-reintegration"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
+     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
    "id": "stephane-paquet",
    "name": "Stéphane Paquet",
    "type": "person",
@@ -5853,88 +6167,6 @@
    ]
   },
   {
-   "id": "assemblee-nationale",
-   "name": "Assemblée nationale du Québec",
-   "type": "organization",
-   "aliases": [
-    "Assemblée nationale",
-    "National Assembly"
-   ],
-   "mentions": 14,
-   "stories": [
-    {
-     "date": "2026-10-27",
-     "headline": "Analyse, Le premier discours de PSPP au Salon bleu cause des maux de tête",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296016/discours-ouverture-pspp-assemblee-nationale-constitution-quebec"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Sommet Canada-Union européenne – Carney réplique à St-Pierre Plamondon : « C’est sa décision de laisser une chaise vide encore »",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-27/sommet-canada-union-europeenne/carney-replique-a-st-pierre-plamondon-c-est-sa-decision-de-laisser-une-chaise-vide-encore.php"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Crise de l’itinérance – Une feuille de route pour Paul St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/crise-de-l-itinerance/une-feuille-de-route-pour-paul-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-11-07",
-     "headline": "La formation en éthique est optionnelle pour les nouveaux députés québécois",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298656/formation-ethique-nouveau-depute-assemblee-nationale"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Reconnaissance de Québec solidaire : rien n’a été déterminé, dit le PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2300353/quebec-solidaire-parti-reconnu-parlement"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "La CAQ appuie la demande de reconnaissance de QS comme groupe parlementaire",
-     "url": "https://ici.radio-canada.ca/article/info/2301179/caq-appuie-reconnaissance-qs-groupe-parlementaire-politique"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
-     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Assemblée nationale – Les députés nouvellement élus n’ont pas tous suivi la formation sur l’éthique",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-19/assemblee-nationale/les-deputes-nouvellement-elus-n-ont-pas-tous-suivi-la-formation-sur-l-ethique.php"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
-     "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
-    }
-   ]
-  },
-  {
    "id": "conseil-tresor",
    "name": "Conseil du trésor",
    "type": "organization",
@@ -6012,88 +6244,6 @@
      "date": "2026-11-22",
      "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
      "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
-    }
-   ]
-  },
-  {
-   "id": "cour-superieure",
-   "name": "Cour supérieure du Québec",
-   "type": "organization",
-   "aliases": [
-    "Cour supérieure",
-    "Superior Court"
-   ],
-   "mentions": 14,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
-     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
-     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
-     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
-     "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Un juge de la Cour supérieure demande sa réintégration",
-     "url": "https://ici.radio-canada.ca/article/info/2299668/juge-claude-villeneuve-fonctions-reintegration"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
-     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
     }
    ]
   },
@@ -7817,6 +7967,47 @@
    ]
   },
   {
+   "id": "stm",
+   "name": "Société de transport de Montréal",
+   "type": "organization",
+   "aliases": [
+    "STM"
+   ],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Retards, annulations et bogues : explosion des plaintes au RTC à la rentrée 2026",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296254/nomade-retard-annulation-autobus-transport"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "L’électrification des autobus n’est plus une priorité du gouvernement du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2299596/electrification-flotte-transport-collectif"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Une centaine de postes seront abolis à la STM",
+     "url": "https://www.tvanouvelles.ca/2026/11/19/une-centaine-de-postes-sera-abolie-a-la-stm"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Tramway de Québec, VIA Rail, métro de Montréal : Alstom voit grand à La Pocatière",
+     "url": "https://ici.radio-canada.ca/article/info/2303131/alstom-la-pocatiere-metro-tramway-viarail"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Baisse de l’entretien – La fiabilité du métro ne sera pas affectée, promet la STM",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-27/baisse-de-l-entretien/la-fiabilite-du-metro-ne-sera-pas-affectee-promet-la-stm.php"
+    }
+   ]
+  },
+  {
    "id": "saq",
    "name": "Société des alcools du Québec",
    "type": "organization",
@@ -8040,6 +8231,76 @@
    ]
   },
   {
+   "id": "christian-dube",
+   "name": "Christian Dubé",
+   "type": "person",
+   "aliases": [],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Québec prépare l’abolition de Santé Québec",
+     "url": "https://www.journaldequebec.com/2026/10/14/quebec-prepare-labolition-de-sante-quebec"
+    },
+    {
+     "date": "2026-10-30",
+     "headline": "Avenir de Santé Québec – L’ex-ministre Dubé veut un groupe d’experts indépendants",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-10-30/avenir-de-sante-quebec/l-ex-ministre-dube-veut-un-groupe-d-experts-independants.php"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Santé Québec annule un projet pilote de chirurgies au privé",
+     "url": "https://ici.radio-canada.ca/article/info/2299993/sante-quebec-cms-prive-chirurgies-oerthopediques"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Entrevue avec la ministre de la Santé – La haute direction de Santé Québec sera abolie",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/entrevue-avec-la-ministre-de-la-sante/la-haute-direction-de-sante-quebec-sera-abolie.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Idées suicidaires, dépression, anxiété: la loi 2 responsable de la détérioration du bien-être des médecins au Québec, selon un sondage",
+     "url": "https://www.noovo.info/nouvelles/sante/article/idees-suicidaires-depression-anxiete-la-loi-2-responsable-de-la-deterioration-du-bien-etre-des-medecins-au-quebec-selon-un-sondage/"
+    }
+   ]
+  },
+  {
+   "id": "christine-frechette",
+   "name": "Christine Fréchette",
+   "type": "person",
+   "aliases": [
+    "Fréchette"
+   ],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Haute fonction publique – St-Pierre Plamondon nomme deux proches de Fréchette et donne un coup de balai",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/haute-fonction-publique/st-pierre-plamondon-nomme-deux-proches-de-frechette-et-donne-un-coup-de-balai.php"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
+     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    }
+   ]
+  },
+  {
    "id": "domtar",
    "name": "Domtar",
    "type": "organization",
@@ -8251,6 +8512,42 @@
    ]
   },
   {
+   "id": "lawrence-david",
+   "name": "Lawrence David",
+   "type": "person",
+   "aliases": [
+    "Me Lawrence David"
+   ],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
+     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
    "id": "loto-quebec",
    "name": "Loto-Québec",
    "type": "organization",
@@ -8431,38 +8728,38 @@
    ]
   },
   {
-   "id": "stm",
-   "name": "Société de transport de Montréal",
-   "type": "organization",
+   "id": "ruba-ghazal",
+   "name": "Ruba Ghazal",
+   "type": "person",
    "aliases": [
-    "STM"
+    "Ghazal"
    ],
    "mentions": 5,
    "stories": [
     {
-     "date": "2026-10-22",
-     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
     },
     {
-     "date": "2026-10-28",
-     "headline": "Retards, annulations et bogues : explosion des plaintes au RTC à la rentrée 2026",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296254/nomade-retard-annulation-autobus-transport"
+     "date": "2026-11-05",
+     "headline": "La rentrée parlementaire à Québec repoussée au 1er décembre",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298422/rentree-parlementaire-repoussee-deux-semaines-1-decembre"
     },
     {
-     "date": "2026-11-11",
-     "headline": "L’électrification des autobus n’est plus une priorité du gouvernement du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2299596/electrification-flotte-transport-collectif"
+     "date": "2026-11-12",
+     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
     },
     {
-     "date": "2026-11-20",
-     "headline": "Une centaine de postes seront abolis à la STM",
-     "url": "https://www.tvanouvelles.ca/2026/11/19/une-centaine-de-postes-sera-abolie-a-la-stm"
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
     },
     {
-     "date": "2026-11-26",
-     "headline": "Tramway de Québec, VIA Rail, métro de Montréal : Alstom voit grand à La Pocatière",
-     "url": "https://ici.radio-canada.ca/article/info/2303131/alstom-la-pocatiere-metro-tramway-viarail"
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -8643,66 +8940,6 @@
    ]
   },
   {
-   "id": "christian-dube",
-   "name": "Christian Dubé",
-   "type": "person",
-   "aliases": [],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Québec prépare l’abolition de Santé Québec",
-     "url": "https://www.journaldequebec.com/2026/10/14/quebec-prepare-labolition-de-sante-quebec"
-    },
-    {
-     "date": "2026-10-30",
-     "headline": "Avenir de Santé Québec – L’ex-ministre Dubé veut un groupe d’experts indépendants",
-     "url": "https://www.lapresse.ca/actualites/sante/2026-10-30/avenir-de-sante-quebec/l-ex-ministre-dube-veut-un-groupe-d-experts-independants.php"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Santé Québec annule un projet pilote de chirurgies au privé",
-     "url": "https://ici.radio-canada.ca/article/info/2299993/sante-quebec-cms-prive-chirurgies-oerthopediques"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Entrevue avec la ministre de la Santé – La haute direction de Santé Québec sera abolie",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/entrevue-avec-la-ministre-de-la-sante/la-haute-direction-de-sante-quebec-sera-abolie.php"
-    }
-   ]
-  },
-  {
-   "id": "christine-frechette",
-   "name": "Christine Fréchette",
-   "type": "person",
-   "aliases": [
-    "Fréchette"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Haute fonction publique – St-Pierre Plamondon nomme deux proches de Fréchette et donne un coup de balai",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/haute-fonction-publique/st-pierre-plamondon-nomme-deux-proches-de-frechette-et-donne-un-coup-de-balai.php"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
-     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
-    }
-   ]
-  },
-  {
    "id": "christyan-dufour",
    "name": "Christyan Dufour",
    "type": "person",
@@ -8828,6 +9065,38 @@
    ]
   },
   {
+   "id": "cour-supreme-canada",
+   "name": "Cour suprême du Canada",
+   "type": "organization",
+   "aliases": [
+    "Cour suprême",
+    "Supreme Court"
+   ],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-11-18",
+     "headline": "Contestation de la loi 21 : Ottawa a déboursé environ 3,45 millions $ en frais juridiques",
+     "url": "https://ici.radio-canada.ca/article/info/2301280/loi-21-laicite-contestation-frais-canada"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "Loi sur la laïcité de l’État : la Cour suprême rendra son jugement vendredi prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2302128/loi-21-jugement-cour-supreme"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    }
+   ]
+  },
+  {
    "id": "grc",
    "name": "Gendarmerie royale du Canada",
    "type": "organization",
@@ -8891,6 +9160,35 @@
    ]
   },
   {
+   "id": "ian-demers",
+   "name": "Ian Demers",
+   "type": "person",
+   "aliases": [],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
    "id": "jacinthe-eve-arel",
    "name": "Jacinthe-Eve Arel",
    "type": "person",
@@ -8922,33 +9220,36 @@
    ]
   },
   {
-   "id": "lawrence-david",
-   "name": "Lawrence David",
-   "type": "person",
+   "id": "la-caisse",
+   "name": "La Caisse (Caisse de dépôt et placement du Québec)",
+   "type": "organization",
    "aliases": [
-    "Me Lawrence David"
+    "La Caisse",
+    "CDPQ",
+    "Caisse de dépôt et placement",
+    "Caisse de dépôt"
    ],
    "mentions": 4,
    "stories": [
     {
-     "date": "2026-10-21",
-     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
-    },
-    {
      "date": "2026-10-24",
-     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
-     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
+     "headline": "Fintech FNZ – Des proches de La Caisse appelés devant la justice",
+     "url": "https://www.lapresse.ca/affaires/2026-10-23/fintech-fnz/des-proches-de-la-caisse-appeles-devant-la-justice.php"
     },
     {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+     "date": "2026-10-27",
+     "headline": "Tours cellulaires : Bell Canada vend une participation de 2,45 G $ à La Caisse",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296173/tours-cellulaires-bell-caisse-quebec"
     },
     {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+     "date": "2026-11-04",
+     "headline": "Problèmes persistants chez Alstom | La patience de La Caisse s’effrite",
+     "url": "https://www.lapresse.ca/affaires/2026-11-04/problemes-persistants-chez-alstom/la-patience-de-la-caisse-s-effrite.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "La Caisse de dépôt licencie 14 employés",
+     "url": "https://www.journaldemontreal.com/2026/11/28/la-caisse-de-depot-licencie-14-employes"
     }
    ]
   },
@@ -8982,6 +9283,37 @@
      "date": "2026-11-11",
      "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
      "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
+    }
+   ]
+  },
+  {
+   "id": "meganne-perry-melancon",
+   "name": "Méganne Perry Mélançon",
+   "type": "person",
+   "aliases": [
+    "Perry Mélançon"
+   ],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-11-19",
+     "headline": "Québec limitera la hausse de tarifs prévue dans les garderies subventionnées",
+     "url": "https://ici.radio-canada.ca/article/info/2301492/garderies-subventionnees-quebec-prix-hausse"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
+     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "CPE et garderies subventionnées – Québec limite la hausse du tarif à 3 %",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-25/cpe-et-garderies-subventionnees/quebec-limite-la-hausse-du-tarif-a-3.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
     }
    ]
   },
@@ -9047,37 +9379,6 @@
    ]
   },
   {
-   "id": "ruba-ghazal",
-   "name": "Ruba Ghazal",
-   "type": "person",
-   "aliases": [
-    "Ghazal"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-05",
-     "headline": "La rentrée parlementaire à Québec repoussée au 1er décembre",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298422/rentree-parlementaire-repoussee-deux-semaines-1-decembre"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
-    }
-   ]
-  },
-  {
    "id": "sqi",
    "name": "Société québécoise des infrastructures",
    "type": "organization",
@@ -9134,6 +9435,37 @@
      "date": "2026-11-20",
      "headline": "Poursuites de promoteurs : la Ville de Lévis rappelle ses élus à l’ordre",
      "url": "https://ici.radio-canada.ca/article/info/2301928/poursuites-promoteurs-elus-ville-levis"
+    }
+   ]
+  },
+  {
+   "id": "tony-wakeham",
+   "name": "Tony Wakeham",
+   "type": "person",
+   "aliases": [
+    "Wakeham"
+   ],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-10-31",
+     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
+     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
+     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Churchil Falls : « Nous avons l’obligation de bloquer cette entente! »",
+     "url": "https://ici.radio-canada.ca/article/info/2303175/rassemblement-citoyen-anti-churchill-falls-referendum"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
     }
    ]
   },
@@ -9428,29 +9760,29 @@
    ]
   },
   {
-   "id": "cour-supreme-canada",
-   "name": "Cour suprême du Canada",
+   "id": "cour-appel-quebec",
+   "name": "Cour d’appel du Québec",
    "type": "organization",
    "aliases": [
-    "Cour suprême",
-    "Supreme Court"
+    "Cour d’appel",
+    "Court of Appeal"
    ],
    "mentions": 3,
    "stories": [
     {
-     "date": "2026-11-18",
-     "headline": "Contestation de la loi 21 : Ottawa a déboursé environ 3,45 millions $ en frais juridiques",
-     "url": "https://ici.radio-canada.ca/article/info/2301280/loi-21-laicite-contestation-frais-canada"
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
     },
     {
-     "date": "2026-11-21",
-     "headline": "Loi sur la laïcité de l’État : la Cour suprême rendra son jugement vendredi prochain",
-     "url": "https://ici.radio-canada.ca/article/info/2302128/loi-21-jugement-cour-supreme"
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
     },
     {
-     "date": "2026-11-27",
-     "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -9505,30 +9837,6 @@
    ]
   },
   {
-   "id": "ian-demers",
-   "name": "Ian Demers",
-   "type": "person",
-   "aliases": [],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    }
-   ]
-  },
-  {
    "id": "jacques-allard",
    "name": "Jacques Allard",
    "type": "person",
@@ -9573,34 +9881,6 @@
      "date": "2026-11-09",
      "headline": "Contenants consignés: les Québécois jettent 100M$ par année aux poubelles",
      "url": "https://www.journaldemontreal.com/2026/11/09/contenants-consignes-les-quebecois-jettent-100m-par-annee-aux-poubelles"
-    }
-   ]
-  },
-  {
-   "id": "la-caisse",
-   "name": "La Caisse (Caisse de dépôt et placement du Québec)",
-   "type": "organization",
-   "aliases": [
-    "La Caisse",
-    "CDPQ",
-    "Caisse de dépôt et placement"
-   ],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Fintech FNZ – Des proches de La Caisse appelés devant la justice",
-     "url": "https://www.lapresse.ca/affaires/2026-10-23/fintech-fnz/des-proches-de-la-caisse-appeles-devant-la-justice.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Tours cellulaires : Bell Canada vend une participation de 2,45 G $ à La Caisse",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296173/tours-cellulaires-bell-caisse-quebec"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "Problèmes persistants chez Alstom | La patience de La Caisse s’effrite",
-     "url": "https://www.lapresse.ca/affaires/2026-11-04/problemes-persistants-chez-alstom/la-patience-de-la-caisse-s-effrite.php"
     }
    ]
   },
@@ -9704,32 +9984,6 @@
      "date": "2026-11-23",
      "headline": "Scierie Outardes : le ministère des Ressources naturelles et des Forêts se défend",
      "url": "https://ici.radio-canada.ca/article/info/2302433/scierie-outardes-ministere-elus-domtar"
-    }
-   ]
-  },
-  {
-   "id": "meganne-perry-melancon",
-   "name": "Méganne Perry Mélançon",
-   "type": "person",
-   "aliases": [
-    "Perry Mélançon"
-   ],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-11-19",
-     "headline": "Québec limitera la hausse de tarifs prévue dans les garderies subventionnées",
-     "url": "https://ici.radio-canada.ca/article/info/2301492/garderies-subventionnees-quebec-prix-hausse"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
-     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "CPE et garderies subventionnées – Québec limite la hausse du tarif à 3 %",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-25/cpe-et-garderies-subventionnees/quebec-limite-la-hausse-du-tarif-a-3.php"
     }
    ]
   },
@@ -9859,32 +10113,6 @@
      "date": "2026-11-26",
      "headline": "Octroi de contrats : l’AMP réprimande Santé Québec Gaspésie",
      "url": "https://ici.radio-canada.ca/article/info/2302959/octroi-contrats-gre-a-gre-appel-offres-lacunes"
-    }
-   ]
-  },
-  {
-   "id": "tony-wakeham",
-   "name": "Tony Wakeham",
-   "type": "person",
-   "aliases": [
-    "Wakeham"
-   ],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-10-31",
-     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
-     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
-     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Churchil Falls : « Nous avons l’obligation de bloquer cette entente! »",
-     "url": "https://ici.radio-canada.ca/article/info/2303175/rassemblement-citoyen-anti-churchill-falls-referendum"
     }
    ]
   },
@@ -10367,24 +10595,24 @@
    ]
   },
   {
-   "id": "cour-appel-quebec",
-   "name": "Cour d’appel du Québec",
+   "id": "english-montreal-school-board",
+   "name": "Commission scolaire English-Montréal",
    "type": "organization",
    "aliases": [
-    "Cour d’appel",
-    "Court of Appeal"
+    "English-Montréal",
+    "English-Montreal"
    ],
    "mentions": 2,
    "stories": [
     {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+     "date": "2026-11-27",
+     "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
     },
     {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
     }
    ]
   },
@@ -10614,6 +10842,27 @@
      "date": "2026-11-09",
      "headline": "Contenants consignés: les Québécois jettent 100M$ par année aux poubelles",
      "url": "https://www.journaldemontreal.com/2026/11/09/contenants-consignes-les-quebecois-jettent-100m-par-annee-aux-poubelles"
+    }
+   ]
+  },
+  {
+   "id": "fae",
+   "name": "Fédération autonome de l’enseignement",
+   "type": "organization",
+   "aliases": [
+    "FAE"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-26",
+     "headline": "Violence à l’école – Les accidents de travail ont quadruplé en 10 ans",
+     "url": "https://www.lapresse.ca/actualites/education/2026-11-26/violence-a-l-ecole/les-accidents-de-travail-ont-quadruple-en-10-ans.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
     }
    ]
   },
@@ -10965,6 +11214,27 @@
      "date": "2026-11-08",
      "headline": "Des assureurs québécois réintègrent le marché de l’assurance de biens patrimoniaux",
      "url": "https://ici.radio-canada.ca/nouvelle/2298851/assurance-maison-patrimoniale-quebec"
+    }
+   ]
+  },
+  {
+   "id": "ministere-famille",
+   "name": "Ministère de la Famille",
+   "type": "organization",
+   "aliases": [
+    "ministère de la Famille"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "85 000$ en essence, épicerie et vacances sur le bras du CPE",
+     "url": "https://www.journaldemontreal.com/2026/11/23/85-000--en-essence-epicerie-et-vacances-sur-le-bras-du-cpe"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
     }
    ]
   },
@@ -11966,6 +12236,34 @@
    ]
   },
   {
+   "id": "aref-salem",
+   "name": "Aref Salem",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Baisse de l’entretien – La fiabilité du métro ne sera pas affectée, promet la STM",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-27/baisse-de-l-entretien/la-fiabilite-du-metro-ne-sera-pas-affectee-promet-la-stm.php"
+    }
+   ]
+  },
+  {
+   "id": "ariane-boyer",
+   "name": "Ariane Boyer",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "La reprise du service d’obstétrique à Notre-Dame-du-Lac encore retardée",
+     "url": "https://ici.radio-canada.ca/article/info/2303565/sante-quebec-service-obstetrique-notre-dame-du-lac"
+    }
+   ]
+  },
+  {
    "id": "apn",
    "name": "Assemblée des Premières Nations",
    "type": "organization",
@@ -12031,6 +12329,20 @@
    ]
   },
   {
+   "id": "agpq",
+   "name": "Association des garderies privées du Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
+    }
+   ]
+  },
+  {
    "id": "amuq",
    "name": "Association des médecins d’urgence du Québec",
    "type": "organization",
@@ -12073,6 +12385,24 @@
      "date": "2026-10-30",
      "headline": "Aging water infrastructure is stalling housing construction throughout Quebec",
      "url": "https://www.cbc.ca/news/canada/montreal/aging-water-infrastructure-quebec-9.7401831"
+    }
+   ]
+  },
+  {
+   "id": "amc",
+   "name": "Association médicale canadienne",
+   "type": "organization",
+   "aliases": [
+    "AMC",
+    "Canadian Medical Association",
+    "CMA"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Idées suicidaires, dépression, anxiété: la loi 2 responsable de la détérioration du bien-être des médecins au Québec, selon un sondage",
+     "url": "https://www.noovo.info/nouvelles/sante/article/idees-suicidaires-depression-anxiete-la-loi-2-responsable-de-la-deterioration-du-bien-etre-des-medecins-au-quebec-selon-un-sondage/"
     }
    ]
   },
@@ -12781,22 +13111,6 @@
    ]
   },
   {
-   "id": "english-montreal-school-board",
-   "name": "Commission scolaire English-Montréal",
-   "type": "organization",
-   "aliases": [
-    "English-Montréal"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-27",
-     "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
-    }
-   ]
-  },
-  {
    "id": "aim",
    "name": "Compagnie américaine de fer & métaux (AIM)",
    "type": "organization",
@@ -13451,22 +13765,6 @@
      "date": "2026-10-28",
      "headline": "Un couple qui attend après Hydro pourrait passer l’hiver sans électricité dans leur maison neuve",
      "url": "https://www.journaldequebec.com/2026/10/28/un-couple-qui-attend-apres-hydro-pourrait-passer-lhiver-sans-electricite-dans-leur-maison-neuve"
-    }
-   ]
-  },
-  {
-   "id": "fae",
-   "name": "Fédération autonome de l’enseignement",
-   "type": "organization",
-   "aliases": [
-    "FAE"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-26",
-     "headline": "Violence à l’école – Les accidents de travail ont quadruplé en 10 ans",
-     "url": "https://www.lapresse.ca/actualites/education/2026-11-26/violence-a-l-ecole/les-accidents-de-travail-ont-quadruple-en-10-ans.php"
     }
    ]
   },
@@ -14838,6 +15136,20 @@
    ]
   },
   {
+   "id": "lori-renee-weitzman",
+   "name": "Lori Renée Weitzman",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
    "id": "louis-bourcier",
    "name": "Louis Bourcier",
    "type": "person",
@@ -14953,6 +15265,20 @@
      "date": "2026-10-24",
      "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
      "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
+    }
+   ]
+  },
+  {
+   "id": "mrc-drummond",
+   "name": "MRC de Drummond",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Le coût du transport collectif augmentera dans la MRC de Drummond",
+     "url": "https://ici.radio-canada.ca/article/info/2303522/mobilibus-programme-regional-programme-aide-quebec"
     }
    ]
   },
@@ -15083,6 +15409,20 @@
      "date": "2026-11-02",
      "headline": "Western Quebec medical centre shuts down after years of staff shortages",
      "url": "https://www.cbc.ca/news/canada/ottawa/western-quebec-medical-centre-shuts-down-after-years-of-staff-shortages-9.7405001"
+    }
+   ]
+  },
+  {
+   "id": "marie-claude-leonard",
+   "name": "Marie-Claude Léonard",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Baisse de l’entretien – La fiabilité du métro ne sera pas affectée, promet la STM",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-27/baisse-de-l-entretien/la-fiabilite-du-metro-ne-sera-pas-affectee-promet-la-stm.php"
     }
    ]
   },
@@ -15409,22 +15749,6 @@
    ]
   },
   {
-   "id": "ministere-famille",
-   "name": "Ministère de la Famille",
-   "type": "organization",
-   "aliases": [
-    "ministère de la Famille"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "85 000$ en essence, épicerie et vacances sur le bras du CPE",
-     "url": "https://www.journaldemontreal.com/2026/11/23/85-000--en-essence-epicerie-et-vacances-sur-le-bras-du-cpe"
-    }
-   ]
-  },
-  {
    "id": "justice-canada",
    "name": "Ministère de la Justice du Canada",
    "type": "organization",
@@ -15473,6 +15797,22 @@
      "date": "2026-11-03",
      "headline": "Programme de l’expérience québécoise | Des milliers d’immigrants plongés dans l’incertitude",
      "url": "https://www.lapresse.ca/actualites/2026-11-03/programme-de-l-experience-quebecoise/des-milliers-d-immigrants-plonges-dans-l-incertitude.php"
+    }
+   ]
+  },
+  {
+   "id": "ministere-finances-quebec",
+   "name": "Ministère des Finances du Québec",
+   "type": "organization",
+   "aliases": [
+    "ministère des Finances"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
     }
    ]
   },
@@ -15581,6 +15921,20 @@
      "date": "2026-11-08",
      "headline": "Des assureurs québécois réintègrent le marché de l’assurance de biens patrimoniaux",
      "url": "https://ici.radio-canada.ca/nouvelle/2298851/assurance-maison-patrimoniale-quebec"
+    }
+   ]
+  },
+  {
+   "id": "nathacha-tessier",
+   "name": "Nathacha Tessier",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Le coût du transport collectif augmentera dans la MRC de Drummond",
+     "url": "https://ici.radio-canada.ca/article/info/2303522/mobilibus-programme-regional-programme-aide-quebec"
     }
    ]
   },
@@ -16024,6 +16378,22 @@
    ]
   },
   {
+   "id": "rgpq",
+   "name": "Rassemblement des garderies privées du Québec",
+   "type": "organization",
+   "aliases": [
+    "RGPQ"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
+    }
+   ]
+  },
+  {
    "id": "ray-khalil",
    "name": "Ray Khalil",
    "type": "person",
@@ -16296,6 +16666,20 @@
      "date": "2026-10-23",
      "headline": "L’abolition du ministère du Tourisme au Québec inquiète l’industrie",
      "url": "https://ici.radio-canada.ca/nouvelle/2295001/absence-ministere-tourisme-quebec-inquiete-industrie"
+    }
+   ]
+  },
+  {
+   "id": "sante-quebec-bsl",
+   "name": "Santé Québec Bas-Saint-Laurent",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "La reprise du service d’obstétrique à Notre-Dame-du-Lac encore retardée",
+     "url": "https://ici.radio-canada.ca/article/info/2303565/sante-quebec-service-obstetrique-notre-dame-du-lac"
     }
    ]
   },
@@ -17482,7 +17866,7 @@
   {
    "source": "mark-carney",
    "target": "pspp",
-   "weight": 15,
+   "weight": 16,
    "stories": [
     {
      "date": "2026-10-27",
@@ -17558,13 +17942,18 @@
      "date": "2026-11-15",
      "headline": "Secrétariat général de la Francophonie : Québec prêt à voter indépendamment d’Ottawa",
      "url": "https://ici.radio-canada.ca/article/info/2300697/oif-secretariat-general-francophonie-quebec-vote-pspp"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
     }
    ]
   },
   {
    "source": "pq",
    "target": "qs",
-   "weight": 14,
+   "weight": 15,
    "stories": [
     {
      "date": "2026-10-23",
@@ -17635,6 +18024,11 @@
      "date": "2026-11-25",
      "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
      "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -17949,6 +18343,58 @@
    ]
   },
   {
+   "source": "assemblee-nationale",
+   "target": "pq",
+   "weight": 9,
+   "stories": [
+    {
+     "date": "2026-10-28",
+     "headline": "Crise de l’itinérance – Une feuille de route pour Paul St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/crise-de-l-itinerance/une-feuille-de-route-pour-paul-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Reconnaissance de Québec solidaire : rien n’a été déterminé, dit le PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2300353/quebec-solidaire-parti-reconnu-parlement"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "La CAQ appuie la demande de reconnaissance de QS comme groupe parlementaire",
+     "url": "https://ici.radio-canada.ca/article/info/2301179/caq-appuie-reconnaissance-qs-groupe-parlementaire-politique"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
+     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Assemblée nationale – Les députés nouvellement élus n’ont pas tous suivi la formation sur l’éthique",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-19/assemblee-nationale/les-deputes-nouvellement-elus-n-ont-pas-tous-suivi-la-formation-sur-l-ethique.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
+     "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
    "source": "fady-dagher",
    "target": "spvm",
    "weight": 9,
@@ -18153,18 +18599,13 @@
   },
   {
    "source": "assemblee-nationale",
-   "target": "pq",
+   "target": "qs",
    "weight": 8,
    "stories": [
     {
-     "date": "2026-10-28",
-     "headline": "Crise de l’itinérance – Une feuille de route pour Paul St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/crise-de-l-itinerance/une-feuille-de-route-pour-paul-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+     "date": "2026-11-03",
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
     },
     {
      "date": "2026-11-14",
@@ -18195,6 +18636,11 @@
      "date": "2026-11-25",
      "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
      "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -18566,48 +19012,6 @@
      "date": "2026-11-04",
      "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
      "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    }
-   ]
-  },
-  {
-   "source": "assemblee-nationale",
-   "target": "qs",
-   "weight": 7,
-   "stories": [
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Reconnaissance de Québec solidaire : rien n’a été déterminé, dit le PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2300353/quebec-solidaire-parti-reconnu-parlement"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "La CAQ appuie la demande de reconnaissance de QS comme groupe parlementaire",
-     "url": "https://ici.radio-canada.ca/article/info/2301179/caq-appuie-reconnaissance-qs-groupe-parlementaire-politique"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
-     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Assemblée nationale – Les députés nouvellement élus n’ont pas tous suivi la formation sur l’éthique",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-19/assemblee-nationale/les-deputes-nouvellement-elus-n-ont-pas-tous-suivi-la-formation-sur-l-ethique.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
-     "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
     }
    ]
   },
@@ -19013,6 +19417,43 @@
      "date": "2026-11-25",
      "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
      "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
+   "target": "pspp",
+   "weight": 6,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
+     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
+     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Équiterre exige un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
+     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
+     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
     }
    ]
   },
@@ -19448,6 +19889,38 @@
    ]
   },
   {
+   "source": "cour-superieure",
+   "target": "lawrence-david",
+   "weight": 5,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
+     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
    "source": "eric-duhaime",
    "target": "pcq",
    "weight": 5,
@@ -19572,38 +20045,6 @@
      "date": "2026-11-25",
      "headline": "Geneviève Biron quittera Santé Québec en mai 2027",
      "url": "https://ici.radio-canada.ca/article/info/2302870/genevieve-biron-quitte-sante-quebec"
-    }
-   ]
-  },
-  {
-   "source": "hydro-quebec",
-   "target": "pspp",
-   "weight": 5,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
-     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
-     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Équiterre exige un moratoire sur les centres de données",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
-     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
-     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
     }
    ]
   },
@@ -20350,6 +20791,33 @@
    ]
   },
   {
+   "source": "christine-frechette",
+   "target": "pspp",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Haute fonction publique – St-Pierre Plamondon nomme deux proches de Fréchette et donne un coup de balai",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/haute-fonction-publique/st-pierre-plamondon-nomme-deux-proches-de-frechette-et-donne-un-coup-de-balai.php"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
+     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    }
+   ]
+  },
+  {
    "source": "christyan-dufour",
    "target": "stq",
    "weight": 4,
@@ -20405,18 +20873,13 @@
   },
   {
    "source": "cour-superieure",
-   "target": "lawrence-david",
+   "target": "ian-demers",
    "weight": 4,
    "stories": [
     {
      "date": "2026-10-21",
      "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
      "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
-     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
     },
     {
      "date": "2026-11-23",
@@ -20427,6 +20890,11 @@
      "date": "2026-11-24",
      "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
      "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -20701,6 +21169,60 @@
    ]
   },
   {
+   "source": "hydro-quebec",
+   "target": "tony-wakeham",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-31",
+     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
+     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
+     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Churchil Falls : « Nous avons l’obligation de bloquer cette entente! »",
+     "url": "https://ici.radio-canada.ca/article/info/2303175/rassemblement-citoyen-anti-churchill-falls-referendum"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    }
+   ]
+  },
+  {
+   "source": "ian-demers",
+   "target": "lawrence-david",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
    "source": "investissement-quebec",
    "target": "rio-tinto",
    "weight": 4,
@@ -20917,6 +21439,33 @@
    ]
   },
   {
+   "source": "pq",
+   "target": "ruba-ghazal",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
    "source": "projet-montreal",
    "target": "soraya-martinez-ferrada",
    "weight": 4,
@@ -20994,6 +21543,33 @@
      "date": "2026-11-25",
      "headline": "Québec recrute un sous-ministre à 700 000 $ de fonds publics",
      "url": "https://www.tvanouvelles.ca/2026/11/25/quebec-recrute-un-sous-ministre-a-700000--de-fonds-publics"
+    }
+   ]
+  },
+  {
+   "source": "qs",
+   "target": "ruba-ghazal",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -21333,6 +21909,72 @@
    ]
   },
   {
+   "source": "assemblee-nationale",
+   "target": "cour-superieure",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "assemblee-nationale",
+   "target": "ian-demers",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "assemblee-nationale",
+   "target": "lawrence-david",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
    "source": "boisaco",
    "target": "domtar",
    "weight": 3,
@@ -21531,28 +22173,6 @@
    ]
   },
   {
-   "source": "christine-frechette",
-   "target": "pspp",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Haute fonction publique – St-Pierre Plamondon nomme deux proches de Fréchette et donne un coup de balai",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/haute-fonction-publique/st-pierre-plamondon-nomme-deux-proches-de-frechette-et-donne-un-coup-de-balai.php"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
-     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
-    }
-   ]
-  },
-  {
    "source": "claude-roy",
    "target": "lion",
    "weight": 3,
@@ -21619,6 +22239,28 @@
    ]
   },
   {
+   "source": "cour-appel-quebec",
+   "target": "cour-superieure",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
    "source": "cour-du-quebec",
    "target": "pq",
    "weight": 3,
@@ -21642,23 +22284,23 @@
   },
   {
    "source": "cour-superieure",
-   "target": "ian-demers",
+   "target": "pq",
    "weight": 3,
    "stories": [
     {
-     "date": "2026-10-21",
-     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
     },
     {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+     "date": "2026-11-19",
+     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
+     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
     },
     {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -21989,50 +22631,6 @@
      "date": "2026-10-30",
      "headline": "Services essentiels: Hydro-Québec devra libérer des salariés désignés par le syndicat",
      "url": "https://lactualite.com/actualites/services-essentiels-hydro-quebec-devra-liberer-des-salaries-designes-par-le-syndicat/"
-    }
-   ]
-  },
-  {
-   "source": "hydro-quebec",
-   "target": "tony-wakeham",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-10-31",
-     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
-     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
-     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Churchil Falls : « Nous avons l’obligation de bloquer cette entente! »",
-     "url": "https://ici.radio-canada.ca/article/info/2303175/rassemblement-citoyen-anti-churchill-falls-referendum"
-    }
-   ]
-  },
-  {
-   "source": "ian-demers",
-   "target": "lawrence-david",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
     }
    ]
   },
@@ -22411,28 +23009,6 @@
    ]
   },
   {
-   "source": "pq",
-   "target": "ruba-ghazal",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
-    }
-   ]
-  },
-  {
    "source": "projet-montreal",
    "target": "ville-montreal",
    "weight": 3,
@@ -22456,6 +23032,28 @@
   },
   {
    "source": "pspp",
+   "target": "tony-wakeham",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-10-31",
+     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
+     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
+     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    }
+   ]
+  },
+  {
+   "source": "pspp",
    "target": "ville-montreal",
    "weight": 3,
    "stories": [
@@ -22473,28 +23071,6 @@
      "date": "2026-11-25",
      "headline": "Québec recrute un sous-ministre à 700 000 $ de fonds publics",
      "url": "https://www.tvanouvelles.ca/2026/11/25/quebec-recrute-un-sous-ministre-a-700000--de-fonds-publics"
-    }
-   ]
-  },
-  {
-   "source": "qs",
-   "target": "ruba-ghazal",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
     }
    ]
   },
@@ -23037,52 +23613,18 @@
   },
   {
    "source": "assemblee-nationale",
-   "target": "cour-superieure",
+   "target": "cour-appel-quebec",
    "weight": 2,
    "stories": [
-    {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
-    },
     {
      "date": "2026-11-24",
      "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
      "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    }
-   ]
-  },
-  {
-   "source": "assemblee-nationale",
-   "target": "ian-demers",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
     },
     {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    }
-   ]
-  },
-  {
-   "source": "assemblee-nationale",
-   "target": "lawrence-david",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -23117,6 +23659,23 @@
      "date": "2026-11-03",
      "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
      "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
+    }
+   ]
+  },
+  {
+   "source": "assemblee-nationale",
+   "target": "ruba-ghazal",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -23287,6 +23846,23 @@
      "date": "2026-11-21",
      "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
      "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
+    }
+   ]
+  },
+  {
+   "source": "caq",
+   "target": "christian-dube",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Québec prépare l’abolition de Santé Québec",
+     "url": "https://www.journaldequebec.com/2026/10/14/quebec-prepare-labolition-de-sante-quebec"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Idées suicidaires, dépression, anxiété: la loi 2 responsable de la détérioration du bien-être des médecins au Québec, selon un sondage",
+     "url": "https://www.noovo.info/nouvelles/sante/article/idees-suicidaires-depression-anxiete-la-loi-2-responsable-de-la-deterioration-du-bien-etre-des-medecins-au-quebec-selon-un-sondage/"
     }
    ]
   },
@@ -23768,6 +24344,23 @@
   },
   {
    "source": "christine-frechette",
+   "target": "hydro-quebec",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-14",
+     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
+     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    }
+   ]
+  },
+  {
+   "source": "christine-frechette",
    "target": "pq",
    "weight": 2,
    "stories": [
@@ -24125,7 +24718,7 @@
   },
   {
    "source": "cour-appel-quebec",
-   "target": "cour-superieure",
+   "target": "eric-duhaime",
    "weight": 2,
    "stories": [
     {
@@ -24142,7 +24735,7 @@
   },
   {
    "source": "cour-appel-quebec",
-   "target": "eric-duhaime",
+   "target": "ian-demers",
    "weight": 2,
    "stories": [
     {
@@ -24151,9 +24744,26 @@
      "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
     },
     {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "lawrence-david",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -24260,19 +24870,19 @@
    ]
   },
   {
-   "source": "cour-superieure",
-   "target": "pq",
+   "source": "cour-supreme-canada",
+   "target": "english-montreal-school-board",
    "weight": 2,
    "stories": [
     {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+     "date": "2026-11-27",
+     "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
     },
     {
-     "date": "2026-11-19",
-     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
-     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
     }
    ]
   },
@@ -26215,23 +26825,6 @@
    ]
   },
   {
-   "source": "pspp",
-   "target": "tony-wakeham",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-10-31",
-     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
-     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
-     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
-    }
-   ]
-  },
-  {
    "source": "qs",
    "target": "sol-zanetti",
    "weight": 2,
@@ -26755,6 +27348,42 @@
      "date": "2026-11-17",
      "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
      "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
+    }
+   ]
+  },
+  {
+   "source": "agpq",
+   "target": "meganne-perry-melancon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
+    }
+   ]
+  },
+  {
+   "source": "agpq",
+   "target": "ministere-famille",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
+    }
+   ]
+  },
+  {
+   "source": "agpq",
+   "target": "rgpq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
     }
    ]
   },
@@ -28139,6 +28768,30 @@
    ]
   },
   {
+   "source": "amc",
+   "target": "caq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Idées suicidaires, dépression, anxiété: la loi 2 responsable de la détérioration du bien-être des médecins au Québec, selon un sondage",
+     "url": "https://www.noovo.info/nouvelles/sante/article/idees-suicidaires-depression-anxiete-la-loi-2-responsable-de-la-deterioration-du-bien-etre-des-medecins-au-quebec-selon-un-sondage/"
+    }
+   ]
+  },
+  {
+   "source": "amc",
+   "target": "christian-dube",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Idées suicidaires, dépression, anxiété: la loi 2 responsable de la détérioration du bien-être des médecins au Québec, selon un sondage",
+     "url": "https://www.noovo.info/nouvelles/sante/article/idees-suicidaires-depression-anxiete-la-loi-2-responsable-de-la-deterioration-du-bien-etre-des-medecins-au-quebec-selon-un-sondage/"
+    }
+   ]
+  },
+  {
    "source": "amf",
    "target": "degna-jean-marcel-sian",
    "weight": 1,
@@ -28895,6 +29548,42 @@
    ]
   },
   {
+   "source": "aref-salem",
+   "target": "marie-claude-leonard",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Baisse de l’entretien – La fiabilité du métro ne sera pas affectée, promet la STM",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-27/baisse-de-l-entretien/la-fiabilite-du-metro-ne-sera-pas-affectee-promet-la-stm.php"
+    }
+   ]
+  },
+  {
+   "source": "aref-salem",
+   "target": "stm",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Baisse de l’entretien – La fiabilité du métro ne sera pas affectée, promet la STM",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-27/baisse-de-l-entretien/la-fiabilite-du-metro-ne-sera-pas-affectee-promet-la-stm.php"
+    }
+   ]
+  },
+  {
+   "source": "ariane-boyer",
+   "target": "sante-quebec-bsl",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "La reprise du service d’obstétrique à Notre-Dame-du-Lac encore retardée",
+     "url": "https://ici.radio-canada.ca/article/info/2303565/sante-quebec-service-obstetrique-notre-dame-du-lac"
+    }
+   ]
+  },
+  {
    "source": "ariane-mignolet",
    "target": "charles-milliard",
    "weight": 1,
@@ -29028,18 +29717,6 @@
   },
   {
    "source": "assemblee-nationale",
-   "target": "cour-appel-quebec",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    }
-   ]
-  },
-  {
-   "source": "assemblee-nationale",
    "target": "etienne-grandmont",
    "weight": 1,
    "stories": [
@@ -29083,6 +29760,18 @@
      "date": "2026-11-02",
      "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
      "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    }
+   ]
+  },
+  {
+   "source": "assemblee-nationale",
+   "target": "lori-renee-weitzman",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -29143,18 +29832,6 @@
      "date": "2026-10-28",
      "headline": "Crise de l’itinérance – Une feuille de route pour Paul St-Pierre Plamondon",
      "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/crise-de-l-itinerance/une-feuille-de-route-pour-paul-st-pierre-plamondon.php"
-    }
-   ]
-  },
-  {
-   "source": "assemblee-nationale",
-   "target": "ruba-ghazal",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
     }
    ]
   },
@@ -30835,18 +31512,6 @@
      "date": "2026-11-10",
      "headline": "François Legault défend le programme de prêts pardonnables que vient d’abolir le Parti Québécois",
      "url": "https://www.journaldemontreal.com/2026/11/09/francois-legault-defend-les-prets-pardonnables-que-vient-dabolir-le-parti-quebecois"
-    }
-   ]
-  },
-  {
-   "source": "caq",
-   "target": "christian-dube",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Québec prépare l’abolition de Santé Québec",
-     "url": "https://www.journaldequebec.com/2026/10/14/quebec-prepare-labolition-de-sante-quebec"
     }
    ]
   },
@@ -32868,18 +33533,6 @@
   },
   {
    "source": "christine-frechette",
-   "target": "hydro-quebec",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-14",
-     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
-     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
-    }
-   ]
-  },
-  {
-   "source": "christine-frechette",
    "target": "marie-karlynn-laflamme",
    "weight": 1,
    "stories": [
@@ -32899,6 +33552,18 @@
      "date": "2026-10-29",
      "headline": "Haute fonction publique – St-Pierre Plamondon nomme deux proches de Fréchette et donne un coup de balai",
      "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/haute-fonction-publique/st-pierre-plamondon-nomme-deux-proches-de-frechette-et-donne-un-coup-de-balai.php"
+    }
+   ]
+  },
+  {
+   "source": "christine-frechette",
+   "target": "ministere-finances-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
     }
    ]
   },
@@ -32935,6 +33600,18 @@
      "date": "2026-11-14",
      "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
      "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
+    }
+   ]
+  },
+  {
+   "source": "christine-frechette",
+   "target": "tony-wakeham",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
     }
    ]
   },
@@ -34536,25 +35213,13 @@
   },
   {
    "source": "cour-appel-quebec",
-   "target": "ian-demers",
+   "target": "lori-renee-weitzman",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    }
-   ]
-  },
-  {
-   "source": "cour-appel-quebec",
-   "target": "lawrence-david",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -34579,6 +35244,42 @@
      "date": "2026-11-25",
      "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
      "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "pq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "qs",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "ruba-ghazal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -34752,6 +35453,18 @@
   },
   {
    "source": "cour-superieure",
+   "target": "lori-renee-weitzman",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
    "target": "manon-jeannotte",
    "weight": 1,
    "stories": [
@@ -34860,6 +35573,18 @@
   },
   {
    "source": "cour-superieure",
+   "target": "qs",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
    "target": "regie-energie",
    "weight": 1,
    "stories": [
@@ -34879,6 +35604,18 @@
      "date": "2026-11-04",
      "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
      "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
+   "target": "ruba-ghazal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -34932,13 +35669,13 @@
   },
   {
    "source": "cour-supreme-canada",
-   "target": "english-montreal-school-board",
+   "target": "fae",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-11-27",
-     "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
     }
    ]
   },
@@ -34968,6 +35705,18 @@
   },
   {
    "source": "cour-supreme-canada",
+   "target": "mark-carney",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    }
+   ]
+  },
+  {
+   "source": "cour-supreme-canada",
    "target": "pq",
    "weight": 1,
    "stories": [
@@ -34975,6 +35724,18 @@
      "date": "2026-11-27",
      "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
      "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
+    }
+   ]
+  },
+  {
+   "source": "cour-supreme-canada",
+   "target": "pspp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
     }
    ]
   },
@@ -37092,6 +37853,18 @@
   },
   {
    "source": "english-montreal-school-board",
+   "target": "fae",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    }
+   ]
+  },
+  {
+   "source": "english-montreal-school-board",
    "target": "jean-francois-roberge",
    "weight": 1,
    "stories": [
@@ -37104,6 +37877,18 @@
   },
   {
    "source": "english-montreal-school-board",
+   "target": "mark-carney",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    }
+   ]
+  },
+  {
+   "source": "english-montreal-school-board",
    "target": "pq",
    "weight": 1,
    "stories": [
@@ -37111,6 +37896,18 @@
      "date": "2026-11-27",
      "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
      "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
+    }
+   ]
+  },
+  {
+   "source": "english-montreal-school-board",
+   "target": "pspp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
     }
    ]
   },
@@ -37843,6 +38640,30 @@
      "date": "2026-11-26",
      "headline": "Violence à l’école – Les accidents de travail ont quadruplé en 10 ans",
      "url": "https://www.lapresse.ca/actualites/education/2026-11-26/violence-a-l-ecole/les-accidents-de-travail-ont-quadruple-en-10-ans.php"
+    }
+   ]
+  },
+  {
+   "source": "fae",
+   "target": "mark-carney",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    }
+   ]
+  },
+  {
+   "source": "fae",
+   "target": "pspp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
     }
    ]
   },
@@ -40404,6 +41225,18 @@
   },
   {
    "source": "hydro-quebec",
+   "target": "ministere-finances-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
    "target": "mrc-coaticook",
    "weight": 1,
    "stories": [
@@ -40596,6 +41429,18 @@
   },
   {
    "source": "ian-demers",
+   "target": "lori-renee-weitzman",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "ian-demers",
    "target": "manon-jeannotte",
    "weight": 1,
    "stories": [
@@ -40603,6 +41448,42 @@
      "date": "2026-10-21",
      "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
      "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+    }
+   ]
+  },
+  {
+   "source": "ian-demers",
+   "target": "pq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "ian-demers",
+   "target": "qs",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "ian-demers",
+   "target": "ruba-ghazal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -42828,6 +43709,18 @@
   },
   {
    "source": "lawrence-david",
+   "target": "lori-renee-weitzman",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "lawrence-david",
    "target": "manon-jeannotte",
    "weight": 1,
    "stories": [
@@ -42835,6 +43728,42 @@
      "date": "2026-10-21",
      "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
      "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+    }
+   ]
+  },
+  {
+   "source": "lawrence-david",
+   "target": "pq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "lawrence-david",
+   "target": "qs",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "lawrence-david",
+   "target": "ruba-ghazal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -43087,6 +44016,42 @@
      "date": "2026-11-26",
      "headline": "Churchil Falls : « Nous avons l’obligation de bloquer cette entente! »",
      "url": "https://ici.radio-canada.ca/article/info/2303175/rassemblement-citoyen-anti-churchill-falls-referendum"
+    }
+   ]
+  },
+  {
+   "source": "lori-renee-weitzman",
+   "target": "pq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "lori-renee-weitzman",
+   "target": "qs",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "lori-renee-weitzman",
+   "target": "ruba-ghazal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -43699,6 +44664,18 @@
      "date": "2026-11-23",
      "headline": "Le transport en commun québécois souffre de la réduction de l'aide du gouvernement",
      "url": "https://www.journaldequebec.com/2026/11/23/le-transport-en-commun-quebecois-souffre-de-la-reduction-de-laide-du-gouvernement"
+    }
+   ]
+  },
+  {
+   "source": "marie-claude-leonard",
+   "target": "stm",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Baisse de l’entretien – La fiabilité du métro ne sera pas affectée, promet la STM",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-27/baisse-de-l-entretien/la-fiabilite-du-metro-ne-sera-pas-affectee-promet-la-stm.php"
     }
    ]
   },
@@ -44520,6 +45497,18 @@
   },
   {
    "source": "meganne-perry-melancon",
+   "target": "ministere-famille",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
+    }
+   ]
+  },
+  {
+   "source": "meganne-perry-melancon",
    "target": "mtmd",
    "weight": 1,
    "stories": [
@@ -44563,6 +45552,18 @@
      "date": "2026-11-19",
      "headline": "Québec limitera la hausse de tarifs prévue dans les garderies subventionnées",
      "url": "https://ici.radio-canada.ca/article/info/2301492/garderies-subventionnees-quebec-prix-hausse"
+    }
+   ]
+  },
+  {
+   "source": "meganne-perry-melancon",
+   "target": "rgpq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
     }
    ]
   },
@@ -44904,6 +45905,18 @@
   },
   {
    "source": "ministere-famille",
+   "target": "rgpq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
+    }
+   ]
+  },
+  {
+   "source": "ministere-famille",
    "target": "upac",
    "weight": 1,
    "stories": [
@@ -44911,6 +45924,30 @@
      "date": "2026-11-24",
      "headline": "85 000$ en essence, épicerie et vacances sur le bras du CPE",
      "url": "https://www.journaldemontreal.com/2026/11/23/85-000--en-essence-epicerie-et-vacances-sur-le-bras-du-cpe"
+    }
+   ]
+  },
+  {
+   "source": "ministere-finances-quebec",
+   "target": "pspp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    }
+   ]
+  },
+  {
+   "source": "ministere-finances-quebec",
+   "target": "tony-wakeham",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
     }
    ]
   },
@@ -45103,6 +46140,18 @@
      "date": "2026-10-29",
      "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
      "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
+    }
+   ]
+  },
+  {
+   "source": "mrc-drummond",
+   "target": "nathacha-tessier",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Le coût du transport collectif augmentera dans la MRC de Drummond",
+     "url": "https://ici.radio-canada.ca/article/info/2303522/mobilibus-programme-regional-programme-aide-quebec"
     }
    ]
   },

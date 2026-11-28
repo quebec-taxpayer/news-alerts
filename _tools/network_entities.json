@@ -703,7 +703,8 @@
    "aliases": [
     "La Caisse",
     "CDPQ",
-    "Caisse de dépôt et placement"
+    "Caisse de dépôt et placement",
+    "Caisse de dépôt"
    ]
   },
   "gouv-canada": {
@@ -3507,7 +3508,8 @@
    "name": "Commission scolaire English-Montréal",
    "type": "organization",
    "aliases": [
-    "English-Montréal"
+    "English-Montréal",
+    "English-Montreal"
    ]
   },
   "jean-francois-roberge": {
@@ -3585,6 +3587,69 @@
    "type": "organization",
    "aliases": [
     "OMHM"
+   ]
+  },
+  "ministere-finances-quebec": {
+   "name": "Ministère des Finances du Québec",
+   "type": "organization",
+   "aliases": [
+    "ministère des Finances"
+   ]
+  },
+  "lori-renee-weitzman": {
+   "name": "Lori Renée Weitzman",
+   "type": "person",
+   "aliases": []
+  },
+  "marie-claude-leonard": {
+   "name": "Marie-Claude Léonard",
+   "type": "person",
+   "aliases": []
+  },
+  "aref-salem": {
+   "name": "Aref Salem",
+   "type": "person",
+   "aliases": []
+  },
+  "mrc-drummond": {
+   "name": "MRC de Drummond",
+   "type": "organization",
+   "aliases": []
+  },
+  "nathacha-tessier": {
+   "name": "Nathacha Tessier",
+   "type": "person",
+   "aliases": []
+  },
+  "agpq": {
+   "name": "Association des garderies privées du Québec",
+   "type": "organization",
+   "aliases": []
+  },
+  "rgpq": {
+   "name": "Rassemblement des garderies privées du Québec",
+   "type": "organization",
+   "aliases": [
+    "RGPQ"
+   ]
+  },
+  "sante-quebec-bsl": {
+   "name": "Santé Québec Bas-Saint-Laurent",
+   "type": "organization",
+   "aliases": []
+  },
+  "ariane-boyer": {
+   "name": "Ariane Boyer",
+   "type": "person",
+   "aliases": []
+  },
+  "amc": {
+   "name": "Association médicale canadienne",
+   "type": "organization",
+   "aliases": [
+    "AMC",
+    "Canadian Medical Association",
+    "CMA"
    ]
   }
  },
@@ -8006,6 +8071,114 @@
    "dossiers": [
     "hydro-quebec"
    ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel",
+   "entities": [
+    "cour-appel-quebec",
+    "lori-renee-weitzman",
+    "lawrence-david",
+    "ian-demers",
+    "cour-superieure",
+    "assemblee-nationale",
+    "pq",
+    "qs",
+    "ruba-ghazal"
+   ],
+   "dossiers": [
+    "oath-king"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants",
+   "entities": [
+    "pspp",
+    "cour-supreme-canada",
+    "english-montreal-school-board",
+    "fae",
+    "mark-carney"
+   ],
+   "dossiers": [
+    "bill-21"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-27/baisse-de-l-entretien/la-fiabilite-du-metro-ne-sera-pas-affectee-promet-la-stm.php",
+   "entities": [
+    "stm",
+    "marie-claude-leonard",
+    "aref-salem"
+   ],
+   "dossiers": [
+    "montreal-budget-2027"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-27/budget-2027/y-a-t-il-trop-d-elus-a-montreal.php",
+   "entities": [
+    "soraya-martinez-ferrada"
+   ],
+   "dossiers": [
+    "montreal-budget-2027"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303522/mobilibus-programme-regional-programme-aide-quebec",
+   "entities": [
+    "mrc-drummond",
+    "nathacha-tessier"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances",
+   "entities": [
+    "ministere-famille",
+    "meganne-perry-melancon",
+    "agpq",
+    "rgpq"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp",
+   "entities": [
+    "pspp",
+    "hydro-quebec",
+    "ministere-finances-quebec",
+    "christine-frechette",
+    "tony-wakeham"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://www.journaldemontreal.com/2026/11/28/la-caisse-de-depot-licencie-14-employes",
+   "entities": [
+    "la-caisse"
+   ],
+   "checked_by_hand": true,
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303565/sante-quebec-service-obstetrique-notre-dame-du-lac",
+   "entities": [
+    "sante-quebec-bsl",
+    "ariane-boyer"
+   ],
+   "dossiers": [
+    "sante-quebec"
+   ]
+  },
+  {
+   "match": "https://www.noovo.info/nouvelles/sante/article/idees-suicidaires-depression-anxiete-la-loi-2-responsable-de-la-deterioration-du-bien-etre-des-medecins-au-quebec-selon-un-sondage/",
+   "entities": [
+    "amc",
+    "christian-dube",
+    "caq"
+   ],
+   "dossiers": []
   }
  ]
 }
