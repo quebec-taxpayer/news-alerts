@@ -74,7 +74,8 @@ TAGS = {"2026-10-21": ["crown-corporations"],
  "2026-11-25": ["crown-corporations"],
  "2026-11-26": ["crown-corporations", "procurement"],
  "2026-11-27": ["crown-corporations"],
- "2026-11-28": ["crown-corporations"]}
+ "2026-11-28": ["crown-corporations"],
+ "2026-11-29": ["crown-corporations", "procurement"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
  "2026-10-21": ("Lion Électrique : perquisition de la GRC et dossiers de l’AMF; nouveau Conseil des ministres; tarifs d’Hydro-Québec pour les centres de données.",
@@ -155,6 +156,8 @@ SUMMARY = {
                 "The Supreme Court upholds most of Bill 21; Quebec is preparing an infrastructure fund for cities; Quebec and Investissement Québec could lose more than $13M with a plastics recycler; the PQ launches a commission on state efficiency."),
  "2026-11-28": ("Québec commande un audit de l’entente de Churchill Falls, que Terre-Neuve-et-Labrador refuse de renégocier; la Cour d’appel tranchera lundi sur le serment au roi; la STM réduit une partie de l’entretien du métro; la reprise de l’obstétrique à Notre-Dame-du-Lac est encore retardée.",
                 "Quebec orders an audit of the Churchill Falls agreement, which Newfoundland and Labrador refuses to renegotiate; the Court of Appeal will rule Monday on the oath to the King; the STM is cutting some metro maintenance; the return of obstetrics at Notre-Dame-du-Lac is delayed again."),
+ "2026-11-29": ("Le tube vers Montréal du tunnel Louis-H.-La Fontaine rouvre après un chantier dont la facture initiale a doublé; S&P abaisse la cote de crédit de Laval; un patient meurt dans la salle d’attente d’une urgence à Montréal; la première structure du nouveau pont de l’Île-aux-Tourtes ouvrira le 7 décembre.",
+                "The Montreal-bound tube of the Louis-H.-La Fontaine tunnel reopens after work whose initial bill doubled; S&P downgrades Laval’s credit rating; a patient dies in a Montreal emergency waiting room; the first structure of the new Île-aux-Tourtes Bridge will open Dec. 7."),
 }
 # Section headings that are not in "FR / EN" form: explicit (FR, EN) pairs, trivial translations only.
 HEADINGS = {

@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-28T15:34:48Z",
+ "generated": "2026-11-29T15:27:23Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 384,
+ "story_count": 394,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -4025,6 +4025,114 @@
      ]
     }
    ]
+  },
+  "2026-11-29": {
+   "post": "/2026/11/29/digest/",
+   "stories": [
+    {
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale",
+     "entities": [
+      "assemblee-nationale",
+      "coalition-contre-monarchie",
+      "cour-appel-quebec",
+      "cour-superieure",
+      "daniel-turp",
+      "marie-anne-alepin",
+      "ssjb-montreal"
+     ]
+    },
+    {
+     "headline": "Projet de TGV : « Le Québec sort grand gagnant », soutient MacKinnon",
+     "url": "https://ici.radio-canada.ca/article/info/2303667/tgv-quebec-mackinnon-pspp-expropriation",
+     "entities": [
+      "alto",
+      "pspp",
+      "steven-mackinnon"
+     ]
+    },
+    {
+     "headline": "Tunnel L.-H.-La Fontaine : après 18 mois, le tube vers Montréal rouvre lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303836/tunnel-fontaine-tube-direction-montreal-rouvert-lundi",
+     "entities": [
+      "mtmd",
+      "renouveau-la-fontaine"
+     ]
+    },
+    {
+     "headline": "1st span of new Île-aux-Tourtes Bridge to open Dec. 7",
+     "url": "https://www.cbc.ca/news/canada/montreal/1st-span-of-new-ile-aux-tourtes-bridge-to-open-dec-7-9.7440360",
+     "entities": [
+      "nicolas-girard"
+     ]
+    },
+    {
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/",
+     "entities": [
+      "gilles-vaillancourt",
+      "louise-lortie",
+      "parti-laval",
+      "sp-global-ratings",
+      "stephane-boyer",
+      "upac",
+      "ville-laval"
+     ]
+    },
+    {
+     "headline": "Les automobilistes vont passer au cash à Montréal",
+     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal",
+     "entities": [
+      "agence-mobilite-durable",
+      "soraya-martinez-ferrada",
+      "ville-montreal"
+     ]
+    },
+    {
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor",
+     "entities": [
+      "iris",
+      "quebec-meilleure-mine",
+      "rodrigue-turgeon",
+      "sophie-elias-pinsonnault",
+      "steeve-mathias"
+     ]
+    },
+    {
+     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre",
+     "entities": [
+      "elodie-murphy-gauthier",
+      "jean-pellerin",
+      "ville-shawinigan",
+      "yves-levesque"
+     ]
+    },
+    {
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec",
+     "entities": [
+      "asmuq",
+      "conseil-protection-malades",
+      "cusm",
+      "fphq",
+      "paul-brunet",
+      "urgences-sante",
+      "xavier-tanguay-rioux"
+     ]
+    },
+    {
+     "headline": "Hôpital Pierre-Boucher – Les vestiaires des employés et la buanderie bientôt aménagés pour accueillir des cliniques",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-29/hopital-pierre-boucher/les-vestiaires-des-employes-et-la-buanderie-bientot-amenages-pour-accueillir-des-cliniques.php",
+     "entities": [
+      "hopital-pierre-boucher",
+      "jocelyn-dodaro",
+      "nicolas-marceau",
+      "sante-quebec-monteregie-est"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -4036,7 +4144,7 @@
     "PSPP",
     "St-Pierre Plamondon"
    ],
-   "mentions": 86,
+   "mentions": 87,
    "stories": [
     {
      "date": "2026-10-21",
@@ -4467,6 +4575,11 @@
      "date": "2026-11-28",
      "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
      "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Projet de TGV : « Le Québec sort grand gagnant », soutient MacKinnon",
+     "url": "https://ici.radio-canada.ca/article/info/2303667/tgv-quebec-mackinnon-pspp-expropriation"
     }
    ]
   },
@@ -5403,7 +5516,7 @@
    "aliases": [
     "Martinez Ferrada"
    ],
-   "mentions": 22,
+   "mentions": 23,
    "stories": [
     {
      "date": "2026-10-22",
@@ -5514,6 +5627,11 @@
      "date": "2026-11-28",
      "headline": "Budget 2027 – Y a-t-il trop d’élus à Montréal ?",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-27/budget-2027/y-a-t-il-trop-d-elus-a-montreal.php"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Les automobilistes vont passer au cash à Montréal",
+     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal"
     }
    ]
   },
@@ -5728,7 +5846,7 @@
    "aliases": [
     "City of Montreal"
    ],
-   "mentions": 17,
+   "mentions": 18,
    "stories": [
     {
      "date": "2026-10-22",
@@ -5814,6 +5932,195 @@
      "date": "2026-11-27",
      "headline": "Montréal – Les deux tiers des HLM sont en mauvais état, selon l’Office municipal d’habitation",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-26/montreal/les-deux-tiers-des-hlm-sont-en-mauvais-etat-selon-l-office-municipal-d-habitation.php"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Les automobilistes vont passer au cash à Montréal",
+     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal"
+    }
+   ]
+  },
+  {
+   "id": "assemblee-nationale",
+   "name": "Assemblée nationale du Québec",
+   "type": "organization",
+   "aliases": [
+    "Assemblée nationale",
+    "National Assembly"
+   ],
+   "mentions": 16,
+   "stories": [
+    {
+     "date": "2026-10-27",
+     "headline": "Analyse, Le premier discours de PSPP au Salon bleu cause des maux de tête",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296016/discours-ouverture-pspp-assemblee-nationale-constitution-quebec"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Sommet Canada-Union européenne – Carney réplique à St-Pierre Plamondon : « C’est sa décision de laisser une chaise vide encore »",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-27/sommet-canada-union-europeenne/carney-replique-a-st-pierre-plamondon-c-est-sa-decision-de-laisser-une-chaise-vide-encore.php"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Crise de l’itinérance – Une feuille de route pour Paul St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/crise-de-l-itinerance/une-feuille-de-route-pour-paul-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
+    },
+    {
+     "date": "2026-11-07",
+     "headline": "La formation en éthique est optionnelle pour les nouveaux députés québécois",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298656/formation-ethique-nouveau-depute-assemblee-nationale"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Reconnaissance de Québec solidaire : rien n’a été déterminé, dit le PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2300353/quebec-solidaire-parti-reconnu-parlement"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "La CAQ appuie la demande de reconnaissance de QS comme groupe parlementaire",
+     "url": "https://ici.radio-canada.ca/article/info/2301179/caq-appuie-reconnaissance-qs-groupe-parlementaire-politique"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
+     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Assemblée nationale – Les députés nouvellement élus n’ont pas tous suivi la formation sur l’éthique",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-19/assemblee-nationale/les-deputes-nouvellement-elus-n-ont-pas-tous-suivi-la-formation-sur-l-ethique.php"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
+     "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
+   "id": "cour-superieure",
+   "name": "Cour supérieure du Québec",
+   "type": "organization",
+   "aliases": [
+    "Cour supérieure",
+    "Superior Court"
+   ],
+   "mentions": 16,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
+     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
+     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
+     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
+     "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Un juge de la Cour supérieure demande sa réintégration",
+     "url": "https://ici.radio-canada.ca/article/info/2299668/juge-claude-villeneuve-fonctions-reintegration"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
+     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -5909,176 +6216,88 @@
    ]
   },
   {
-   "id": "assemblee-nationale",
-   "name": "Assemblée nationale du Québec",
-   "type": "organization",
+   "id": "nicolas-marceau",
+   "name": "Nicolas Marceau",
+   "type": "person",
    "aliases": [
-    "Assemblée nationale",
-    "National Assembly"
-   ],
-   "mentions": 15,
-   "stories": [
-    {
-     "date": "2026-10-27",
-     "headline": "Analyse, Le premier discours de PSPP au Salon bleu cause des maux de tête",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296016/discours-ouverture-pspp-assemblee-nationale-constitution-quebec"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Sommet Canada-Union européenne – Carney réplique à St-Pierre Plamondon : « C’est sa décision de laisser une chaise vide encore »",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-27/sommet-canada-union-europeenne/carney-replique-a-st-pierre-plamondon-c-est-sa-decision-de-laisser-une-chaise-vide-encore.php"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Crise de l’itinérance – Une feuille de route pour Paul St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/crise-de-l-itinerance/une-feuille-de-route-pour-paul-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-11-07",
-     "headline": "La formation en éthique est optionnelle pour les nouveaux députés québécois",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298656/formation-ethique-nouveau-depute-assemblee-nationale"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Reconnaissance de Québec solidaire : rien n’a été déterminé, dit le PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2300353/quebec-solidaire-parti-reconnu-parlement"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "La CAQ appuie la demande de reconnaissance de QS comme groupe parlementaire",
-     "url": "https://ici.radio-canada.ca/article/info/2301179/caq-appuie-reconnaissance-qs-groupe-parlementaire-politique"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
-     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Assemblée nationale – Les députés nouvellement élus n’ont pas tous suivi la formation sur l’éthique",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-19/assemblee-nationale/les-deputes-nouvellement-elus-n-ont-pas-tous-suivi-la-formation-sur-l-ethique.php"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
-     "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    }
-   ]
-  },
-  {
-   "id": "cour-superieure",
-   "name": "Cour supérieure du Québec",
-   "type": "organization",
-   "aliases": [
-    "Cour supérieure",
-    "Superior Court"
+    "Marceau"
    ],
    "mentions": 15,
    "stories": [
     {
      "date": "2026-10-21",
-     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+     "headline": "Conseil des ministres : de l’expérience aux postes clés",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
     },
     {
      "date": "2026-10-24",
-     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
-     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
-     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
+     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
     },
     {
      "date": "2026-10-29",
-     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
-     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
+     "headline": "Mise à jour économique – Une mégadéduction fédérale donne des « maux de tête » aux péquistes",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/mise-a-jour-economique/une-megadeduction-federale-donne-des-maux-de-tete-aux-pequistes.php"
     },
     {
      "date": "2026-11-04",
-     "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
-     "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
+     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
     },
     {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+     "date": "2026-11-05",
+     "headline": "Budget fédéral : Québec « exige » 690 M$ pour les services offerts aux demandeurs d’asile",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298350/budget-canada-2026-quebec-demandeur-asile"
     },
     {
-     "date": "2026-11-11",
-     "headline": "Un juge de la Cour supérieure demande sa réintégration",
-     "url": "https://ici.radio-canada.ca/article/info/2299668/juge-claude-villeneuve-fonctions-reintegration"
+     "date": "2026-11-06",
+     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
     },
     {
-     "date": "2026-11-14",
-     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
+     "date": "2026-11-18",
+     "headline": "Il manque 65 milliards de dollars au PQI, selon le ministre Nicolas Marceau",
+     "url": "https://ici.radio-canada.ca/article/info/2301346/plan-quebecois-infrastructures-pqi-marceau"
     },
     {
      "date": "2026-11-19",
-     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
-     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
+     "headline": "Trou de 65 milliards dans les infrastructures – Québec annonce la fin des « belles écoles » de Legault",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-18/trou-de-65-milliards-dans-les-infrastructures/quebec-annonce-la-fin-des-belles-ecoles-de-legault.php"
     },
     {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+     "date": "2026-11-19",
+     "headline": "Québec limitera la hausse de tarifs prévue dans les garderies subventionnées",
+     "url": "https://ici.radio-canada.ca/article/info/2301492/garderies-subventionnees-quebec-prix-hausse"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
+     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
     },
     {
      "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+     "headline": "Les hausses de taxes pourraient atteindre 25% dans certaines villes",
+     "url": "https://www.journaldequebec.com/2026/11/23/hausses-de-taxes-salees-le-milieu-municipal-sattend-au-pire"
     },
     {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+     "date": "2026-11-24",
+     "headline": "Infrastructures: Paul St-Pierre Plamondon laisse entrevoir un répit pour les villes",
+     "url": "https://www.noovo.info/nouvelles/politique/article/infrastructures-paul-st-pierre-plamondon-laisse-entrevoir-un-repit-pour-les-villes/"
     },
     {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+     "date": "2026-11-27",
+     "headline": "Pour venir en aide aux villes – Un fonds d’infrastructure pour récompenser les « bons élèves », annonce Québec",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-26/pour-venir-en-aide-aux-villes/un-fonds-d-infrastructure-pour-recompenser-les-bons-eleves-annonce-quebec.php"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Hôpital Pierre-Boucher – Les vestiaires des employés et la buanderie bientôt aménagés pour accueillir des cliniques",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-29/hopital-pierre-boucher/les-vestiaires-des-employes-et-la-buanderie-bientot-amenages-pour-accueillir-des-cliniques.php"
     }
    ]
   },
@@ -6329,87 +6548,6 @@
    ]
   },
   {
-   "id": "nicolas-marceau",
-   "name": "Nicolas Marceau",
-   "type": "person",
-   "aliases": [
-    "Marceau"
-   ],
-   "mentions": 14,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Conseil des ministres : de l’expérience aux postes clés",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
-    },
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
-     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Mise à jour économique – Une mégadéduction fédérale donne des « maux de tête » aux péquistes",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/mise-a-jour-economique/une-megadeduction-federale-donne-des-maux-de-tete-aux-pequistes.php"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-05",
-     "headline": "Budget fédéral : Québec « exige » 690 M$ pour les services offerts aux demandeurs d’asile",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298350/budget-canada-2026-quebec-demandeur-asile"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Il manque 65 milliards de dollars au PQI, selon le ministre Nicolas Marceau",
-     "url": "https://ici.radio-canada.ca/article/info/2301346/plan-quebecois-infrastructures-pqi-marceau"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Trou de 65 milliards dans les infrastructures – Québec annonce la fin des « belles écoles » de Legault",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-18/trou-de-65-milliards-dans-les-infrastructures/quebec-annonce-la-fin-des-belles-ecoles-de-legault.php"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Québec limitera la hausse de tarifs prévue dans les garderies subventionnées",
-     "url": "https://ici.radio-canada.ca/article/info/2301492/garderies-subventionnees-quebec-prix-hausse"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
-     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Les hausses de taxes pourraient atteindre 25% dans certaines villes",
-     "url": "https://www.journaldequebec.com/2026/11/23/hausses-de-taxes-salees-le-milieu-municipal-sattend-au-pire"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Infrastructures: Paul St-Pierre Plamondon laisse entrevoir un répit pour les villes",
-     "url": "https://www.noovo.info/nouvelles/politique/article/infrastructures-paul-st-pierre-plamondon-laisse-entrevoir-un-repit-pour-les-villes/"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Pour venir en aide aux villes – Un fonds d’infrastructure pour récompenser les « bons élèves », annonce Québec",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-26/pour-venir-en-aide-aux-villes/un-fonds-d-infrastructure-pour-recompenser-les-bons-eleves-annonce-quebec.php"
-    }
-   ]
-  },
-  {
    "id": "pcq",
    "name": "Parti conservateur du Québec",
    "type": "organization",
@@ -6644,6 +6782,79 @@
    ]
   },
   {
+   "id": "mtmd",
+   "name": "Ministère des Transports et de la Mobilité durable",
+   "type": "organization",
+   "aliases": [
+    "MTMD",
+    "MTQ",
+    "ministère des Transports"
+   ],
+   "mentions": 12,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Rapport accablant: PSPP devrait abandonner deux promesses de grands projets routiers pour financer le réseau qui se dégrade",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/rapport-accablant-pspp-devrait-abandonner-deux-promesses-de-grands-projets-routiers-pour-financer-le-reseau-qui-se-degrade"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Pont Mercier et pont de l’Île-d’Orléans : ce que « fin de vie utile » veut dire",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294443/duree-vie-infrastructure-pont-genie"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Des projets d’infrastructures attendront s’ils ne sont pas essentiels, prévient le premier ministre St-Pierre Plamondon",
+     "url": "https://www.journaldemontreal.com/2026/10/23/des-projets-dinfrastructures-attendront-sils-ne-sont-pas-essentiels-previent-le-premier-ministre-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "De la lumière au bout du tunnel Louis-H.-La Fontaine? Quatre voies bientôt ouvertes à la circulation",
+     "url": "https://www.tvanouvelles.ca/2026/11/08/de-la-lumiere-au-bout-du-tunnel-louis-h-la-fontaine-quatre-voies-bientot-ouvertes-a-la-circulation"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Exaspérée d’attendre l’A-20, Saint-Simon réclame une voie de contournement",
+     "url": "https://ici.radio-canada.ca/article/info/2300181/route-132-st-simon-autoroute-20-voie-contournement"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
+     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "[CARTE INTERACTIVE] Voici 63 chantiers routiers partout au Québec reportés d'un an en raison de la grève des ingénieurs de l'été dernier",
+     "url": "https://www.tvanouvelles.ca/2026/11/23/report-a-lan-prochain-de-63-chantiers-routiers-en-raison-de-la-greve-des-ingenieurs"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Tunnel Louis-Hippolyte-La Fontaine – Deux voies par direction seront ouvertes à partir du 14 décembre",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-23/tunnel-louis-hippolyte-la-fontaine/deux-voies-par-direction-seront-ouvertes-a-partir-du-14-decembre.php"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Un nouvel appel d’offres lancé pour le prolongement de l’autoroute 70 vers La Baie",
+     "url": "https://ici.radio-canada.ca/article/info/2302232/lien-routier-chemin-saguenay"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Tunnel L.-H.-La Fontaine : après 18 mois, le tube vers Montréal rouvre lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303836/tunnel-fontaine-tube-direction-montreal-rouvert-lundi"
+    }
+   ]
+  },
+  {
    "id": "ville-quebec",
    "name": "Ville de Québec",
    "type": "organization",
@@ -6711,74 +6922,6 @@
      "date": "2026-11-25",
      "headline": "Pas question de larguer le tramway, tranche le ministre Girard",
      "url": "https://ici.radio-canada.ca/article/info/2302831/financement-tramway-quebec-pqi-girard"
-    }
-   ]
-  },
-  {
-   "id": "mtmd",
-   "name": "Ministère des Transports et de la Mobilité durable",
-   "type": "organization",
-   "aliases": [
-    "MTMD",
-    "MTQ",
-    "ministère des Transports"
-   ],
-   "mentions": 11,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Rapport accablant: PSPP devrait abandonner deux promesses de grands projets routiers pour financer le réseau qui se dégrade",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/rapport-accablant-pspp-devrait-abandonner-deux-promesses-de-grands-projets-routiers-pour-financer-le-reseau-qui-se-degrade"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Pont Mercier et pont de l’Île-d’Orléans : ce que « fin de vie utile » veut dire",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294443/duree-vie-infrastructure-pont-genie"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Des projets d’infrastructures attendront s’ils ne sont pas essentiels, prévient le premier ministre St-Pierre Plamondon",
-     "url": "https://www.journaldemontreal.com/2026/10/23/des-projets-dinfrastructures-attendront-sils-ne-sont-pas-essentiels-previent-le-premier-ministre-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "De la lumière au bout du tunnel Louis-H.-La Fontaine? Quatre voies bientôt ouvertes à la circulation",
-     "url": "https://www.tvanouvelles.ca/2026/11/08/de-la-lumiere-au-bout-du-tunnel-louis-h-la-fontaine-quatre-voies-bientot-ouvertes-a-la-circulation"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Exaspérée d’attendre l’A-20, Saint-Simon réclame une voie de contournement",
-     "url": "https://ici.radio-canada.ca/article/info/2300181/route-132-st-simon-autoroute-20-voie-contournement"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
-     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "[CARTE INTERACTIVE] Voici 63 chantiers routiers partout au Québec reportés d'un an en raison de la grève des ingénieurs de l'été dernier",
-     "url": "https://www.tvanouvelles.ca/2026/11/23/report-a-lan-prochain-de-63-chantiers-routiers-en-raison-de-la-greve-des-ingenieurs"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Tunnel Louis-Hippolyte-La Fontaine – Deux voies par direction seront ouvertes à partir du 14 décembre",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-23/tunnel-louis-hippolyte-la-fontaine/deux-voies-par-direction-seront-ouvertes-a-partir-du-14-decembre.php"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Un nouvel appel d’offres lancé pour le prolongement de l’autoroute 70 vers La Baie",
-     "url": "https://ici.radio-canada.ca/article/info/2302232/lien-routier-chemin-saguenay"
     }
    ]
   },
@@ -6964,6 +7107,65 @@
    ]
   },
   {
+   "id": "nicolas-girard",
+   "name": "Nicolas Girard",
+   "type": "person",
+   "aliases": [],
+   "mentions": 10,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-23",
+     "headline": "« Le PQ semble très mêlé » : l’ajout possible d’un 2e représentant pour Québec critiqué",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295044/nicolas-girard-pq-quebec-region"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "PSPP nomme une conseillère spéciale pour épauler Nicolas Girard",
+     "url": "https://ici.radio-canada.ca/article/info/2299500/stephanie-martin-conseillere-speciale-capitale-nationale"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "L’électrification des autobus n’est plus une priorité du gouvernement du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2299596/electrification-flotte-transport-collectif"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Ratés à la STQ : « C’est un dossier prioritaire », prévient Nicolas Girard",
+     "url": "https://ici.radio-canada.ca/article/info/2299552/rates-stq-dossier-prioritaire-nicolas-girard"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
+     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le transport en commun québécois souffre de la réduction de l'aide du gouvernement",
+     "url": "https://www.journaldequebec.com/2026/11/23/le-transport-en-commun-quebecois-souffre-de-la-reduction-de-laide-du-gouvernement"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Les hausses de taxes pourraient atteindre 25% dans certaines villes",
+     "url": "https://www.journaldequebec.com/2026/11/23/hausses-de-taxes-salees-le-milieu-municipal-sattend-au-pire"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Pas question de larguer le tramway, tranche le ministre Girard",
+     "url": "https://ici.radio-canada.ca/article/info/2302831/financement-tramway-quebec-pqi-girard"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "1st span of new Île-aux-Tourtes Bridge to open Dec. 7",
+     "url": "https://www.cbc.ca/news/canada/montreal/1st-span-of-new-ile-aux-tourtes-bridge-to-open-dec-7-9.7440360"
+    }
+   ]
+  },
+  {
    "id": "catherine-gentilcore",
    "name": "Catherine Gentilcore",
    "type": "person",
@@ -7072,60 +7274,6 @@
      "date": "2026-11-16",
      "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
-    }
-   ]
-  },
-  {
-   "id": "nicolas-girard",
-   "name": "Nicolas Girard",
-   "type": "person",
-   "aliases": [],
-   "mentions": 9,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-23",
-     "headline": "« Le PQ semble très mêlé » : l’ajout possible d’un 2e représentant pour Québec critiqué",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295044/nicolas-girard-pq-quebec-region"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "PSPP nomme une conseillère spéciale pour épauler Nicolas Girard",
-     "url": "https://ici.radio-canada.ca/article/info/2299500/stephanie-martin-conseillere-speciale-capitale-nationale"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "L’électrification des autobus n’est plus une priorité du gouvernement du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2299596/electrification-flotte-transport-collectif"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Ratés à la STQ : « C’est un dossier prioritaire », prévient Nicolas Girard",
-     "url": "https://ici.radio-canada.ca/article/info/2299552/rates-stq-dossier-prioritaire-nicolas-girard"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
-     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Le transport en commun québécois souffre de la réduction de l'aide du gouvernement",
-     "url": "https://www.journaldequebec.com/2026/11/23/le-transport-en-commun-quebecois-souffre-de-la-reduction-de-laide-du-gouvernement"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Les hausses de taxes pourraient atteindre 25% dans certaines villes",
-     "url": "https://www.journaldequebec.com/2026/11/23/hausses-de-taxes-salees-le-milieu-municipal-sattend-au-pire"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Pas question de larguer le tramway, tranche le ministre Girard",
-     "url": "https://ici.radio-canada.ca/article/info/2302831/financement-tramway-quebec-pqi-girard"
     }
    ]
   },
@@ -7282,6 +7430,103 @@
      "date": "2026-11-23",
      "headline": "Quebec students open door to unlimited strike, give PQ government February deadline",
      "url": "https://www.cbc.ca/news/canada/montreal/student-strikes-affordability-9.7432174"
+    }
+   ]
+  },
+  {
+   "id": "upac",
+   "name": "Unité permanente anticorruption",
+   "type": "organization",
+   "aliases": [
+    "UPAC"
+   ],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-10-26",
+     "headline": "Congédiement d’un lanceur d’alerte: l’UPAC enquête sur la Ville de Rigaud",
+     "url": "https://www.tvanouvelles.ca/2026/12/25/congediement-dun-lanceur-dalerte-lupac-enquete-sur-la-ville-de-rigaud"
+    },
+    {
+     "date": "2026-11-05",
+     "headline": "Immigration | Une ex-fonctionnaire accusée d’avoir livré plus d’une centaine de faux certificats de sélection",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-04/immigration/une-ex-fonctionnaire-accusee-d-avoir-livre-plus-d-une-centaine-de-faux-certificats-de-selection.php"
+    },
+    {
+     "date": "2026-11-08",
+     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
+     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "85 000$ en essence, épicerie et vacances sur le bras du CPE",
+     "url": "https://www.journaldemontreal.com/2026/11/23/85-000--en-essence-epicerie-et-vacances-sur-le-bras-du-cpe"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Une Gaspésienne accusée de fraude à l’endroit de Santé Québec Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2302505/fabrication-document-lutte-corruption-gaspesie"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Un ex-juge de Longueuil coupable de fraude",
+     "url": "https://www.journaldemontreal.com/2026/11/24/un-ex-juge-de-longueuil-coupable-de-fraude"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "id": "jean-pellerin",
+   "name": "Jean Pellerin",
+   "type": "person",
+   "aliases": [
+    "Pellerin"
+   ],
+   "mentions": 7,
+   "stories": [
+    {
+     "date": "2026-11-04",
+     "headline": "L’élargissement de la consigne pourrait encore être reporté",
+     "url": "https://www.journaldequebec.com/2026/11/06/lelargissement-de-la-consigne-pourrait-encore-etre-reporte"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Contenants consignés: les Québécois jettent 100M$ par année aux poubelles",
+     "url": "https://www.journaldemontreal.com/2026/11/09/contenants-consignes-les-quebecois-jettent-100m-par-annee-aux-poubelles"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
+     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "COP31 – Le Québec entend publier une feuille de route pour se sevrer des énergies fossiles",
+     "url": "https://www.lapresse.ca/actualites/environnement/2026-11-21/cop31/le-quebec-entend-publier-une-feuille-de-route-pour-se-sevrer-des-energies-fossiles.php"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Feuille de route des énergies fossiles: PSPP affirme ne pas avoir été informé",
+     "url": "https://www.noovo.info/fils-de-presse/article/feuille-de-route-des-energies-fossiles-pspp-affirme-ne-pas-avoir-ete-informe/"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
     }
    ]
   },
@@ -7517,52 +7762,6 @@
    ]
   },
   {
-   "id": "upac",
-   "name": "Unité permanente anticorruption",
-   "type": "organization",
-   "aliases": [
-    "UPAC"
-   ],
-   "mentions": 7,
-   "stories": [
-    {
-     "date": "2026-10-26",
-     "headline": "Congédiement d’un lanceur d’alerte: l’UPAC enquête sur la Ville de Rigaud",
-     "url": "https://www.tvanouvelles.ca/2026/12/25/congediement-dun-lanceur-dalerte-lupac-enquete-sur-la-ville-de-rigaud"
-    },
-    {
-     "date": "2026-11-05",
-     "headline": "Immigration | Une ex-fonctionnaire accusée d’avoir livré plus d’une centaine de faux certificats de sélection",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-04/immigration/une-ex-fonctionnaire-accusee-d-avoir-livre-plus-d-une-centaine-de-faux-certificats-de-selection.php"
-    },
-    {
-     "date": "2026-11-08",
-     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
-     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "85 000$ en essence, épicerie et vacances sur le bras du CPE",
-     "url": "https://www.journaldemontreal.com/2026/11/23/85-000--en-essence-epicerie-et-vacances-sur-le-bras-du-cpe"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Une Gaspésienne accusée de fraude à l’endroit de Santé Québec Gaspésie",
-     "url": "https://ici.radio-canada.ca/article/info/2302505/fabrication-document-lutte-corruption-gaspesie"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Un ex-juge de Longueuil coupable de fraude",
-     "url": "https://www.journaldemontreal.com/2026/11/24/un-ex-juge-de-longueuil-coupable-de-fraude"
-    }
-   ]
-  },
-  {
    "id": "alexandre-leduc",
    "name": "Alexandre Leduc",
    "type": "person",
@@ -7721,47 +7920,6 @@
      "date": "2026-11-23",
      "headline": "Un autre projet de la filière batterie en difficulté au Québec",
      "url": "https://ici.radio-canada.ca/article/info/2302413/filiere-batterie-reseau-allege-quebec"
-    }
-   ]
-  },
-  {
-   "id": "jean-pellerin",
-   "name": "Jean Pellerin",
-   "type": "person",
-   "aliases": [
-    "Pellerin"
-   ],
-   "mentions": 6,
-   "stories": [
-    {
-     "date": "2026-11-04",
-     "headline": "L’élargissement de la consigne pourrait encore être reporté",
-     "url": "https://www.journaldequebec.com/2026/11/06/lelargissement-de-la-consigne-pourrait-encore-etre-reporte"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Contenants consignés: les Québécois jettent 100M$ par année aux poubelles",
-     "url": "https://www.journaldemontreal.com/2026/11/09/contenants-consignes-les-quebecois-jettent-100m-par-annee-aux-poubelles"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
-     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
-     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "COP31 – Le Québec entend publier une feuille de route pour se sevrer des énergies fossiles",
-     "url": "https://www.lapresse.ca/actualites/environnement/2026-11-21/cop31/le-quebec-entend-publier-une-feuille-de-route-pour-se-sevrer-des-energies-fossiles.php"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Feuille de route des énergies fossiles: PSPP affirme ne pas avoir été informé",
-     "url": "https://www.noovo.info/fils-de-presse/article/feuille-de-route-des-energies-fossiles-pspp-affirme-ne-pas-avoir-ete-informe/"
     }
    ]
   },
@@ -9065,6 +9223,38 @@
    ]
   },
   {
+   "id": "cour-appel-quebec",
+   "name": "Cour d’appel du Québec",
+   "type": "organization",
+   "aliases": [
+    "Cour d’appel",
+    "Court of Appeal"
+   ],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
    "id": "cour-supreme-canada",
    "name": "Cour suprême du Canada",
    "type": "organization",
@@ -9760,33 +9950,6 @@
    ]
   },
   {
-   "id": "cour-appel-quebec",
-   "name": "Cour d’appel du Québec",
-   "type": "organization",
-   "aliases": [
-    "Cour d’appel",
-    "Court of Appeal"
-   ],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    }
-   ]
-  },
-  {
    "id": "gouv-canada",
    "name": "Gouvernement du Canada",
    "type": "organization",
@@ -10247,6 +10410,25 @@
    ]
   },
   {
+   "id": "alto",
+   "name": "Alto",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-10-25",
+     "headline": "Alto testerait les premiers TGV du pays à l’est d’Ottawa",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295314/alto-tgv-tests-trace-train"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Projet de TGV : « Le Québec sort grand gagnant », soutient MacKinnon",
+     "url": "https://ici.radio-canada.ca/article/info/2303667/tgv-quebec-mackinnon-pspp-expropriation"
+    }
+   ]
+  },
+  {
    "id": "anne-nguyen",
    "name": "Anne Nguyen",
    "type": "person",
@@ -10490,6 +10672,29 @@
    ]
   },
   {
+   "id": "cusm",
+   "name": "Centre universitaire de santé McGill",
+   "type": "organization",
+   "aliases": [
+    "CUSM",
+    "McGill University Health Centre",
+    "MUHC"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-08",
+     "headline": "Urgences débordées : deux hôpitaux de Montréal à éviter",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299081/hopitaux-urgence-deborde-civieres"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
    "id": "claude-pinard",
    "name": "Claude Pinard",
    "type": "person",
@@ -10613,6 +10818,25 @@
      "date": "2026-11-28",
      "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
      "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    }
+   ]
+  },
+  {
+   "id": "conseil-protection-malades",
+   "name": "Conseil pour la protection des malades",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-03",
+     "headline": "Dans le coma, mais toujours facturée pour sa chambre individuelle",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297661/accouchement-trois-rivieres-facturation"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
     }
    ]
   },
@@ -11074,6 +11298,27 @@
    ]
   },
   {
+   "id": "iris",
+   "name": "Institut de recherche et d’informations socioéconomiques",
+   "type": "organization",
+   "aliases": [
+    "IRIS"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-16",
+     "headline": "Les mines du Québec enrichissent surtout des actionnaires étrangers, selon l’IRIS",
+     "url": "https://ici.radio-canada.ca/article/info/2300564/mines-quebec-profits-actionnaires-etrangers-iris-emplois"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
+    }
+   ]
+  },
+  {
    "id": "iedm",
    "name": "Institut économique de Montréal",
    "type": "organization",
@@ -11444,6 +11689,27 @@
    ]
   },
   {
+   "id": "paul-brunet",
+   "name": "Paul Brunet",
+   "type": "person",
+   "aliases": [
+    "Brunet"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-03",
+     "headline": "Dans le coma, mais toujours facturée pour sa chambre individuelle",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297661/accouchement-trois-rivieres-facturation"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
    "id": "pauline-marois",
    "name": "Pauline Marois",
    "type": "person",
@@ -11606,6 +11872,25 @@
      "date": "2026-11-21",
      "headline": "Le PQ va de l’avant avec la loi 101 au cégep, même sans appuis chez les partis d’opposition",
      "url": "https://www.tvanouvelles.ca/2026/11/21/le-pq-va-de-lavant-avec-la-loi-101-au-cegep-meme-sans-appuis-chez-les-partis-dopposition"
+    }
+   ]
+  },
+  {
+   "id": "stephane-boyer",
+   "name": "Stéphane Boyer",
+   "type": "person",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-26",
+     "headline": "Hausse de taxes – Longueuil va emboîter le pas à Montréal",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-26/hausse-de-taxes/longueuil-va-emboiter-le-pas-a-montreal.php"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
     }
    ]
   },
@@ -11817,6 +12102,27 @@
    ]
   },
   {
+   "id": "ville-laval",
+   "name": "Ville de Laval",
+   "type": "organization",
+   "aliases": [
+    "Laval"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-26",
+     "headline": "Hausse de taxes – Longueuil va emboîter le pas à Montréal",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-26/hausse-de-taxes/longueuil-va-emboiter-le-pas-a-montreal.php"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
    "id": "ville-rimouski",
    "name": "Ville de Rimouski",
    "type": "organization",
@@ -12021,6 +12327,20 @@
    ]
   },
   {
+   "id": "agence-mobilite-durable",
+   "name": "Agence de mobilité durable",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Les automobilistes vont passer au cash à Montréal",
+     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal"
+    }
+   ]
+  },
+  {
    "id": "asfc",
    "name": "Agence des services frontaliers du Canada",
    "type": "organization",
@@ -12156,20 +12476,6 @@
      "date": "2026-10-23",
      "headline": "L’abolition du ministère du Tourisme au Québec inquiète l’industrie",
      "url": "https://ici.radio-canada.ca/nouvelle/2295001/absence-ministere-tourisme-quebec-inquiete-industrie"
-    }
-   ]
-  },
-  {
-   "id": "alto",
-   "name": "Alto",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-10-25",
-     "headline": "Alto testerait les premiers TGV du pays à l’est d’Ottawa",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295314/alto-tgv-tests-trace-train"
     }
    ]
   },
@@ -12385,6 +12691,22 @@
      "date": "2026-10-30",
      "headline": "Aging water infrastructure is stalling housing construction throughout Quebec",
      "url": "https://www.cbc.ca/news/canada/montreal/aging-water-infrastructure-quebec-9.7401831"
+    }
+   ]
+  },
+  {
+   "id": "asmuq",
+   "name": "Association des spécialistes en médecine d’urgence du Québec",
+   "type": "organization",
+   "aliases": [
+    "ASMUQ"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
     }
    ]
   },
@@ -12861,24 +13183,6 @@
    ]
   },
   {
-   "id": "cusm",
-   "name": "Centre universitaire de santé McGill",
-   "type": "organization",
-   "aliases": [
-    "CUSM",
-    "McGill University Health Centre",
-    "MUHC"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-08",
-     "headline": "Urgences débordées : deux hôpitaux de Montréal à éviter",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299081/hopitaux-urgence-deborde-civieres"
-    }
-   ]
-  },
-  {
    "id": "batshaw",
    "name": "Centres de la jeunesse et de la famille Batshaw",
    "type": "organization",
@@ -13008,6 +13312,36 @@
      "date": "2026-10-21",
      "headline": "Hydro-Québec accusée de vouloir vendre aux enchères l’électricité",
      "url": "https://ici.radio-canada.ca/nouvelle/2292422/centres-donnees-tarif-electricite-hydro-quebec-encheres"
+    }
+   ]
+  },
+  {
+   "id": "quebec-meilleure-mine",
+   "name": "Coalition Québec meilleure mine",
+   "type": "organization",
+   "aliases": [
+    "Québec meilleure mine"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
+    }
+   ]
+  },
+  {
+   "id": "coalition-contre-monarchie",
+   "name": "Coalition contre la monarchie au Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -13176,20 +13510,6 @@
    ]
   },
   {
-   "id": "conseil-protection-malades",
-   "name": "Conseil pour la protection des malades",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-03",
-     "headline": "Dans le coma, mais toujours facturée pour sa chambre individuelle",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297661/accouchement-trois-rivieres-facturation"
-    }
-   ]
-  },
-  {
    "id": "cpiq",
    "name": "Corporation des propriétaires immobiliers du Québec",
    "type": "organization",
@@ -13321,6 +13641,20 @@
      "date": "2026-11-03",
      "headline": "Départs hâtifs et primes de départ: coup de balai dans la haute fonction publique",
      "url": "https://www.journaldequebec.com/2026/11/03/departs-hatifs-et-primes-de-depart-coup-de-balai-dans-la-haute-fonction-publique"
+    }
+   ]
+  },
+  {
+   "id": "daniel-turp",
+   "name": "Daniel Turp",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -13834,6 +14168,20 @@
    ]
   },
   {
+   "id": "fphq",
+   "name": "Fédération du préhospitalier du Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
    "id": "fqcs",
    "name": "Fédération québécoise des coopératives de santé",
    "type": "organization",
@@ -13980,6 +14328,20 @@
      "date": "2026-11-02",
      "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
      "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    }
+   ]
+  },
+  {
+   "id": "gilles-vaillancourt",
+   "name": "Gilles Vaillancourt",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
     }
    ]
   },
@@ -14144,6 +14506,22 @@
    ]
   },
   {
+   "id": "hopital-pierre-boucher",
+   "name": "Hôpital Pierre-Boucher",
+   "type": "organization",
+   "aliases": [
+    "Pierre-Boucher"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Hôpital Pierre-Boucher – Les vestiaires des employés et la buanderie bientôt aménagés pour accueillir des cliniques",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-29/hopital-pierre-boucher/les-vestiaires-des-employes-et-la-buanderie-bientot-amenages-pour-accueillir-des-cliniques.php"
+    }
+   ]
+  },
+  {
    "id": "hopital-pierre-le-gardeur",
    "name": "Hôpital Pierre-Le Gardeur",
    "type": "organization",
@@ -14296,22 +14674,6 @@
      "date": "2026-10-28",
      "headline": "L'argent public ne devrait pas financer le militantisme politique",
      "url": "https://www.cardus.ca/news/news-releases/argent-public-ne-devrait-pas-financer-le-militantisme-politique/"
-    }
-   ]
-  },
-  {
-   "id": "iris",
-   "name": "Institut de recherche et d’informations socioéconomiques",
-   "type": "organization",
-   "aliases": [
-    "IRIS"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-16",
-     "headline": "Les mines du Québec enrichissent surtout des actionnaires étrangers, selon l’IRIS",
-     "url": "https://ici.radio-canada.ca/article/info/2300564/mines-quebec-profits-actionnaires-etrangers-iris-emplois"
     }
    ]
   },
@@ -14762,6 +15124,20 @@
      "date": "2026-11-11",
      "headline": "Domtar veut dissocier ses centrales hydroélectriques de l’avenir de l’usine de Kénogami",
      "url": "https://ici.radio-canada.ca/article/info/2299729/csn-kenogami-domtar-usine-centrales"
+    }
+   ]
+  },
+  {
+   "id": "jocelyn-dodaro",
+   "name": "Jocelyn Dodaro",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Hôpital Pierre-Boucher – Les vestiaires des employés et la buanderie bientôt aménagés pour accueillir des cliniques",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-29/hopital-pierre-boucher/les-vestiaires-des-employes-et-la-buanderie-bientot-amenages-pour-accueillir-des-cliniques.php"
     }
    ]
   },
@@ -15222,6 +15598,20 @@
    ]
   },
   {
+   "id": "louise-lortie",
+   "name": "Louise Lortie",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
    "id": "louise-mushikiwabo",
    "name": "Louise Mushikiwabo",
    "type": "person",
@@ -15409,6 +15799,20 @@
      "date": "2026-11-02",
      "headline": "Western Quebec medical centre shuts down after years of staff shortages",
      "url": "https://www.cbc.ca/news/canada/ottawa/western-quebec-medical-centre-shuts-down-after-years-of-staff-shortages-9.7405001"
+    }
+   ]
+  },
+  {
+   "id": "marie-anne-alepin",
+   "name": "Marie-Anne Alepin",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -16089,6 +16493,20 @@
    ]
   },
   {
+   "id": "parti-laval",
+   "name": "Parti Laval",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
    "id": "plc",
    "name": "Parti libéral du Canada",
    "type": "organization",
@@ -16146,22 +16564,6 @@
      "date": "2026-10-30",
      "headline": "« Beaucoup plus que du rubber stamping », se défend la lieutenante-gouverneure",
      "url": "https://ici.radio-canada.ca/nouvelle/2296958/lieutenante-gouverneure-manon-jeannotte-monarchie-reconciliation"
-    }
-   ]
-  },
-  {
-   "id": "paul-brunet",
-   "name": "Paul Brunet",
-   "type": "person",
-   "aliases": [
-    "Brunet"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-03",
-     "headline": "Dans le coma, mais toujours facturée pour sa chambre individuelle",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297661/accouchement-trois-rivieres-facturation"
     }
    ]
   },
@@ -16424,6 +16826,20 @@
    ]
   },
   {
+   "id": "renouveau-la-fontaine",
+   "name": "Renouveau La Fontaine",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Tunnel L.-H.-La Fontaine : après 18 mois, le tube vers Montréal rouvre lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303836/tunnel-fontaine-tube-direction-montreal-rouvert-lundi"
+    }
+   ]
+  },
+  {
    "id": "renee-amilcar",
    "name": "Renée Amilcar",
    "type": "person",
@@ -16495,6 +16911,20 @@
      "date": "2026-11-18",
      "headline": "Contestation de la loi 21 : Ottawa a déboursé environ 3,45 millions $ en frais juridiques",
      "url": "https://ici.radio-canada.ca/article/info/2301280/loi-21-laicite-contestation-frais-canada"
+    }
+   ]
+  },
+  {
+   "id": "rodrigue-turgeon",
+   "name": "Rodrigue Turgeon",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
     }
    ]
   },
@@ -16594,6 +17024,22 @@
    ]
   },
   {
+   "id": "sp-global-ratings",
+   "name": "S&P Global Ratings",
+   "type": "organization",
+   "aliases": [
+    "S&P"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
    "id": "scfp-1500",
    "name": "SCFP 1500 (Syndicat des employés de métiers d’Hydro-Québec)",
    "type": "organization",
@@ -16680,6 +17126,20 @@
      "date": "2026-11-28",
      "headline": "La reprise du service d’obstétrique à Notre-Dame-du-Lac encore retardée",
      "url": "https://ici.radio-canada.ca/article/info/2303565/sante-quebec-service-obstetrique-notre-dame-du-lac"
+    }
+   ]
+  },
+  {
+   "id": "sante-quebec-monteregie-est",
+   "name": "Santé Québec Montérégie-Est",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Hôpital Pierre-Boucher – Les vestiaires des employés et la buanderie bientôt aménagés pour accueillir des cliniques",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-29/hopital-pierre-boucher/les-vestiaires-des-employes-et-la-buanderie-bientot-amenages-pour-accueillir-des-cliniques.php"
     }
    ]
   },
@@ -16814,6 +17274,22 @@
    ]
   },
   {
+   "id": "ssjb-montreal",
+   "name": "Société Saint-Jean-Baptiste de Montréal",
+   "type": "organization",
+   "aliases": [
+    "Société Saint-Jean-Baptiste"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
    "id": "schl",
    "name": "Société canadienne d’hypothèques et de logement",
    "type": "organization",
@@ -16924,6 +17400,20 @@
    ]
   },
   {
+   "id": "sophie-elias-pinsonnault",
+   "name": "Sophie Elias-Pinsonnault",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
+    }
+   ]
+  },
+  {
    "id": "stantec",
    "name": "Stantec",
    "type": "organization",
@@ -16950,6 +17440,20 @@
      "date": "2026-11-06",
      "headline": "Labour Force Survey, October 2026",
      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm"
+    }
+   ]
+  },
+  {
+   "id": "steeve-mathias",
+   "name": "Steeve Mathias",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
     }
    ]
   },
@@ -16998,6 +17502,22 @@
    ]
   },
   {
+   "id": "steven-mackinnon",
+   "name": "Steven MacKinnon",
+   "type": "person",
+   "aliases": [
+    "MacKinnon"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Projet de TGV : « Le Québec sort grand gagnant », soutient MacKinnon",
+     "url": "https://ici.radio-canada.ca/article/info/2303667/tgv-quebec-mackinnon-pspp-expropriation"
+    }
+   ]
+  },
+  {
    "id": "stephan-la-roche",
    "name": "Stéphan La Roche",
    "type": "person",
@@ -17010,20 +17530,6 @@
      "date": "2026-10-31",
      "headline": "Stéphan La Roche quitte le MAC pour devenir sous-ministre de la Culture à Québec",
      "url": "https://ici.radio-canada.ca/nouvelle/2296845/stephan-laroche-sous-minitre-culture-quebec-musee"
-    }
-   ]
-  },
-  {
-   "id": "stephane-boyer",
-   "name": "Stéphane Boyer",
-   "type": "person",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-26",
-     "headline": "Hausse de taxes – Longueuil va emboîter le pas à Montréal",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-26/hausse-de-taxes/longueuil-va-emboiter-le-pas-a-montreal.php"
     }
    ]
   },
@@ -17234,6 +17740,20 @@
    ]
   },
   {
+   "id": "urgences-sante",
+   "name": "Urgences-santé",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
    "id": "ursula-von-der-leyen",
    "name": "Ursula von der Leyen",
    "type": "person",
@@ -17340,22 +17860,6 @@
    ]
   },
   {
-   "id": "ville-laval",
-   "name": "Ville de Laval",
-   "type": "organization",
-   "aliases": [
-    "Laval"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-26",
-     "headline": "Hausse de taxes – Longueuil va emboîter le pas à Montréal",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-26/hausse-de-taxes/longueuil-va-emboiter-le-pas-a-montreal.php"
-    }
-   ]
-  },
-  {
    "id": "ville-longueuil",
    "name": "Ville de Longueuil",
    "type": "organization",
@@ -17384,6 +17888,20 @@
      "date": "2026-10-26",
      "headline": "Congédiement d’un lanceur d’alerte: l’UPAC enquête sur la Ville de Rigaud",
      "url": "https://www.tvanouvelles.ca/2026/12/25/congediement-dun-lanceur-dalerte-lupac-enquete-sur-la-ville-de-rigaud"
+    }
+   ]
+  },
+  {
+   "id": "ville-shawinigan",
+   "name": "Ville de Shawinigan",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
     }
    ]
   },
@@ -17463,6 +17981,20 @@
    ]
   },
   {
+   "id": "xavier-tanguay-rioux",
+   "name": "Xavier Tanguay-Rioux",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
    "id": "yannick-desmarais",
    "name": "Yannick Desmarais",
    "type": "person",
@@ -17475,6 +18007,20 @@
      "date": "2026-11-04",
      "headline": "Le SPVM ajoute des caméras de type Flock dans son arsenal",
      "url": "https://ici.radio-canada.ca/nouvelle/2297813/cameras-flock-spvm-surveillance-montreal"
+    }
+   ]
+  },
+  {
+   "id": "yves-levesque",
+   "name": "Yves Lévesque",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
     }
    ]
   },
@@ -17538,6 +18084,20 @@
      "date": "2026-10-27",
      "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
      "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    }
+   ]
+  },
+  {
+   "id": "elodie-murphy-gauthier",
+   "name": "Élodie Murphy-Gauthier",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
     }
    ]
   },
@@ -18551,6 +19111,58 @@
    ]
   },
   {
+   "source": "soraya-martinez-ferrada",
+   "target": "ville-montreal",
+   "weight": 9,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "La mairesse de Montréal se réjouit des sommes allouées par Québec pour l’itinérance",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294881/conseil-ministre-grand-montreal-itinerance"
+    },
+    {
+     "date": "2026-10-26",
+     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
+     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
+     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Montréal prévoit une hausse de 9,8 % des taxes résidentielles en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2302439/budget-2027-taxe-martinez-ferrada-hausse"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Infrastructures: Paul St-Pierre Plamondon laisse entrevoir un répit pour les villes",
+     "url": "https://www.noovo.info/nouvelles/politique/article/infrastructures-paul-st-pierre-plamondon-laisse-entrevoir-un-repit-pour-les-villes/"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Québec recrute un sous-ministre à 700 000 $ de fonds publics",
+     "url": "https://www.tvanouvelles.ca/2026/11/25/quebec-recrute-un-sous-ministre-a-700000--de-fonds-publics"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
+     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Les automobilistes vont passer au cash à Montréal",
+     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal"
+    }
+   ]
+  },
+  {
    "source": "alain-therrien",
    "target": "conseil-tresor",
    "weight": 8,
@@ -18923,53 +19535,6 @@
      "date": "2026-11-22",
      "headline": "Allégations de racisme au poste 39 – Deux ex-policiers du SPVM accusés au criminel",
      "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-21/allegations-de-racisme-au-poste-39/deux-ex-policiers-du-spvm-accuses-au-criminel.php"
-    }
-   ]
-  },
-  {
-   "source": "soraya-martinez-ferrada",
-   "target": "ville-montreal",
-   "weight": 8,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "La mairesse de Montréal se réjouit des sommes allouées par Québec pour l’itinérance",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294881/conseil-ministre-grand-montreal-itinerance"
-    },
-    {
-     "date": "2026-10-26",
-     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
-     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
-     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Montréal prévoit une hausse de 9,8 % des taxes résidentielles en 2027",
-     "url": "https://ici.radio-canada.ca/article/info/2302439/budget-2027-taxe-martinez-ferrada-hausse"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Infrastructures: Paul St-Pierre Plamondon laisse entrevoir un répit pour les villes",
-     "url": "https://www.noovo.info/nouvelles/politique/article/infrastructures-paul-st-pierre-plamondon-laisse-entrevoir-un-repit-pour-les-villes/"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Québec recrute un sous-ministre à 700 000 $ de fonds publics",
-     "url": "https://www.tvanouvelles.ca/2026/11/25/quebec-recrute-un-sous-ministre-a-700000--de-fonds-publics"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
-     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
     }
    ]
   },
@@ -20468,6 +21033,33 @@
   },
   {
    "source": "assemblee-nationale",
+   "target": "cour-superieure",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
+   "source": "assemblee-nationale",
    "target": "eric-duhaime",
    "weight": 4,
    "stories": [
@@ -20868,6 +21460,33 @@
      "date": "2026-11-24",
      "headline": "Une Gaspésienne accusée de fraude à l’endroit de Santé Québec Gaspésie",
      "url": "https://ici.radio-canada.ca/article/info/2302505/fabrication-document-lutte-corruption-gaspesie"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "cour-superieure",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -21910,14 +22529,9 @@
   },
   {
    "source": "assemblee-nationale",
-   "target": "cour-superieure",
+   "target": "cour-appel-quebec",
    "weight": 3,
    "stories": [
-    {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
-    },
     {
      "date": "2026-11-24",
      "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
@@ -21927,6 +22541,11 @@
      "date": "2026-11-28",
      "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
      "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -22235,28 +22854,6 @@
      "date": "2026-11-09",
      "headline": "Contenants consignés: les Québécois jettent 100M$ par année aux poubelles",
      "url": "https://www.journaldemontreal.com/2026/11/09/contenants-consignes-les-quebecois-jettent-100m-par-annee-aux-poubelles"
-    }
-   ]
-  },
-  {
-   "source": "cour-appel-quebec",
-   "target": "cour-superieure",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
     }
    ]
   },
@@ -23613,23 +24210,6 @@
   },
   {
    "source": "assemblee-nationale",
-   "target": "cour-appel-quebec",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    }
-   ]
-  },
-  {
-   "source": "assemblee-nationale",
    "target": "mark-carney",
    "weight": 2,
    "stories": [
@@ -24577,6 +25157,23 @@
      "date": "2026-11-08",
      "headline": "Fady Dagher visé par des plaintes internes, le ministre de la Sécurité intérieure réagit",
      "url": "https://ici.radio-canada.ca/nouvelle/2298956/fady-dagher-plaintes-spvm"
+    }
+   ]
+  },
+  {
+   "source": "conseil-protection-malades",
+   "target": "paul-brunet",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-03",
+     "headline": "Dans le coma, mais toujours facturée pour sa chambre individuelle",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297661/accouchement-trois-rivieres-facturation"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
     }
    ]
   },
@@ -26910,6 +27507,23 @@
    ]
   },
   {
+   "source": "stephane-boyer",
+   "target": "ville-laval",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-26",
+     "headline": "Hausse de taxes – Longueuil va emboîter le pas à Montréal",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-26/hausse-de-taxes/longueuil-va-emboiter-le-pas-a-montreal.php"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
    "source": "stephane-paquet",
    "target": "tony-wakeham",
    "weight": 2,
@@ -27288,6 +27902,30 @@
      "date": "2026-10-24",
      "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
      "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    }
+   ]
+  },
+  {
+   "source": "agence-mobilite-durable",
+   "target": "soraya-martinez-ferrada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Les automobilistes vont passer au cash à Montréal",
+     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal"
+    }
+   ]
+  },
+  {
+   "source": "agence-mobilite-durable",
+   "target": "ville-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Les automobilistes vont passer au cash à Montréal",
+     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal"
     }
    ]
   },
@@ -28673,6 +29311,18 @@
   },
   {
    "source": "alto",
+   "target": "pspp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Projet de TGV : « Le Québec sort grand gagnant », soutient MacKinnon",
+     "url": "https://ici.radio-canada.ca/article/info/2303667/tgv-quebec-mackinnon-pspp-expropriation"
+    }
+   ]
+  },
+  {
+   "source": "alto",
    "target": "sncf-voyageurs",
    "weight": 1,
    "stories": [
@@ -28680,6 +29330,18 @@
      "date": "2026-10-25",
      "headline": "Alto testerait les premiers TGV du pays à l’est d’Ottawa",
      "url": "https://ici.radio-canada.ca/nouvelle/2295314/alto-tgv-tests-trace-train"
+    }
+   ]
+  },
+  {
+   "source": "alto",
+   "target": "steven-mackinnon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Projet de TGV : « Le Québec sort grand gagnant », soutient MacKinnon",
+     "url": "https://ici.radio-canada.ca/article/info/2303667/tgv-quebec-mackinnon-pspp-expropriation"
     }
    ]
   },
@@ -29692,6 +30354,78 @@
    ]
   },
   {
+   "source": "asmuq",
+   "target": "conseil-protection-malades",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "source": "asmuq",
+   "target": "cusm",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "source": "asmuq",
+   "target": "fphq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "source": "asmuq",
+   "target": "paul-brunet",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "source": "asmuq",
+   "target": "urgences-sante",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "source": "asmuq",
+   "target": "xavier-tanguay-rioux",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
    "source": "assemblee-nationale",
    "target": "charles-iii",
    "weight": 1,
@@ -29705,6 +30439,18 @@
   },
   {
    "source": "assemblee-nationale",
+   "target": "coalition-contre-monarchie",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
+   "source": "assemblee-nationale",
    "target": "commissaire-ethique-an",
    "weight": 1,
    "stories": [
@@ -29712,6 +30458,18 @@
      "date": "2026-11-20",
      "headline": "Assemblée nationale – Les députés nouvellement élus n’ont pas tous suivi la formation sur l’éthique",
      "url": "https://www.lapresse.ca/actualites/politique/2026-11-19/assemblee-nationale/les-deputes-nouvellement-elus-n-ont-pas-tous-suivi-la-formation-sur-l-ethique.php"
+    }
+   ]
+  },
+  {
+   "source": "assemblee-nationale",
+   "target": "daniel-turp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -29789,6 +30547,18 @@
   },
   {
    "source": "assemblee-nationale",
+   "target": "marie-anne-alepin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
+   "source": "assemblee-nationale",
    "target": "mathieu-levesque",
    "weight": 1,
    "stories": [
@@ -29832,6 +30602,18 @@
      "date": "2026-10-28",
      "headline": "Crise de l’itinérance – Une feuille de route pour Paul St-Pierre Plamondon",
      "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/crise-de-l-itinerance/une-feuille-de-route-pour-paul-st-pierre-plamondon.php"
+    }
+   ]
+  },
+  {
+   "source": "assemblee-nationale",
+   "target": "ssjb-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -34048,6 +34830,66 @@
    ]
   },
   {
+   "source": "coalition-contre-monarchie",
+   "target": "cour-appel-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
+   "source": "coalition-contre-monarchie",
+   "target": "cour-superieure",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
+   "source": "coalition-contre-monarchie",
+   "target": "daniel-turp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
+   "source": "coalition-contre-monarchie",
+   "target": "marie-anne-alepin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
+   "source": "coalition-contre-monarchie",
+   "target": "ssjb-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
    "source": "collectif-nrs",
    "target": "conseil-tresor",
    "weight": 1,
@@ -34493,13 +35335,25 @@
   },
   {
    "source": "conseil-protection-malades",
-   "target": "paul-brunet",
+   "target": "cusm",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-11-03",
-     "headline": "Dans le coma, mais toujours facturée pour sa chambre individuelle",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297661/accouchement-trois-rivieres-facturation"
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "source": "conseil-protection-malades",
+   "target": "fphq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
     }
    ]
   },
@@ -34512,6 +35366,30 @@
      "date": "2026-11-03",
      "headline": "Dans le coma, mais toujours facturée pour sa chambre individuelle",
      "url": "https://ici.radio-canada.ca/nouvelle/2297661/accouchement-trois-rivieres-facturation"
+    }
+   ]
+  },
+  {
+   "source": "conseil-protection-malades",
+   "target": "urgences-sante",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "source": "conseil-protection-malades",
+   "target": "xavier-tanguay-rioux",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
     }
    ]
   },
@@ -35213,6 +36091,18 @@
   },
   {
    "source": "cour-appel-quebec",
+   "target": "daniel-turp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
    "target": "lori-renee-weitzman",
    "weight": 1,
    "stories": [
@@ -35220,6 +36110,18 @@
      "date": "2026-11-28",
      "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
      "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "marie-anne-alepin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -35280,6 +36182,18 @@
      "date": "2026-11-28",
      "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
      "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "ssjb-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -35364,6 +36278,18 @@
      "date": "2026-11-19",
      "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
      "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
+   "target": "daniel-turp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -35472,6 +36398,18 @@
      "date": "2026-10-21",
      "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
      "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
+   "target": "marie-anne-alepin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -35640,6 +36578,18 @@
      "date": "2026-11-14",
      "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
      "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
+   "target": "ssjb-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -36305,6 +37255,18 @@
   },
   {
    "source": "cusm",
+   "target": "fphq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "source": "cusm",
    "target": "hopital-general-montreal",
    "weight": 1,
    "stories": [
@@ -36324,6 +37286,42 @@
      "date": "2026-11-08",
      "headline": "Urgences débordées : deux hôpitaux de Montréal à éviter",
      "url": "https://ici.radio-canada.ca/nouvelle/2299081/hopitaux-urgence-deborde-civieres"
+    }
+   ]
+  },
+  {
+   "source": "cusm",
+   "target": "paul-brunet",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "source": "cusm",
+   "target": "urgences-sante",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "source": "cusm",
+   "target": "xavier-tanguay-rioux",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
     }
    ]
   },
@@ -36636,6 +37634,30 @@
      "date": "2026-11-06",
      "headline": "Équiterre exige un moratoire sur les centres de données",
      "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    }
+   ]
+  },
+  {
+   "source": "daniel-turp",
+   "target": "marie-anne-alepin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
+   "source": "daniel-turp",
+   "target": "ssjb-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -37608,6 +38630,42 @@
      "date": "2026-10-27",
      "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
      "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    }
+   ]
+  },
+  {
+   "source": "elodie-murphy-gauthier",
+   "target": "jean-pellerin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
+    }
+   ]
+  },
+  {
+   "source": "elodie-murphy-gauthier",
+   "target": "ville-shawinigan",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
+    }
+   ]
+  },
+  {
+   "source": "elodie-murphy-gauthier",
+   "target": "yves-levesque",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
     }
    ]
   },
@@ -39004,6 +40062,42 @@
    ]
   },
   {
+   "source": "fphq",
+   "target": "paul-brunet",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "source": "fphq",
+   "target": "urgences-sante",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "source": "fphq",
+   "target": "xavier-tanguay-rioux",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
    "source": "fppe",
    "target": "fpss-csq",
    "weight": 1,
@@ -40228,6 +41322,78 @@
    ]
   },
   {
+   "source": "gilles-vaillancourt",
+   "target": "louise-lortie",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "gilles-vaillancourt",
+   "target": "parti-laval",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "gilles-vaillancourt",
+   "target": "sp-global-ratings",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "gilles-vaillancourt",
+   "target": "stephane-boyer",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "gilles-vaillancourt",
+   "target": "upac",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "gilles-vaillancourt",
+   "target": "ville-laval",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
    "source": "gold-fields",
    "target": "melccfp",
    "weight": 1,
@@ -40932,6 +42098,42 @@
      "date": "2026-11-22",
      "headline": "La présence d’amiante sur le chantier de Maisonneuve-Rosemont inquiète un CPE",
      "url": "https://ici.radio-canada.ca/article/info/2302122/hmr-chantier-amiante-hopital-maisonneuve-rosemont"
+    }
+   ]
+  },
+  {
+   "source": "hopital-pierre-boucher",
+   "target": "jocelyn-dodaro",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Hôpital Pierre-Boucher – Les vestiaires des employés et la buanderie bientôt aménagés pour accueillir des cliniques",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-29/hopital-pierre-boucher/les-vestiaires-des-employes-et-la-buanderie-bientot-amenages-pour-accueillir-des-cliniques.php"
+    }
+   ]
+  },
+  {
+   "source": "hopital-pierre-boucher",
+   "target": "nicolas-marceau",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Hôpital Pierre-Boucher – Les vestiaires des employés et la buanderie bientôt aménagés pour accueillir des cliniques",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-29/hopital-pierre-boucher/les-vestiaires-des-employes-et-la-buanderie-bientot-amenages-pour-accueillir-des-cliniques.php"
+    }
+   ]
+  },
+  {
+   "source": "hopital-pierre-boucher",
+   "target": "sante-quebec-monteregie-est",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Hôpital Pierre-Boucher – Les vestiaires des employés et la buanderie bientôt aménagés pour accueillir des cliniques",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-29/hopital-pierre-boucher/les-vestiaires-des-employes-et-la-buanderie-bientot-amenages-pour-accueillir-des-cliniques.php"
     }
    ]
   },
@@ -41956,6 +43158,54 @@
    ]
   },
   {
+   "source": "iris",
+   "target": "quebec-meilleure-mine",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
+    }
+   ]
+  },
+  {
+   "source": "iris",
+   "target": "rodrigue-turgeon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
+    }
+   ]
+  },
+  {
+   "source": "iris",
+   "target": "sophie-elias-pinsonnault",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
+    }
+   ]
+  },
+  {
+   "source": "iris",
+   "target": "steeve-mathias",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
+    }
+   ]
+  },
+  {
    "source": "irq",
    "target": "manon-jeannotte",
    "weight": 1,
@@ -42664,6 +43914,30 @@
    ]
   },
   {
+   "source": "jean-pellerin",
+   "target": "ville-shawinigan",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
+    }
+   ]
+  },
+  {
+   "source": "jean-pellerin",
+   "target": "yves-levesque",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
+    }
+   ]
+  },
+  {
    "source": "jean-simard",
    "target": "melanie-joly",
    "weight": 1,
@@ -42876,6 +44150,30 @@
      "date": "2026-11-11",
      "headline": "Domtar veut dissocier ses centrales hydroélectriques de l’avenir de l’usine de Kénogami",
      "url": "https://ici.radio-canada.ca/article/info/2299729/csn-kenogami-domtar-usine-centrales"
+    }
+   ]
+  },
+  {
+   "source": "jocelyn-dodaro",
+   "target": "nicolas-marceau",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Hôpital Pierre-Boucher – Les vestiaires des employés et la buanderie bientôt aménagés pour accueillir des cliniques",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-29/hopital-pierre-boucher/les-vestiaires-des-employes-et-la-buanderie-bientot-amenages-pour-accueillir-des-cliniques.php"
+    }
+   ]
+  },
+  {
+   "source": "jocelyn-dodaro",
+   "target": "sante-quebec-monteregie-est",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Hôpital Pierre-Boucher – Les vestiaires des employés et la buanderie bientôt aménagés pour accueillir des cliniques",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-29/hopital-pierre-boucher/les-vestiaires-des-employes-et-la-buanderie-bientot-amenages-pour-accueillir-des-cliniques.php"
     }
    ]
   },
@@ -44224,6 +45522,66 @@
    ]
   },
   {
+   "source": "louise-lortie",
+   "target": "parti-laval",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "louise-lortie",
+   "target": "sp-global-ratings",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "louise-lortie",
+   "target": "stephane-boyer",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "louise-lortie",
+   "target": "upac",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "louise-lortie",
+   "target": "ville-laval",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
    "source": "louise-mushikiwabo",
    "target": "mark-carney",
    "weight": 1,
@@ -44580,6 +45938,18 @@
      "date": "2026-11-02",
      "headline": "Western Quebec medical centre shuts down after years of staff shortages",
      "url": "https://www.cbc.ca/news/canada/ottawa/western-quebec-medical-centre-shuts-down-after-years-of-staff-shortages-9.7405001"
+    }
+   ]
+  },
+  {
+   "source": "marie-anne-alepin",
+   "target": "ssjb-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -46373,6 +47743,18 @@
   },
   {
    "source": "mtmd",
+   "target": "renouveau-la-fontaine",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Tunnel L.-H.-La Fontaine : après 18 mois, le tube vers Montréal rouvre lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303836/tunnel-fontaine-tube-direction-montreal-rouvert-lundi"
+    }
+   ]
+  },
+  {
+   "source": "mtmd",
    "target": "scf-gaspesie",
    "weight": 1,
    "stories": [
@@ -46721,6 +48103,18 @@
   },
   {
    "source": "nicolas-marceau",
+   "target": "sante-quebec-monteregie-est",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Hôpital Pierre-Boucher – Les vestiaires des employés et la buanderie bientôt aménagés pour accueillir des cliniques",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-29/hopital-pierre-boucher/les-vestiaires-des-employes-et-la-buanderie-bientot-amenages-pour-accueillir-des-cliniques.php"
+    }
+   ]
+  },
+  {
+   "source": "nicolas-marceau",
    "target": "scf-gaspesie",
    "weight": 1,
    "stories": [
@@ -46984,6 +48378,54 @@
    ]
   },
   {
+   "source": "parti-laval",
+   "target": "sp-global-ratings",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "parti-laval",
+   "target": "stephane-boyer",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "parti-laval",
+   "target": "upac",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "parti-laval",
+   "target": "ville-laval",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
    "source": "pascal-berube",
    "target": "pcq",
    "weight": 1,
@@ -47148,6 +48590,30 @@
      "date": "2026-11-03",
      "headline": "Dans le coma, mais toujours facturée pour sa chambre individuelle",
      "url": "https://ici.radio-canada.ca/nouvelle/2297661/accouchement-trois-rivieres-facturation"
+    }
+   ]
+  },
+  {
+   "source": "paul-brunet",
+   "target": "urgences-sante",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "source": "paul-brunet",
+   "target": "xavier-tanguay-rioux",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
     }
    ]
   },
@@ -47777,6 +49243,18 @@
   },
   {
    "source": "pspp",
+   "target": "steven-mackinnon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Projet de TGV : « Le Québec sort grand gagnant », soutient MacKinnon",
+     "url": "https://ici.radio-canada.ca/article/info/2303667/tgv-quebec-mackinnon-pspp-expropriation"
+    }
+   ]
+  },
+  {
+   "source": "pspp",
    "target": "surete-quebec",
    "weight": 1,
    "stories": [
@@ -47928,6 +49406,42 @@
      "date": "2026-11-01",
      "headline": "Des élections partielles déclenchées dans six circonscriptions fédérales",
      "url": "https://ici.radio-canada.ca/nouvelle/2297401/elections-partielles-federal-canada-carney"
+    }
+   ]
+  },
+  {
+   "source": "quebec-meilleure-mine",
+   "target": "rodrigue-turgeon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
+    }
+   ]
+  },
+  {
+   "source": "quebec-meilleure-mine",
+   "target": "sophie-elias-pinsonnault",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
+    }
+   ]
+  },
+  {
+   "source": "quebec-meilleure-mine",
+   "target": "steeve-mathias",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
     }
    ]
   },
@@ -48180,6 +49694,30 @@
      "date": "2026-10-24",
      "headline": "Ottawa prête 193 millions à deux géants de l’aluminium",
      "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-24/ottawa-prete-193-millions-a-deux-geants-de-l-aluminium.php"
+    }
+   ]
+  },
+  {
+   "source": "rodrigue-turgeon",
+   "target": "sophie-elias-pinsonnault",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
+    }
+   ]
+  },
+  {
+   "source": "rodrigue-turgeon",
+   "target": "steeve-mathias",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
     }
    ]
   },
@@ -48640,6 +50178,18 @@
    ]
   },
   {
+   "source": "sophie-elias-pinsonnault",
+   "target": "steeve-mathias",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Plus de redevances minières réclamées au gouvernement péquiste",
+     "url": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor"
+    }
+   ]
+  },
+  {
    "source": "soraya-martinez-ferrada",
    "target": "stephane-boyer",
    "weight": 1,
@@ -48748,6 +50298,42 @@
    ]
   },
   {
+   "source": "sp-global-ratings",
+   "target": "stephane-boyer",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "sp-global-ratings",
+   "target": "upac",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "sp-global-ratings",
+   "target": "ville-laval",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
    "source": "spgq",
    "target": "sqi",
    "weight": 1,
@@ -48821,13 +50407,13 @@
   },
   {
    "source": "stephane-boyer",
-   "target": "ville-laval",
+   "target": "upac",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-11-26",
-     "headline": "Hausse de taxes – Longueuil va emboîter le pas à Montréal",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-26/hausse-de-taxes/longueuil-va-emboiter-le-pas-a-montreal.php"
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
     }
    ]
   },
@@ -48965,6 +50551,18 @@
   },
   {
    "source": "upac",
+   "target": "ville-laval",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
+     "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "source": "upac",
    "target": "ville-rigaud",
    "weight": 1,
    "stories": [
@@ -48984,6 +50582,18 @@
      "date": "2026-11-11",
      "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
      "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
+    }
+   ]
+  },
+  {
+   "source": "urgences-sante",
+   "target": "xavier-tanguay-rioux",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+     "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
     }
    ]
   },
@@ -49068,6 +50678,18 @@
      "date": "2026-11-06",
      "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
      "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
+    }
+   ]
+  },
+  {
+   "source": "ville-shawinigan",
+   "target": "yves-levesque",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
     }
    ]
   }

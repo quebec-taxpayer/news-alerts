@@ -3651,6 +3651,143 @@
     "Canadian Medical Association",
     "CMA"
    ]
+  },
+  "agence-mobilite-durable": {
+   "name": "Agence de mobilité durable",
+   "type": "organization",
+   "aliases": []
+  },
+  "asmuq": {
+   "name": "Association des spécialistes en médecine d’urgence du Québec",
+   "type": "organization",
+   "aliases": [
+    "ASMUQ"
+   ]
+  },
+  "coalition-contre-monarchie": {
+   "name": "Coalition contre la monarchie au Québec",
+   "type": "organization",
+   "aliases": []
+  },
+  "daniel-turp": {
+   "name": "Daniel Turp",
+   "type": "person",
+   "aliases": []
+  },
+  "elodie-murphy-gauthier": {
+   "name": "Élodie Murphy-Gauthier",
+   "type": "person",
+   "aliases": []
+  },
+  "fphq": {
+   "name": "Fédération du préhospitalier du Québec",
+   "type": "organization",
+   "aliases": []
+  },
+  "gilles-vaillancourt": {
+   "name": "Gilles Vaillancourt",
+   "type": "person",
+   "aliases": []
+  },
+  "hopital-pierre-boucher": {
+   "name": "Hôpital Pierre-Boucher",
+   "type": "organization",
+   "aliases": [
+    "Pierre-Boucher"
+   ]
+  },
+  "jocelyn-dodaro": {
+   "name": "Jocelyn Dodaro",
+   "type": "person",
+   "aliases": []
+  },
+  "louise-lortie": {
+   "name": "Louise Lortie",
+   "type": "person",
+   "aliases": []
+  },
+  "marie-anne-alepin": {
+   "name": "Marie-Anne Alepin",
+   "type": "person",
+   "aliases": []
+  },
+  "parti-laval": {
+   "name": "Parti Laval",
+   "type": "organization",
+   "aliases": []
+  },
+  "quebec-meilleure-mine": {
+   "name": "Coalition Québec meilleure mine",
+   "type": "organization",
+   "aliases": [
+    "Québec meilleure mine"
+   ]
+  },
+  "renouveau-la-fontaine": {
+   "name": "Renouveau La Fontaine",
+   "type": "organization",
+   "aliases": []
+  },
+  "rodrigue-turgeon": {
+   "name": "Rodrigue Turgeon",
+   "type": "person",
+   "aliases": []
+  },
+  "sante-quebec-monteregie-est": {
+   "name": "Santé Québec Montérégie-Est",
+   "type": "organization",
+   "aliases": []
+  },
+  "sophie-elias-pinsonnault": {
+   "name": "Sophie Elias-Pinsonnault",
+   "type": "person",
+   "aliases": []
+  },
+  "sp-global-ratings": {
+   "name": "S&P Global Ratings",
+   "type": "organization",
+   "aliases": [
+    "S&P"
+   ]
+  },
+  "ssjb-montreal": {
+   "name": "Société Saint-Jean-Baptiste de Montréal",
+   "type": "organization",
+   "aliases": [
+    "Société Saint-Jean-Baptiste"
+   ]
+  },
+  "steeve-mathias": {
+   "name": "Steeve Mathias",
+   "type": "person",
+   "aliases": []
+  },
+  "steven-mackinnon": {
+   "name": "Steven MacKinnon",
+   "type": "person",
+   "aliases": [
+    "MacKinnon"
+   ]
+  },
+  "urgences-sante": {
+   "name": "Urgences-santé",
+   "type": "organization",
+   "aliases": []
+  },
+  "ville-shawinigan": {
+   "name": "Ville de Shawinigan",
+   "type": "organization",
+   "aliases": []
+  },
+  "xavier-tanguay-rioux": {
+   "name": "Xavier Tanguay-Rioux",
+   "type": "person",
+   "aliases": []
+  },
+  "yves-levesque": {
+   "name": "Yves Lévesque",
+   "type": "person",
+   "aliases": []
   }
  },
  "stories": [
@@ -8179,6 +8316,122 @@
     "caq"
    ],
    "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale",
+   "entities": [
+    "cour-appel-quebec",
+    "cour-superieure",
+    "assemblee-nationale",
+    "ssjb-montreal",
+    "coalition-contre-monarchie",
+    "daniel-turp",
+    "marie-anne-alepin"
+   ],
+   "dossiers": [
+    "oath-king"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303667/tgv-quebec-mackinnon-pspp-expropriation",
+   "entities": [
+    "steven-mackinnon",
+    "alto",
+    "pspp"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303836/tunnel-fontaine-tube-direction-montreal-rouvert-lundi",
+   "entities": [
+    "mtmd",
+    "renouveau-la-fontaine"
+   ],
+   "dossiers": [
+    "mtq-infrastructure"
+   ]
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/montreal/1st-span-of-new-ile-aux-tourtes-bridge-to-open-dec-7-9.7440360",
+   "entities": [
+    "nicolas-girard"
+   ],
+   "dossiers": [
+    "mtq-infrastructure"
+   ]
+  },
+  {
+   "match": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/",
+   "entities": [
+    "ville-laval",
+    "sp-global-ratings",
+    "stephane-boyer",
+    "upac",
+    "gilles-vaillancourt",
+    "parti-laval",
+    "louise-lortie"
+   ],
+   "dossiers": [
+    "municipal-budgets-2027"
+   ]
+  },
+  {
+   "match": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal",
+   "entities": [
+    "ville-montreal",
+    "soraya-martinez-ferrada",
+    "agence-mobilite-durable"
+   ],
+   "checked_by_hand": true,
+   "dossiers": [
+    "montreal-budget-2027"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303801/redevances-minieres-coalition-quebec-val-dor",
+   "entities": [
+    "quebec-meilleure-mine",
+    "rodrigue-turgeon",
+    "iris",
+    "sophie-elias-pinsonnault",
+    "steeve-mathias"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre",
+   "entities": [
+    "jean-pellerin",
+    "yves-levesque",
+    "elodie-murphy-gauthier",
+    "ville-shawinigan"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec",
+   "entities": [
+    "cusm",
+    "asmuq",
+    "xavier-tanguay-rioux",
+    "fphq",
+    "urgences-sante",
+    "conseil-protection-malades",
+    "paul-brunet"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/sante/2026-11-29/hopital-pierre-boucher/les-vestiaires-des-employes-et-la-buanderie-bientot-amenages-pour-accueillir-des-cliniques.php",
+   "entities": [
+    "sante-quebec-monteregie-est",
+    "hopital-pierre-boucher",
+    "jocelyn-dodaro",
+    "nicolas-marceau"
+   ],
+   "dossiers": [
+    "hospital-projects"
+   ]
   }
  ]
 }
