@@ -75,7 +75,8 @@ TAGS = {"2026-10-21": ["crown-corporations"],
  "2026-11-26": ["crown-corporations", "procurement"],
  "2026-11-27": ["crown-corporations"],
  "2026-11-28": ["crown-corporations"],
- "2026-11-29": ["crown-corporations", "procurement"]}
+ "2026-11-29": ["crown-corporations", "procurement"],
+ "2026-11-30": ["crown-corporations", "it-digital"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
  "2026-10-21": ("Lion Électrique : perquisition de la GRC et dossiers de l’AMF; nouveau Conseil des ministres; tarifs d’Hydro-Québec pour les centres de données.",
@@ -158,6 +159,8 @@ SUMMARY = {
                 "Quebec orders an audit of the Churchill Falls agreement, which Newfoundland and Labrador refuses to renegotiate; the Court of Appeal will rule Monday on the oath to the King; the STM is cutting some metro maintenance; the return of obstetrics at Notre-Dame-du-Lac is delayed again."),
  "2026-11-29": ("Le tube vers Montréal du tunnel Louis-H.-La Fontaine rouvre après un chantier dont la facture initiale a doublé; S&P abaisse la cote de crédit de Laval; un patient meurt dans la salle d’attente d’une urgence à Montréal; la première structure du nouveau pont de l’Île-aux-Tourtes ouvrira le 7 décembre.",
                 "The Montreal-bound tube of the Louis-H.-La Fontaine tunnel reopens after work whose initial bill doubled; S&P downgrades Laval’s credit rating; a patient dies in a Montreal emergency waiting room; the first structure of the new Île-aux-Tourtes Bridge will open Dec. 7."),
+ "2026-11-30": ("La mairesse d’Outremont quitte le parti de Soraya Martinez Ferrada à cause de la hausse de taxes; EcoPro veut discuter de l’avenir de son usine de Bécancour; Longueuil hausserait ses taxes de 6,5 %; la Cour d’appel ne tranchera pas le fond du serment au roi.",
+                "Outremont’s mayor leaves Soraya Martinez Ferrada’s party over the tax hike; EcoPro wants to discuss the future of its Bécancour plant; Longueuil would raise taxes 6.5%; the Court of Appeal will not settle the merits of the oath to the King."),
 }
 # Section headings that are not in "FR / EN" form: explicit (FR, EN) pairs, trivial translations only.
 HEADINGS = {

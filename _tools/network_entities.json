@@ -3788,6 +3788,73 @@
    "name": "Yves Lévesque",
    "type": "person",
    "aliases": []
+  },
+  "caroline-braun": {
+   "name": "Caroline Braun",
+   "type": "person",
+   "aliases": []
+  },
+  "sylvain-lambert": {
+   "name": "Sylvain Lambert",
+   "type": "person",
+   "aliases": []
+  },
+  "ministere-education-nationale": {
+   "name": "Ministère de l’Éducation nationale",
+   "type": "organization",
+   "aliases": [
+    "Éducation nationale"
+   ]
+  },
+  "universite-sherbrooke": {
+   "name": "Université de Sherbrooke",
+   "type": "organization",
+   "aliases": []
+  },
+  "ecopro": {
+   "name": "EcoPro",
+   "type": "organization",
+   "aliases": [
+    "ÉcoPro"
+   ]
+  },
+  "cnete": {
+   "name": "Centre national en électrochimie et en technologies environnementales",
+   "type": "organization",
+   "aliases": [
+    "CNETE"
+   ]
+  },
+  "pascal-blondin": {
+   "name": "Pascal Blondin",
+   "type": "person",
+   "aliases": []
+  },
+  "mrc-brome-missisquoi": {
+   "name": "MRC Brome-Missisquoi",
+   "type": "organization",
+   "aliases": [
+    "Brome-Missisquoi"
+   ]
+  },
+  "centre-canadien-cybersecurite": {
+   "name": "Centre canadien pour la cybersécurité",
+   "type": "organization",
+   "aliases": [
+    "Canadian Centre for Cyber Security"
+   ]
+  },
+  "giovanna-mingarelli": {
+   "name": "Giovanna Mingarelli",
+   "type": "person",
+   "aliases": [
+    "Mingarelli"
+   ]
+  },
+  "stephanie-gamache": {
+   "name": "Stéphanie Gamache",
+   "type": "person",
+   "aliases": []
   }
  },
  "stories": [
@@ -4517,7 +4584,9 @@
     "air-canada"
    ],
    "checked_by_hand": false,
-   "dossiers": []
+   "dossiers": [
+    "alto-tgv"
+   ]
   },
   {
    "match": "faute-dinstruments-steriles",
@@ -7695,7 +7764,9 @@
     "pierre-fitzgibbon",
     "francois-legault"
    ],
-   "dossiers": []
+   "dossiers": [
+    "battery-sector"
+   ]
   },
   {
    "match": "https://ici.radio-canada.ca/article/info/2302433/scierie-outardes-ministere-elus-domtar",
@@ -8162,7 +8233,9 @@
     "meie",
     "nemaska-lithium"
    ],
-   "dossiers": []
+   "dossiers": [
+    "battery-sector"
+   ]
   },
   {
    "match": "https://www.noovo.info/fils-de-presse/article/feuille-de-route-des-energies-fossiles-pspp-affirme-ne-pas-avoir-ete-informe/",
@@ -8339,7 +8412,9 @@
     "alto",
     "pspp"
    ],
-   "dossiers": []
+   "dossiers": [
+    "alto-tgv"
+   ]
   },
   {
    "match": "https://ici.radio-canada.ca/article/info/2303836/tunnel-fontaine-tube-direction-montreal-rouvert-lundi",
@@ -8431,6 +8506,127 @@
    ],
    "dossiers": [
     "hospital-projects"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee",
+   "entities": [
+    "cour-appel-quebec",
+    "lori-renee-weitzman",
+    "lawrence-david",
+    "cour-superieure",
+    "ian-demers",
+    "marie-claude-sarrazin",
+    "assemblee-nationale",
+    "pspp",
+    "pq",
+    "qs",
+    "ruba-ghazal"
+   ],
+   "dossiers": [
+    "oath-king"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/education/2026-11-30/violence-et-civisme-dans-les-ecoles/quebec-lance-un-chantier-prioritaire.php",
+   "entities": [
+    "joel-arseneau",
+    "ministere-education-nationale",
+    "isq"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303905/martinez-ferrada-braun-outrement-budget-montreal",
+   "entities": [
+    "caroline-braun",
+    "ensemble-montreal",
+    "soraya-martinez-ferrada",
+    "chantal-gagnon",
+    "ville-montreal"
+   ],
+   "dossiers": [
+    "montreal-budget-2027"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-30/budget-2027/les-taxes-en-hausse-de-6-5-a-longueuil.php",
+   "entities": [
+    "ville-longueuil",
+    "catherine-fournier",
+    "sylvain-lambert",
+    "stephane-boyer",
+    "ville-laval",
+    "caroline-braun",
+    "soraya-martinez-ferrada",
+    "fqm",
+    "umq"
+   ],
+   "dossiers": [
+    "municipal-budgets-2027"
+   ]
+  },
+  {
+   "match": "https://www.tvanouvelles.ca/2026/11/27/la-baisse-dimpot-promise-par-le-pq-remise-en-question",
+   "entities": [
+    "pq",
+    "universite-sherbrooke"
+   ],
+   "checked_by_hand": true,
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303926/tvg-alto-trace-corridor-train",
+   "entities": [
+    "alto",
+    "giovanna-mingarelli",
+    "steven-mackinnon"
+   ],
+   "dossiers": [
+    "alto-tgv"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303875/ecopro-parc-industriel-becancour-possible-relance",
+   "entities": [
+    "ecopro",
+    "hydro-quebec",
+    "pascal-blondin",
+    "cnete",
+    "ultium-cam"
+   ],
+   "dossiers": [
+    "battery-sector"
+   ]
+  },
+  {
+   "match": "https://www.latribune.ca/actualites/actualites-locales/estrie-et-regions/2026/11/30/exclusif-hydro-quebec-maintient-son-trace-de-ligne-dans-brome-missisquoi-JRKEVTGDHJA4ZBKELUFA6ND2JU/",
+   "entities": [
+    "hydro-quebec",
+    "mrc-brome-missisquoi"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303907/hydro-quebec-cybersecurite-intelligence-artificielle",
+   "entities": [
+    "hydro-quebec",
+    "centre-canadien-cybersecurite"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303940/deces-itinerance-audiences-publiques",
+   "entities": [
+    "bureau-coroner",
+    "stephanie-gamache"
+   ],
+   "dossiers": [
+    "homelessness"
    ]
   }
  ]
