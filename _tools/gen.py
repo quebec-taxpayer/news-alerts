@@ -76,7 +76,8 @@ TAGS = {"2026-10-21": ["crown-corporations"],
  "2026-11-27": ["crown-corporations"],
  "2026-11-28": ["crown-corporations"],
  "2026-11-29": ["crown-corporations", "procurement"],
- "2026-11-30": ["crown-corporations", "it-digital"]}
+ "2026-11-30": ["crown-corporations", "it-digital"],
+ "2026-12-01": ["crown-corporations"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
  "2026-10-21": ("Lion Électrique : perquisition de la GRC et dossiers de l’AMF; nouveau Conseil des ministres; tarifs d’Hydro-Québec pour les centres de données.",
@@ -161,6 +162,8 @@ SUMMARY = {
                 "The Montreal-bound tube of the Louis-H.-La Fontaine tunnel reopens after work whose initial bill doubled; S&P downgrades Laval’s credit rating; a patient dies in a Montreal emergency waiting room; the first structure of the new Île-aux-Tourtes Bridge will open Dec. 7."),
  "2026-11-30": ("La mairesse d’Outremont quitte le parti de Soraya Martinez Ferrada à cause de la hausse de taxes; EcoPro veut discuter de l’avenir de son usine de Bécancour; Longueuil hausserait ses taxes de 6,5 %; la Cour d’appel ne tranchera pas le fond du serment au roi.",
                 "Outremont’s mayor leaves Soraya Martinez Ferrada’s party over the tax hike; EcoPro wants to discuss the future of its Bécancour plant; Longueuil would raise taxes 6.5%; the Court of Appeal will not settle the merits of the oath to the King."),
+ "2026-12-01": ("Ottawa exige une enquête de crédit des employés de Revenu Québec; Montréal ramène la hausse des taxes à 6,5 %; le ministre a reçu le rapport de MIQ sur le tramway de Gatineau; la Cour d’appel permet aux députés de siéger sans serment au roi.",
+                "Ottawa requires a credit check of Revenu Québec employees; Montreal cuts its tax hike to 6.5%; the minister has received MIQ’s report on the Gatineau tramway; the Court of Appeal lets MNAs sit without the oath to the King."),
 }
 # Section headings that are not in "FR / EN" form: explicit (FR, EN) pairs, trivial translations only.
 HEADINGS = {

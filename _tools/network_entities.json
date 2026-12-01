@@ -3855,6 +3855,93 @@
    "name": "Stéphanie Gamache",
    "type": "person",
    "aliases": []
+  },
+  "arc": {
+   "name": "Agence du revenu du Canada",
+   "type": "organization",
+   "aliases": [
+    "ARC",
+    "Canada Revenue Agency"
+   ]
+  },
+  "karine-dextras-paquette": {
+   "name": "Karine Dextras-Paquette",
+   "type": "person",
+   "aliases": []
+  },
+  "jean-francois-arsenault": {
+   "name": "Jean-François Arsenault",
+   "type": "person",
+   "aliases": []
+  },
+  "ambq": {
+   "name": "Association des microbrasseurs du Québec",
+   "type": "organization",
+   "aliases": [
+    "AMBQ"
+   ]
+  },
+  "racj": {
+   "name": "Régie des alcools, des courses et des jeux",
+   "type": "organization",
+   "aliases": [
+    "RACJ"
+   ]
+  },
+  "gatineau-ensemble": {
+   "name": "Gatineau ensemble",
+   "type": "organization",
+   "aliases": []
+  },
+  "timmy-jutras": {
+   "name": "Timmy Jutras",
+   "type": "person",
+   "aliases": []
+  },
+  "camille-pellerin-forget": {
+   "name": "Camille Pellerin-Forget",
+   "type": "person",
+   "aliases": []
+  },
+  "luc-monty": {
+   "name": "Luc Monty",
+   "type": "person",
+   "aliases": []
+  },
+  "maxime-elmaleh": {
+   "name": "Maxime Elmaleh",
+   "type": "person",
+   "aliases": []
+  },
+  "robert-benoit": {
+   "name": "Robert Benoît",
+   "type": "person",
+   "aliases": []
+  },
+  "denis-laflamme": {
+   "name": "Denis Laflamme",
+   "type": "person",
+   "aliases": []
+  },
+  "boralex": {
+   "name": "Boralex",
+   "type": "organization",
+   "aliases": []
+  },
+  "patrick-decostre": {
+   "name": "Patrick Decostre",
+   "type": "person",
+   "aliases": []
+  },
+  "super-c": {
+   "name": "Super C",
+   "type": "organization",
+   "aliases": []
+  },
+  "metro": {
+   "name": "Metro",
+   "type": "organization",
+   "aliases": []
   }
  },
  "stories": [
@@ -7125,7 +7212,9 @@
     "caq",
     "mark-carney"
    ],
-   "dossiers": []
+   "dossiers": [
+    "gatineau-tramway"
+   ]
   },
   {
    "match": "https://www.journaldemontreal.com/2026/12/25/une-fontaine-historique-du-parc-olympique-enterree-apres-800-000-de-travaux",
@@ -8627,6 +8716,151 @@
    ],
    "dossiers": [
     "homelessness"
+   ]
+  },
+  {
+   "match": "https://www.tvanouvelles.ca/2026/12/01/la-gestion-de-la-tps-retiree-au-quebec-le-canada-impose-une-enquete-de-credit-aux-fonctionnaires-quebecois",
+   "entities": [
+    "revenu-quebec",
+    "arc",
+    "sfpq",
+    "spgq",
+    "karine-dextras-paquette",
+    "mark-carney",
+    "pq"
+   ],
+   "checked_by_hand": true,
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi",
+   "entities": [
+    "cour-appel-quebec",
+    "lori-renee-weitzman",
+    "cour-superieure",
+    "marie-claude-sarrazin",
+    "assemblee-nationale",
+    "pq",
+    "qs",
+    "charles-milliard",
+    "eric-duhaime",
+    "catherine-gentilcore",
+    "pspp",
+    "lawrence-david",
+    "jean-francois-arsenault"
+   ],
+   "dossiers": [
+    "oath-king"
+   ]
+  },
+  {
+   "match": "https://www.ledevoir.com/politique/quebec/1028795/consultation-performance-etat-lance-travaux-theme-alcool",
+   "entities": [
+    "sebastien-dastous",
+    "jacinthe-eve-arel",
+    "conseil-tresor",
+    "ambq",
+    "racj",
+    "pq"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement",
+   "entities": [
+    "pq",
+    "pspp",
+    "cour-appel-quebec"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales",
+   "entities": [
+    "soraya-martinez-ferrada",
+    "ensemble-montreal",
+    "projet-montreal",
+    "ericka-alneus",
+    "claude-pinard",
+    "caroline-braun",
+    "chantal-gagnon",
+    "ville-montreal"
+   ],
+   "dossiers": [
+    "montreal-budget-2027"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard",
+   "entities": [
+    "nicolas-girard",
+    "mobilite-infra-quebec",
+    "renee-amilcar",
+    "maude-marquis-bissonnette",
+    "ville-de-gatineau",
+    "pspp",
+    "gatineau-ensemble",
+    "timmy-jutras",
+    "camille-pellerin-forget"
+   ],
+   "dossiers": [
+    "gatineau-tramway"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304089/hausse-taxes-municipales-quebec-inflation",
+   "entities": [
+    "bruno-marchand",
+    "ville-quebec",
+    "luc-monty",
+    "maxime-elmaleh"
+   ],
+   "dossiers": [
+    "municipal-budgets-2027"
+   ]
+  },
+  {
+   "match": "https://www.tvanouvelles.ca/2026/12/01/un-trace-dhydro-quebec-fait-monter-la-tension-dans-brome-missisquoi",
+   "entities": [
+    "hydro-quebec",
+    "robert-benoit",
+    "denis-laflamme",
+    "pspp",
+    "mrc-brome-missisquoi"
+   ],
+   "checked_by_hand": true,
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/",
+   "entities": [
+    "boralex",
+    "patrick-decostre",
+    "cptaq",
+    "hydro-quebec",
+    "upa"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://www.tvanouvelles.ca/2026/11/30/loto-quebec-sinvite-aux-caisses-libre-service-de-super-c",
+   "entities": [
+    "loto-quebec",
+    "super-c",
+    "metro",
+    "isq"
+   ],
+   "checked_by_hand": true,
+   "dossiers": [
+    "loto-quebec"
    ]
   }
  ]
