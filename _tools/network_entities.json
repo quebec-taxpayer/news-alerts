@@ -3942,6 +3942,72 @@
    "name": "Metro",
    "type": "organization",
    "aliases": []
+  },
+  "prdsa": {
+   "name": "PRDSA",
+   "type": "organization",
+   "aliases": []
+  },
+  "promotion-saguenay": {
+   "name": "Promotion Saguenay",
+   "type": "organization",
+   "aliases": []
+  },
+  "martin-gilbert": {
+   "name": "Martin Gilbert",
+   "type": "person",
+   "aliases": []
+  },
+  "martin-caron": {
+   "name": "Martin Caron",
+   "type": "person",
+   "aliases": []
+  },
+  "bernard-sevigny": {
+   "name": "Bernard Sévigny",
+   "type": "person",
+   "aliases": []
+  },
+  "metaux-osisko": {
+   "name": "Métaux Osisko",
+   "type": "organization",
+   "aliases": [
+    "Osisko Metals"
+   ]
+  },
+  "stephane-gamache": {
+   "name": "Stéphane Gamache",
+   "type": "person",
+   "aliases": []
+  },
+  "ville-murdochville": {
+   "name": "Ville de Murdochville",
+   "type": "organization",
+   "aliases": [
+    "Murdochville"
+   ]
+  },
+  "martin-ferron": {
+   "name": "Martin Ferron",
+   "type": "person",
+   "aliases": []
+  },
+  "mehdi-chraibi": {
+   "name": "Mehdi Chraibi",
+   "type": "person",
+   "aliases": []
+  },
+  "depanneur-st-felix": {
+   "name": "Le Dépanneur St-Félix inc.",
+   "type": "organization",
+   "aliases": [
+    "Dépanneur St-Félix"
+   ]
+  },
+  "hopital-amos": {
+   "name": "Hôpital d’Amos",
+   "type": "organization",
+   "aliases": []
   }
  },
  "stories": [
@@ -8861,6 +8927,137 @@
    "checked_by_hand": true,
    "dossiers": [
     "loto-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail",
+   "entities": [
+    "cai",
+    "prdsa",
+    "cnesst",
+    "sfpq",
+    "spgq",
+    "karine-dextras-paquette",
+    "guillaume-bouvrette",
+    "marie-claude-sarrazin",
+    "jean-francois-roberge",
+    "protecteur-citoyen",
+    "assemblee-nationale"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/politique/2026-12-02/pour-limiter-les-hausses-de-taxes/quebec-veut-donner-plus-de-marge-aux-villes.php",
+   "entities": [
+    "nicolas-girard",
+    "pq",
+    "ville-longueuil",
+    "stm"
+   ],
+   "dossiers": [
+    "municipal-budgets-2027"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304409/sommet-itinerance-quebec-15-16-avril",
+   "entities": [
+    "pspp",
+    "ariane-boyer",
+    "camille-pellerin-forget",
+    "pauline-marois",
+    "umq",
+    "mark-carney"
+   ],
+   "dossiers": [
+    "homelessness"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2303535/mondiaux-cyclisme-policiers-montreal-spvm",
+   "entities": [
+    "spvm",
+    "ville-montreal",
+    "claude-pinard"
+   ],
+   "dossiers": [
+    "montreal-budget-2027"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/entreprises/2026-12-01/documents-obtenus-par-la-presse/northvolt-a-failli-aboutir-au-saguenay.php",
+   "entities": [
+    "northvolt",
+    "investissement-quebec",
+    "hydro-quebec",
+    "promotion-saguenay",
+    "martin-gilbert",
+    "meie",
+    "francois-legault",
+    "ville-saguenay",
+    "cai"
+   ],
+   "dossiers": [
+    "battery-sector"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php",
+   "entities": [
+    "pspp",
+    "upa",
+    "martin-caron",
+    "cptaq",
+    "stephane-paquet",
+    "bernard-sevigny",
+    "pq"
+   ],
+   "dossiers": [
+    "hydro-quebec",
+    "alto-tgv"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304369/metaux-osisko-demenagement-maisons-murdochville",
+   "entities": [
+    "stephane-gamache",
+    "metaux-osisko",
+    "ville-murdochville",
+    "daniel-cote",
+    "martin-ferron"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.ledevoir.com/economie/1029302/casino-niagara-interesse-investisseurs-internationaux-mais-pas-quebec",
+   "entities": [
+    "loto-quebec",
+    "doug-ford"
+   ],
+   "dossiers": [
+    "loto-quebec"
+   ]
+  },
+  {
+   "match": "https://www.journaldemontreal.com/2026/12/01/un-depanneur-de-saint-felix-condamne-pour-fraude-fiscale",
+   "entities": [
+    "revenu-quebec",
+    "mehdi-chraibi",
+    "depanneur-st-felix"
+   ],
+   "checked_by_hand": true,
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304323/hopital-amos-urgence-travaux-ministre",
+   "entities": [
+    "hopital-amos",
+    "sqi",
+    "sante-quebec",
+    "christine-frechette",
+    "sebastien-dastous"
+   ],
+   "dossiers": [
+    "hospital-projects"
    ]
   }
  ]

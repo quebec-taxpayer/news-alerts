@@ -279,17 +279,18 @@
   },
   {
    "id": "homelessness-summit",
-   "date": "2027",
-   "kind": "year",
+   "date": "2027-04-15",
+   "kind": "on",
    "pages": [
     "home",
     "homelessness"
    ],
-   "en": "Summit on homelessness promised by the PQ leader during the election campaign; due in early 2027, according to the premier.",
-   "fr": "Sommet sur l’itinérance promis par le chef péquiste pendant la campagne électorale; prévu au début de 2027, selon le premier ministre.",
-   "source_title": "Aide d’urgence en itinérance: Québec débloque 28 millions $ supplémentaires",
+   "en": "Summit on Homelessness in Quebec City, on April 15 and 16, 2027, as promised by the premier.",
+   "fr": "Sommet sur l’itinérance à Québec, les 15 et 16 avril 2027, comme promis par le premier ministre.",
+   "source_title": "Le Sommet sur l’itinérance aura lieu les 15 et 16 avril 2027 à Québec",
    "source_outlet": "Radio-Canada",
-   "source_url": "https://ici.radio-canada.ca/nouvelle/2295257/itinerance-pspp-budget-urgence-deces-sorel"
+   "source_url": "https://ici.radio-canada.ca/article/info/2304409/sommet-itinerance-quebec-15-16-avril",
+   "story_url": "https://ici.radio-canada.ca/article/info/2304409/sommet-itinerance-quebec-15-16-avril"
   },
   {
    "id": "saaq-road-controllers-full-return",
@@ -1132,6 +1133,34 @@
    "source_title": "La mairesse de Montréal recule sur la hausse des taxes municipales",
    "source_outlet": "Radio-Canada",
    "source_url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
+  },
+  {
+   "id": "vgq-report-dec4",
+   "date": "2026-12-04",
+   "kind": "on",
+   "pages": [
+    "home",
+    "it-procurement"
+   ],
+   "en": "The Auditor General of Quebec makes public her December report, including an audit of how public bodies’ IT projects are overseen and a study on reducing the government’s outdated IT systems.",
+   "fr": "La vérificatrice générale du Québec rend public son rapport de décembre, dont un audit sur l’encadrement des projets en ressources informationnelles des organismes publics et une étude sur la résorption de la désuétude informatique au gouvernement.",
+   "source_title": "Invitation aux médias - Présentation du rapport de décembre 2026 du Vérificateur général du Québec à l'Assemblée nationale",
+   "source_outlet": "Vérificateur général du Québec (communiqué)",
+   "source_url": "https://www.newswire.ca/fr/news-releases/invitation-aux-medias-presentation-du-rapport-de-decembre-2026-du-verificateur-general-du-quebec-a-l-assemblee-nationale-813254738.html"
+  },
+  {
+   "id": "protecteur-report-dec3",
+   "story_url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail",
+   "date": "2026-12-03",
+   "kind": "on",
+   "pages": [
+    "home"
+   ],
+   "en": "The Quebec Ombudsman presents a report in Quebec City; according to Radio-Canada’s sources, it may include findings on the Commission d’accès à l’information.",
+   "fr": "Le Protecteur du citoyen présente un rapport à Québec; selon des sources de Radio-Canada, il pourrait contenir des conclusions sur la Commission d’accès à l’information.",
+   "source_title": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
+   "source_outlet": "Radio-Canada",
+   "source_url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
   }
  ]
 }

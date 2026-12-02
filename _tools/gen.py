@@ -77,7 +77,8 @@ TAGS = {"2026-10-21": ["crown-corporations"],
  "2026-11-28": ["crown-corporations"],
  "2026-11-29": ["crown-corporations", "procurement"],
  "2026-11-30": ["crown-corporations", "it-digital"],
- "2026-12-01": ["crown-corporations"]}
+ "2026-12-01": ["crown-corporations"],
+ "2026-12-02": ["crown-corporations"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
  "2026-10-21": ("Lion Électrique : perquisition de la GRC et dossiers de l’AMF; nouveau Conseil des ministres; tarifs d’Hydro-Québec pour les centres de données.",
@@ -164,6 +165,8 @@ SUMMARY = {
                 "Outremont’s mayor leaves Soraya Martinez Ferrada’s party over the tax hike; EcoPro wants to discuss the future of its Bécancour plant; Longueuil would raise taxes 6.5%; the Court of Appeal will not settle the merits of the oath to the King."),
  "2026-12-01": ("Ottawa exige une enquête de crédit des employés de Revenu Québec; Montréal ramène la hausse des taxes à 6,5 %; le ministre a reçu le rapport de MIQ sur le tramway de Gatineau; la Cour d’appel permet aux députés de siéger sans serment au roi.",
                 "Ottawa requires a credit check of Revenu Québec employees; Montreal cuts its tax hike to 6.5%; the minister has received MIQ’s report on the Gatineau tramway; the Court of Appeal lets MNAs sit without the oath to the King."),
+ "2026-12-02": ("Québec avait proposé le port de Saguenay à Northvolt; un diagnostic décrit une crise à la Commission d’accès à l’information; les Mondiaux de cyclisme ont coûté au moins 12,2 millions $ en heures supplémentaires au SPVM; le Sommet sur l’itinérance aura lieu en avril.",
+                "Quebec had offered Northvolt the Port of Saguenay; a diagnostic describes a crisis at the Commission d’accès à l’information; the cycling worlds cost the SPVM at least $12.2 million in overtime; the Summit on Homelessness will be held in April."),
 }
 # Section headings that are not in "FR / EN" form: explicit (FR, EN) pairs, trivial translations only.
 HEADINGS = {
