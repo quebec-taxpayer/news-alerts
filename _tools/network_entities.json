@@ -4008,6 +4008,76 @@
    "name": "Hôpital d’Amos",
    "type": "organization",
    "aliases": []
+  },
+  "aspq": {
+   "name": "Association pour la santé publique du Québec",
+   "type": "organization",
+   "aliases": [
+    "ASPQ"
+   ]
+  },
+  "societe-canadienne-cancer": {
+   "name": "Société canadienne du cancer",
+   "type": "organization",
+   "aliases": [
+    "Canadian Cancer Society",
+    "SCC"
+   ]
+  },
+  "marc-andre-dowd": {
+   "name": "Marc-André Dowd",
+   "type": "person",
+   "aliases": [
+    "Dowd"
+   ]
+  },
+  "etablissement-leclerc": {
+   "name": "Établissement Leclerc de Laval",
+   "type": "organization",
+   "aliases": [
+    "établissement Leclerc",
+    "Leclerc"
+   ]
+  },
+  "champion-iron": {
+   "name": "Champion Iron",
+   "type": "organization",
+   "aliases": [
+    "Champion"
+   ]
+  },
+  "minerai-de-fer-quebec": {
+   "name": "Minerai de fer Québec",
+   "type": "organization",
+   "aliases": []
+  },
+  "david-cataford": {
+   "name": "David Cataford",
+   "type": "person",
+   "aliases": [
+    "Cataford"
+   ]
+  },
+  "jonathan-wilkinson": {
+   "name": "Jonathan Wilkinson",
+   "type": "person",
+   "aliases": [
+    "Wilkinson"
+   ]
+  },
+  "sylvain-lussier": {
+   "name": "Sylvain Lussier",
+   "type": "person",
+   "aliases": [
+    "Lussier"
+   ]
+  },
+  "taq": {
+   "name": "Tribunal administratif du Québec",
+   "type": "organization",
+   "aliases": [
+    "TAQ"
+   ]
   }
  },
  "stories": [
@@ -9059,6 +9129,124 @@
    "dossiers": [
     "hospital-projects"
    ]
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/politique/2026-12-02/discours-d-ouverture-du-premier-ministre/un-etat-efficace-et-centre-sur-l-essentiel-promet-st-pierre-plamondon.php",
+   "entities": [
+    "pspp",
+    "pq",
+    "qs",
+    "eric-duhaime",
+    "sante-quebec",
+    "assemblee-nationale"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287",
+   "entities": [
+    "affine-lwalalika",
+    "stephan-fogaing",
+    "plq",
+    "pq"
+   ],
+   "dossiers": [
+    "recounts-2026"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304625/quebec-report-consigne-vin-contenants-multicouches",
+   "entities": [
+    "consignaction",
+    "jean-pellerin",
+    "pspp",
+    "pq"
+   ],
+   "dossiers": [
+    "deposit-system"
+   ]
+  },
+  {
+   "match": "https://www.ledevoir.com/actualites/sante/1029713/proximite-entre-commission-astous-industrie-alcool-est-vue-mauvais-oeil",
+   "entities": [
+    "aspq",
+    "societe-canadienne-cancer",
+    "sebastien-dastous",
+    "jacinthe-eve-arel"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304705/prison-leclerc-femmes-renovations",
+   "entities": [
+    "msi",
+    "protecteur-citoyen",
+    "marc-andre-dowd",
+    "etablissement-leclerc",
+    "christine-frechette",
+    "pspp"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304599/virage-numerique-imagerie-medicale",
+   "entities": [
+    "chu-de-quebec",
+    "iucpq"
+   ],
+   "dossiers": [
+    "it-procurement"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/entreprises/2026-12-03/mine-de-fer-du-lac-bloom/champion-frappe-a-la-porte-de-quebec.php",
+   "entities": [
+    "champion-iron",
+    "minerai-de-fer-quebec",
+    "david-cataford",
+    "fonds-ftq",
+    "la-caisse",
+    "investissement-quebec"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/economie/2026-12-03/gnl-vers-l-europe/ottawa-et-l-ue-cherchent-la-meilleure-route-pendant-que-quebec-reste-a-quai.php",
+   "entities": [
+    "union-europeenne",
+    "jonathan-wilkinson",
+    "mark-carney",
+    "ursula-von-der-leyen",
+    "eric-duhaime",
+    "pspp",
+    "francois-legault"
+   ],
+   "dossiers": [
+    "canada-eu-summit"
+   ]
+  },
+  {
+   "match": "https://protecteurducitoyen.qc.ca/fr/nouvelles/communiques/rapport-annuel-2025-2026-integrite-publique-recours-croissant-mecanismes-divulgation",
+   "entities": [
+    "protecteur-citoyen",
+    "marc-andre-dowd",
+    "assemblee-nationale"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363",
+   "entities": [
+    "cour-superieure",
+    "sylvain-lussier",
+    "taq",
+    "pq"
+   ],
+   "dossiers": []
   }
  ]
 }

@@ -264,18 +264,18 @@
   },
   {
    "id": "deposit-glass-expansion",
-   "story_url": "https://ici.radio-canada.ca/nouvelle/2298756/lait-jus-contenant-consigne-quebec-environnement",
-   "date": "2027-03-01",
+   "story_url": "https://ici.radio-canada.ca/article/info/2304625/quebec-report-consigne-vin-contenants-multicouches",
+   "date": "2027-07-15",
    "kind": "on",
    "pages": [
     "home",
     "saq"
    ],
-   "en": "Scheduled expansion of the deposit system to multilayer beverage cartons (milk and juice, 10 cents) on March 1, 2027, after a two-year postponement; Radio-Canada reports Quebec has only one recycler for that material, Sustana in Lévis, with far less capacity than the volumes expected.",
-   "fr": "Élargissement prévu de la consigne aux cartons de boisson multicouches (lait et jus, 10 ¢) le 1er mars 2027, après un report de deux ans; Radio-Canada indique qu’un seul recycleur québécois, Sustana à Lévis, peut traiter cette matière, avec une capacité bien inférieure aux volumes attendus.",
-   "source_title": "La pinte de lait, le nouveau défi de la consigne au Québec",
+   "en": "Postponed expansion of the deposit system to wine and spirits bottles (the planned deposit on multilayer cartons such as milk and juice has been cancelled).",
+   "fr": "Élargissement reporté de la consigne aux bouteilles de vin et de spiritueux (la consigne prévue sur les contenants multicouches, comme les cartons de lait et de jus, est annulée).",
+   "source_title": "Québec reporte la consigne sur les bouteilles de vin",
    "source_outlet": "Radio-Canada",
-   "source_url": "https://ici.radio-canada.ca/nouvelle/2298756/lait-jus-contenant-consigne-quebec-environnement"
+   "source_url": "https://ici.radio-canada.ca/article/info/2304625/quebec-report-consigne-vin-contenants-multicouches"
   },
   {
    "id": "homelessness-summit",
@@ -1161,6 +1161,35 @@
    "source_title": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
    "source_outlet": "Radio-Canada",
    "source_url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
+  },
+  {
+   "id": "economic-update-dec10",
+   "date": "2026-12-10",
+   "kind": "on",
+   "pages": [
+    "home",
+    "pq-transition"
+   ],
+   "story_url": "https://www.lapresse.ca/actualites/politique/2026-12-02/discours-d-ouverture-du-premier-ministre/un-etat-efficace-et-centre-sur-l-essentiel-promet-st-pierre-plamondon.php",
+   "en": "Economic update, in which the government says first cost-of-living measures will come.",
+   "fr": "Mise à jour économique, où le gouvernement dit que viendront les premières mesures sur le coût de la vie.",
+   "source_title": "Discours d’ouverture du premier ministre – Un État « efficace » et centré sur « l’essentiel », promet St-Pierre Plamondon",
+   "source_outlet": "La Presse",
+   "source_url": "https://www.lapresse.ca/actualites/politique/2026-12-02/discours-d-ouverture-du-premier-ministre/un-etat-efficace-et-centre-sur-l-essentiel-promet-st-pierre-plamondon.php"
+  },
+  {
+   "id": "efficiency-municipal-hearings-dec10",
+   "date": "2026-12-10",
+   "kind": "on",
+   "pages": [
+    "pq-transition"
+   ],
+   "story_url": "https://www.ledevoir.com/actualites/sante/1029713/proximite-entre-commission-astous-industrie-alcool-est-vue-mauvais-oeil",
+   "en": "The D’Astous commission is to start hearing from municipal stakeholders, after several days devoted to the alcohol sector.",
+   "fr": "La commission D’Astous doit commencer à entendre des acteurs du milieu municipal, après plusieurs jours consacrés au secteur de l’alcool.",
+   "source_title": "La proximité entre la commission D’Astous et l’industrie de l’alcool est vue d’un mauvais œil",
+   "source_outlet": "Le Devoir",
+   "source_url": "https://www.ledevoir.com/actualites/sante/1029713/proximite-entre-commission-astous-industrie-alcool-est-vue-mauvais-oeil"
   }
  ]
 }

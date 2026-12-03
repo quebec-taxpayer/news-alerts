@@ -769,7 +769,9 @@
     "marie-karlynn-laflamme",
     "cegerco",
     "amazon-web-services",
-    "attac-quebec"
+    "attac-quebec",
+    "chu-de-quebec",
+    "iucpq"
    ],
    "events": [
     {
@@ -881,6 +883,17 @@
      "source_type": "primary",
      "post": null,
      "background": true
+    },
+    {
+     "date": "2026-11-30",
+     "en": "The CHU de Québec completes the deployment of the province-wide VIM-VNA medical imaging system in its five hospitals; according to the government’s IT projects dashboard, the $48.5M project is to be completed everywhere by the end of 2028, a year later than authorized.",
+     "fr": "Le CHU de Québec termine le déploiement du système provincial d’imagerie médicale VIM-VNA dans ses cinq hôpitaux; selon le Tableau de bord des projets en ressources informationnelles, le projet de 48,5 M$ doit être achevé partout d’ici la fin de 2028, un an plus tard que ce qui avait été autorisé.",
+     "source_title": "Le virage numérique du système d’imagerie médicale dépasse les attentes",
+     "source_outlet": "Radio-Canada",
+     "source_url": "https://ici.radio-canada.ca/article/info/2304599/virage-numerique-imagerie-medicale",
+     "source_type": "media",
+     "post": "2026-12-03",
+     "background": false
     }
    ],
    "tldr": {
@@ -893,8 +906,8 @@
      "fr": "Les contrats sans concurrence ouverte sont payés avec des fonds publics. SAAQclic a montré comment les coûts peuvent grimper."
     },
     "now": {
-     "en": "The new minister for AI and Digital, Anne Nguyen, must first audit all government IT projects. The Ministry of Cybersecurity and Digital Affairs is being folded into the Treasury Board; the Treasury Board president says a bill will follow once the new structure is in place. No chief information officer has been designated. The Autorité des marchés publics ordered Santé Québec Gaspésie to be accompanied by Santé Québec after finding that a home-care contract awarded without a call for tenders broke the rules. A compilation by the group Attac Québec says Quebec has kept paying Amazon Web Services for IT services since early 2025.",
-     "fr": "La nouvelle ministre de l’IA et du Numérique, Anne Nguyen, doit d’abord auditer tous les projets informatiques de l’État. Le ministère de la Cybersécurité et du Numérique est intégré au Conseil du trésor; le président du Conseil du trésor dit qu’un projet de loi suivra une fois la nouvelle structure en place. Aucun dirigeant principal de l’information n’a été désigné. L’Autorité des marchés publics a ordonné à Santé Québec Gaspésie de se faire accompagner par Santé Québec, après avoir conclu qu’un contrat de soins à domicile accordé de gré à gré enfreignait les règles. Une compilation de l’organisme Attac Québec indique que Québec a continué de payer Amazon Web Services pour des services informatiques depuis le début de 2025."
+     "en": "The new minister for AI and Digital, Anne Nguyen, must first audit all government IT projects. The Ministry of Cybersecurity and Digital Affairs is being folded into the Treasury Board; the Treasury Board president says a bill will follow once the new structure is in place. No chief information officer has been designated. The Autorité des marchés publics ordered Santé Québec Gaspésie to be accompanied by Santé Québec after finding that a home-care contract awarded without a call for tenders broke the rules. A compilation by the group Attac Québec says Quebec has kept paying Amazon Web Services for IT services since early 2025. The CHU de Québec has switched to the new province-wide medical imaging system; according to the government’s IT dashboard, the $48.5M project will finish at the end of 2028, a year later than authorized.",
+     "fr": "La nouvelle ministre de l’IA et du Numérique, Anne Nguyen, doit d’abord auditer tous les projets informatiques de l’État. Le ministère de la Cybersécurité et du Numérique est intégré au Conseil du trésor; le président du Conseil du trésor dit qu’un projet de loi suivra une fois la nouvelle structure en place. Aucun dirigeant principal de l’information n’a été désigné. L’Autorité des marchés publics a ordonné à Santé Québec Gaspésie de se faire accompagner par Santé Québec, après avoir conclu qu’un contrat de soins à domicile accordé de gré à gré enfreignait les règles. Une compilation de l’organisme Attac Québec indique que Québec a continué de payer Amazon Web Services pour des services informatiques depuis le début de 2025. Le CHU de Québec est passé au nouveau système provincial d’imagerie médicale; selon le tableau de bord des projets en ressources informationnelles, le projet de 48,5 M$ finira à la fin de 2028, un an plus tard que ce qui avait été autorisé."
     }
    }
   },
@@ -2054,6 +2067,17 @@
      "source_type": "media",
      "post": "2026-11-09",
      "background": false
+    },
+    {
+     "date": "2026-12-03",
+     "en": "A panel of Court of Québec judges rules that Liberal Affine Lwalalika is the rightful winner in Vachon, calls the judicial recount “irregular” and validates the 31 ballots rejected during it.",
+     "fr": "Un banc de juges de la Cour du Québec statue que la libérale Affine Lwalalika est la gagnante légitime dans Vachon, qualifie le dépouillement judiciaire d’« irrégulier » et valide les 31 bulletins qui y avaient été rejetés.",
+     "source_title": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
+     "source_outlet": "CBC News",
+     "source_url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287",
+     "source_type": "media",
+     "post": "2026-12-03",
+     "background": false
     }
    ],
    "tldr": {
@@ -2066,8 +2090,8 @@
      "fr": "Les recomptages vérifient que chaque vote a été bien compté. Ils décident qui représente la circonscription."
     },
     "now": {
-     "en": "The PQ won Vachon by three votes after the recount. The Liberal candidate has asked the Superior Court to change or cancel the result. The PQ conceded Champlain. The Liberals have also filed a complaint with the Barreau against a PQ special adviser who attended the recount.",
-     "fr": "Le PQ a remporté Vachon par trois voix après le recomptage. La candidate libérale demande à la Cour supérieure de modifier ou d’annuler le résultat. Le PQ a concédé Champlain. Les libéraux ont aussi déposé une plainte au Barreau contre un conseiller spécial du PQ présent au dépouillement."
+     "en": "A panel of Court of Québec judges has ruled that Liberal Affine Lwalalika is the rightful winner in Vachon, after finding the judicial recount “irregular” and validating 31 rejected ballots. The recount had given the PQ the seat by three votes. The PQ conceded Champlain.",
+     "fr": "Un banc de juges de la Cour du Québec a statué que la libérale Affine Lwalalika est la gagnante légitime dans Vachon, après avoir jugé le dépouillement judiciaire « irrégulier » et validé 31 bulletins rejetés. Le recomptage avait donné le siège au PQ par trois voix. Le PQ a concédé Champlain."
     }
    }
   },
@@ -2101,7 +2125,14 @@
     "pascal-berube",
     "msi",
     "surete-quebec",
-    "ambq"
+    "ambq",
+    "qs",
+    "eric-duhaime",
+    "sante-quebec",
+    "aspq",
+    "societe-canadienne-cancer",
+    "sebastien-dastous",
+    "jacinthe-eve-arel"
    ],
    "events": [
     {
@@ -2607,6 +2638,28 @@
      "source_type": "media",
      "post": "2026-12-01",
      "background": false
+    },
+    {
+     "date": "2026-12-02",
+     "en": "In his opening speech, Premier Paul St-Pierre Plamondon makes the rising cost of living his “top priority,” promises a “big clean-up” of the state apparatus and reaches out to the opposition, including on a parliamentary budget officer; first measures are due in the Dec. 10 economic update.",
+     "fr": "Dans son discours d’ouverture, le premier ministre Paul St-Pierre Plamondon fait de la hausse du coût de la vie sa « grande priorité », promet un « grand ménage » dans l’appareil de l’État et tend la main aux oppositions, notamment pour un directeur parlementaire du budget; les premières mesures sont attendues dans la mise à jour économique du 10 décembre.",
+     "source_title": "Discours d’ouverture du premier ministre – Un État « efficace » et centré sur « l’essentiel », promet St-Pierre Plamondon",
+     "source_outlet": "La Presse",
+     "source_url": "https://www.lapresse.ca/actualites/politique/2026-12-02/discours-d-ouverture-du-premier-ministre/un-etat-efficace-et-centre-sur-l-essentiel-promet-st-pierre-plamondon.php",
+     "source_type": "media",
+     "post": "2026-12-03",
+     "background": false
+    },
+    {
+     "date": "2026-12-03",
+     "en": "Le Devoir reports that since Nov. 30 the D’Astous commission has heard only from the alcohol industry, apart from the authors of an earlier report; public health groups criticize a bias in favour of the industry, and the minister’s office says hearing outside groups is not planned.",
+     "fr": "Le Devoir rapporte que, depuis le 30 novembre, la commission D’Astous n’a entendu que l’industrie de l’alcool, outre les auteures d’un rapport antérieur; des organismes de santé publique dénoncent un préjugé favorable à l’industrie, et le cabinet du ministre indique qu’entendre des groupes extérieurs n’est pas au programme.",
+     "source_title": "La proximité entre la commission D’Astous et l’industrie de l’alcool est vue d’un mauvais œil",
+     "source_outlet": "Le Devoir",
+     "source_url": "https://www.ledevoir.com/actualites/sante/1029713/proximite-entre-commission-astous-industrie-alcool-est-vue-mauvais-oeil",
+     "source_type": "media",
+     "post": "2026-12-03",
+     "background": false
     }
    ],
    "tldr": {
@@ -2619,8 +2672,8 @@
      "fr": "Ces choix décident qui dirige les services publics. Selon une analyse, 1,6 G$ par année doit être retranché de la masse salariale de l’État."
     },
     "now": {
-     "en": "The finance minister says the Quebec Infrastructure Plan is $65 billion short. A decree limits the subsidized daycare fee increase to 3%: the fee goes from $9.65 to $9.95 a day on Jan. 1. The French language minister plans a bill in February 2027 to extend Bill 101 to CEGEPs. The education minister says the government intends to table a bill setting a “digital majority” age, between 14 and 16, for social media. The government has set up an advisory commission on state efficiency, chaired by Minister Sébastien D’Astous, which began on Nov. 30 with the alcohol industry, partly behind closed doors. The government also plans bills to extend the moratorium on evictions and to freeze the salaries of MNAs, ministers and heads of Crown corporations until the budget is balanced.",
-     "fr": "Le ministre des Finances affirme qu’il manque 65 milliards $ au Plan québécois des infrastructures. Un décret limite à 3 % la hausse du tarif des garderies subventionnées : il passera de 9,65 $ à 9,95 $ par jour le 1er janvier. Le ministre de la Langue française prévoit un projet de loi en février 2027 pour étendre la loi 101 au cégep. Le ministre de l’Éducation nationale affirme que le gouvernement entend déposer un projet de loi fixant une « majorité numérique », entre 14 et 16 ans, pour les réseaux sociaux. Le gouvernement a créé une commission consultative sur l’efficacité de l’État, présidée par le ministre Sébastien D’Astous, qui a commencé le 30 novembre avec l’industrie de l’alcool, en partie à huis clos. Le gouvernement compte aussi déposer des projets de loi pour prolonger le moratoire sur les évictions et geler le salaire des députés, des ministres et des dirigeants des sociétés d’État jusqu’au retour à l’équilibre budgétaire."
+     "en": "The finance minister says the Quebec Infrastructure Plan is $65 billion short. A decree limits the subsidized daycare fee increase to 3%: the fee goes from $9.65 to $9.95 a day on Jan. 1. The French language minister plans a bill in February 2027 to extend Bill 101 to CEGEPs. The education minister says the government intends to table a bill setting a “digital majority” age, between 14 and 16, for social media. The government has set up an advisory commission on state efficiency, chaired by Minister Sébastien D’Astous, which began on Nov. 30 with the alcohol industry, partly behind closed doors. The government also plans bills to extend the moratorium on evictions and to freeze the salaries of MNAs, ministers and heads of Crown corporations until the budget is balanced. In his Dec. 2 opening speech, the premier made the cost of living his top priority, with first measures due in the Dec. 10 economic update. Le Devoir reports that the D’Astous commission has so far heard only from the alcohol industry.",
+     "fr": "Le ministre des Finances affirme qu’il manque 65 milliards $ au Plan québécois des infrastructures. Un décret limite à 3 % la hausse du tarif des garderies subventionnées : il passera de 9,65 $ à 9,95 $ par jour le 1er janvier. Le ministre de la Langue française prévoit un projet de loi en février 2027 pour étendre la loi 101 au cégep. Le ministre de l’Éducation nationale affirme que le gouvernement entend déposer un projet de loi fixant une « majorité numérique », entre 14 et 16 ans, pour les réseaux sociaux. Le gouvernement a créé une commission consultative sur l’efficacité de l’État, présidée par le ministre Sébastien D’Astous, qui a commencé le 30 novembre avec l’industrie de l’alcool, en partie à huis clos. Le gouvernement compte aussi déposer des projets de loi pour prolonger le moratoire sur les évictions et geler le salaire des députés, des ministres et des dirigeants des sociétés d’État jusqu’au retour à l’équilibre budgétaire. Dans son discours d’ouverture du 2 décembre, le premier ministre a fait du coût de la vie sa grande priorité; les premières mesures sont attendues dans la mise à jour économique du 10 décembre. Le Devoir rapporte que la commission D’Astous n’a entendu jusqu’ici que l’industrie de l’alcool."
     }
    }
   },
@@ -3583,7 +3636,9 @@
     "mark-carney",
     "union-europeenne",
     "gouv-canada",
-    "marie-claude-sarrazin"
+    "marie-claude-sarrazin",
+    "jonathan-wilkinson",
+    "ursula-von-der-leyen"
    ],
    "tldr": {
     "what": {
@@ -3595,8 +3650,8 @@
      "fr": "Québec dit que les discussions touchent ses champs de compétence. Ottawa dit qu’il s’agit d’un sommet fédéral et qu’un discours créerait un précédent."
     },
     "now": {
-     "en": "After the summit, Ottawa is negotiating with the European Union to expand Canada’s participation in the Erasmus+ student exchange program. Quebec supports the idea in principle but wants to manage it alone on its territory, or opt out with full compensation.",
-     "fr": "Après le sommet, Ottawa négocie avec l’Union européenne pour élargir la participation canadienne au programme d’échange étudiant Erasmus+. Québec appuie l’idée sur le principe, mais veut en être le seul gestionnaire sur son territoire ou s’en retirer avec pleine compensation."
+     "en": "After the summit, Ottawa is negotiating with the European Union to expand Canada’s participation in the Erasmus+ student exchange program. Quebec supports the idea in principle but wants to manage it alone on its territory, or opt out with full compensation. Canada’s ambassador to the EU says the joint study of LNG exports to Europe is looking at Churchill, Saint John and Halifax; Quebec is not on the list.",
+     "fr": "Après le sommet, Ottawa négocie avec l’Union européenne pour élargir la participation canadienne au programme d’échange étudiant Erasmus+. Québec appuie l’idée sur le principe, mais veut en être le seul gestionnaire sur son territoire ou s’en retirer avec pleine compensation. L’ambassadeur du Canada auprès de l’UE indique que l’étude conjointe sur les exportations de GNL vers l’Europe examine Churchill, Saint John et Halifax; le Québec n’est pas sur la liste."
     }
    },
    "events": [
@@ -3697,6 +3752,17 @@
      "source_url": "https://ici.radio-canada.ca/nouvelle/2298553/premiere-rencontre-mark-carney-pspp",
      "source_type": "media",
      "post": "2026-11-06",
+     "background": false
+    },
+    {
+     "date": "2026-11-30",
+     "en": "Canada’s ambassador to the EU, Jonathan Wilkinson, tells the Standing Committee on Foreign Affairs that the Canada–EU study of LNG exports announced at the Montreal summit is examining routes including Churchill, Saint John and Halifax; Quebec is not on the list.",
+     "fr": "L’ambassadeur du Canada auprès de l’UE, Jonathan Wilkinson, indique devant le Comité permanent des affaires étrangères que l’étude Canada–UE sur les exportations de GNL annoncée au sommet de Montréal examine notamment les routes de Churchill, de Saint John et d’Halifax; le Québec n’est pas sur la liste.",
+     "source_title": "GNL vers l’Europe – Ottawa et l’UE cherchent la meilleure route pendant que Québec reste à quai",
+     "source_outlet": "La Presse",
+     "source_url": "https://www.lapresse.ca/affaires/economie/2026-12-03/gnl-vers-l-europe/ottawa-et-l-ue-cherchent-la-meilleure-route-pendant-que-quebec-reste-a-quai.php",
+     "source_type": "media",
+     "post": "2026-12-03",
      "background": false
     }
    ]
@@ -4084,7 +4150,9 @@
     "consignaction",
     "jean-pellerin",
     "karel-menard",
-    "front-commun-dechets"
+    "front-commun-dechets",
+    "pspp",
+    "pq"
    ],
    "events": [
     {
@@ -4130,6 +4198,17 @@
      "source_type": "media",
      "post": "2026-11-09",
      "background": false
+    },
+    {
+     "date": "2026-12-02",
+     "en": "In the opening speech, the government postpones the expansion of the deposit system to wine and spirits bottles from March 1 to July 15, 2027, and cancels the planned deposit on multilayer cartons such as milk and juice.",
+     "fr": "Dans le discours d’ouverture, le gouvernement reporte du 1er mars au 15 juillet 2027 l’élargissement de la consigne aux bouteilles de vin et de spiritueux, et annule la consigne prévue sur les contenants multicouches comme les cartons de lait et de jus.",
+     "source_title": "Québec reporte la consigne sur les bouteilles de vin",
+     "source_outlet": "Radio-Canada",
+     "source_url": "https://ici.radio-canada.ca/article/info/2304625/quebec-report-consigne-vin-contenants-multicouches",
+     "source_type": "media",
+     "post": "2026-12-03",
+     "background": false
     }
    ],
    "tldr": {
@@ -4142,8 +4221,8 @@
      "fr": "Les consommateurs paient les consignes. Des prévisions internes montrent que le budget de Consignaction repose sur les consignes des contenants jamais rapportés."
     },
     "now": {
-     "en": "Milk and juice cartons and glass are set to join on March 1, 2027, but the environment minister is to decide soon on a possible delay.",
-     "fr": "Les cartons de lait et de jus et le verre doivent s’ajouter le 1er mars 2027, mais le ministre de l’Environnement doit bientôt statuer sur un possible report."
+     "en": "In its Dec. 2 opening speech, the government postponed the expansion of the deposit system to wine and spirits bottles to July 15, 2027, and cancelled the planned deposit on milk and juice cartons, which stay in the recycling bin.",
+     "fr": "Dans son discours d’ouverture du 2 décembre, le gouvernement a reporté au 15 juillet 2027 l’élargissement de la consigne aux bouteilles de vin et de spiritueux, et annulé la consigne prévue sur les cartons de lait et de jus, qui restent dans le bac de recyclage."
     }
    }
   },
