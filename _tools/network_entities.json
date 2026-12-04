@@ -2709,7 +2709,8 @@
    "name": "Alliance de l’énergie de l’Est",
    "type": "organization",
    "aliases": [
-    "Alliance de l'énergie de l'Est"
+    "Alliance de l'énergie de l'Est",
+    "Alliance de l’Est"
    ]
   },
   "falco": {
@@ -4077,6 +4078,41 @@
    "type": "organization",
    "aliases": [
     "TAQ"
+   ]
+  },
+  "christine-roy": {
+   "name": "Christine Roy",
+   "type": "person",
+   "aliases": []
+  },
+  "cgi": {
+   "name": "CGI",
+   "type": "organization",
+   "aliases": []
+  },
+  "edith-lapointe": {
+   "name": "Édith Lapointe",
+   "type": "person",
+   "aliases": []
+  },
+  "fcc": {
+   "name": "Fédération canadienne des contribuables",
+   "type": "organization",
+   "aliases": [
+    "FCC",
+    "Canadian Taxpayers Federation"
+   ]
+  },
+  "louis-ouellet": {
+   "name": "Louis Ouellet",
+   "type": "person",
+   "aliases": []
+  },
+  "francois-philippe-champagne": {
+   "name": "François-Philippe Champagne",
+   "type": "person",
+   "aliases": [
+    "Champagne"
    ]
   }
  },
@@ -9245,6 +9281,135 @@
     "sylvain-lussier",
     "taq",
     "pq"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.vgq.qc.ca/fr/communique/C2026-4",
+   "entities": [
+    "vgq",
+    "christine-roy",
+    "mcn",
+    "assemblee-nationale"
+   ],
+   "dossiers": [
+    "it-procurement"
+   ]
+  },
+  {
+   "match": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement",
+   "entities": [
+    "oracle",
+    "cgi",
+    "conseil-tresor",
+    "mcn",
+    "anne-nguyen",
+    "gilles-belanger",
+    "caq"
+   ],
+   "checked_by_hand": true,
+   "dossiers": [
+    "it-procurement"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/entreprises/2026-12-03/deuxieme-trimestre/la-saq-affiche-des-resultats-financiers-en-baisse.php",
+   "entities": [
+    "saq"
+   ],
+   "dossiers": [
+    "saq"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq",
+   "entities": [
+    "alain-therrien",
+    "pq",
+    "amf",
+    "hydro-quebec",
+    "investissement-quebec",
+    "loto-quebec",
+    "mobilite-infra-quebec",
+    "sante-quebec",
+    "saq",
+    "la-caisse",
+    "assemblee-nationale",
+    "fcc",
+    "fcei"
+   ],
+   "dossiers": [
+    "pq-transition",
+    "public-pay-top"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304208/hausse-salaire-negociatrice-chef-quebec",
+   "entities": [
+    "edith-lapointe",
+    "conseil-tresor",
+    "conseil-executif",
+    "pspp",
+    "caq"
+   ],
+   "dossiers": [
+    "public-pay-top"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304908/depenses-tramway-milliard-2027",
+   "entities": [
+    "ville-quebec",
+    "stephane-lachance",
+    "nicolas-girard"
+   ],
+   "dossiers": [
+    "tramway-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304999/rapport-verificatrice-generale-quebec-gmf",
+   "entities": [
+    "vgq",
+    "christine-roy",
+    "ramq"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp",
+   "entities": [
+    "tony-wakeham",
+    "pspp",
+    "pq",
+    "hydro-quebec",
+    "nl-hydro",
+    "christine-frechette"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304598/eolien-hydro-projets-megawatts-renouvelable",
+   "entities": [
+    "hydro-quebec",
+    "louis-ouellet",
+    "alliance-energie-est",
+    "michel-lagace",
+    "ville-saguenay"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/2026-12-04/risque-de-fraude/quebec-envisage-d-interdire-les-guichets-de-cryptomonnaie.php",
+   "entities": [
+    "nicolas-marceau",
+    "revenu-quebec",
+    "francois-philippe-champagne",
+    "pspp"
    ],
    "dossiers": []
   }
