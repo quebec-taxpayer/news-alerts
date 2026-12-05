@@ -4114,6 +4114,23 @@
    "aliases": [
     "Champagne"
    ]
+  },
+  "stephanie-lachance": {
+   "name": "Stéphanie Lachance",
+   "type": "person",
+   "aliases": []
+  },
+  "yannick-fauteux": {
+   "name": "Yannick Fauteux",
+   "type": "person",
+   "aliases": []
+  },
+  "paccar": {
+   "name": "Paccar",
+   "type": "organization",
+   "aliases": [
+    "PACCAR"
+   ]
   }
  },
  "stories": [
@@ -9410,6 +9427,123 @@
     "revenu-quebec",
     "francois-philippe-champagne",
     "pspp"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec",
+   "entities": [
+    "vgq",
+    "christine-roy",
+    "mcn",
+    "anne-nguyen",
+    "conseil-tresor",
+    "assemblee-nationale"
+   ],
+   "dossiers": [
+    "it-procurement"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php",
+   "entities": [
+    "pspp",
+    "eric-duhaime",
+    "charles-milliard",
+    "alain-therrien",
+    "ruba-ghazal",
+    "qs"
+   ],
+   "dossiers": [
+    "public-pay-top"
+   ]
+  },
+  {
+   "match": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/",
+   "entities": [
+    "nathalie-roy",
+    "eric-duhaime",
+    "charles-milliard",
+    "alain-therrien",
+    "sol-zanetti",
+    "pspp",
+    "pcq",
+    "assemblee-nationale"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305057/moratoire-evictions-prolongation",
+   "entities": [
+    "elsie-lefebvre",
+    "pq",
+    "qs"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305128/commissaire-ethique-rapport-enquete-stephanie-lachance",
+   "entities": [
+    "stephanie-lachance",
+    "ariane-mignolet",
+    "caq",
+    "assemblee-nationale",
+    "eric-duhaime"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305133/garage-newton-rtc-remboursement-gouvernement",
+   "entities": [
+    "rtc",
+    "yannick-fauteux",
+    "nicolas-girard",
+    "caq"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php",
+   "entities": [
+    "soraya-martinez-ferrada",
+    "ericka-alneus",
+    "projet-montreal",
+    "ville-montreal"
+   ],
+   "dossiers": [
+    "montreal-budget-2027"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305101/licenciement-nemaska-lithium-becancour-construction",
+   "entities": [
+    "nemaska-lithium",
+    "rio-tinto",
+    "ultium-cam"
+   ],
+   "dossiers": [
+    "nemaska-lithium"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305130/resistance-electrique-opposition-eoliennes-quebec",
+   "entities": [
+    "hydro-quebec",
+    "bape",
+    "upa"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/entreprises/2026-12-04/de-nouveaux-camions-a-sainte-therese/ottawa-et-quebec-offrent-11-millions-a-paccar.php",
+   "entities": [
+    "paccar",
+    "melanie-joly",
+    "stephane-paquet"
    ],
    "dossiers": []
   }

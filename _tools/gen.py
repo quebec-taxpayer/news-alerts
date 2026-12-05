@@ -80,7 +80,8 @@ TAGS = {"2026-10-21": ["crown-corporations"],
  "2026-12-01": ["crown-corporations"],
  "2026-12-02": ["crown-corporations"],
  "2026-12-03": ["it-digital", "crown-corporations"],
- "2026-12-04": ["it-digital", "crown-corporations"]}
+ "2026-12-04": ["it-digital", "crown-corporations"],
+ "2026-12-05": ["it-digital", "procurement"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
  "2026-10-21": ("Lion Électrique : perquisition de la GRC et dossiers de l’AMF; nouveau Conseil des ministres; tarifs d’Hydro-Québec pour les centres de données.",
@@ -173,6 +174,8 @@ SUMMARY = {
                 "Opening speech: St-Pierre Plamondon promises an “efficient” state and makes the cost of living his priority; the Liberals win Vachon in court; Quebec postpones the deposit on wine bottles."),
  "2026-12-04": ("La vérificatrice générale critique l’encadrement des projets informatiques de l’État et le coût de l’inscription collective en GMF; le transfert de SAGIR pourrait coûter plus de 2 G$; le PQ dépose son projet de loi pour geler le salaire des députés.",
                 "The Auditor General faults oversight of government IT projects and the cost of collective registration in family medicine groups; moving SAGIR could cost more than $2B; the PQ tables its bill to freeze MNAs’ salaries."),
+ "2026-12-05": ("La vérificatrice générale constate que 40 % des projets informatiques en cours dépassent leurs coûts ou leur échéancier; Québec a remboursé 90 millions $ au RTC pour le garage Newton; le premier ministre ouvre la porte à une « phase II » du gel des salaires.",
+                "The Auditor General finds that 40% of ongoing IT projects are over budget or behind schedule; Quebec has reimbursed the RTC $90 million for the Newton garage; the premier opens the door to a “phase II” of the pay freeze."),
 }
 # Section headings that are not in "FR / EN" form: explicit (FR, EN) pairs, trivial translations only.
 HEADINGS = {
