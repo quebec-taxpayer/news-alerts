@@ -81,7 +81,8 @@ TAGS = {"2026-10-21": ["crown-corporations"],
  "2026-12-02": ["crown-corporations"],
  "2026-12-03": ["it-digital", "crown-corporations"],
  "2026-12-04": ["it-digital", "crown-corporations"],
- "2026-12-05": ["it-digital", "procurement"]}
+ "2026-12-05": ["it-digital", "procurement"],
+ "2026-12-06": ["crown-corporations", "procurement"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
  "2026-10-21": ("Lion Électrique : perquisition de la GRC et dossiers de l’AMF; nouveau Conseil des ministres; tarifs d’Hydro-Québec pour les centres de données.",
@@ -176,6 +177,8 @@ SUMMARY = {
                 "The Auditor General faults oversight of government IT projects and the cost of collective registration in family medicine groups; moving SAGIR could cost more than $2B; the PQ tables its bill to freeze MNAs’ salaries."),
  "2026-12-05": ("La vérificatrice générale constate que 40 % des projets informatiques en cours dépassent leurs coûts ou leur échéancier; Québec a remboursé 90 millions $ au RTC pour le garage Newton; le premier ministre ouvre la porte à une « phase II » du gel des salaires.",
                 "The Auditor General finds that 40% of ongoing IT projects are over budget or behind schedule; Quebec has reimbursed the RTC $90 million for the Newton garage; the premier opens the door to a “phase II” of the pay freeze."),
+ "2026-12-06": ("Le RTC doit combler un manque à gagner de 8,1 millions $ et réclame un financement stable; le ministre Paquet veut que l’innovation locale compte dans les achats d’Hydro-Québec; Québec réitère sa confiance envers l’observatrice spéciale du poste de quartier 39.",
+                "The RTC must fill an $8.1-million shortfall and asks for stable funding; Minister Paquet wants local innovation to count in Hydro-Québec’s purchases; Quebec reiterates its confidence in the special observer for police station 39."),
 }
 # Section headings that are not in "FR / EN" form: explicit (FR, EN) pairs, trivial translations only.
 HEADINGS = {

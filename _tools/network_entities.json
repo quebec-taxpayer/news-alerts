@@ -4131,6 +4131,44 @@
    "aliases": [
     "PACCAR"
    ]
+  },
+  "annie-belanger-rtc": {
+   "name": "Annie Bélanger",
+   "type": "person",
+   "aliases": []
+  },
+  "anne-marie-boisvert": {
+   "name": "Anne-Marie Boisvert",
+   "type": "person",
+   "aliases": [
+    "Me Boisvert"
+   ]
+  },
+  "valerie-assouline": {
+   "name": "Valérie Assouline",
+   "type": "person",
+   "aliases": []
+  },
+  "commissaire-bien-etre-enfants": {
+   "name": "Commissaire au bien-être et aux droits des enfants",
+   "type": "organization",
+   "aliases": [
+    "Commissioner for the Well-Being and Rights of Children"
+   ]
+  },
+  "comite-commerce-interieur": {
+   "name": "Comité sur le commerce intérieur",
+   "type": "organization",
+   "aliases": [
+    "Committee on Internal Trade"
+   ]
+  },
+  "amdeq": {
+   "name": "Association des marchands dépanneurs et épiciers du Québec",
+   "type": "organization",
+   "aliases": [
+    "AMDEQ"
+   ]
   }
  },
  "stories": [
@@ -9544,6 +9582,118 @@
     "paccar",
     "melanie-joly",
     "stephane-paquet"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305015/rtc-budget-financement",
+   "entities": [
+    "rtc",
+    "annie-belanger-rtc"
+   ],
+   "dossiers": [
+    "tramway-quebec"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/economie/2026-12-05/105-millions-aux-technos-quebecoises/quebec-veut-sortir-plus-d-entreprises-des-labos.php",
+   "entities": [
+    "stephane-paquet",
+    "hydro-quebec"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305221/vision-economique-parti-quebecois",
+   "entities": [
+    "stephane-paquet",
+    "pspp",
+    "charles-milliard",
+    "francois-legault",
+    "pq",
+    "caq"
+   ],
+   "dossiers": [
+    "forgivable-loans"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305207/crise-spvm-quebec-confiance-observatrice-speciale",
+   "entities": [
+    "guy-lapointe-fils",
+    "anne-marie-boisvert",
+    "spvm",
+    "fady-dagher",
+    "madwa-nika-cadet"
+   ],
+   "dossiers": [
+    "spvm-pdq39"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305330/quebec-cellule-crise-feminicides",
+   "entities": [
+    "elsie-lefebvre",
+    "marie-claude-sarrazin",
+    "guy-lapointe-fils",
+    "caq",
+    "isq"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305305/programme-experience-quebecoise-immigration-manifestation",
+   "entities": [
+    "catherine-gentilcore",
+    "christine-frechette",
+    "pspp",
+    "francois-legault"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.noovo.info/nouvelles/economie/article/circulation-des-biens-et-des-travailleurs-entre-provinces-reserves-du-quebec/",
+   "entities": [
+    "comite-commerce-interieur"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec",
+   "entities": [
+    "ruba-ghazal",
+    "qs",
+    "pq",
+    "pspp",
+    "eric-duhaime",
+    "caq"
+   ],
+   "dossiers": [
+    "qs-recognition"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305292/violence-dpj-sante-quebec-lac-saint-jean-plainte-police",
+   "entities": [
+    "camille-pellerin-forget",
+    "sante-quebec",
+    "dpcp",
+    "valerie-assouline",
+    "commissaire-bien-etre-enfants"
+   ],
+   "dossiers": [
+    "sante-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305316/boisson-energisante-quebec-commerces",
+   "entities": [
+    "ada-quebec",
+    "amdeq"
    ],
    "dossiers": []
   }
