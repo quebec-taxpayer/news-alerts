@@ -335,6 +335,27 @@
    "per_fr": "5,35 $ par personne au Québec",
    "calc_en": "$48.5 million ÷ 9,067,114 people = $5.35 each",
    "calc_fr": "48,5 millions $ ÷ 9 067 114 personnes = 5,35 $ chacun"
+  },
+  {
+   "id": "food-tax-cut-100m",
+   "dossier": "pq-transition",
+   "story_url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie",
+   "amount": 100000000,
+   "qualifier": "exact",
+   "per_year": true,
+   "label_en": "Yearly cost to the state of the former government’s tax cut on certain grocery foods, which the PQ wants to abolish to fund food security",
+   "label_fr": "Coût annuel pour l’État de la baisse de taxe de l’ancien gouvernement sur certains aliments en épicerie, que le PQ veut abolir pour financer la sécurité alimentaire",
+   "source_title": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+   "source_outlet": "Le Devoir (La Presse canadienne)",
+   "source_date": "2026-12-06",
+   "source_url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie",
+   "per_person_value": 11.0289,
+   "amount_en": "$100 million",
+   "amount_fr": "100 millions $",
+   "per_en": "$11.03 per person in Quebec per year",
+   "per_fr": "11,03 $ par personne au Québec par année",
+   "calc_en": "$100 million ÷ 9,067,114 people = $11.03 each per year",
+   "calc_fr": "100 millions $ ÷ 9 067 114 personnes = 11,03 $ chacun par année"
   }
  ]
 }

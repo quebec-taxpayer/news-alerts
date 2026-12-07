@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-06T15:30:11Z",
+ "generated": "2026-12-07T15:38:08Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 464,
+ "story_count": 474,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -4931,6 +4931,113 @@
      ]
     }
    ]
+  },
+  "2026-12-07": {
+   "post": "/2026/12/07/digest/",
+   "stories": [
+    {
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette",
+     "entities": [
+      "camille-pellerin-forget",
+      "commissaire-lobbyisme",
+      "denis-gallant",
+      "jean-francois-routhier",
+      "saaq",
+      "sap-canada"
+     ]
+    },
+    {
+     "headline": "Les garderies familiales pâtissent elles aussi des défaillances d’un portail mis en place par Québec",
+     "url": "https://www.ledevoir.com/actualites/education/1030520/garderies-familiales-patissent-elles-aussi-defaillances-portail-mis-place-quebec",
+     "entities": [
+      "fipeq-csq",
+      "meganne-perry-melancon",
+      "ministere-famille"
+     ]
+    },
+    {
+     "headline": "Investissement Québec a déployé 4 G$ pour aider les PME à être plus productives",
+     "url": "https://www.noovo.info/nouvelles/economie/article/investissement-quebec-a-deploye-4-g-pour-aider-les-pme-a-etre-plus-productives/",
+     "entities": [
+      "bicha-ngo",
+      "investissement-quebec",
+      "statistique-canada"
+     ]
+    },
+    {
+     "headline": "Google, other industry actors prepare to face Hydro-Québec in data centres hearing",
+     "url": "https://globalnews.ca/news/12181692/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/",
+     "entities": [
+      "google",
+      "hydro-quebec"
+     ]
+    },
+    {
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir",
+     "entities": [
+      "antoine-morissette",
+      "bape",
+      "cptaq",
+      "jean-pellerin",
+      "tes-canada"
+     ]
+    },
+    {
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php",
+     "entities": [
+      "ebc",
+      "suez",
+      "valerie-plante",
+      "veolia",
+      "ville-montreal"
+     ]
+    },
+    {
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie",
+     "entities": [
+      "caq",
+      "christine-frechette",
+      "nicolas-marceau",
+      "pq",
+      "pspp"
+     ]
+    },
+    {
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus",
+     "entities": [
+      "alain-therrien",
+      "eric-duhaime",
+      "pcq",
+      "pspp"
+     ]
+    },
+    {
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/",
+     "entities": [
+      "alex-boissonneault",
+      "conseil-federation",
+      "ministere-finances-quebec",
+      "pspp",
+      "tony-wakeham"
+     ]
+    },
+    {
+     "headline": "Service d’hémodialyse à Dolbeau : Québec maintient sa décision malgré les critiques",
+     "url": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement",
+     "entities": [
+      "fondation-centre-maria-chapdelaine",
+      "marie-karlynn-laflamme",
+      "monsef-derraji",
+      "sante-quebec"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -4942,7 +5049,7 @@
     "PSPP",
     "St-Pierre Plamondon"
    ],
-   "mentions": 106,
+   "mentions": 109,
    "stories": [
     {
      "date": "2026-10-21",
@@ -5473,6 +5580,21 @@
      "date": "2026-12-06",
      "headline": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
      "url": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
     }
    ]
   },
@@ -5485,7 +5607,7 @@
     "Parti québécois",
     "péquiste"
    ],
-   "mentions": 69,
+   "mentions": 70,
    "stories": [
     {
      "date": "2026-10-21",
@@ -5831,6 +5953,11 @@
      "date": "2026-12-06",
      "headline": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
      "url": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
     }
    ]
   },
@@ -5841,7 +5968,7 @@
    "aliases": [
     "HQ"
    ],
-   "mentions": 48,
+   "mentions": 49,
    "stories": [
     {
      "date": "2026-10-21",
@@ -6082,6 +6209,11 @@
      "date": "2026-12-06",
      "headline": "105 millions aux technos québécoises – Québec veut sortir plus d’entreprises des labos",
      "url": "https://www.lapresse.ca/affaires/economie/2026-12-05/105-millions-aux-technos-quebecoises/quebec-veut-sortir-plus-d-entreprises-des-labos.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Google, other industry actors prepare to face Hydro-Québec in data centres hearing",
+     "url": "https://globalnews.ca/news/12181692/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/"
     }
    ]
   },
@@ -6090,7 +6222,7 @@
    "name": "Santé Québec",
    "type": "organization",
    "aliases": [],
-   "mentions": 40,
+   "mentions": 41,
    "stories": [
     {
      "date": "2026-10-21",
@@ -6291,6 +6423,11 @@
      "date": "2026-12-06",
      "headline": "Voies de fait sur un ado en ressource intermédiaire : les réactions fusent",
      "url": "https://ici.radio-canada.ca/article/info/2305292/violence-dpj-sante-quebec-lac-saint-jean-plainte-police"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Service d’hémodialyse à Dolbeau : Québec maintient sa décision malgré les critiques",
+     "url": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement"
     }
    ]
   },
@@ -6302,7 +6439,7 @@
     "CAQ",
     "caquiste"
    ],
-   "mentions": 33,
+   "mentions": 34,
    "stories": [
     {
      "date": "2026-10-21",
@@ -6468,6 +6605,11 @@
      "date": "2026-12-06",
      "headline": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
      "url": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
     }
    ]
   },
@@ -7038,7 +7180,7 @@
    "aliases": [
     "City of Montreal"
    ],
-   "mentions": 22,
+   "mentions": 23,
    "stories": [
     {
      "date": "2026-10-22",
@@ -7149,6 +7291,11 @@
      "date": "2026-12-05",
      "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
     }
    ]
   },
@@ -7157,7 +7304,7 @@
    "name": "Éric Duhaime",
    "type": "person",
    "aliases": [],
-   "mentions": 20,
+   "mentions": 21,
    "stories": [
     {
      "date": "2026-10-23",
@@ -7258,6 +7405,11 @@
      "date": "2026-12-06",
      "headline": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
      "url": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
     }
    ]
   },
@@ -7789,7 +7941,7 @@
    "aliases": [
     "Therrien"
    ],
-   "mentions": 16,
+   "mentions": 17,
    "stories": [
     {
      "date": "2026-10-21",
@@ -7870,6 +8022,11 @@
      "date": "2026-12-05",
      "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
      "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
     }
    ]
   },
@@ -7880,7 +8037,7 @@
    "aliases": [
     "Marceau"
    ],
-   "mentions": 16,
+   "mentions": 17,
    "stories": [
     {
      "date": "2026-10-21",
@@ -7961,6 +8118,11 @@
      "date": "2026-12-04",
      "headline": "Risque de fraude – Québec envisage d’interdire les guichets de cryptomonnaie",
      "url": "https://www.lapresse.ca/actualites/2026-12-04/risque-de-fraude/quebec-envisage-d-interdire-les-guichets-de-cryptomonnaie.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
     }
    ]
   },
@@ -7974,7 +8136,7 @@
     "conservateurs",
     "conservatrice"
    ],
-   "mentions": 15,
+   "mentions": 16,
    "stories": [
     {
      "date": "2026-10-21",
@@ -8050,6 +8212,97 @@
      "date": "2026-12-05",
      "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
      "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
+    }
+   ]
+  },
+  {
+   "id": "marie-karlynn-laflamme",
+   "name": "Marie-Karlynn Laflamme",
+   "type": "person",
+   "aliases": [
+    "Laflamme"
+   ],
+   "mentions": 15,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Conseil des ministres : de l’expérience aux postes clés",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "La ministre Marie-Karlynn Laflamme veut décentraliser le réseau de la santé",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294891/ministre-sante-marie-karlynn-laflamme-decentralisation"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Cabinet fantôme libéral : Charles Milliard choisit l’expérience pour affronter le PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295224/parti-liberal-charles-milliard-cabinet-fantome"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "«Santé Québec ne fait plus partie des cartons», assure la nouvelle ministre de la Santé",
+     "url": "https://www.noovo.info/nouvelles/sante/article/sante-quebec-ne-fait-plus-partie-des-cartons-assure-la-nouvelle-ministre-de-la-sante/"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
+    },
+    {
+     "date": "2026-10-30",
+     "headline": "Avenir de Santé Québec – L’ex-ministre Dubé veut un groupe d’experts indépendants",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-10-30/avenir-de-sante-quebec/l-ex-ministre-dube-veut-un-groupe-d-experts-independants.php"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "Mobilisation à Victoriaville pour le maintien des services en santé",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296929/victoriaville-medecin-hotel-dieu-mobilisation"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Hôtel-Dieu de Lévis : l’abolition de postes aux soins palliatifs crée des remous",
+     "url": "https://ici.radio-canada.ca/article/info/2300494/hotel-dieux-levis-abolition-soins-palliatifs-remous"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Entrevue avec la ministre de la Santé – La haute direction de Santé Québec sera abolie",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/entrevue-avec-la-ministre-de-la-sante/la-haute-direction-de-sante-quebec-sera-abolie.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Geneviève Biron quittera Santé Québec en mai 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2302870/genevieve-biron-quitte-sante-quebec"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Visites médicales – Deux fois moins chères en coopérative que dans le réseau public, selon une analyse",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-26/visites-medicales/deux-fois-moins-cheres-en-cooperative-que-dans-le-reseau-public-selon-une-analyse.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Service d’hémodialyse à Dolbeau : Québec maintient sa décision malgré les critiques",
+     "url": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement"
     }
    ]
   },
@@ -8133,83 +8386,83 @@
    ]
   },
   {
-   "id": "marie-karlynn-laflamme",
-   "name": "Marie-Karlynn Laflamme",
-   "type": "person",
+   "id": "investissement-quebec",
+   "name": "Investissement Québec",
+   "type": "organization",
    "aliases": [
-    "Laflamme"
+    "IQ"
    ],
    "mentions": 14,
    "stories": [
     {
-     "date": "2026-10-21",
-     "headline": "Conseil des ministres : de l’expérience aux postes clés",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
+     "date": "2026-10-27",
+     "headline": "Après quatre jours, la GRC a enfin terminé sa perquisition chez Lion Électrique",
+     "url": "https://www.journaldemontreal.com/2026/10/26/filiere-batterie-la-grc-a-termine-sa-perquisition-chez-lion-electrique"
     },
     {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+     "date": "2026-11-04",
+     "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
+     "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
     },
     {
-     "date": "2026-10-22",
-     "headline": "La ministre Marie-Karlynn Laflamme veut décentraliser le réseau de la santé",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294891/ministre-sante-marie-karlynn-laflamme-decentralisation"
+     "date": "2026-11-05",
+     "headline": "Nemaska Lithium, le plus gros projet de la filière batterie au Québec, est en danger",
+     "url": "https://www.journaldemontreal.com/2026/11/05/nemaska-lithium-le-plus-gros-projet-de-la-filiere-batterie-au-quebec-est-en-danger"
     },
     {
-     "date": "2026-10-24",
-     "headline": "Cabinet fantôme libéral : Charles Milliard choisit l’expérience pour affronter le PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295224/parti-liberal-charles-milliard-cabinet-fantome"
+     "date": "2026-11-07",
+     "headline": "Hydro-Québec achète l’ancien terrain de Northvolt",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298943/hydro-quebec-achete-terrain-northvolt"
     },
     {
-     "date": "2026-10-24",
-     "headline": "«Santé Québec ne fait plus partie des cartons», assure la nouvelle ministre de la Santé",
-     "url": "https://www.noovo.info/nouvelles/sante/article/sante-quebec-ne-fait-plus-partie-des-cartons-assure-la-nouvelle-ministre-de-la-sante/"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
-    },
-    {
-     "date": "2026-10-30",
-     "headline": "Avenir de Santé Québec – L’ex-ministre Dubé veut un groupe d’experts indépendants",
-     "url": "https://www.lapresse.ca/actualites/sante/2026-10-30/avenir-de-sante-quebec/l-ex-ministre-dube-veut-un-groupe-d-experts-independants.php"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "Mobilisation à Victoriaville pour le maintien des services en santé",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296929/victoriaville-medecin-hotel-dieu-mobilisation"
+     "date": "2026-11-09",
+     "headline": "Québec met fin au bar ouvert des prêts pardonnables",
+     "url": "https://www.journaldemontreal.com/2026/11/09/quebec-met-fin-au-bar-ouvert-des-prets-pardonnables"
     },
     {
      "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+     "headline": "Près d'une centaine de mises à pied chez Nemaska Lithium",
+     "url": "https://www.tvanouvelles.ca/2026/11/10/pres-dune-centaine-de-mises-a-pied-chez-nemaska-lithium"
     },
     {
-     "date": "2026-11-12",
-     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
+     "date": "2026-11-19",
+     "headline": "Dans quoi a investi ce fonds financé par vos impôts ?",
+     "url": "https://www.journaldemontreal.com/2026/11/19/dans-quoi-a-investi-ce-fonds-finance-par-vos-impots"
     },
     {
-     "date": "2026-11-14",
-     "headline": "Hôtel-Dieu de Lévis : l’abolition de postes aux soins palliatifs crée des remous",
-     "url": "https://ici.radio-canada.ca/article/info/2300494/hotel-dieux-levis-abolition-soins-palliatifs-remous"
+     "date": "2026-11-24",
+     "headline": "La vente de feu est commencée chez Nemaska Lithium",
+     "url": "https://www.journaldequebec.com/2026/11/24/la-vente-de-feu-est-commencee-chez-nemaska-lithium"
     },
     {
-     "date": "2026-11-16",
-     "headline": "Entrevue avec la ministre de la Santé – La haute direction de Santé Québec sera abolie",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/entrevue-avec-la-ministre-de-la-sante/la-haute-direction-de-sante-quebec-sera-abolie.php"
+     "date": "2026-11-27",
+     "headline": "Québec pourrait perdre 13 M$ à cause des difficultés d’un recycleur de plastique",
+     "url": "https://www.tvanouvelles.ca/2026/11/27/quebec-pourrait-perdre-13-m-a-cause-des-difficultes-dun-recycleur-de-plastique"
     },
     {
-     "date": "2026-11-25",
-     "headline": "Geneviève Biron quittera Santé Québec en mai 2027",
-     "url": "https://ici.radio-canada.ca/article/info/2302870/genevieve-biron-quitte-sante-quebec"
+     "date": "2026-11-27",
+     "headline": "Une autre usine stagne au parc industriel de Bécancour",
+     "url": "https://ici.radio-canada.ca/article/info/2303357/filiere-batterie-mirae-production-becancour"
     },
     {
-     "date": "2026-11-26",
-     "headline": "Visites médicales – Deux fois moins chères en coopérative que dans le réseau public, selon une analyse",
-     "url": "https://www.lapresse.ca/actualites/sante/2026-11-26/visites-medicales/deux-fois-moins-cheres-en-cooperative-que-dans-le-reseau-public-selon-une-analyse.php"
+     "date": "2026-12-02",
+     "headline": "Documents obtenus par La Presse – Northvolt a failli aboutir au Saguenay",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-01/documents-obtenus-par-la-presse/northvolt-a-failli-aboutir-au-saguenay.php"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Mine de fer du lac Bloom – Champion frappe à la porte de Québec",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-03/mine-de-fer-du-lac-bloom/champion-frappe-a-la-porte-de-quebec.php"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
+     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Investissement Québec a déployé 4 G$ pour aider les PME à être plus productives",
+     "url": "https://www.noovo.info/nouvelles/economie/article/investissement-quebec-a-deploye-4-g-pour-aider-les-pme-a-etre-plus-productives/"
     }
    ]
   },
@@ -8370,82 +8623,6 @@
      "date": "2026-12-04",
      "headline": "1,2 G$ dépensés pour le tramway à la fin 2027",
      "url": "https://ici.radio-canada.ca/article/info/2304908/depenses-tramway-milliard-2027"
-    }
-   ]
-  },
-  {
-   "id": "investissement-quebec",
-   "name": "Investissement Québec",
-   "type": "organization",
-   "aliases": [
-    "IQ"
-   ],
-   "mentions": 13,
-   "stories": [
-    {
-     "date": "2026-10-27",
-     "headline": "Après quatre jours, la GRC a enfin terminé sa perquisition chez Lion Électrique",
-     "url": "https://www.journaldemontreal.com/2026/10/26/filiere-batterie-la-grc-a-termine-sa-perquisition-chez-lion-electrique"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
-     "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
-    },
-    {
-     "date": "2026-11-05",
-     "headline": "Nemaska Lithium, le plus gros projet de la filière batterie au Québec, est en danger",
-     "url": "https://www.journaldemontreal.com/2026/11/05/nemaska-lithium-le-plus-gros-projet-de-la-filiere-batterie-au-quebec-est-en-danger"
-    },
-    {
-     "date": "2026-11-07",
-     "headline": "Hydro-Québec achète l’ancien terrain de Northvolt",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298943/hydro-quebec-achete-terrain-northvolt"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Québec met fin au bar ouvert des prêts pardonnables",
-     "url": "https://www.journaldemontreal.com/2026/11/09/quebec-met-fin-au-bar-ouvert-des-prets-pardonnables"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Près d'une centaine de mises à pied chez Nemaska Lithium",
-     "url": "https://www.tvanouvelles.ca/2026/11/10/pres-dune-centaine-de-mises-a-pied-chez-nemaska-lithium"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Dans quoi a investi ce fonds financé par vos impôts ?",
-     "url": "https://www.journaldemontreal.com/2026/11/19/dans-quoi-a-investi-ce-fonds-finance-par-vos-impots"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "La vente de feu est commencée chez Nemaska Lithium",
-     "url": "https://www.journaldequebec.com/2026/11/24/la-vente-de-feu-est-commencee-chez-nemaska-lithium"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Québec pourrait perdre 13 M$ à cause des difficultés d’un recycleur de plastique",
-     "url": "https://www.tvanouvelles.ca/2026/11/27/quebec-pourrait-perdre-13-m-a-cause-des-difficultes-dun-recycleur-de-plastique"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Une autre usine stagne au parc industriel de Bécancour",
-     "url": "https://ici.radio-canada.ca/article/info/2303357/filiere-batterie-mirae-production-becancour"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Documents obtenus par La Presse – Northvolt a failli aboutir au Saguenay",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-01/documents-obtenus-par-la-presse/northvolt-a-failli-aboutir-au-saguenay.php"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Mine de fer du lac Bloom – Champion frappe à la porte de Québec",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-03/mine-de-fer-du-lac-bloom/champion-frappe-a-la-porte-de-quebec.php"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
-     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
     }
    ]
   },
@@ -8651,6 +8828,67 @@
      "date": "2026-12-06",
      "headline": "Des centaines d’« orphelins » du PEQ réclament la réouverture du programme",
      "url": "https://ici.radio-canada.ca/article/info/2305305/programme-experience-quebecoise-immigration-manifestation"
+    }
+   ]
+  },
+  {
+   "id": "christine-frechette",
+   "name": "Christine Fréchette",
+   "type": "person",
+   "aliases": [
+    "Fréchette"
+   ],
+   "mentions": 10,
+   "stories": [
+    {
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Haute fonction publique – St-Pierre Plamondon nomme deux proches de Fréchette et donne un coup de balai",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/haute-fonction-publique/st-pierre-plamondon-nomme-deux-proches-de-frechette-et-donne-un-coup-de-balai.php"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
+     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Hôpital d’Amos : des soins menacés si les travaux ne sont pas devancés",
+     "url": "https://ici.radio-canada.ca/article/info/2304323/hopital-amos-urgence-travaux-ministre"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Québec rénovera sa principale prison pour femmes plutôt que d’en construire une nouvelle",
+     "url": "https://ici.radio-canada.ca/article/info/2304705/prison-leclerc-femmes-renovations"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
+     "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Des centaines d’« orphelins » du PEQ réclament la réouverture du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2305305/programme-experience-quebecoise-immigration-manifestation"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
     }
    ]
   },
@@ -8897,62 +9135,6 @@
    ]
   },
   {
-   "id": "christine-frechette",
-   "name": "Christine Fréchette",
-   "type": "person",
-   "aliases": [
-    "Fréchette"
-   ],
-   "mentions": 9,
-   "stories": [
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Haute fonction publique – St-Pierre Plamondon nomme deux proches de Fréchette et donne un coup de balai",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/haute-fonction-publique/st-pierre-plamondon-nomme-deux-proches-de-frechette-et-donne-un-coup-de-balai.php"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
-     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
-     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Hôpital d’Amos : des soins menacés si les travaux ne sont pas devancés",
-     "url": "https://ici.radio-canada.ca/article/info/2304323/hopital-amos-urgence-travaux-ministre"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Québec rénovera sa principale prison pour femmes plutôt que d’en construire une nouvelle",
-     "url": "https://ici.radio-canada.ca/article/info/2304705/prison-leclerc-femmes-renovations"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
-     "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Des centaines d’« orphelins » du PEQ réclament la réouverture du programme",
-     "url": "https://ici.radio-canada.ca/article/info/2305305/programme-experience-quebecoise-immigration-manifestation"
-    }
-   ]
-  },
-  {
    "id": "dpcp",
    "name": "Directeur des poursuites criminelles et pénales",
    "type": "organization",
@@ -9005,6 +9187,62 @@
      "date": "2026-12-06",
      "headline": "Voies de fait sur un ado en ressource intermédiaire : les réactions fusent",
      "url": "https://ici.radio-canada.ca/article/info/2305292/violence-dpj-sante-quebec-lac-saint-jean-plainte-police"
+    }
+   ]
+  },
+  {
+   "id": "jean-pellerin",
+   "name": "Jean Pellerin",
+   "type": "person",
+   "aliases": [
+    "Pellerin"
+   ],
+   "mentions": 9,
+   "stories": [
+    {
+     "date": "2026-11-04",
+     "headline": "L’élargissement de la consigne pourrait encore être reporté",
+     "url": "https://www.journaldequebec.com/2026/11/06/lelargissement-de-la-consigne-pourrait-encore-etre-reporte"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Contenants consignés: les Québécois jettent 100M$ par année aux poubelles",
+     "url": "https://www.journaldemontreal.com/2026/11/09/contenants-consignes-les-quebecois-jettent-100m-par-annee-aux-poubelles"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
+     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "COP31 – Le Québec entend publier une feuille de route pour se sevrer des énergies fossiles",
+     "url": "https://www.lapresse.ca/actualites/environnement/2026-11-21/cop31/le-quebec-entend-publier-une-feuille-de-route-pour-se-sevrer-des-energies-fossiles.php"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Feuille de route des énergies fossiles: PSPP affirme ne pas avoir été informé",
+     "url": "https://www.noovo.info/fils-de-presse/article/feuille-de-route-des-energies-fossiles-pspp-affirme-ne-pas-avoir-ete-informe/"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Québec reporte la consigne sur les bouteilles de vin",
+     "url": "https://ici.radio-canada.ca/article/info/2304625/quebec-report-consigne-vin-contenants-multicouches"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
     }
    ]
   },
@@ -9117,57 +9355,6 @@
      "date": "2026-11-21",
      "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
      "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
-    }
-   ]
-  },
-  {
-   "id": "jean-pellerin",
-   "name": "Jean Pellerin",
-   "type": "person",
-   "aliases": [
-    "Pellerin"
-   ],
-   "mentions": 8,
-   "stories": [
-    {
-     "date": "2026-11-04",
-     "headline": "L’élargissement de la consigne pourrait encore être reporté",
-     "url": "https://www.journaldequebec.com/2026/11/06/lelargissement-de-la-consigne-pourrait-encore-etre-reporte"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Contenants consignés: les Québécois jettent 100M$ par année aux poubelles",
-     "url": "https://www.journaldemontreal.com/2026/11/09/contenants-consignes-les-quebecois-jettent-100m-par-annee-aux-poubelles"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
-     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
-     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "COP31 – Le Québec entend publier une feuille de route pour se sevrer des énergies fossiles",
-     "url": "https://www.lapresse.ca/actualites/environnement/2026-11-21/cop31/le-quebec-entend-publier-une-feuille-de-route-pour-se-sevrer-des-energies-fossiles.php"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Feuille de route des énergies fossiles: PSPP affirme ne pas avoir été informé",
-     "url": "https://www.noovo.info/fils-de-presse/article/feuille-de-route-des-energies-fossiles-pspp-affirme-ne-pas-avoir-ete-informe/"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
-     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Québec reporte la consigne sur les bouteilles de vin",
-     "url": "https://ici.radio-canada.ca/article/info/2304625/quebec-report-consigne-vin-contenants-multicouches"
     }
    ]
   },
@@ -9325,6 +9512,57 @@
    ]
   },
   {
+   "id": "saaq",
+   "name": "Société de l’assurance automobile du Québec",
+   "type": "organization",
+   "aliases": [
+    "SAAQ"
+   ],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
+    },
+    {
+     "date": "2026-10-25",
+     "headline": "Maintenant armés, les contrôleurs routiers reprennent progressivement les patrouilles",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295065/controleurs-routiers-arme-routes-infraction"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Une ex-employée et deux complices accusés de vol de données de la SAAQ",
+     "url": "https://www.noovo.info/nouvelles/justice/article/une-ex-employee-et-deux-complices-accuses-de-vol-de-donnees-de-la-saaq/"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
+     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Fiasco SAAQclic: la firme d’une consultante exclue des contrats publics pour cinq ans",
+     "url": "https://www.tvanouvelles.ca/2026/11/17/fiasco-saaqclic--loulou--bannie-des-contrats-publics-pour-cinq-ans"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
    "id": "saq",
    "name": "Société des alcools du Québec",
    "type": "organization",
@@ -9423,6 +9661,52 @@
      "date": "2026-11-29",
      "headline": "Laval subit une première décote depuis la démission de Gilles Vaillancourt",
      "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/laval-subit-une-premiere-decote-depuis-la-demission-de-gilles-vaillancourt/"
+    }
+   ]
+  },
+  {
+   "id": "bape",
+   "name": "Bureau d’audiences publiques sur l’environnement",
+   "type": "organization",
+   "aliases": [
+    "BAPE"
+   ],
+   "mentions": 7,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Terminal de conteneurs : le PQ appelé à déclencher un BAPE « au plus vite »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296467/bape-qsl-terminal-conteneurs-quebec-solidaire"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Vers un décret pour le projet Horne 5 de Falco?",
+     "url": "https://ici.radio-canada.ca/article/info/2299975/mine-rouyn-noranda-falco-horne5"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Accueil mitigé pour l’étude d’HQ sur l’éolien au Bas-Saint-Laurent",
+     "url": "https://ici.radio-canada.ca/article/info/2303345/reactions-etude-hydro-quebec-effets-cumulatifs-eolien"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Résistance électrique : l’opposition aux éoliennes s’intensifie au Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2305130/resistance-electrique-opposition-eoliennes-quebec"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
     }
    ]
   },
@@ -9930,52 +10214,6 @@
    ]
   },
   {
-   "id": "saaq",
-   "name": "Société de l’assurance automobile du Québec",
-   "type": "organization",
-   "aliases": [
-    "SAAQ"
-   ],
-   "mentions": 7,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
-    },
-    {
-     "date": "2026-10-25",
-     "headline": "Maintenant armés, les contrôleurs routiers reprennent progressivement les patrouilles",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295065/controleurs-routiers-arme-routes-infraction"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Une ex-employée et deux complices accusés de vol de données de la SAAQ",
-     "url": "https://www.noovo.info/nouvelles/justice/article/une-ex-employee-et-deux-complices-accuses-de-vol-de-donnees-de-la-saaq/"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
-     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Fiasco SAAQclic: la firme d’une consultante exclue des contrats publics pour cinq ans",
-     "url": "https://www.tvanouvelles.ca/2026/11/17/fiasco-saaqclic--loulou--bannie-des-contrats-publics-pour-cinq-ans"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
-    }
-   ]
-  },
-  {
    "id": "stm",
    "name": "Société de transport de Montréal",
    "type": "organization",
@@ -10142,47 +10380,6 @@
      "date": "2026-11-25",
      "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
      "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
-    }
-   ]
-  },
-  {
-   "id": "bape",
-   "name": "Bureau d’audiences publiques sur l’environnement",
-   "type": "organization",
-   "aliases": [
-    "BAPE"
-   ],
-   "mentions": 6,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Terminal de conteneurs : le PQ appelé à déclencher un BAPE « au plus vite »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296467/bape-qsl-terminal-conteneurs-quebec-solidaire"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
-     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Vers un décret pour le projet Horne 5 de Falco?",
-     "url": "https://ici.radio-canada.ca/article/info/2299975/mine-rouyn-noranda-falco-horne5"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Accueil mitigé pour l’étude d’HQ sur l’éolien au Bas-Saint-Laurent",
-     "url": "https://ici.radio-canada.ca/article/info/2303345/reactions-etude-hydro-quebec-effets-cumulatifs-eolien"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Résistance électrique : l’opposition aux éoliennes s’intensifie au Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2305130/resistance-electrique-opposition-eoliennes-quebec"
     }
    ]
   },
@@ -10512,6 +10709,47 @@
      "date": "2026-12-03",
      "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
      "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
+    }
+   ]
+  },
+  {
+   "id": "tony-wakeham",
+   "name": "Tony Wakeham",
+   "type": "person",
+   "aliases": [
+    "Wakeham"
+   ],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-10-31",
+     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
+     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
+     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Churchil Falls : « Nous avons l’obligation de bloquer cette entente! »",
+     "url": "https://ici.radio-canada.ca/article/info/2303175/rassemblement-citoyen-anti-churchill-falls-referendum"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
+     "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
     }
    ]
   },
@@ -11026,6 +11264,42 @@
    ]
   },
   {
+   "id": "meganne-perry-melancon",
+   "name": "Méganne Perry Mélançon",
+   "type": "person",
+   "aliases": [
+    "Perry Mélançon"
+   ],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-11-19",
+     "headline": "Québec limitera la hausse de tarifs prévue dans les garderies subventionnées",
+     "url": "https://ici.radio-canada.ca/article/info/2301492/garderies-subventionnees-quebec-prix-hausse"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
+     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "CPE et garderies subventionnées – Québec limite la hausse du tarif à 3 %",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-25/cpe-et-garderies-subventionnees/quebec-limite-la-hausse-du-tarif-a-3.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Les garderies familiales pâtissent elles aussi des défaillances d’un portail mis en place par Québec",
+     "url": "https://www.ledevoir.com/actualites/education/1030520/garderies-familiales-patissent-elles-aussi-defaillances-portail-mis-place-quebec"
+    }
+   ]
+  },
+  {
    "id": "sqi",
    "name": "Société québécoise des infrastructures",
    "type": "organization",
@@ -11095,42 +11369,6 @@
      "date": "2026-11-21",
      "headline": "Constables spéciaux comme gardes du corps – La police n’assurera plus la protection rapprochée de Paul St-Pierre Plamondon",
      "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/constables-speciaux-comme-gardes-du-corps/la-police-n-assurera-plus-la-protection-rapprochee-de-paul-st-pierre-plamondon.php"
-    }
-   ]
-  },
-  {
-   "id": "tony-wakeham",
-   "name": "Tony Wakeham",
-   "type": "person",
-   "aliases": [
-    "Wakeham"
-   ],
-   "mentions": 5,
-   "stories": [
-    {
-     "date": "2026-10-31",
-     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
-     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
-     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Churchil Falls : « Nous avons l’obligation de bloquer cette entente! »",
-     "url": "https://ici.radio-canada.ca/article/info/2303175/rassemblement-citoyen-anti-churchill-falls-referendum"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
-     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
-     "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
     }
    ]
   },
@@ -11237,6 +11475,35 @@
    ]
   },
   {
+   "id": "camille-pellerin-forget",
+   "name": "Camille Pellerin-Forget",
+   "type": "person",
+   "aliases": [],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-12-01",
+     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Le Sommet sur l’itinérance aura lieu les 15 et 16 avril 2027 à Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2304409/sommet-itinerance-quebec-15-16-avril"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Voies de fait sur un ado en ressource intermédiaire : les réactions fusent",
+     "url": "https://ici.radio-canada.ca/article/info/2305292/violence-dpj-sante-quebec-lac-saint-jean-plainte-police"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
    "id": "christyan-dufour",
    "name": "Christyan Dufour",
    "type": "person",
@@ -11324,6 +11591,38 @@
      "date": "2026-11-23",
      "headline": "Quebec students open door to unlimited strike, give PQ government February deadline",
      "url": "https://www.cbc.ca/news/canada/montreal/student-strikes-affordability-9.7432174"
+    }
+   ]
+  },
+  {
+   "id": "cptaq",
+   "name": "Commission de protection du territoire agricole du Québec",
+   "type": "organization",
+   "aliases": [
+    "Commission de la protection du territoire agricole",
+    "CPTAQ"
+   ],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-11-25",
+     "headline": "Réseau électrique en zone agricole – Hydro-Québec et l’UPA s’entendent",
+     "url": "https://www.lapresse.ca/affaires/2026-11-25/reseau-electrique-en-zone-agricole/hydro-quebec-et-l-upa-s-entendent.php"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
+     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
     }
    ]
   },
@@ -11542,37 +11841,6 @@
      "date": "2026-12-04",
      "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
      "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
-    }
-   ]
-  },
-  {
-   "id": "meganne-perry-melancon",
-   "name": "Méganne Perry Mélançon",
-   "type": "person",
-   "aliases": [
-    "Perry Mélançon"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-11-19",
-     "headline": "Québec limitera la hausse de tarifs prévue dans les garderies subventionnées",
-     "url": "https://ici.radio-canada.ca/article/info/2301492/garderies-subventionnees-quebec-prix-hausse"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
-     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "CPE et garderies subventionnées – Québec limite la hausse du tarif à 3 %",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-25/cpe-et-garderies-subventionnees/quebec-limite-la-hausse-du-tarif-a-3.php"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
-     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
     }
    ]
   },
@@ -12247,30 +12515,6 @@
    ]
   },
   {
-   "id": "camille-pellerin-forget",
-   "name": "Camille Pellerin-Forget",
-   "type": "person",
-   "aliases": [],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-12-01",
-     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
-     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Le Sommet sur l’itinérance aura lieu les 15 et 16 avril 2027 à Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2304409/sommet-itinerance-quebec-15-16-avril"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Voies de fait sur un ado en ressource intermédiaire : les réactions fusent",
-     "url": "https://ici.radio-canada.ca/article/info/2305292/violence-dpj-sante-quebec-lac-saint-jean-plainte-police"
-    }
-   ]
-  },
-  {
    "id": "caroline-braun",
    "name": "Caroline Braun",
    "type": "person",
@@ -12367,29 +12611,30 @@
    ]
   },
   {
-   "id": "cptaq",
-   "name": "Commission de protection du territoire agricole du Québec",
+   "id": "commissaire-lobbyisme",
+   "name": "Commissaire au lobbyisme du Québec",
    "type": "organization",
    "aliases": [
-    "Commission de la protection du territoire agricole",
-    "CPTAQ"
+    "Commissaire au lobbyisme",
+    "Lobbyisme Québec",
+    "Lobbying Commissioner"
    ],
    "mentions": 3,
    "stories": [
     {
-     "date": "2026-11-25",
-     "headline": "Réseau électrique en zone agricole – Hydro-Québec et l’UPA s’entendent",
-     "url": "https://www.lapresse.ca/affaires/2026-11-25/reseau-electrique-en-zone-agricole/hydro-quebec-et-l-upa-s-entendent.php"
+     "date": "2026-10-21",
+     "headline": "Le Commissaire au lobbyisme du Québec met fin au « bar ouvert » postélectoral",
+     "url": "https://ici.radio-canada.ca/nouvelle/2291328/commissaire-lobbyisme-quebec-bar-ouvert"
     },
     {
-     "date": "2026-12-01",
-     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
-     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
+     "date": "2026-10-28",
+     "headline": "L'argent public ne devrait pas financer le militantisme politique",
+     "url": "https://www.cardus.ca/news/news-releases/argent-public-ne-devrait-pas-financer-le-militantisme-politique/"
     },
     {
-     "date": "2026-12-02",
-     "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
     }
    ]
   },
@@ -12669,6 +12914,32 @@
    ]
   },
   {
+   "id": "ministere-famille",
+   "name": "Ministère de la Famille",
+   "type": "organization",
+   "aliases": [
+    "ministère de la Famille"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "85 000$ en essence, épicerie et vacances sur le bras du CPE",
+     "url": "https://www.journaldemontreal.com/2026/11/23/85-000--en-essence-epicerie-et-vacances-sur-le-bras-du-cpe"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Les garderies familiales pâtissent elles aussi des défaillances d’un portail mis en place par Québec",
+     "url": "https://www.ledevoir.com/actualites/education/1030520/garderies-familiales-patissent-elles-aussi-defaillances-portail-mis-place-quebec"
+    }
+   ]
+  },
+  {
    "id": "mrnf",
    "name": "Ministère des Ressources naturelles et des Forêts",
    "type": "organization",
@@ -12717,6 +12988,30 @@
      "date": "2026-12-04",
      "headline": "50 % de hausse de salaire en 8 ans pour la négociatrice en chef du Québec",
      "url": "https://ici.radio-canada.ca/article/info/2304208/hausse-salaire-negociatrice-chef-quebec"
+    }
+   ]
+  },
+  {
+   "id": "monsef-derraji",
+   "name": "Monsef Derraji",
+   "type": "person",
+   "aliases": [],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Cabinet fantôme libéral : Charles Milliard choisit l’expérience pour affronter le PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295224/parti-liberal-charles-milliard-cabinet-fantome"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Hôtel-Dieu de Lévis : l’abolition de postes aux soins palliatifs crée des remous",
+     "url": "https://ici.radio-canada.ca/article/info/2300494/hotel-dieux-levis-abolition-soins-palliatifs-remous"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Service d’hémodialyse à Dolbeau : Québec maintient sa décision malgré les critiques",
+     "url": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement"
     }
    ]
   },
@@ -12971,6 +13266,30 @@
      "date": "2026-11-30",
      "headline": "Budget 2027 – Les taxes en hausse de 6,5 % à Longueuil",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-30/budget-2027/les-taxes-en-hausse-de-6-5-a-longueuil.php"
+    }
+   ]
+  },
+  {
+   "id": "tes-canada",
+   "name": "TES Canada",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Où en est la filière hydrogène ?",
+     "url": "https://www.lapresse.ca/affaires/economie/2026-10-17/ou-en-est-la-filiere-hydrogene.php"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
     }
    ]
   },
@@ -13424,29 +13743,6 @@
      "date": "2026-11-10",
      "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
      "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
-    }
-   ]
-  },
-  {
-   "id": "commissaire-lobbyisme",
-   "name": "Commissaire au lobbyisme du Québec",
-   "type": "organization",
-   "aliases": [
-    "Commissaire au lobbyisme",
-    "Lobbyisme Québec",
-    "Lobbying Commissioner"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Le Commissaire au lobbyisme du Québec met fin au « bar ouvert » postélectoral",
-     "url": "https://ici.radio-canada.ca/nouvelle/2291328/commissaire-lobbyisme-quebec-bar-ouvert"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "L'argent public ne devrait pas financer le militantisme politique",
-     "url": "https://www.cardus.ca/news/news-releases/argent-public-ne-devrait-pas-financer-le-militantisme-politique/"
     }
    ]
   },
@@ -14114,6 +14410,25 @@
    ]
   },
   {
+   "id": "jean-francois-routhier",
+   "name": "Jean-François Routhier",
+   "type": "person",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Le Commissaire au lobbyisme du Québec met fin au « bar ouvert » postélectoral",
+     "url": "https://ici.radio-canada.ca/nouvelle/2291328/commissaire-lobbyisme-quebec-bar-ouvert"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
    "id": "julie-blackburn",
    "name": "Julie Blackburn",
    "type": "person",
@@ -14335,27 +14650,6 @@
    ]
   },
   {
-   "id": "ministere-famille",
-   "name": "Ministère de la Famille",
-   "type": "organization",
-   "aliases": [
-    "ministère de la Famille"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "85 000$ en essence, épicerie et vacances sur le bras du CPE",
-     "url": "https://www.journaldemontreal.com/2026/11/23/85-000--en-essence-epicerie-et-vacances-sur-le-bras-du-cpe"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
-     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
-    }
-   ]
-  },
-  {
    "id": "mii",
    "name": "Ministère de l’Immigration et de l’Intégration",
    "type": "organization",
@@ -14379,6 +14673,27 @@
    ]
   },
   {
+   "id": "ministere-finances-quebec",
+   "name": "Ministère des Finances du Québec",
+   "type": "organization",
+   "aliases": [
+    "ministère des Finances"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
+    }
+   ]
+  },
+  {
    "id": "mohawk-council-kahnawake",
    "name": "Mohawk Council of Kahnawà:ke",
    "type": "organization",
@@ -14398,25 +14713,6 @@
      "date": "2026-11-14",
      "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
      "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
-    }
-   ]
-  },
-  {
-   "id": "monsef-derraji",
-   "name": "Monsef Derraji",
-   "type": "person",
-   "aliases": [],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Cabinet fantôme libéral : Charles Milliard choisit l’expérience pour affronter le PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295224/parti-liberal-charles-milliard-cabinet-fantome"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Hôtel-Dieu de Lévis : l’abolition de postes aux soins palliatifs crée des remous",
-     "url": "https://ici.radio-canada.ca/article/info/2300494/hotel-dieux-levis-abolition-soins-palliatifs-remous"
     }
    ]
   },
@@ -14646,6 +14942,27 @@
    ]
   },
   {
+   "id": "statistique-canada",
+   "name": "Statistics Canada",
+   "type": "organization",
+   "aliases": [
+    "Statistique Canada"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-06",
+     "headline": "Labour Force Survey, October 2026",
+     "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Investissement Québec a déployé 4 G$ pour aider les PME à être plus productives",
+     "url": "https://www.noovo.info/nouvelles/economie/article/investissement-quebec-a-deploye-4-g-pour-aider-les-pme-a-etre-plus-productives/"
+    }
+   ]
+  },
+  {
    "id": "steven-mackinnon",
    "name": "Steven MacKinnon",
    "type": "person",
@@ -14750,25 +15067,6 @@
    ]
   },
   {
-   "id": "tes-canada",
-   "name": "TES Canada",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Où en est la filière hydrogène ?",
-     "url": "https://www.lapresse.ca/affaires/economie/2026-10-17/ou-en-est-la-filiere-hydrogene.php"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
-     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
-    }
-   ]
-  },
-  {
    "id": "table-littoral-est",
    "name": "Table citoyenne Littoral Est",
    "type": "organization",
@@ -14847,6 +15145,25 @@
      "date": "2026-12-03",
      "headline": "GNL vers l’Europe – Ottawa et l’UE cherchent la meilleure route pendant que Québec reste à quai",
      "url": "https://www.lapresse.ca/affaires/economie/2026-12-03/gnl-vers-l-europe/ottawa-et-l-ue-cherchent-la-meilleure-route-pendant-que-quebec-reste-a-quai.php"
+    }
+   ]
+  },
+  {
+   "id": "valerie-plante",
+   "name": "Valérie Plante",
+   "type": "person",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-14",
+     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
+     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
     }
    ]
   },
@@ -15170,6 +15487,20 @@
    ]
   },
   {
+   "id": "alex-boissonneault",
+   "name": "Alex Boissonneault",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
+    }
+   ]
+  },
+  {
    "id": "alexandre-boulerice",
    "name": "Alexandre Boulerice",
    "type": "person",
@@ -15261,6 +15592,20 @@
      "date": "2026-12-06",
      "headline": "Un manque à gagner de 8,1 M$ dans le budget du RTC",
      "url": "https://ici.radio-canada.ca/article/info/2305015/rtc-budget-financement"
+    }
+   ]
+  },
+  {
+   "id": "antoine-morissette",
+   "name": "Antoine Morissette",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
     }
    ]
   },
@@ -15705,6 +16050,20 @@
      "date": "2026-11-27",
      "headline": "Feuille de route des énergies fossiles: PSPP affirme ne pas avoir été informé",
      "url": "https://www.noovo.info/fils-de-presse/article/feuille-de-route-des-energies-fossiles-pspp-affirme-ne-pas-avoir-ete-informe/"
+    }
+   ]
+  },
+  {
+   "id": "bicha-ngo",
+   "name": "Bicha Ngo",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Investissement Québec a déployé 4 G$ pour aider les PME à être plus productives",
+     "url": "https://www.noovo.info/nouvelles/economie/article/investissement-quebec-a-deploye-4-g-pour-aider-les-pme-a-etre-plus-productives/"
     }
    ]
   },
@@ -16310,6 +16669,22 @@
    ]
   },
   {
+   "id": "conseil-federation",
+   "name": "Conseil de la fédération",
+   "type": "organization",
+   "aliases": [
+    "Council of the Federation"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
+    }
+   ]
+  },
+  {
    "id": "conseil-magistrature",
    "name": "Conseil de la magistrature du Québec",
    "type": "organization",
@@ -16565,6 +16940,22 @@
    ]
   },
   {
+   "id": "denis-gallant",
+   "name": "Denis Gallant",
+   "type": "person",
+   "aliases": [
+    "commissaire Gallant"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
    "id": "denis-laflamme",
    "name": "Denis Laflamme",
    "type": "person",
@@ -16635,6 +17026,20 @@
      "date": "2026-10-25",
      "headline": "Une aînée est morte en CHSLD d’une infection urinaire ignorée pendant cinq jours",
      "url": "https://www.tvanouvelles.ca/2026/10/26/une-ainee-meurt-en-chsld-dune-infection-urinaire-ignoree-pendant-cinq-jours"
+    }
+   ]
+  },
+  {
+   "id": "ebc",
+   "name": "EBC",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
     }
    ]
   },
@@ -16819,6 +17224,20 @@
    ]
   },
   {
+   "id": "fondation-centre-maria-chapdelaine",
+   "name": "Fondation du Centre Maria-Chapdelaine",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Service d’hémodialyse à Dolbeau : Québec maintient sa décision malgré les critiques",
+     "url": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement"
+    }
+   ]
+  },
+  {
    "id": "fondation-a-notre-sante",
    "name": "Fondation À Notre Santé",
    "type": "organization",
@@ -16996,6 +17415,22 @@
      "date": "2026-10-23",
      "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
      "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
+    }
+   ]
+  },
+  {
+   "id": "fipeq-csq",
+   "name": "Fédération des intervenantes en petite enfance du Québec",
+   "type": "organization",
+   "aliases": [
+    "FIPEQ-CSQ"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Les garderies familiales pâtissent elles aussi des défaillances d’un portail mis en place par Québec",
+     "url": "https://www.ledevoir.com/actualites/education/1030520/garderies-familiales-patissent-elles-aussi-defaillances-portail-mis-place-quebec"
     }
    ]
   },
@@ -17234,6 +17669,20 @@
      "date": "2026-11-02",
      "headline": "Gisement d’or Windfall | Feu vert à un projet de 3 milliards",
      "url": "https://www.lapresse.ca/affaires/2026-11-02/gisement-d-or-windfall/feu-vert-a-un-projet-de-3-milliards.php"
+    }
+   ]
+  },
+  {
+   "id": "google",
+   "name": "Google",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Google, other industry actors prepare to face Hydro-Québec in data centres hearing",
+     "url": "https://globalnews.ca/news/12181692/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/"
     }
    ]
   },
@@ -17868,20 +18317,6 @@
      "date": "2026-10-24",
      "headline": "La SAQ a avancé 10 M$ pour Consignaction",
      "url": "https://www.tvanouvelles.ca/2026/10/23/la-saq-a-avance-10-m-pour-consignaction"
-    }
-   ]
-  },
-  {
-   "id": "jean-francois-routhier",
-   "name": "Jean-François Routhier",
-   "type": "person",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Le Commissaire au lobbyisme du Québec met fin au « bar ouvert » postélectoral",
-     "url": "https://ici.radio-canada.ca/nouvelle/2291328/commissaire-lobbyisme-quebec-bar-ouvert"
     }
    ]
   },
@@ -19183,22 +19618,6 @@
    ]
   },
   {
-   "id": "ministere-finances-quebec",
-   "name": "Ministère des Finances du Québec",
-   "type": "organization",
-   "aliases": [
-    "ministère des Finances"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-28",
-     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
-     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
-    }
-   ]
-  },
-  {
    "id": "mission-gestion-construction",
    "name": "Mission Gestion Construction",
    "type": "organization",
@@ -20060,6 +20479,23 @@
    ]
   },
   {
+   "id": "sap-canada",
+   "name": "SAP Canada",
+   "type": "organization",
+   "aliases": [
+    "SAP Canada inc.",
+    "SAP"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
    "id": "scfp-1500",
    "name": "SCFP 1500 (Syndicat des employés de métiers d’Hydro-Québec)",
    "type": "organization",
@@ -20465,22 +20901,6 @@
    ]
   },
   {
-   "id": "statistique-canada",
-   "name": "Statistics Canada",
-   "type": "organization",
-   "aliases": [
-    "Statistique Canada"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-06",
-     "headline": "Labour Force Survey, October 2026",
-     "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm"
-    }
-   ]
-  },
-  {
    "id": "steeve-mathias",
    "name": "Steeve Mathias",
    "type": "person",
@@ -20607,6 +21027,20 @@
      "date": "2026-11-10",
      "headline": "PSPP nomme une conseillère spéciale pour épauler Nicolas Girard",
      "url": "https://ici.radio-canada.ca/article/info/2299500/stephanie-martin-conseillere-speciale-capitale-nationale"
+    }
+   ]
+  },
+  {
+   "id": "suez",
+   "name": "Suez",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
     }
    ]
   },
@@ -20907,16 +21341,18 @@
    ]
   },
   {
-   "id": "valerie-plante",
-   "name": "Valérie Plante",
-   "type": "person",
-   "aliases": [],
+   "id": "veolia",
+   "name": "Veolia",
+   "type": "organization",
+   "aliases": [
+    "Veolia Canada"
+   ],
    "mentions": 1,
    "stories": [
     {
-     "date": "2026-11-14",
-     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
-     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
     }
    ]
   },
@@ -21347,7 +21783,7 @@
   {
    "source": "pq",
    "target": "pspp",
-   "weight": 36,
+   "weight": 37,
    "stories": [
     {
      "date": "2026-10-21",
@@ -21528,6 +21964,11 @@
      "date": "2026-12-06",
      "headline": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
      "url": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
     }
    ]
   },
@@ -21641,7 +22082,7 @@
   {
    "source": "caq",
    "target": "pq",
-   "weight": 18,
+   "weight": 19,
    "stories": [
     {
      "date": "2026-10-21",
@@ -21732,6 +22173,11 @@
      "date": "2026-12-06",
      "headline": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
      "url": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
     }
    ]
   },
@@ -21835,7 +22281,7 @@
   {
    "source": "caq",
    "target": "pspp",
-   "weight": 14,
+   "weight": 15,
    "stories": [
     {
      "date": "2026-10-21",
@@ -21906,6 +22352,88 @@
      "date": "2026-12-06",
      "headline": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
      "url": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
+    }
+   ]
+  },
+  {
+   "source": "eric-duhaime",
+   "target": "pspp",
+   "weight": 14,
+   "stories": [
+    {
+     "date": "2026-10-28",
+     "headline": "Sommet Canada-Union européenne – Carney réplique à St-Pierre Plamondon : « C’est sa décision de laisser une chaise vide encore »",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-27/sommet-canada-union-europeenne/carney-replique-a-st-pierre-plamondon-c-est-sa-decision-de-laisser-une-chaise-vide-encore.php"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "PQ government to table bill restricting access to English-language CEGEPs — but will it pass?",
+     "url": "https://www.cbc.ca/news/canada/montreal/pq-quebec-language-bills-2027-berube-9.7418373"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Caucus présessionnel du Parti libéral – Milliard critique les premières semaines au pouvoir du PQ",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-13/caucus-presessionnel-du-parti-liberal/milliard-critique-les-premieres-semaines-au-pouvoir-du-pq.php"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Discours d’ouverture du premier ministre – Un État « efficace » et centré sur « l’essentiel », promet St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/discours-d-ouverture-du-premier-ministre/un-etat-efficace-et-centre-sur-l-essentiel-promet-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "GNL vers l’Europe – Ottawa et l’UE cherchent la meilleure route pendant que Québec reste à quai",
+     "url": "https://www.lapresse.ca/affaires/economie/2026-12-03/gnl-vers-l-europe/ottawa-et-l-ue-cherchent-la-meilleure-route-pendant-que-quebec-reste-a-quai.php"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
+     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
     }
    ]
   },
@@ -22059,78 +22587,6 @@
    ]
   },
   {
-   "source": "eric-duhaime",
-   "target": "pspp",
-   "weight": 13,
-   "stories": [
-    {
-     "date": "2026-10-28",
-     "headline": "Sommet Canada-Union européenne – Carney réplique à St-Pierre Plamondon : « C’est sa décision de laisser une chaise vide encore »",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-27/sommet-canada-union-europeenne/carney-replique-a-st-pierre-plamondon-c-est-sa-decision-de-laisser-une-chaise-vide-encore.php"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "PQ government to table bill restricting access to English-language CEGEPs — but will it pass?",
-     "url": "https://www.cbc.ca/news/canada/montreal/pq-quebec-language-bills-2027-berube-9.7418373"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Caucus présessionnel du Parti libéral – Milliard critique les premières semaines au pouvoir du PQ",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-13/caucus-presessionnel-du-parti-liberal/milliard-critique-les-premieres-semaines-au-pouvoir-du-pq.php"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Discours d’ouverture du premier ministre – Un État « efficace » et centré sur « l’essentiel », promet St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/discours-d-ouverture-du-premier-ministre/un-etat-efficace-et-centre-sur-l-essentiel-promet-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "GNL vers l’Europe – Ottawa et l’UE cherchent la meilleure route pendant que Québec reste à quai",
-     "url": "https://www.lapresse.ca/affaires/economie/2026-12-03/gnl-vers-l-europe/ottawa-et-l-ue-cherchent-la-meilleure-route-pendant-que-quebec-reste-a-quai.php"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
-     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec"
-    }
-   ]
-  },
-  {
    "source": "pspp",
    "target": "qs",
    "weight": 13,
@@ -22203,6 +22659,73 @@
    ]
   },
   {
+   "source": "alain-therrien",
+   "target": "pspp",
+   "weight": 12,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Conseil des ministres : de l’expérience aux postes clés",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
+     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
+     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
+     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
+     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
+    }
+   ]
+  },
+  {
    "source": "charles-milliard",
    "target": "pspp",
    "weight": 12,
@@ -22266,6 +22789,73 @@
      "date": "2026-12-06",
      "headline": "Analyse, Quelle est la vision économique du Parti québécois?",
      "url": "https://ici.radio-canada.ca/article/info/2305221/vision-economique-parti-quebecois"
+    }
+   ]
+  },
+  {
+   "source": "marie-karlynn-laflamme",
+   "target": "sante-quebec",
+   "weight": 12,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Conseil des ministres : de l’expérience aux postes clés",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "La ministre Marie-Karlynn Laflamme veut décentraliser le réseau de la santé",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294891/ministre-sante-marie-karlynn-laflamme-decentralisation"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Cabinet fantôme libéral : Charles Milliard choisit l’expérience pour affronter le PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295224/parti-liberal-charles-milliard-cabinet-fantome"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "«Santé Québec ne fait plus partie des cartons», assure la nouvelle ministre de la Santé",
+     "url": "https://www.noovo.info/nouvelles/sante/article/sante-quebec-ne-fait-plus-partie-des-cartons-assure-la-nouvelle-ministre-de-la-sante/"
+    },
+    {
+     "date": "2026-10-30",
+     "headline": "Avenir de Santé Québec – L’ex-ministre Dubé veut un groupe d’experts indépendants",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-10-30/avenir-de-sante-quebec/l-ex-ministre-dube-veut-un-groupe-d-experts-independants.php"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Hôtel-Dieu de Lévis : l’abolition de postes aux soins palliatifs crée des remous",
+     "url": "https://ici.radio-canada.ca/article/info/2300494/hotel-dieux-levis-abolition-soins-palliatifs-remous"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Entrevue avec la ministre de la Santé – La haute direction de Santé Québec sera abolie",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/entrevue-avec-la-ministre-de-la-sante/la-haute-direction-de-sante-quebec-sera-abolie.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Geneviève Biron quittera Santé Québec en mai 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2302870/genevieve-biron-quitte-sante-quebec"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Visites médicales – Deux fois moins chères en coopérative que dans le réseau public, selon une analyse",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-26/visites-medicales/deux-fois-moins-cheres-en-cooperative-que-dans-le-reseau-public-selon-une-analyse.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Service d’hémodialyse à Dolbeau : Québec maintient sa décision malgré les critiques",
+     "url": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement"
     }
    ]
   },
@@ -22337,68 +22927,6 @@
    ]
   },
   {
-   "source": "alain-therrien",
-   "target": "pspp",
-   "weight": 11,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Conseil des ministres : de l’expérience aux postes clés",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
-    },
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
-     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
-     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
-     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
-     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
-    }
-   ]
-  },
-  {
    "source": "assemblee-nationale",
    "target": "qs",
    "weight": 11,
@@ -22461,8 +22989,8 @@
    ]
   },
   {
-   "source": "marie-karlynn-laflamme",
-   "target": "sante-quebec",
+   "source": "nicolas-marceau",
+   "target": "pspp",
    "weight": 11,
    "stories": [
     {
@@ -22476,49 +23004,49 @@
      "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
     },
     {
-     "date": "2026-10-22",
-     "headline": "La ministre Marie-Karlynn Laflamme veut décentraliser le réseau de la santé",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294891/ministre-sante-marie-karlynn-laflamme-decentralisation"
-    },
-    {
      "date": "2026-10-24",
-     "headline": "Cabinet fantôme libéral : Charles Milliard choisit l’expérience pour affronter le PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295224/parti-liberal-charles-milliard-cabinet-fantome"
+     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
+     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
     },
     {
-     "date": "2026-10-24",
-     "headline": "«Santé Québec ne fait plus partie des cartons», assure la nouvelle ministre de la Santé",
-     "url": "https://www.noovo.info/nouvelles/sante/article/sante-quebec-ne-fait-plus-partie-des-cartons-assure-la-nouvelle-ministre-de-la-sante/"
+     "date": "2026-11-04",
+     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
     },
     {
-     "date": "2026-10-30",
-     "headline": "Avenir de Santé Québec – L’ex-ministre Dubé veut un groupe d’experts indépendants",
-     "url": "https://www.lapresse.ca/actualites/sante/2026-10-30/avenir-de-sante-quebec/l-ex-ministre-dube-veut-un-groupe-d-experts-independants.php"
+     "date": "2026-11-05",
+     "headline": "Budget fédéral : Québec « exige » 690 M$ pour les services offerts aux demandeurs d’asile",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298350/budget-canada-2026-quebec-demandeur-asile"
     },
     {
-     "date": "2026-11-12",
-     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
+     "date": "2026-11-18",
+     "headline": "Il manque 65 milliards de dollars au PQI, selon le ministre Nicolas Marceau",
+     "url": "https://ici.radio-canada.ca/article/info/2301346/plan-quebecois-infrastructures-pqi-marceau"
     },
     {
-     "date": "2026-11-14",
-     "headline": "Hôtel-Dieu de Lévis : l’abolition de postes aux soins palliatifs crée des remous",
-     "url": "https://ici.radio-canada.ca/article/info/2300494/hotel-dieux-levis-abolition-soins-palliatifs-remous"
+     "date": "2026-11-19",
+     "headline": "Québec limitera la hausse de tarifs prévue dans les garderies subventionnées",
+     "url": "https://ici.radio-canada.ca/article/info/2301492/garderies-subventionnees-quebec-prix-hausse"
     },
     {
-     "date": "2026-11-16",
-     "headline": "Entrevue avec la ministre de la Santé – La haute direction de Santé Québec sera abolie",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/entrevue-avec-la-ministre-de-la-sante/la-haute-direction-de-sante-quebec-sera-abolie.php"
+     "date": "2026-11-24",
+     "headline": "Infrastructures: Paul St-Pierre Plamondon laisse entrevoir un répit pour les villes",
+     "url": "https://www.noovo.info/nouvelles/politique/article/infrastructures-paul-st-pierre-plamondon-laisse-entrevoir-un-repit-pour-les-villes/"
     },
     {
-     "date": "2026-11-25",
-     "headline": "Geneviève Biron quittera Santé Québec en mai 2027",
-     "url": "https://ici.radio-canada.ca/article/info/2302870/genevieve-biron-quitte-sante-quebec"
+     "date": "2026-11-27",
+     "headline": "Pour venir en aide aux villes – Un fonds d’infrastructure pour récompenser les « bons élèves », annonce Québec",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-26/pour-venir-en-aide-aux-villes/un-fonds-d-infrastructure-pour-recompenser-les-bons-eleves-annonce-quebec.php"
     },
     {
-     "date": "2026-11-26",
-     "headline": "Visites médicales – Deux fois moins chères en coopérative que dans le réseau public, selon une analyse",
-     "url": "https://www.lapresse.ca/actualites/sante/2026-11-26/visites-medicales/deux-fois-moins-cheres-en-cooperative-que-dans-le-reseau-public-selon-une-analyse.php"
+     "date": "2026-12-04",
+     "headline": "Risque de fraude – Québec envisage d’interdire les guichets de cryptomonnaie",
+     "url": "https://www.lapresse.ca/actualites/2026-12-04/risque-de-fraude/quebec-envisage-d-interdire-les-guichets-de-cryptomonnaie.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
     }
    ]
   },
@@ -22814,63 +23342,6 @@
      "date": "2026-12-06",
      "headline": "Crise au SPVM : Québec dit avoir confiance en l’observatrice spéciale",
      "url": "https://ici.radio-canada.ca/article/info/2305207/crise-spvm-quebec-confiance-observatrice-speciale"
-    }
-   ]
-  },
-  {
-   "source": "nicolas-marceau",
-   "target": "pspp",
-   "weight": 10,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Conseil des ministres : de l’expérience aux postes clés",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
-    },
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
-     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-05",
-     "headline": "Budget fédéral : Québec « exige » 690 M$ pour les services offerts aux demandeurs d’asile",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298350/budget-canada-2026-quebec-demandeur-asile"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Il manque 65 milliards de dollars au PQI, selon le ministre Nicolas Marceau",
-     "url": "https://ici.radio-canada.ca/article/info/2301346/plan-quebecois-infrastructures-pqi-marceau"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Québec limitera la hausse de tarifs prévue dans les garderies subventionnées",
-     "url": "https://ici.radio-canada.ca/article/info/2301492/garderies-subventionnees-quebec-prix-hausse"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Infrastructures: Paul St-Pierre Plamondon laisse entrevoir un répit pour les villes",
-     "url": "https://www.noovo.info/nouvelles/politique/article/infrastructures-paul-st-pierre-plamondon-laisse-entrevoir-un-repit-pour-les-villes/"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Pour venir en aide aux villes – Un fonds d’infrastructure pour récompenser les « bons élèves », annonce Québec",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-26/pour-venir-en-aide-aux-villes/un-fonds-d-infrastructure-pour-recompenser-les-bons-eleves-annonce-quebec.php"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Risque de fraude – Québec envisage d’interdire les guichets de cryptomonnaie",
-     "url": "https://www.lapresse.ca/actualites/2026-12-04/risque-de-fraude/quebec-envisage-d-interdire-les-guichets-de-cryptomonnaie.php"
     }
    ]
   },
@@ -23271,6 +23742,53 @@
    ]
   },
   {
+   "source": "christine-frechette",
+   "target": "pspp",
+   "weight": 8,
+   "stories": [
+    {
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Haute fonction publique – St-Pierre Plamondon nomme deux proches de Fréchette et donne un coup de balai",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/haute-fonction-publique/st-pierre-plamondon-nomme-deux-proches-de-frechette-et-donne-un-coup-de-balai.php"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
+     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Québec rénovera sa principale prison pour femmes plutôt que d’en construire une nouvelle",
+     "url": "https://ici.radio-canada.ca/article/info/2304705/prison-leclerc-femmes-renovations"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
+     "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Des centaines d’« orphelins » du PEQ réclament la réouverture du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2305305/programme-experience-quebecoise-immigration-manifestation"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
+    }
+   ]
+  },
+  {
    "source": "cour-superieure",
    "target": "pspp",
    "weight": 8,
@@ -23365,6 +23883,53 @@
    ]
   },
   {
+   "source": "nicolas-marceau",
+   "target": "pq",
+   "weight": 8,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Conseil des ministres : de l’expérience aux postes clés",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Mise à jour économique – Une mégadéduction fédérale donne des « maux de tête » aux péquistes",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/mise-a-jour-economique/une-megadeduction-federale-donne-des-maux-de-tete-aux-pequistes.php"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Il manque 65 milliards de dollars au PQI, selon le ministre Nicolas Marceau",
+     "url": "https://ici.radio-canada.ca/article/info/2301346/plan-quebecois-infrastructures-pqi-marceau"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Trou de 65 milliards dans les infrastructures – Québec annonce la fin des « belles écoles » de Legault",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-18/trou-de-65-milliards-dans-les-infrastructures/quebec-annonce-la-fin-des-belles-ecoles-de-legault.php"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Québec limitera la hausse de tarifs prévue dans les garderies subventionnées",
+     "url": "https://ici.radio-canada.ca/article/info/2301492/garderies-subventionnees-quebec-prix-hausse"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
+    }
+   ]
+  },
+  {
    "source": "pcq",
    "target": "qs",
    "weight": 8,
@@ -23455,48 +24020,6 @@
      "date": "2026-11-22",
      "headline": "Allégations de racisme au poste 39 – Deux ex-policiers du SPVM accusés au criminel",
      "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-21/allegations-de-racisme-au-poste-39/deux-ex-policiers-du-spvm-accuses-au-criminel.php"
-    }
-   ]
-  },
-  {
-   "source": "christine-frechette",
-   "target": "pspp",
-   "weight": 7,
-   "stories": [
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Haute fonction publique – St-Pierre Plamondon nomme deux proches de Fréchette et donne un coup de balai",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/haute-fonction-publique/st-pierre-plamondon-nomme-deux-proches-de-frechette-et-donne-un-coup-de-balai.php"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
-     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
-     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Québec rénovera sa principale prison pour femmes plutôt que d’en construire une nouvelle",
-     "url": "https://ici.radio-canada.ca/article/info/2304705/prison-leclerc-femmes-renovations"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
-     "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Des centaines d’« orphelins » du PEQ réclament la réouverture du programme",
-     "url": "https://ici.radio-canada.ca/article/info/2305305/programme-experience-quebecoise-immigration-manifestation"
     }
    ]
   },
@@ -23627,6 +24150,48 @@
    ]
   },
   {
+   "source": "eric-duhaime",
+   "target": "pcq",
+   "weight": 7,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Éric Duhaime annonce trois nominations avant la rentrée parlementaire",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/eric-duhaime-annonce-trois-nominations-avant-la-rentree-parlementaire.php"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
+     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
+     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
+    }
+   ]
+  },
+  {
    "source": "hydro-quebec",
    "target": "stephane-paquet",
    "weight": 7,
@@ -23707,48 +24272,6 @@
      "date": "2026-11-08",
      "headline": "Monarchie : plutôt que l’abolition, la « démonarchisation » progressive?",
      "url": "https://ici.radio-canada.ca/nouvelle/2299108/demonarchisation-quebec-monarchie-canada"
-    }
-   ]
-  },
-  {
-   "source": "nicolas-marceau",
-   "target": "pq",
-   "weight": 7,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Conseil des ministres : de l’expérience aux postes clés",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
-    },
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Mise à jour économique – Une mégadéduction fédérale donne des « maux de tête » aux péquistes",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/mise-a-jour-economique/une-megadeduction-federale-donne-des-maux-de-tete-aux-pequistes.php"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Il manque 65 milliards de dollars au PQI, selon le ministre Nicolas Marceau",
-     "url": "https://ici.radio-canada.ca/article/info/2301346/plan-quebecois-infrastructures-pqi-marceau"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Trou de 65 milliards dans les infrastructures – Québec annonce la fin des « belles écoles » de Legault",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-18/trou-de-65-milliards-dans-les-infrastructures/quebec-annonce-la-fin-des-belles-ecoles-de-legault.php"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Québec limitera la hausse de tarifs prévue dans les garderies subventionnées",
-     "url": "https://ici.radio-canada.ca/article/info/2301492/garderies-subventionnees-quebec-prix-hausse"
     }
    ]
   },
@@ -24282,43 +24805,6 @@
      "date": "2026-12-03",
      "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
      "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
-    }
-   ]
-  },
-  {
-   "source": "eric-duhaime",
-   "target": "pcq",
-   "weight": 6,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Éric Duhaime annonce trois nominations avant la rentrée parlementaire",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/eric-duhaime-annonce-trois-nominations-avant-la-rentree-parlementaire.php"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
-     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
-     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
     }
    ]
   },
@@ -25525,6 +26011,38 @@
    ]
   },
   {
+   "source": "pspp",
+   "target": "tony-wakeham",
+   "weight": 5,
+   "stories": [
+    {
+     "date": "2026-10-31",
+     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
+     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
+     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
+     "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
+    }
+   ]
+  },
+  {
    "source": "alain-therrien",
    "target": "assemblee-nationale",
    "weight": 4,
@@ -25548,6 +26066,33 @@
      "date": "2026-12-05",
      "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
      "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
+    }
+   ]
+  },
+  {
+   "source": "alain-therrien",
+   "target": "eric-duhaime",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
+     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
     }
    ]
   },
@@ -25850,6 +26395,33 @@
   },
   {
    "source": "caq",
+   "target": "christine-frechette",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Haute fonction publique – St-Pierre Plamondon nomme deux proches de Fréchette et donne un coup de balai",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/haute-fonction-publique/st-pierre-plamondon-nomme-deux-proches-de-frechette-et-donne-un-coup-de-balai.php"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
+     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
+    }
+   ]
+  },
+  {
+   "source": "caq",
    "target": "eric-duhaime",
    "weight": 4,
    "stories": [
@@ -25872,6 +26444,33 @@
      "date": "2026-12-06",
      "headline": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
      "url": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec"
+    }
+   ]
+  },
+  {
+   "source": "caq",
+   "target": "nicolas-marceau",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-11-04",
+     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Il manque 65 milliards de dollars au PQI, selon le ministre Nicolas Marceau",
+     "url": "https://ici.radio-canada.ca/article/info/2301346/plan-quebecois-infrastructures-pqi-marceau"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Québec limitera la hausse de tarifs prévue dans les garderies subventionnées",
+     "url": "https://ici.radio-canada.ca/article/info/2301492/garderies-subventionnees-quebec-prix-hausse"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
     }
    ]
   },
@@ -26061,6 +26660,33 @@
      "date": "2026-11-16",
      "headline": "Entrevue avec la ministre de la Santé – La haute direction de Santé Québec sera abolie",
      "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/entrevue-avec-la-ministre-de-la-sante/la-haute-direction-de-sante-quebec-sera-abolie.php"
+    }
+   ]
+  },
+  {
+   "source": "christine-frechette",
+   "target": "pq",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Haute fonction publique – St-Pierre Plamondon nomme deux proches de Fréchette et donne un coup de balai",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/haute-fonction-publique/st-pierre-plamondon-nomme-deux-proches-de-frechette-et-donne-un-coup-de-balai.php"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
+     "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
     }
    ]
   },
@@ -26875,33 +27501,6 @@
    ]
   },
   {
-   "source": "pspp",
-   "target": "tony-wakeham",
-   "weight": 4,
-   "stories": [
-    {
-     "date": "2026-10-31",
-     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
-     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
-     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
-     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
-     "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
-    }
-   ]
-  },
-  {
    "source": "spvm",
    "target": "ville-montreal",
    "weight": 4,
@@ -27001,28 +27600,6 @@
   },
   {
    "source": "alain-therrien",
-   "target": "eric-duhaime",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
-     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
-    }
-   ]
-  },
-  {
-   "source": "alain-therrien",
    "target": "hydro-quebec",
    "weight": 3,
    "stories": [
@@ -27062,6 +27639,28 @@
      "date": "2026-10-24",
      "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
      "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
+    }
+   ]
+  },
+  {
+   "source": "alain-therrien",
+   "target": "pcq",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
+     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
     }
    ]
   },
@@ -27551,28 +28150,6 @@
   },
   {
    "source": "caq",
-   "target": "christine-frechette",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Haute fonction publique – St-Pierre Plamondon nomme deux proches de Fréchette et donne un coup de balai",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/haute-fonction-publique/st-pierre-plamondon-nomme-deux-proches-de-frechette-et-donne-un-coup-de-balai.php"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
-     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
-    }
-   ]
-  },
-  {
-   "source": "caq",
    "target": "francois-legault",
    "weight": 3,
    "stories": [
@@ -27612,28 +28189,6 @@
      "date": "2026-12-05",
      "headline": "Le provincial a remboursé le RTC pour les travaux du garage Newton",
      "url": "https://ici.radio-canada.ca/article/info/2305133/garage-newton-rtc-remboursement-gouvernement"
-    }
-   ]
-  },
-  {
-   "source": "caq",
-   "target": "nicolas-marceau",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-11-04",
-     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Il manque 65 milliards de dollars au PQI, selon le ministre Nicolas Marceau",
-     "url": "https://ici.radio-canada.ca/article/info/2301346/plan-quebecois-infrastructures-pqi-marceau"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Québec limitera la hausse de tarifs prévue dans les garderies subventionnées",
-     "url": "https://ici.radio-canada.ca/article/info/2301492/garderies-subventionnees-quebec-prix-hausse"
     }
    ]
   },
@@ -27805,28 +28360,6 @@
      "date": "2026-11-28",
      "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
      "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
-     "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
-    }
-   ]
-  },
-  {
-   "source": "christine-frechette",
-   "target": "pq",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Haute fonction publique – St-Pierre Plamondon nomme deux proches de Fréchette et donne un coup de balai",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/haute-fonction-publique/st-pierre-plamondon-nomme-deux-proches-de-frechette-et-donne-un-coup-de-balai.php"
     },
     {
      "date": "2026-12-04",
@@ -28958,6 +29491,28 @@
    ]
   },
   {
+   "source": "marie-karlynn-laflamme",
+   "target": "monsef-derraji",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Cabinet fantôme libéral : Charles Milliard choisit l’expérience pour affronter le PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295224/parti-liberal-charles-milliard-cabinet-fantome"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Hôtel-Dieu de Lévis : l’abolition de postes aux soins palliatifs crée des remous",
+     "url": "https://ici.radio-canada.ca/article/info/2300494/hotel-dieux-levis-abolition-soins-palliatifs-remous"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Service d’hémodialyse à Dolbeau : Québec maintient sa décision malgré les critiques",
+     "url": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement"
+    }
+   ]
+  },
+  {
    "source": "marie-pierre-charland",
    "target": "plq",
    "weight": 3,
@@ -29020,6 +29575,28 @@
      "date": "2026-11-27",
      "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
      "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
+    }
+   ]
+  },
+  {
+   "source": "monsef-derraji",
+   "target": "sante-quebec",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Cabinet fantôme libéral : Charles Milliard choisit l’expérience pour affronter le PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295224/parti-liberal-charles-milliard-cabinet-fantome"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Hôtel-Dieu de Lévis : l’abolition de postes aux soins palliatifs crée des remous",
+     "url": "https://ici.radio-canada.ca/article/info/2300494/hotel-dieux-levis-abolition-soins-palliatifs-remous"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Service d’hémodialyse à Dolbeau : Québec maintient sa décision malgré les critiques",
+     "url": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement"
     }
    ]
   },
@@ -29174,6 +29751,28 @@
      "date": "2026-12-02",
      "headline": "Le Sommet sur l’itinérance aura lieu les 15 et 16 avril 2027 à Québec",
      "url": "https://ici.radio-canada.ca/article/info/2304409/sommet-itinerance-quebec-15-16-avril"
+    }
+   ]
+  },
+  {
+   "source": "pcq",
+   "target": "pspp",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-11-10",
+     "headline": "PSPP nomme une conseillère spéciale pour épauler Nicolas Girard",
+     "url": "https://ici.radio-canada.ca/article/info/2299500/stephanie-martin-conseillere-speciale-capitale-nationale"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
+     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
     }
    ]
   },
@@ -29520,23 +30119,6 @@
      "date": "2026-11-03",
      "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
      "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    }
-   ]
-  },
-  {
-   "source": "alain-therrien",
-   "target": "pcq",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
-     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
     }
    ]
   },
@@ -29967,6 +30549,23 @@
   },
   {
    "source": "bape",
+   "target": "jean-pellerin",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-11",
+     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
+    }
+   ]
+  },
+  {
+   "source": "bape",
    "target": "melccfp",
    "weight": 2,
    "stories": [
@@ -29979,6 +30578,23 @@
      "date": "2026-11-12",
      "headline": "Vers un décret pour le projet Horne 5 de Falco?",
      "url": "https://ici.radio-canada.ca/article/info/2299975/mine-rouyn-noranda-falco-horne5"
+    }
+   ]
+  },
+  {
+   "source": "bape",
+   "target": "tes-canada",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-11",
+     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
     }
    ]
   },
@@ -31220,6 +31836,23 @@
      "date": "2026-11-08",
      "headline": "Fady Dagher visé par des plaintes internes, le ministre de la Sécurité intérieure réagit",
      "url": "https://ici.radio-canada.ca/nouvelle/2298956/fady-dagher-plaintes-spvm"
+    }
+   ]
+  },
+  {
+   "source": "commissaire-lobbyisme",
+   "target": "jean-francois-routhier",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Le Commissaire au lobbyisme du Québec met fin au « bar ouvert » postélectoral",
+     "url": "https://ici.radio-canada.ca/nouvelle/2291328/commissaire-lobbyisme-quebec-bar-ouvert"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
     }
    ]
   },
@@ -32822,6 +33455,23 @@
    ]
   },
   {
+   "source": "jean-pellerin",
+   "target": "tes-canada",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-11",
+     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
+    }
+   ]
+  },
+  {
    "source": "joel-arseneau",
    "target": "nicolas-marceau",
    "weight": 2,
@@ -33095,23 +33745,6 @@
   },
   {
    "source": "marie-karlynn-laflamme",
-   "target": "monsef-derraji",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Cabinet fantôme libéral : Charles Milliard choisit l’expérience pour affronter le PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295224/parti-liberal-charles-milliard-cabinet-fantome"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Hôtel-Dieu de Lévis : l’abolition de postes aux soins palliatifs crée des remous",
-     "url": "https://ici.radio-canada.ca/article/info/2300494/hotel-dieux-levis-abolition-soins-palliatifs-remous"
-    }
-   ]
-  },
-  {
-   "source": "marie-karlynn-laflamme",
    "target": "msss",
    "weight": 2,
    "stories": [
@@ -33350,6 +33983,23 @@
   },
   {
    "source": "meganne-perry-melancon",
+   "target": "ministere-famille",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Les garderies familiales pâtissent elles aussi des défaillances d’un portail mis en place par Québec",
+     "url": "https://www.ledevoir.com/actualites/education/1030520/garderies-familiales-patissent-elles-aussi-defaillances-portail-mis-place-quebec"
+    }
+   ]
+  },
+  {
+   "source": "meganne-perry-melancon",
    "target": "nicolas-marceau",
    "weight": 2,
    "stories": [
@@ -33451,6 +34101,40 @@
    ]
   },
   {
+   "source": "ministere-finances-quebec",
+   "target": "pspp",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
+    }
+   ]
+  },
+  {
+   "source": "ministere-finances-quebec",
+   "target": "tony-wakeham",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
+    }
+   ]
+  },
+  {
    "source": "mobilite-infra-quebec",
    "target": "renee-amilcar",
    "weight": 2,
@@ -33487,23 +34171,6 @@
   {
    "source": "monsef-derraji",
    "target": "plq",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Cabinet fantôme libéral : Charles Milliard choisit l’expérience pour affronter le PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295224/parti-liberal-charles-milliard-cabinet-fantome"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Hôtel-Dieu de Lévis : l’abolition de postes aux soins palliatifs crée des remous",
-     "url": "https://ici.radio-canada.ca/article/info/2300494/hotel-dieux-levis-abolition-soins-palliatifs-remous"
-    }
-   ]
-  },
-  {
-   "source": "monsef-derraji",
-   "target": "sante-quebec",
    "weight": 2,
    "stories": [
     {
@@ -33872,23 +34539,6 @@
      "date": "2026-11-02",
      "headline": "Rencontre Québec-Ottawa | Paul St-Pierre Plamondon accepte l’invitation de Mark Carney",
      "url": "https://www.lapresse.ca/actualites/politique/2026-11-01/rencontre-quebec-ottawa/paul-st-pierre-plamondon-accepte-l-invitation-de-mark-carney.php"
-    }
-   ]
-  },
-  {
-   "source": "pcq",
-   "target": "pspp",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-11-10",
-     "headline": "PSPP nomme une conseillère spéciale pour épauler Nicolas Girard",
-     "url": "https://ici.radio-canada.ca/article/info/2299500/stephanie-martin-conseillere-speciale-capitale-nationale"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
-     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
     }
    ]
   },
@@ -34501,6 +35151,23 @@
      "date": "2026-12-03",
      "headline": "GNL vers l’Europe – Ottawa et l’UE cherchent la meilleure route pendant que Québec reste à quai",
      "url": "https://www.lapresse.ca/affaires/economie/2026-12-03/gnl-vers-l-europe/ottawa-et-l-ue-cherchent-la-meilleure-route-pendant-que-quebec-reste-a-quai.php"
+    }
+   ]
+  },
+  {
+   "source": "valerie-plante",
+   "target": "ville-montreal",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-14",
+     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
+     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
     }
    ]
   },
@@ -35854,6 +36521,54 @@
    ]
   },
   {
+   "source": "alex-boissonneault",
+   "target": "conseil-federation",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
+    }
+   ]
+  },
+  {
+   "source": "alex-boissonneault",
+   "target": "ministere-finances-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
+    }
+   ]
+  },
+  {
+   "source": "alex-boissonneault",
+   "target": "pspp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
+    }
+   ]
+  },
+  {
+   "source": "alex-boissonneault",
+   "target": "tony-wakeham",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
+    }
+   ]
+  },
+  {
    "source": "alex-perreault",
    "target": "caq",
    "weight": 1,
@@ -37134,6 +37849,54 @@
      "date": "2026-12-06",
      "headline": "Un manque à gagner de 8,1 M$ dans le budget du RTC",
      "url": "https://ici.radio-canada.ca/article/info/2305015/rtc-budget-financement"
+    }
+   ]
+  },
+  {
+   "source": "antoine-morissette",
+   "target": "bape",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
+    }
+   ]
+  },
+  {
+   "source": "antoine-morissette",
+   "target": "cptaq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
+    }
+   ]
+  },
+  {
+   "source": "antoine-morissette",
+   "target": "jean-pellerin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
+    }
+   ]
+  },
+  {
+   "source": "antoine-morissette",
+   "target": "tes-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
     }
    ]
   },
@@ -38651,6 +39414,18 @@
   },
   {
    "source": "bape",
+   "target": "cptaq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
+    }
+   ]
+  },
+  {
+   "source": "bape",
    "target": "etienne-grandmont",
    "weight": 1,
    "stories": [
@@ -38682,18 +39457,6 @@
      "date": "2026-10-24",
      "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
      "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
-    }
-   ]
-  },
-  {
-   "source": "bape",
-   "target": "jean-pellerin",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-11",
-     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
-     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
     }
    ]
   },
@@ -38754,18 +39517,6 @@
      "date": "2026-10-29",
      "headline": "Terminal de conteneurs : le PQ appelé à déclencher un BAPE « au plus vite »",
      "url": "https://ici.radio-canada.ca/nouvelle/2296467/bape-qsl-terminal-conteneurs-quebec-solidaire"
-    }
-   ]
-  },
-  {
-   "source": "bape",
-   "target": "tes-canada",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-11",
-     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
-     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
     }
    ]
   },
@@ -39438,6 +40189,30 @@
      "date": "2026-12-02",
      "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
      "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
+    }
+   ]
+  },
+  {
+   "source": "bicha-ngo",
+   "target": "investissement-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Investissement Québec a déployé 4 G$ pour aider les PME à être plus productives",
+     "url": "https://www.noovo.info/nouvelles/economie/article/investissement-quebec-a-deploye-4-g-pour-aider-les-pme-a-etre-plus-productives/"
+    }
+   ]
+  },
+  {
+   "source": "bicha-ngo",
+   "target": "statistique-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Investissement Québec a déployé 4 G$ pour aider les PME à être plus productives",
+     "url": "https://www.noovo.info/nouvelles/economie/article/investissement-quebec-a-deploye-4-g-pour-aider-les-pme-a-etre-plus-productives/"
     }
    ]
   },
@@ -40403,6 +41178,30 @@
   },
   {
    "source": "camille-pellerin-forget",
+   "target": "commissaire-lobbyisme",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
+   "source": "camille-pellerin-forget",
+   "target": "denis-gallant",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
+   "source": "camille-pellerin-forget",
    "target": "dpcp",
    "weight": 1,
    "stories": [
@@ -40422,6 +41221,18 @@
      "date": "2026-12-01",
      "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
      "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
+    }
+   ]
+  },
+  {
+   "source": "camille-pellerin-forget",
+   "target": "jean-francois-routhier",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
     }
    ]
   },
@@ -40499,6 +41310,18 @@
   },
   {
    "source": "camille-pellerin-forget",
+   "target": "saaq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
+   "source": "camille-pellerin-forget",
    "target": "sante-quebec",
    "weight": 1,
    "stories": [
@@ -40506,6 +41329,18 @@
      "date": "2026-12-06",
      "headline": "Voies de fait sur un ado en ressource intermédiaire : les réactions fusent",
      "url": "https://ici.radio-canada.ca/article/info/2305292/violence-dpj-sante-quebec-lac-saint-jean-plainte-police"
+    }
+   ]
+  },
+  {
+   "source": "camille-pellerin-forget",
+   "target": "sap-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
     }
    ]
   },
@@ -42935,6 +43770,18 @@
   },
   {
    "source": "christine-frechette",
+   "target": "nicolas-marceau",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ veut financer la sécurité alimentaire en ramenant une taxe sur des aliments",
+     "url": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie"
+    }
+   ]
+  },
+  {
+   "source": "christine-frechette",
    "target": "nl-hydro",
    "weight": 1,
    "stories": [
@@ -43871,6 +44718,18 @@
   },
   {
    "source": "commissaire-lobbyisme",
+   "target": "denis-gallant",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
+   "source": "commissaire-lobbyisme",
    "target": "etienne-alexandre-beauregard",
    "weight": 1,
    "stories": [
@@ -43883,13 +44742,25 @@
   },
   {
    "source": "commissaire-lobbyisme",
-   "target": "jean-francois-routhier",
+   "target": "saaq",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-10-21",
-     "headline": "Le Commissaire au lobbyisme du Québec met fin au « bar ouvert » postélectoral",
-     "url": "https://ici.radio-canada.ca/nouvelle/2291328/commissaire-lobbyisme-quebec-bar-ouvert"
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
+   "source": "commissaire-lobbyisme",
+   "target": "sap-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
     }
    ]
   },
@@ -44118,6 +44989,42 @@
      "date": "2026-11-03",
      "headline": "Départs hâtifs et primes de départ: coup de balai dans la haute fonction publique",
      "url": "https://www.journaldequebec.com/2026/11/03/departs-hatifs-et-primes-de-depart-coup-de-balai-dans-la-haute-fonction-publique"
+    }
+   ]
+  },
+  {
+   "source": "conseil-federation",
+   "target": "ministere-finances-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
+    }
+   ]
+  },
+  {
+   "source": "conseil-federation",
+   "target": "pspp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
+    }
+   ]
+  },
+  {
+   "source": "conseil-federation",
+   "target": "tony-wakeham",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Le PQ juge que le Conseil de la fédération a une «obligation de résultat»",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/"
     }
    ]
   },
@@ -45671,6 +46578,18 @@
   },
   {
    "source": "cptaq",
+   "target": "jean-pellerin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
+    }
+   ]
+  },
+  {
+   "source": "cptaq",
    "target": "martin-caron",
    "weight": 1,
    "stories": [
@@ -45726,6 +46645,18 @@
      "date": "2026-12-02",
      "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
      "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
+    }
+   ]
+  },
+  {
+   "source": "cptaq",
+   "target": "tes-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
     }
    ]
   },
@@ -46942,6 +47873,42 @@
    ]
   },
   {
+   "source": "denis-gallant",
+   "target": "jean-francois-routhier",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
+   "source": "denis-gallant",
+   "target": "saaq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
+   "source": "denis-gallant",
+   "target": "sap-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
    "source": "denis-laflamme",
    "target": "hydro-quebec",
    "weight": 1,
@@ -47406,6 +48373,54 @@
      "date": "2026-12-06",
      "headline": "Voies de fait sur un ado en ressource intermédiaire : les réactions fusent",
      "url": "https://ici.radio-canada.ca/article/info/2305292/violence-dpj-sante-quebec-lac-saint-jean-plainte-police"
+    }
+   ]
+  },
+  {
+   "source": "ebc",
+   "target": "suez",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
+    }
+   ]
+  },
+  {
+   "source": "ebc",
+   "target": "valerie-plante",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
+    }
+   ]
+  },
+  {
+   "source": "ebc",
+   "target": "veolia",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
+    }
+   ]
+  },
+  {
+   "source": "ebc",
+   "target": "ville-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
     }
    ]
   },
@@ -49354,6 +50369,30 @@
    ]
   },
   {
+   "source": "fipeq-csq",
+   "target": "meganne-perry-melancon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Les garderies familiales pâtissent elles aussi des défaillances d’un portail mis en place par Québec",
+     "url": "https://www.ledevoir.com/actualites/education/1030520/garderies-familiales-patissent-elles-aussi-defaillances-portail-mis-place-quebec"
+    }
+   ]
+  },
+  {
+   "source": "fipeq-csq",
+   "target": "ministere-famille",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Les garderies familiales pâtissent elles aussi des défaillances d’un portail mis en place par Québec",
+     "url": "https://www.ledevoir.com/actualites/education/1030520/garderies-familiales-patissent-elles-aussi-defaillances-portail-mis-place-quebec"
+    }
+   ]
+  },
+  {
    "source": "fiq-spsca",
    "target": "hotel-dieu-levis",
    "weight": 1,
@@ -49470,6 +50509,42 @@
      "date": "2026-10-31",
      "headline": "Mobilisation à Victoriaville pour le maintien des services en santé",
      "url": "https://ici.radio-canada.ca/nouvelle/2296929/victoriaville-medecin-hotel-dieu-mobilisation"
+    }
+   ]
+  },
+  {
+   "source": "fondation-centre-maria-chapdelaine",
+   "target": "marie-karlynn-laflamme",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Service d’hémodialyse à Dolbeau : Québec maintient sa décision malgré les critiques",
+     "url": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement"
+    }
+   ]
+  },
+  {
+   "source": "fondation-centre-maria-chapdelaine",
+   "target": "monsef-derraji",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Service d’hémodialyse à Dolbeau : Québec maintient sa décision malgré les critiques",
+     "url": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement"
+    }
+   ]
+  },
+  {
+   "source": "fondation-centre-maria-chapdelaine",
+   "target": "sante-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Service d’hémodialyse à Dolbeau : Québec maintient sa décision malgré les critiques",
+     "url": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement"
     }
    ]
   },
@@ -51054,6 +52129,18 @@
      "date": "2026-11-02",
      "headline": "Gisement d’or Windfall | Feu vert à un projet de 3 milliards",
      "url": "https://www.lapresse.ca/affaires/2026-11-02/gisement-d-or-windfall/feu-vert-a-un-projet-de-3-milliards.php"
+    }
+   ]
+  },
+  {
+   "source": "google",
+   "target": "hydro-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Google, other industry actors prepare to face Hydro-Québec in data centres hearing",
+     "url": "https://globalnews.ca/news/12181692/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/"
     }
    ]
   },
@@ -53003,6 +54090,18 @@
   },
   {
    "source": "investissement-quebec",
+   "target": "statistique-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Investissement Québec a déployé 4 G$ pour aider les PME à être plus productives",
+     "url": "https://www.noovo.info/nouvelles/economie/article/investissement-quebec-a-deploye-4-g-pour-aider-les-pme-a-etre-plus-productives/"
+    }
+   ]
+  },
+  {
+   "source": "investissement-quebec",
    "target": "ultium-cam",
    "weight": 1,
    "stories": [
@@ -53926,6 +55025,30 @@
    ]
   },
   {
+   "source": "jean-francois-routhier",
+   "target": "saaq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
+   "source": "jean-francois-routhier",
+   "target": "sap-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
    "source": "jean-herbert",
    "target": "upac",
    "weight": 1,
@@ -54000,18 +55123,6 @@
   {
    "source": "jean-pellerin",
    "target": "melccfp",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-11",
-     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
-     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
-    }
-   ]
-  },
-  {
-   "source": "jean-pellerin",
-   "target": "tes-canada",
    "weight": 1,
    "stories": [
     {
@@ -57479,18 +58590,6 @@
   },
   {
    "source": "meganne-perry-melancon",
-   "target": "ministere-famille",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-28",
-     "headline": "Les garderies subventionnées réclament plus d’équité avec les CPE",
-     "url": "https://ici.radio-canada.ca/article/info/2303432/garderies-cpe-equite-finances"
-    }
-   ]
-  },
-  {
-   "source": "meganne-perry-melancon",
    "target": "mtmd",
    "weight": 1,
    "stories": [
@@ -58002,30 +59101,6 @@
      "date": "2026-11-24",
      "headline": "85 000$ en essence, épicerie et vacances sur le bras du CPE",
      "url": "https://www.journaldemontreal.com/2026/11/23/85-000--en-essence-epicerie-et-vacances-sur-le-bras-du-cpe"
-    }
-   ]
-  },
-  {
-   "source": "ministere-finances-quebec",
-   "target": "pspp",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-28",
-     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
-     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
-    }
-   ]
-  },
-  {
-   "source": "ministere-finances-quebec",
-   "target": "tony-wakeham",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-28",
-     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
-     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
     }
    ]
   },
@@ -60947,6 +62022,18 @@
   },
   {
    "source": "saaq",
+   "target": "sap-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    }
+   ]
+  },
+  {
+   "source": "saaq",
    "target": "saq",
    "weight": 1,
    "stories": [
@@ -61654,6 +62741,42 @@
    ]
   },
   {
+   "source": "suez",
+   "target": "valerie-plante",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
+    }
+   ]
+  },
+  {
+   "source": "suez",
+   "target": "veolia",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
+    }
+   ]
+  },
+  {
+   "source": "suez",
+   "target": "ville-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
+    }
+   ]
+  },
+  {
    "source": "sylvain-lambert",
    "target": "umq",
    "weight": 1,
@@ -61787,13 +62910,25 @@
   },
   {
    "source": "valerie-plante",
+   "target": "veolia",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
+    }
+   ]
+  },
+  {
+   "source": "veolia",
    "target": "ville-montreal",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-11-14",
-     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
-     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
     }
    ]
   },

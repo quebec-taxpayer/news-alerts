@@ -4169,6 +4169,77 @@
    "aliases": [
     "AMDEQ"
    ]
+  },
+  "sap-canada": {
+   "name": "SAP Canada",
+   "type": "organization",
+   "aliases": [
+    "SAP Canada inc.",
+    "SAP"
+   ]
+  },
+  "denis-gallant": {
+   "name": "Denis Gallant",
+   "type": "person",
+   "aliases": [
+    "commissaire Gallant"
+   ]
+  },
+  "fipeq-csq": {
+   "name": "Fédération des intervenantes en petite enfance du Québec",
+   "type": "organization",
+   "aliases": [
+    "FIPEQ-CSQ"
+   ]
+  },
+  "bicha-ngo": {
+   "name": "Bicha Ngo",
+   "type": "person",
+   "aliases": []
+  },
+  "google": {
+   "name": "Google",
+   "type": "organization",
+   "aliases": []
+  },
+  "antoine-morissette": {
+   "name": "Antoine Morissette",
+   "type": "person",
+   "aliases": []
+  },
+  "veolia": {
+   "name": "Veolia",
+   "type": "organization",
+   "aliases": [
+    "Veolia Canada"
+   ]
+  },
+  "ebc": {
+   "name": "EBC",
+   "type": "organization",
+   "aliases": []
+  },
+  "suez": {
+   "name": "Suez",
+   "type": "organization",
+   "aliases": []
+  },
+  "alex-boissonneault": {
+   "name": "Alex Boissonneault",
+   "type": "person",
+   "aliases": []
+  },
+  "conseil-federation": {
+   "name": "Conseil de la fédération",
+   "type": "organization",
+   "aliases": [
+    "Council of the Federation"
+   ]
+  },
+  "fondation-centre-maria-chapdelaine": {
+   "name": "Fondation du Centre Maria-Chapdelaine",
+   "type": "organization",
+   "aliases": []
   }
  },
  "stories": [
@@ -6730,7 +6801,9 @@
     "jean-pellerin",
     "melccfp"
    ],
-   "dossiers": []
+   "dossiers": [
+    "tes-canada"
+   ]
   },
   {
    "match": "https://ici.radio-canada.ca/article/info/2299729/csn-kenogami-domtar-usine-centrales",
@@ -9696,6 +9769,126 @@
     "amdeq"
    ],
    "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette",
+   "entities": [
+    "saaq",
+    "commissaire-lobbyisme",
+    "jean-francois-routhier",
+    "sap-canada",
+    "denis-gallant",
+    "camille-pellerin-forget"
+   ],
+   "dossiers": [
+    "saaqclic",
+    "it-procurement"
+   ]
+  },
+  {
+   "match": "https://www.ledevoir.com/actualites/education/1030520/garderies-familiales-patissent-elles-aussi-defaillances-portail-mis-place-quebec",
+   "entities": [
+    "fipeq-csq",
+    "meganne-perry-melancon",
+    "ministere-famille"
+   ],
+   "dossiers": [
+    "it-procurement"
+   ]
+  },
+  {
+   "match": "https://www.noovo.info/nouvelles/economie/article/investissement-quebec-a-deploye-4-g-pour-aider-les-pme-a-etre-plus-productives/",
+   "entities": [
+    "investissement-quebec",
+    "bicha-ngo",
+    "statistique-canada"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://globalnews.ca/news/12181692/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/",
+   "entities": [
+    "hydro-quebec",
+    "google"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir",
+   "entities": [
+    "tes-canada",
+    "bape",
+    "jean-pellerin",
+    "antoine-morissette",
+    "cptaq"
+   ],
+   "dossiers": [
+    "tes-canada"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php",
+   "entities": [
+    "veolia",
+    "ebc",
+    "suez",
+    "ville-montreal",
+    "valerie-plante"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.ledevoir.com/politique/quebec/1030586/pq-veut-abolir-baisse-taxe-caq-certains-aliments-epicerie",
+   "entities": [
+    "pspp",
+    "pq",
+    "caq",
+    "christine-frechette",
+    "nicolas-marceau"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus",
+   "entities": [
+    "eric-duhaime",
+    "pcq",
+    "pspp",
+    "alain-therrien"
+   ],
+   "dossiers": [
+    "public-pay-top"
+   ]
+  },
+  {
+   "match": "https://www.noovo.info/nouvelles/politique/article/le-conseil-de-la-federation-doit-demontrer-son-utilite-selon-paul-st-pierre-plamondon/",
+   "entities": [
+    "pspp",
+    "alex-boissonneault",
+    "tony-wakeham",
+    "ministere-finances-quebec",
+    "conseil-federation"
+   ],
+   "dossiers": [
+    "pq-transition",
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement",
+   "entities": [
+    "marie-karlynn-laflamme",
+    "sante-quebec",
+    "monsef-derraji",
+    "fondation-centre-maria-chapdelaine"
+   ],
+   "dossiers": [
+    "sante-quebec"
+   ]
   }
  ]
 }

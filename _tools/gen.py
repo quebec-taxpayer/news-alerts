@@ -82,7 +82,8 @@ TAGS = {"2026-10-21": ["crown-corporations"],
  "2026-12-03": ["it-digital", "crown-corporations"],
  "2026-12-04": ["it-digital", "crown-corporations"],
  "2026-12-05": ["it-digital", "procurement"],
- "2026-12-06": ["crown-corporations", "procurement"]}
+ "2026-12-06": ["crown-corporations", "procurement"],
+ "2026-12-07": ["it-digital", "crown-corporations", "procurement"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
  "2026-10-21": ("Lion Électrique : perquisition de la GRC et dossiers de l’AMF; nouveau Conseil des ministres; tarifs d’Hydro-Québec pour les centres de données.",
@@ -179,6 +180,8 @@ SUMMARY = {
                 "The Auditor General finds that 40% of ongoing IT projects are over budget or behind schedule; Quebec has reimbursed the RTC $90 million for the Newton garage; the premier opens the door to a “phase II” of the pay freeze."),
  "2026-12-06": ("Le RTC doit combler un manque à gagner de 8,1 millions $ et réclame un financement stable; le ministre Paquet veut que l’innovation locale compte dans les achats d’Hydro-Québec; Québec réitère sa confiance envers l’observatrice spéciale du poste de quartier 39.",
                 "The RTC must fill an $8.1-million shortfall and asks for stable funding; Minister Paquet wants local innovation to count in Hydro-Québec’s purchases; Quebec reiterates its confidence in the special observer for police station 39."),
+ "2026-12-07": ("Le commissaire au lobbyisme conclut que SAP a fait du lobbyisme non déclaré auprès de la SAAQ sans pouvoir conclure à une infraction; Google et d’autres critiques affrontent Hydro-Québec à la Régie sur le tarif des centres de données; une poursuite révèle des fissures dans le centre de compostage de Montréal.",
+                "The lobbying commissioner concludes that SAP carried out undeclared lobbying with the SAAQ but cannot find a breach; Google and other critics face Hydro-Québec at the Régie over the data-centre rate; a lawsuit reveals cracks in Montreal’s composting centre."),
 }
 # Section headings that are not in "FR / EN" form: explicit (FR, EN) pairs, trivial translations only.
 HEADINGS = {

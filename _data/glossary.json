@@ -626,6 +626,24 @@
     "ressource intermédiaire",
     "ressources intermédiaires"
    ]
+  },
+  {
+   "id": "lobbyiste-entreprise",
+   "term_en": "Enterprise lobbyist",
+   "term_fr": "Lobbyiste d’entreprise",
+   "def_en": "A person who, within a for-profit company, carries out lobbying activities on behalf of that company as a significant part of their job.",
+   "def_fr": "La personne qui, au sein d’une entreprise à but lucratif, exerce pour une partie importante des activités de lobbyisme pour le compte de cette entreprise.",
+   "source_en": null,
+   "source_fr": "https://lobbyisme.quebec/comprendre-le-lobbyisme/lobbyistes/",
+   "source_label": "Lobbyisme Québec",
+   "match_en": [
+    "enterprise lobbyist",
+    "enterprise lobbyists"
+   ],
+   "match_fr": [
+    "lobbyiste d’entreprise",
+    "lobbyistes d’entreprise"
+   ]
   }
  ]
 }
