@@ -83,7 +83,8 @@ TAGS = {"2026-10-21": ["crown-corporations"],
  "2026-12-04": ["it-digital", "crown-corporations"],
  "2026-12-05": ["it-digital", "procurement"],
  "2026-12-06": ["crown-corporations", "procurement"],
- "2026-12-07": ["it-digital", "crown-corporations", "procurement"]}
+ "2026-12-07": ["it-digital", "crown-corporations", "procurement"],
+        "2026-12-08": ["it-digital", "crown-corporations", "procurement"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
  "2026-10-21": ("Lion Électrique : perquisition de la GRC et dossiers de l’AMF; nouveau Conseil des ministres; tarifs d’Hydro-Québec pour les centres de données.",
@@ -182,6 +183,8 @@ SUMMARY = {
                 "The RTC must fill an $8.1-million shortfall and asks for stable funding; Minister Paquet wants local innovation to count in Hydro-Québec’s purchases; Quebec reiterates its confidence in the special observer for police station 39."),
  "2026-12-07": ("Le commissaire au lobbyisme conclut que SAP a fait du lobbyisme non déclaré auprès de la SAAQ sans pouvoir conclure à une infraction; Google et d’autres critiques affrontent Hydro-Québec à la Régie sur le tarif des centres de données; une poursuite révèle des fissures dans le centre de compostage de Montréal.",
                 "The lobbying commissioner concludes that SAP carried out undeclared lobbying with the SAAQ but cannot find a breach; Google and other critics face Hydro-Québec at the Régie over the data-centre rate; a lawsuit reveals cracks in Montreal’s composting centre."),
+ "2026-12-08": ("Les partis d’opposition pressent Québec de moderniser la loi sur le lobbyisme après l’enquête sur SAP et la SAAQ; le premier ministre maintient sa baisse de la taxe sur l’essence d’ici la mi-janvier; la SAQ a versé 8,3 millions $ en bonis en 2025-2026.",
+                "Opposition parties press Quebec to modernize the lobbying law after the SAP–SAAQ investigation; the premier maintains his gas tax cut by mid-January; the SAQ paid $8.3 million in bonuses in 2025-2026."),
 }
 # Section headings that are not in "FR / EN" form: explicit (FR, EN) pairs, trivial translations only.
 HEADINGS = {

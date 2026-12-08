@@ -4240,6 +4240,48 @@
    "name": "Fondation du Centre Maria-Chapdelaine",
    "type": "organization",
    "aliases": []
+  },
+  "maite-blanchette-vezina": {
+   "name": "Maïté Blanchette Vézina",
+   "type": "person",
+   "aliases": []
+  },
+  "marc-tanguay": {
+   "name": "Marc Tanguay",
+   "type": "person",
+   "aliases": []
+  },
+  "sqdc": {
+   "name": "Société québécoise du cannabis",
+   "type": "organization",
+   "aliases": [
+    "SQDC"
+   ]
+  },
+  "first-block": {
+   "name": "First Block",
+   "type": "organization",
+   "aliases": []
+  },
+  "sebastien-couture": {
+   "name": "Sébastien Couture",
+   "type": "person",
+   "aliases": []
+  },
+  "stoneham-tewkesbury": {
+   "name": "Municipalité des cantons unis de Stoneham-et-Tewkesbury",
+   "type": "organization",
+   "aliases": [
+    "Stoneham-et-Tewkesbury",
+    "Stoneham"
+   ]
+  },
+  "jean-philippe-marcoux": {
+   "name": "Jean-Philippe Marcoux",
+   "type": "person",
+   "aliases": [
+    "juge Marcoux"
+   ]
   }
  },
  "stories": [
@@ -9888,6 +9930,132 @@
    ],
    "dossiers": [
     "sante-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi",
+   "entities": [
+    "commissaire-lobbyisme",
+    "jean-francois-routhier",
+    "camille-pellerin-forget",
+    "sap-canada",
+    "saaq",
+    "etienne-grandmont",
+    "maite-blanchette-vezina",
+    "marc-tanguay",
+    "qs",
+    "pcq",
+    "plq",
+    "assemblee-nationale"
+   ],
+   "dossiers": [
+    "saaqclic"
+   ]
+  },
+  {
+   "match": "https://www.tvanouvelles.ca/2026/12/08/des-bonis-en-hausse-de-11--a-la-saq",
+   "entities": [
+    "saq",
+    "fcc",
+    "alain-therrien",
+    "sqdc",
+    "pq"
+   ],
+   "dossiers": [
+    "saq",
+    "public-pay-top"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305778/nouvelle-enetente-churchill-falls-rapport-experts-insatisfaits",
+   "entities": [
+    "tony-wakeham",
+    "hydro-quebec",
+    "john-hogan",
+    "pspp"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://www.noovo.info/nouvelles/politique/article/st-pierre-plamondon-se-montre-rassurant-sur-lentente-de-churchill-falls/",
+   "entities": [
+    "pspp",
+    "tony-wakeham",
+    "christine-frechette",
+    "conseil-federation",
+    "ministere-finances-quebec"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite",
+   "entities": [
+    "hydro-quebec",
+    "regie-energie",
+    "first-block",
+    "cour-superieure"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305513/projet-tes-canada-audiences-calendrier",
+   "entities": [
+    "jean-pellerin",
+    "bape",
+    "tes-canada",
+    "melccfp"
+   ],
+   "dossiers": [
+    "tes-canada"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305575/taxe-essence-quebec-promesse-pq",
+   "entities": [
+    "pspp",
+    "pq",
+    "pcq",
+    "qs",
+    "nicolas-marceau"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-07/gare-lucien-l-allier/des-marquises-flambant-neuves-qui-ont-deja-besoin-de-travaux.php",
+   "entities": [
+    "exo"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.noovo.info/regions/region-de-quebec/article/on-pousse-fort-un-peu-le-cout-dun-passage-pieton-fait-reagir-a-stoneham/",
+   "entities": [
+    "mtmd",
+    "sebastien-couture",
+    "stoneham-tewkesbury"
+   ],
+   "dossiers": [
+    "mtq-infrastructure"
+   ]
+  },
+  {
+   "match": "https://www.ledevoir.com/actualites/justice/1030685/ex-chercheur-hydro-quebec-acquitte-espionnage-economique",
+   "entities": [
+    "hydro-quebec",
+    "cour-du-quebec",
+    "jean-philippe-marcoux",
+    "grc"
+   ],
+   "dossiers": [
+    "hydro-quebec"
    ]
   }
  ]
