@@ -790,7 +790,8 @@
    "name": "Assemblée des Premières Nations Québec-Labrador",
    "type": "organization",
    "aliases": [
-    "APNQL"
+    "APNQL",
+    "Assembly of First Nations Quebec-Labrador"
    ]
   },
   "francis-verreault-paul": {
@@ -1778,7 +1779,8 @@
    "aliases": [
     "MCN",
     "ministère de la Cybersécurité et du Numérique",
-    "Ministry of Cybersecurity and Digital Affairs"
+    "Ministry of Cybersecurity and Digital Affairs",
+    "ancien MCN"
    ]
   },
   "gilles-belanger": {
@@ -2613,7 +2615,8 @@
    "name": "Ministère des Ressources naturelles et des Forêts",
    "type": "organization",
    "aliases": [
-    "MRNF"
+    "MRNF",
+    "Ministry of Natural Resources"
    ]
   },
   "uqam": {
@@ -4282,6 +4285,68 @@
    "aliases": [
     "juge Marcoux"
    ]
+  },
+  "mjq": {
+   "name": "Ministère de la Justice du Québec",
+   "type": "organization",
+   "aliases": [
+    "ministère de la Justice",
+    "Justice Department"
+   ]
+  },
+  "sct": {
+   "name": "Secrétariat du Conseil du trésor",
+   "type": "organization",
+   "aliases": [
+    "Treasury Board Secretariat"
+   ]
+  },
+  "fecc": {
+   "name": "Fonds d’électrification et de changements climatiques",
+   "type": "organization",
+   "aliases": [
+    "Fonds vert",
+    "Green Fund"
+   ]
+  },
+  "mario-bastille": {
+   "name": "Mario Bastille",
+   "type": "person",
+   "aliases": []
+  },
+  "donald-olivier": {
+   "name": "Donald Olivier",
+   "type": "person",
+   "aliases": []
+  },
+  "vale": {
+   "name": "Vale",
+   "type": "organization",
+   "aliases": []
+  },
+  "glencore": {
+   "name": "Glencore Canada",
+   "type": "organization",
+   "aliases": [
+    "Glencore"
+   ]
+  },
+  "gilles-chapadeau": {
+   "name": "Gilles Chapadeau",
+   "type": "person",
+   "aliases": []
+  },
+  "mrc-domaine-du-roy": {
+   "name": "MRC du Domaine-du-Roy",
+   "type": "organization",
+   "aliases": [
+    "Domaine-du-Roy"
+   ]
+  },
+  "yanick-baillargeon": {
+   "name": "Yanick Baillargeon",
+   "type": "person",
+   "aliases": []
   }
  },
  "stories": [
@@ -10056,6 +10121,118 @@
    ],
    "dossiers": [
     "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec",
+   "entities": [
+    "mjq",
+    "vgq",
+    "mcn",
+    "sct",
+    "france-elaine-duranceau",
+    "amp",
+    "barreau-quebec"
+   ],
+   "dossiers": [
+    "it-procurement"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305918/gouvernement-demenagement-traversier-cacouna",
+   "entities": [
+    "mario-bastille",
+    "ariane-boyer",
+    "sqi",
+    "stq"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.journaldequebec.com/2026/12/09/le-fonds-vert-a-verse-10-millions--a-des-coquilles-vides-pour-des-camions-electriques-immobilises",
+   "entities": [
+    "mtmd",
+    "fecc",
+    "melccfp"
+   ],
+   "dossiers": [],
+   "checked_by_hand": true
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/montreal/quebec-abandoned-mines-9.7441876",
+   "entities": [
+    "mrnf",
+    "apnql",
+    "francis-verreault-paul"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306071/route-accident-mortel-ministere-transports-saint-prime-roberval",
+   "entities": [
+    "mtmd",
+    "mrc-domaine-du-roy",
+    "yanick-baillargeon"
+   ],
+   "dossiers": [
+    "mtq-infrastructure"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2305822/subventions-vehicules-electriques-roulez-vert",
+   "entities": [
+    "nicolas-marceau",
+    "pspp"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.ledevoir.com/politique/quebec/1031348/president-assemblee-nationale-laisse-6-9-factures-impayees-derriere-lui",
+   "entities": [
+    "assemblee-nationale",
+    "charles-milliard",
+    "etienne-grandmont",
+    "qs"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd",
+   "entities": [
+    "spipb",
+    "donald-olivier",
+    "ecopro",
+    "rio-tinto",
+    "nemaska-lithium",
+    "vale",
+    "ultium-cam",
+    "vgq"
+   ],
+   "dossiers": [
+    "battery-sector"
+   ],
+   "checked_by_hand": true
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/quebec/glencore-investment-horne-smelter-confirmed-9.7453326",
+   "entities": [
+    "glencore",
+    "gilles-chapadeau"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306044/audiences-publiques-bape-echeancier-projet",
+   "entities": [
+    "tes-canada",
+    "bape",
+    "antoine-morissette",
+    "melccfp"
+   ],
+   "dossiers": [
+    "tes-canada"
    ]
   }
  ]

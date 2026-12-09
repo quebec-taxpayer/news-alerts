@@ -356,6 +356,27 @@
    "per_fr": "11,03 $ par personne au Québec par année",
    "calc_en": "$100 million ÷ 9,067,114 people = $11.03 each per year",
    "calc_fr": "100 millions $ ÷ 9 067 114 personnes = 11,03 $ chacun par année"
+  },
+  {
+   "id": "lexius-500m",
+   "dossier": "it-procurement",
+   "story_url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec",
+   "amount": 500000000,
+   "qualifier": "at_least",
+   "per_year": false,
+   "label_en": "What the justice system’s digital shift (Lexius) will cost, at least, according to Radio-Canada",
+   "label_fr": "Ce que coûtera au moins le virage numérique du système judiciaire (Lexius), selon Radio-Canada",
+   "source_title": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
+   "source_outlet": "Radio-Canada",
+   "source_date": "2026-12-09",
+   "source_url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec",
+   "per_person_value": 55.1443,
+   "amount_en": "$500 million",
+   "amount_fr": "500 millions $",
+   "per_en": "At least $55.14 per person in Quebec",
+   "per_fr": "Au moins 55,14 $ par personne au Québec",
+   "calc_en": "$500 million ÷ 9,067,114 people = $55.14 each",
+   "calc_fr": "500 millions $ ÷ 9 067 114 personnes = 55,14 $ chacun"
   }
  ]
 }

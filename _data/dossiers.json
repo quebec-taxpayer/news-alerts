@@ -957,7 +957,9 @@
     "sap-canada",
     "fipeq-csq",
     "meganne-perry-melancon",
-    "ministere-famille"
+    "ministere-famille",
+    "mjq",
+    "sct"
    ],
    "events": [
     {
@@ -1115,6 +1117,17 @@
      "background": false
     },
     {
+     "date": "2026-12-04",
+     "en": "The Auditor General’s December report states that the Justice Department knew from 2023 that its digital justice project would end years late, but only declared a delay of more than four years to the digital ministry in April 2025, and that it removed civil matters from the project’s scope without the required authorization.",
+     "fr": "Le rapport de décembre de la vérificatrice générale indique que le ministère de la Justice savait dès 2023 que son projet de justice numérique se terminerait avec des années de retard, mais n’a déclaré un retard de plus de quatre ans au ministère du Numérique qu’en avril 2025, et qu’il a retiré la matière civile de la portée du projet sans l’autorisation requise.",
+     "source_title": "Rapport du Vérificateur général du Québec à l’Assemblée nationale pour l’année 2026-2027 – Décembre 2026 (p. 94)",
+     "source_outlet": "Vérificateur général du Québec",
+     "source_url": "https://www.vgq.qc.ca/Fichiers/Publications/rapport-annuel/221/VGQ_Decembre2026_web.pdf#page=94",
+     "source_type": "primary",
+     "post": null,
+     "background": true
+    },
+    {
      "date": "2026-12-07",
      "en": "According to the lobbying commissioner, gaps in the lobbying law let SAP influence the SAAQ’s call for tenders for the CASA project without declaring it; he calls for the law to be reformed.",
      "fr": "Selon le commissaire au lobbyisme, des zones d’ombre de la loi sur le lobbyisme ont permis à SAP d’influencer l’appel d’offres de la SAAQ pour le projet CASA sans le déclarer; il réclame une refonte de la loi.",
@@ -1135,6 +1148,17 @@
      "source_type": "media",
      "post": "2026-12-07",
      "background": false
+    },
+    {
+     "date": "2026-12-08",
+     "en": "The Treasury Board Secretariat confirms to Radio-Canada that the digital ministry’s favourable recommendation on the Justice Department’s Lexius project, given on April 16, was withdrawn on June 5; a government audit of the program is under way.",
+     "fr": "Le Secrétariat du Conseil du trésor confirme à Radio-Canada que la recommandation favorable du ministère du Numérique sur le projet Lexius du ministère de la Justice, donnée le 16 avril, a été retirée le 5 juin; un audit gouvernemental du programme est en cours.",
+     "source_title": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
+     "source_outlet": "Radio-Canada",
+     "source_url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec",
+     "source_type": "media",
+     "post": "2026-12-09",
+     "background": false
     }
    ],
    "tldr": {
@@ -1147,8 +1171,8 @@
      "fr": "Les contrats sans concurrence ouverte sont payés avec des fonds publics. SAAQclic a montré comment les coûts peuvent grimper."
     },
     "now": {
-     "en": "The new minister for AI and Digital, Anne Nguyen, must first audit all government IT projects. The Ministry of Cybersecurity and Digital Affairs is being folded into the Treasury Board; the Treasury Board president says a bill will follow once the new structure is in place. No chief information officer has been designated. The Autorité des marchés publics ordered Santé Québec Gaspésie to be accompanied by Santé Québec after finding that a home-care contract awarded without a call for tenders broke the rules. A compilation by the group Attac Québec says Quebec has kept paying Amazon Web Services for IT services since early 2025. The CHU de Québec has switched to the new province-wide medical imaging system; according to the government’s IT dashboard, the $48.5M project will finish at the end of 2028, a year later than authorized. On Dec. 4, the Auditor General found that the ministry recommends major IT projects without enough information and does not check whether the promised benefits show up. TVA Nouvelles reports that moving the aging SAGIR system could cost more than $2B. The same report found that 40% of the 174 IT projects under way in April 2026 were over budget or behind schedule by at least 10%. The lobbying commissioner says gaps in the law let SAP influence the SAAQ’s call for tenders without declaring it. Le Devoir reports that 66% of subsidized home-daycare operators consulted by the FIPEQ-CSQ had difficulties with Quebec’s childcare registration portal.",
-     "fr": "La nouvelle ministre de l’IA et du Numérique, Anne Nguyen, doit d’abord auditer tous les projets informatiques de l’État. Le ministère de la Cybersécurité et du Numérique est intégré au Conseil du trésor; le président du Conseil du trésor dit qu’un projet de loi suivra une fois la nouvelle structure en place. Aucun dirigeant principal de l’information n’a été désigné. L’Autorité des marchés publics a ordonné à Santé Québec Gaspésie de se faire accompagner par Santé Québec, après avoir conclu qu’un contrat de soins à domicile accordé de gré à gré enfreignait les règles. Une compilation de l’organisme Attac Québec indique que Québec a continué de payer Amazon Web Services pour des services informatiques depuis le début de 2025. Le CHU de Québec est passé au nouveau système provincial d’imagerie médicale; selon le tableau de bord des projets en ressources informationnelles, le projet de 48,5 M$ finira à la fin de 2028, un an plus tard que ce qui avait été autorisé. Le 4 décembre, la vérificatrice générale a constaté que le ministère recommande des projets informatiques d’envergure sans assez d’information et ne vérifie pas si les bénéfices promis se réalisent. TVA Nouvelles rapporte que le transfert du système vieillissant SAGIR pourrait coûter plus de 2 G$. Le même rapport constate que 40 % des 174 projets informatiques en cours en avril 2026 dépassaient leurs coûts ou leur échéancier d’au moins 10 %. Le commissaire au lobbyisme affirme que des zones d’ombre de la loi ont permis à SAP d’influencer l’appel d’offres de la SAAQ sans le déclarer. Le Devoir rapporte que 66 % des responsables de garderies familiales subventionnées consultés par la FIPEQ-CSQ ont eu des difficultés avec le portail d’inscription de Québec."
+     "en": "The new minister for AI and Digital, Anne Nguyen, must first audit all government IT projects. The Ministry of Cybersecurity and Digital Affairs is being folded into the Treasury Board; the Treasury Board president says a bill will follow once the new structure is in place. No chief information officer has been designated. The Autorité des marchés publics ordered Santé Québec Gaspésie to be accompanied by Santé Québec after finding that a home-care contract awarded without a call for tenders broke the rules. A compilation by the group Attac Québec says Quebec has kept paying Amazon Web Services for IT services since early 2025. The CHU de Québec has switched to the new province-wide medical imaging system; according to the government’s IT dashboard, the $48.5M project will finish at the end of 2028, a year later than authorized. On Dec. 4, the Auditor General found that the ministry recommends major IT projects without enough information and does not check whether the promised benefits show up. TVA Nouvelles reports that moving the aging SAGIR system could cost more than $2B. The same report found that 40% of the 174 IT projects under way in April 2026 were over budget or behind schedule by at least 10%. The lobbying commissioner says gaps in the law let SAP influence the SAAQ’s call for tenders without declaring it. Le Devoir reports that 66% of subsidized home-daycare operators consulted by the FIPEQ-CSQ had difficulties with Quebec’s childcare registration portal. Radio-Canada reports that, according to the Auditor General, the Justice Department waited until April 2025 to report that its Lexius digital justice project was years late; the digital ministry withdrew its favourable recommendation on June 5, and a government audit of the program is under way.",
+     "fr": "La nouvelle ministre de l’IA et du Numérique, Anne Nguyen, doit d’abord auditer tous les projets informatiques de l’État. Le ministère de la Cybersécurité et du Numérique est intégré au Conseil du trésor; le président du Conseil du trésor dit qu’un projet de loi suivra une fois la nouvelle structure en place. Aucun dirigeant principal de l’information n’a été désigné. L’Autorité des marchés publics a ordonné à Santé Québec Gaspésie de se faire accompagner par Santé Québec, après avoir conclu qu’un contrat de soins à domicile accordé de gré à gré enfreignait les règles. Une compilation de l’organisme Attac Québec indique que Québec a continué de payer Amazon Web Services pour des services informatiques depuis le début de 2025. Le CHU de Québec est passé au nouveau système provincial d’imagerie médicale; selon le tableau de bord des projets en ressources informationnelles, le projet de 48,5 M$ finira à la fin de 2028, un an plus tard que ce qui avait été autorisé. Le 4 décembre, la vérificatrice générale a constaté que le ministère recommande des projets informatiques d’envergure sans assez d’information et ne vérifie pas si les bénéfices promis se réalisent. TVA Nouvelles rapporte que le transfert du système vieillissant SAGIR pourrait coûter plus de 2 G$. Le même rapport constate que 40 % des 174 projets informatiques en cours en avril 2026 dépassaient leurs coûts ou leur échéancier d’au moins 10 %. Le commissaire au lobbyisme affirme que des zones d’ombre de la loi ont permis à SAP d’influencer l’appel d’offres de la SAAQ sans le déclarer. Le Devoir rapporte que 66 % des responsables de garderies familiales subventionnées consultés par la FIPEQ-CSQ ont eu des difficultés avec le portail d’inscription de Québec. Radio-Canada rapporte que, selon la vérificatrice générale, le ministère de la Justice a attendu avril 2025 pour signaler que son projet de justice numérique Lexius avait des années de retard; le ministère du Numérique a retiré sa recommandation favorable le 5 juin, et un audit gouvernemental du programme est en cours."
     }
    }
   },
@@ -1166,7 +1190,9 @@
     "nicolas-girard",
     "renouveau-la-fontaine",
     "sebastien-couture",
-    "stoneham-tewkesbury"
+    "stoneham-tewkesbury",
+    "mrc-domaine-du-roy",
+    "yanick-baillargeon"
    ],
    "events": [
     {
@@ -1333,6 +1359,17 @@
      "source_type": "media",
      "post": "2026-12-08",
      "background": false
+    },
+    {
+     "date": "2026-12-08",
+     "en": "Elected officials of the Domaine-du-Roy RCM adopt a resolution asking the Transport Ministry for a clear timeline on reconfiguring the Côte du Cran (Route 169), which is not in the 2026-2036 Quebec Infrastructure Plan.",
+     "fr": "Les élus de la MRC du Domaine-du-Roy adoptent une résolution demandant au ministère des Transports un échéancier clair pour la reconfiguration de la côte du Cran (route 169), qui ne figure pas au Plan québécois des infrastructures 2026-2036.",
+     "source_title": "Travaux de la côte du Cran : les élus exigent un échéancier clair du gouvernement",
+     "source_outlet": "Radio-Canada",
+     "source_url": "https://ici.radio-canada.ca/article/info/2306071/route-accident-mortel-ministere-transports-saint-prime-roberval",
+     "source_type": "media",
+     "post": "2026-12-09",
+     "background": false
     }
    ],
    "tldr": {
@@ -1345,8 +1382,8 @@
      "fr": "Les automobilistes et les usagers du transport en commun dépendent de ces routes et ponts, et les réparations sont payées par les contribuables."
     },
     "now": {
-     "en": "Some 63 road projects in 13 of 16 regions are postponed to next year because of last summer’s government engineers’ strike, Le Journal reports. The renovated Montreal-bound tube of the Louis-Hippolyte-La Fontaine tunnel reopens on Nov. 30; the tunnel will have two lanes in each direction from Dec. 14 and all six lanes in summer 2027, and the initial $1.4-billion bill has doubled. The first structure of the new Île-aux-Tourtes Bridge, a $2.3-billion project, is to open on Dec. 7. The premier says projects that are not essential will wait, and the Transport Ministry is reviewing the projects in the latest PQI. Noovo Info reports that a pedestrian crossing in Stoneham, built under the Transport Ministry’s responsibility, cost $255,000, twenty times more than on a municipal street.",
-     "fr": "Quelque 63 chantiers routiers dans 13 des 16 régions sont reportés à l’an prochain à cause de la grève des ingénieurs du gouvernement l’été dernier, rapporte Le Journal. Le tube rénové en direction de Montréal du tunnel Louis-Hippolyte-La Fontaine rouvre le 30 novembre; le tunnel aura deux voies par direction dès le 14 décembre et ses six voies à l’été 2027, et la facture initiale de 1,4 milliard $ a doublé. La première structure du nouveau pont de l’Île-aux-Tourtes, un projet de 2,3 milliards $, doit ouvrir le 7 décembre. Le premier ministre dit que les projets non essentiels attendront, et le ministère des Transports réévalue les projets du dernier PQI. Noovo Info rapporte qu’un passage piéton à Stoneham, aménagé sous la responsabilité du ministère des Transports, a coûté 255 000 $, vingt fois plus que dans une rue municipale."
+     "en": "Some 63 road projects in 13 of 16 regions are postponed to next year because of last summer’s government engineers’ strike, Le Journal reports. The renovated Montreal-bound tube of the Louis-Hippolyte-La Fontaine tunnel reopens on Nov. 30; the tunnel will have two lanes in each direction from Dec. 14 and all six lanes in summer 2027, and the initial $1.4-billion bill has doubled. The first structure of the new Île-aux-Tourtes Bridge, a $2.3-billion project, is to open on Dec. 7. The premier says projects that are not essential will wait, and the Transport Ministry is reviewing the projects in the latest PQI. Noovo Info reports that a pedestrian crossing in Stoneham, built under the Transport Ministry’s responsibility, cost $255,000, twenty times more than on a municipal street. Elected officials of the Domaine-du-Roy RCM are asking the Transport Ministry for a clear timeline on reconfiguring the Côte du Cran on Route 169, which is not in the 2026-2036 Quebec Infrastructure Plan.",
+     "fr": "Quelque 63 chantiers routiers dans 13 des 16 régions sont reportés à l’an prochain à cause de la grève des ingénieurs du gouvernement l’été dernier, rapporte Le Journal. Le tube rénové en direction de Montréal du tunnel Louis-Hippolyte-La Fontaine rouvre le 30 novembre; le tunnel aura deux voies par direction dès le 14 décembre et ses six voies à l’été 2027, et la facture initiale de 1,4 milliard $ a doublé. La première structure du nouveau pont de l’Île-aux-Tourtes, un projet de 2,3 milliards $, doit ouvrir le 7 décembre. Le premier ministre dit que les projets non essentiels attendront, et le ministère des Transports réévalue les projets du dernier PQI. Noovo Info rapporte qu’un passage piéton à Stoneham, aménagé sous la responsabilité du ministère des Transports, a coûté 255 000 $, vingt fois plus que dans une rue municipale. Les élus de la MRC du Domaine-du-Roy demandent au ministère des Transports un échéancier clair pour la reconfiguration de la côte du Cran, sur la route 169, qui ne figure pas au Plan québécois des infrastructures 2026-2036."
     }
    }
   },
@@ -3021,6 +3058,17 @@
      "source_type": "media",
      "post": "2026-12-08",
      "background": false
+    },
+    {
+     "date": "2026-12-08",
+     "en": "Radio-Canada reports that the government will extend the Roulez vert electric-vehicle subsidy by two years, with amounts based on the vehicle’s price, to be presented in the Dec. 10 economic update.",
+     "fr": "Radio-Canada rapporte que le gouvernement prolongera de deux ans la subvention Roulez vert à l’achat de véhicules électriques, modulée selon le prix du véhicule, ce qui sera présenté dans la mise à jour économique du 10 décembre.",
+     "source_title": "Québec prolongera son programme de subventions à l’achat de véhicules électriques neufs",
+     "source_outlet": "Radio-Canada",
+     "source_url": "https://ici.radio-canada.ca/article/info/2305822/subventions-vehicules-electriques-roulez-vert",
+     "source_type": "media",
+     "post": "2026-12-09",
+     "background": false
     }
    ],
    "tldr": {
@@ -3033,8 +3081,8 @@
      "fr": "Ces choix décident qui dirige les services publics. Selon une analyse, 1,6 G$ par année doit être retranché de la masse salariale de l’État."
     },
     "now": {
-     "en": "The finance minister says the Quebec Infrastructure Plan is $65 billion short. A decree limits the subsidized daycare fee increase to 3%: the fee goes from $9.65 to $9.95 a day on Jan. 1. The French language minister plans a bill in February 2027 to extend Bill 101 to CEGEPs. The education minister says the government intends to table a bill setting a “digital majority” age, between 14 and 16, for social media. The government has set up an advisory commission on state efficiency, chaired by Minister Sébastien D’Astous, which began on Nov. 30 with the alcohol industry, partly behind closed doors. Bill 2, tabled Dec. 4, extends the moratorium on evictions by two years. Bill 1, tabled Dec. 3, freezes the pay of MNAs and of Crown corporation executives until the budget is balanced. In his Dec. 2 opening speech, the premier made the cost of living his top priority, with first measures due in the Dec. 10 economic update. Le Devoir reports that the D’Astous commission has so far heard only from the alcohol industry. The immigration minister says the immigration threshold promised during the campaign will not be revised; the 2027 immigration plan is due before Dec. 11. The premier says money for food aid will come from abolishing the former government’s tax cut on certain grocery foods; on Dec. 7, the government announced $22.5 million in food aid. His spokesperson says the Council of the Federation has an “obligation to deliver results.” The premier says his government will cut the gas tax by mid-January, as promised during the campaign.",
-     "fr": "Le ministre des Finances affirme qu’il manque 65 milliards $ au Plan québécois des infrastructures. Un décret limite à 3 % la hausse du tarif des garderies subventionnées : il passera de 9,65 $ à 9,95 $ par jour le 1er janvier. Le ministre de la Langue française prévoit un projet de loi en février 2027 pour étendre la loi 101 au cégep. Le ministre de l’Éducation nationale affirme que le gouvernement entend déposer un projet de loi fixant une « majorité numérique », entre 14 et 16 ans, pour les réseaux sociaux. Le gouvernement a créé une commission consultative sur l’efficacité de l’État, présidée par le ministre Sébastien D’Astous, qui a commencé le 30 novembre avec l’industrie de l’alcool, en partie à huis clos. Le projet de loi 2, déposé le 4 décembre, prolonge de deux ans le moratoire sur les évictions. Le projet de loi 1, déposé le 3 décembre, gèle la rémunération des députés et des dirigeants de sociétés d’État jusqu’au retour à l’équilibre budgétaire. Dans son discours d’ouverture du 2 décembre, le premier ministre a fait du coût de la vie sa grande priorité; les premières mesures sont attendues dans la mise à jour économique du 10 décembre. Le Devoir rapporte que la commission D’Astous n’a entendu jusqu’ici que l’industrie de l’alcool. La ministre de l’Immigration affirme que le seuil d’immigration promis en campagne ne sera pas révisé; le Plan d’immigration 2027 doit être déposé avant le 11 décembre. Le premier ministre affirme que l’argent pour l’aide alimentaire proviendra de l’abolition de la baisse de taxe de l’ancien gouvernement sur certains aliments; le 7 décembre, le gouvernement a annoncé 22,5 millions $ en aide alimentaire. Son porte-parole affirme que le Conseil de la fédération a une « obligation de résultat ». Le premier ministre affirme que son gouvernement réduira la taxe sur l’essence d’ici la mi-janvier, comme promis en campagne."
+     "en": "The finance minister says the Quebec Infrastructure Plan is $65 billion short. A decree limits the subsidized daycare fee increase to 3%: the fee goes from $9.65 to $9.95 a day on Jan. 1. The French language minister plans a bill in February 2027 to extend Bill 101 to CEGEPs. The education minister says the government intends to table a bill setting a “digital majority” age, between 14 and 16, for social media. The government has set up an advisory commission on state efficiency, chaired by Minister Sébastien D’Astous, which began on Nov. 30 with the alcohol industry, partly behind closed doors. Bill 2, tabled Dec. 4, extends the moratorium on evictions by two years. Bill 1, tabled Dec. 3, freezes the pay of MNAs and of Crown corporation executives until the budget is balanced. In his Dec. 2 opening speech, the premier made the cost of living his top priority, with first measures due in the Dec. 10 economic update. Le Devoir reports that the D’Astous commission has so far heard only from the alcohol industry. The immigration minister says the immigration threshold promised during the campaign will not be revised; the 2027 immigration plan is due before Dec. 11. The premier says money for food aid will come from abolishing the former government’s tax cut on certain grocery foods; on Dec. 7, the government announced $22.5 million in food aid. His spokesperson says the Council of the Federation has an “obligation to deliver results.” The premier says his government will cut the gas tax by mid-January, as promised during the campaign. Radio-Canada reports that the government will extend the Roulez vert electric-vehicle subsidy by two years, to be presented in the Dec. 10 economic update.",
+     "fr": "Le ministre des Finances affirme qu’il manque 65 milliards $ au Plan québécois des infrastructures. Un décret limite à 3 % la hausse du tarif des garderies subventionnées : il passera de 9,65 $ à 9,95 $ par jour le 1er janvier. Le ministre de la Langue française prévoit un projet de loi en février 2027 pour étendre la loi 101 au cégep. Le ministre de l’Éducation nationale affirme que le gouvernement entend déposer un projet de loi fixant une « majorité numérique », entre 14 et 16 ans, pour les réseaux sociaux. Le gouvernement a créé une commission consultative sur l’efficacité de l’État, présidée par le ministre Sébastien D’Astous, qui a commencé le 30 novembre avec l’industrie de l’alcool, en partie à huis clos. Le projet de loi 2, déposé le 4 décembre, prolonge de deux ans le moratoire sur les évictions. Le projet de loi 1, déposé le 3 décembre, gèle la rémunération des députés et des dirigeants de sociétés d’État jusqu’au retour à l’équilibre budgétaire. Dans son discours d’ouverture du 2 décembre, le premier ministre a fait du coût de la vie sa grande priorité; les premières mesures sont attendues dans la mise à jour économique du 10 décembre. Le Devoir rapporte que la commission D’Astous n’a entendu jusqu’ici que l’industrie de l’alcool. La ministre de l’Immigration affirme que le seuil d’immigration promis en campagne ne sera pas révisé; le Plan d’immigration 2027 doit être déposé avant le 11 décembre. Le premier ministre affirme que l’argent pour l’aide alimentaire proviendra de l’abolition de la baisse de taxe de l’ancien gouvernement sur certains aliments; le 7 décembre, le gouvernement a annoncé 22,5 millions $ en aide alimentaire. Son porte-parole affirme que le Conseil de la fédération a une « obligation de résultat ». Le premier ministre affirme que son gouvernement réduira la taxe sur l’essence d’ici la mi-janvier, comme promis en campagne. Radio-Canada rapporte que le gouvernement prolongera de deux ans la subvention Roulez vert à l’achat de véhicules électriques, ce qui sera présenté dans la mise à jour économique du 10 décembre."
     }
    }
   },
@@ -5823,7 +5871,11 @@
     "northvolt",
     "promotion-saguenay",
     "martin-gilbert",
-    "ville-saguenay"
+    "ville-saguenay",
+    "donald-olivier",
+    "vale",
+    "rio-tinto",
+    "nemaska-lithium"
    ],
    "events": [
     {
@@ -5891,6 +5943,17 @@
      "source_type": "media",
      "post": "2026-12-02",
      "background": false
+    },
+    {
+     "date": "2026-12-09",
+     "en": "The CEO of the Bécancour industrial park tells Le Journal de Montréal that battery projects are moving much more slowly than planned because of U.S. policies and construction costs, and that nothing is happening at the EcoPro site.",
+     "fr": "Le PDG du parc industriel de Bécancour affirme au Journal de Montréal que les projets de la filière batterie avancent beaucoup moins vite que prévu en raison des politiques américaines et des coûts de construction, et qu’il ne se passe rien sur le site d’EcoPro.",
+     "source_title": "Filière batterie : l'effet Trump et les coûts de construction pèsent lourd",
+     "source_outlet": "Le Journal de Montréal",
+     "source_url": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd",
+     "source_type": "media",
+     "post": "2026-12-09",
+     "background": false
     }
    ],
    "tldr": {
@@ -5903,8 +5966,8 @@
      "fr": "C’est de l’argent public : Radio-Canada compte 2 milliards $ d’investissements publics dans la filière batterie."
     },
     "now": {
-     "en": "EcoPro wants to discuss the future of its Bécancour plant, halted since May 2025, with the government and Hydro-Québec. The Mirae plant in Bécancour is built but not producing, and Réseau Allégé Québec’s Shawinigan project is on hold. Documents obtained by La Presse show that Quebec had offered Northvolt the Port of Saguenay; only that site and Saint-Basile-le-Grand were analyzed in detail.",
-     "fr": "EcoPro veut discuter de l’avenir de son usine de Bécancour, à l’arrêt depuis mai 2025, avec le gouvernement et Hydro-Québec. L’usine de Mirae à Bécancour est construite mais ne produit pas, et le projet de Réseau Allégé Québec à Shawinigan est sur la glace. Des documents obtenus par La Presse montrent que Québec avait proposé le port de Saguenay à Northvolt; seuls ce site et celui de Saint-Basile-le-Grand ont été analysés en détail."
+     "en": "EcoPro wants to discuss the future of its Bécancour plant, halted since May 2025, with the government and Hydro-Québec. The Mirae plant in Bécancour is built but not producing, and Réseau Allégé Québec’s Shawinigan project is on hold. Documents obtained by La Presse show that Quebec had offered Northvolt the Port of Saguenay; only that site and Saint-Basile-le-Grand were analyzed in detail. The head of the Bécancour industrial park says battery projects are moving much more slowly than planned because of U.S. policies and construction costs, and that nothing is happening at the EcoPro site.",
+     "fr": "EcoPro veut discuter de l’avenir de son usine de Bécancour, à l’arrêt depuis mai 2025, avec le gouvernement et Hydro-Québec. L’usine de Mirae à Bécancour est construite mais ne produit pas, et le projet de Réseau Allégé Québec à Shawinigan est sur la glace. Des documents obtenus par La Presse montrent que Québec avait proposé le port de Saguenay à Northvolt; seuls ce site et celui de Saint-Basile-le-Grand ont été analysés en détail. Le PDG du parc industriel de Bécancour affirme que les projets de la filière batterie avancent beaucoup moins vite que prévu en raison des politiques américaines et des coûts de construction, et qu’il ne se passe rien sur le site d’EcoPro."
     }
    }
   },
@@ -6100,8 +6163,8 @@
      "fr": "Le BAPE ne peut pas lui-même bloquer ou autoriser le projet, mais son rapport guidera la décision du gouvernement."
     },
     "now": {
-     "en": "The first part of the BAPE public hearings began on Dec. 7 in Sainte-Thècle. The same day, the environment minister extended the BAPE’s mandate by two months: its report is now due by June 7, 2027. The new schedule, including the deadline for briefs, has not yet been released.",
-     "fr": "La première partie des audiences publiques du BAPE a commencé le 7 décembre à Sainte-Thècle. Le même jour, le ministre de l’Environnement a prolongé de deux mois le mandat du BAPE : son rapport est désormais attendu au plus tard le 7 juin 2027. Le nouveau calendrier, y compris la date limite pour les mémoires, n’a pas encore été communiqué."
+     "en": "The first part of the BAPE public hearings began on Dec. 7 in Sainte-Thècle. The same day, the environment minister extended the BAPE’s mandate by two months: its report is now due by June 7, 2027. The new schedule, including the deadline for briefs, has not yet been released. At the hearings, residents criticized the impact-study scenario in which the whole project would be dismantled after 25 years of operation; TES Canada says it could be renewed if its contracts are.",
+     "fr": "La première partie des audiences publiques du BAPE a commencé le 7 décembre à Sainte-Thècle. Le même jour, le ministre de l’Environnement a prolongé de deux mois le mandat du BAPE : son rapport est désormais attendu au plus tard le 7 juin 2027. Le nouveau calendrier, y compris la date limite pour les mémoires, n’a pas encore été communiqué. Aux audiences, des citoyens ont critiqué le scénario de l’étude d’impact selon lequel tout le projet serait démantelé après 25 ans d’exploitation; TES Canada affirme qu’il pourrait être reconduit si ses contrats le sont."
     }
    },
    "events": [
@@ -6148,6 +6211,17 @@
      "source_type": "primary",
      "post": null,
      "background": true
+    },
+    {
+     "date": "2026-12-08",
+     "en": "On the second day of BAPE hearings, residents criticize the impact-study scenario in which the whole project would be dismantled after 25 years of operation; TES Canada says the project could be renewed if its contracts are.",
+     "fr": "Lors de la deuxième journée des audiences du BAPE, des citoyens critiquent le scénario de l’étude d’impact selon lequel tout le projet serait démantelé après 25 ans d’exploitation; TES Canada affirme que le projet pourrait être reconduit si ses contrats le sont.",
+     "source_title": "L’échéancier avant le démantèlement du projet de TES Canada critiqué",
+     "source_outlet": "Radio-Canada",
+     "source_url": "https://ici.radio-canada.ca/article/info/2306044/audiences-publiques-bape-echeancier-projet",
+     "source_type": "media",
+     "post": "2026-12-09",
+     "background": false
     }
    ]
   }
