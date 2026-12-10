@@ -662,6 +662,23 @@
     "Fonds vert",
     "Fonds d’électrification et de changements climatiques"
    ]
+  },
+  {
+   "id": "possibilite-forestiere",
+   "term_en": "Allowable cut",
+   "term_fr": "Possibilités forestières",
+   "def_en": "The maximum volume of wood that can be harvested each year in Quebec’s public forests while ensuring the forest renews itself. It is set by the Chief Forester.",
+   "def_fr": "Le volume maximal de bois que l’on peut récolter chaque année en forêt publique au Québec tout en assurant le renouvellement de la forêt. Il est déterminé par le Forestier en chef.",
+   "source_en": null,
+   "source_fr": "https://forestierenchef.gouv.qc.ca/possibilites-forestieres/",
+   "source_label": "Bureau du forestier en chef",
+   "match_en": [
+    "allowable cut"
+   ],
+   "match_fr": [
+    "possibilités forestières",
+    "possibilité forestière"
+   ]
   }
  ]
 }

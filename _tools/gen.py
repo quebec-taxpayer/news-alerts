@@ -85,7 +85,8 @@ TAGS = {"2026-10-21": ["crown-corporations"],
  "2026-12-06": ["crown-corporations", "procurement"],
  "2026-12-07": ["it-digital", "crown-corporations", "procurement"],
         "2026-12-08": ["it-digital", "crown-corporations", "procurement"],
-        "2026-12-09": ["it-digital", "crown-corporations"]}
+        "2026-12-09": ["it-digital", "crown-corporations"],
+        "2026-12-10": ["it-digital", "crown-corporations"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
  "2026-10-21": ("Lion Électrique : perquisition de la GRC et dossiers de l’AMF; nouveau Conseil des ministres; tarifs d’Hydro-Québec pour les centres de données.",
@@ -188,6 +189,8 @@ SUMMARY = {
                 "Opposition parties press Quebec to modernize the lobbying law after the SAP–SAAQ investigation; the premier maintains his gas tax cut by mid-January; the SAQ paid $8.3 million in bonuses in 2025-2026."),
  "2026-12-09": ("Selon la vérificatrice générale, le ministère de la Justice a tardé deux ans avant de signaler les retards de son projet informatique Lexius; le Fonds vert a versé 10,2 M$ à des sociétés à numéro pour des camionnettes qui ne roulent pas; le coût de chacune des 336 mines abandonnées est dévoilé.",
                 "According to the Auditor General, the Justice Department took two years to report delays in its Lexius IT project; the Green Fund paid $10.2 million to numbered companies for vans that don’t run; the cleanup cost of each of 336 abandoned mines is revealed."),
+ "2026-12-10": ("Selon une note de breffage obtenue par Radio-Canada, les projets informatiques de l’État exigent 21,3 G$ sur 10 ans; Québec remplace la PDG de Recyc-Québec après les ratés de la consigne; le commissaire à la lutte contre la corruption dit que l’enquête SAAQclic se poursuit.",
+                "According to a briefing note obtained by Radio-Canada, the state’s IT projects need $21.3 billion over 10 years; Quebec replaces Recyc-Québec’s CEO after the deposit-system failures; the anti-corruption commissioner says the SAAQclic investigation is continuing."),
 }
 # Section headings that are not in "FR / EN" form: explicit (FR, EN) pairs, trivial translations only.
 HEADINGS = {

@@ -1017,7 +1017,9 @@
    "type": "person",
    "aliases": [
     "Guy Jr. Lapointe",
-    "Lapointe"
+    "Lapointe",
+    "Guy Jr Lapointe",
+    "Guy Lapointe Jr."
    ]
   },
   "bei": {
@@ -2616,7 +2618,8 @@
    "type": "organization",
    "aliases": [
     "MRNF",
-    "Ministry of Natural Resources"
+    "Ministry of Natural Resources",
+    "Ressources naturelles et des Forêts"
    ]
   },
   "uqam": {
@@ -4347,6 +4350,75 @@
    "name": "Yanick Baillargeon",
    "type": "person",
    "aliases": []
+  },
+  "recyc-quebec": {
+   "name": "Société québécoise de récupération et de recyclage",
+   "type": "organization",
+   "aliases": [
+    "Recyc-Québec"
+   ]
+  },
+  "emmanuelle-gehin": {
+   "name": "Emmanuelle Géhin",
+   "type": "person",
+   "aliases": [
+    "Géhin"
+   ]
+  },
+  "martin-letourneau": {
+   "name": "Martin Létourneau",
+   "type": "person",
+   "aliases": [
+    "Létourneau"
+   ]
+  },
+  "eloise-coulombe": {
+   "name": "Éloïse Coulombe",
+   "type": "person",
+   "aliases": []
+  },
+  "vincent-richer": {
+   "name": "Vincent Richer",
+   "type": "person",
+   "aliases": [
+    "Richer"
+   ]
+  },
+  "forestier-en-chef": {
+   "name": "Bureau du forestier en chef",
+   "type": "organization",
+   "aliases": [
+    "Forestier en chef",
+    "Chief Forester"
+   ]
+  },
+  "louis-pelletier": {
+   "name": "Louis Pelletier",
+   "type": "person",
+   "aliases": []
+  },
+  "ge-vernova": {
+   "name": "GE Vernova",
+   "type": "organization",
+   "aliases": [
+    "LM Wind Power"
+   ]
+  },
+  "apq": {
+   "name": "Administration portuaire de Québec",
+   "type": "organization",
+   "aliases": [
+    "APQ",
+    "Port de Québec"
+   ]
+  },
+  "aeic": {
+   "name": "Agence d’évaluation d’impact du Canada",
+   "type": "organization",
+   "aliases": [
+    "AEIC",
+    "Impact Assessment Agency of Canada"
+   ]
   }
  },
  "stories": [
@@ -10234,6 +10306,126 @@
    "dossiers": [
     "tes-canada"
    ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau",
+   "entities": [
+    "sct",
+    "mcn",
+    "sante-quebec",
+    "nicolas-marceau",
+    "alain-therrien",
+    "pspp",
+    "pq"
+   ],
+   "dossiers": [
+    "it-procurement"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306213/recyc-quebec-consignaction-martin-letourneau",
+   "entities": [
+    "recyc-quebec",
+    "consignaction",
+    "jean-pellerin",
+    "emmanuelle-gehin",
+    "martin-letourneau",
+    "eloise-coulombe",
+    "pcq",
+    "plq",
+    "melccfp"
+   ],
+   "dossiers": [
+    "deposit-system"
+   ]
+  },
+  {
+   "match": "https://www.noovo.info/nouvelles/politique/article/en-direct-le-commissaire-a-la-lutte-contre-la-corruption-devoile-le-rapport-dactivite-de-lupac/",
+   "entities": [
+    "vincent-richer",
+    "upac",
+    "guy-lapointe-fils"
+   ],
+   "dossiers": [
+    "saaqclic"
+   ]
+  },
+  {
+   "match": "https://globalnews.ca/news/12186700/quebec-minister-rejects-public-inquiry-montreal-police-racism/",
+   "entities": [
+    "guy-lapointe-fils",
+    "qs",
+    "bei"
+   ],
+   "dossiers": [
+    "spvm-pdq39"
+   ]
+  },
+  {
+   "match": "https://www.tvanouvelles.ca/2026/12/10/mise-a-jour-economique--la-fin-de-la-tvq-sur-les-biens-usages-attendra",
+   "entities": [
+    "nicolas-marceau",
+    "stephane-paquet",
+    "pq"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ],
+   "checked_by_hand": true
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306242/pont-quebec-chaussee-autobus",
+   "entities": [
+    "mtmd"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306186/recolte-bois-foresterie-rendement",
+   "entities": [
+    "forestier-en-chef",
+    "louis-pelletier",
+    "natalie-bisaillon",
+    "mrnf"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque",
+   "entities": [
+    "tes-canada",
+    "bape",
+    "energir",
+    "regie-energie",
+    "mtmd"
+   ],
+   "dossiers": [
+    "tes-canada"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306087/ralentissement-fabrication-pale-eoliennes-commandes",
+   "entities": [
+    "ge-vernova",
+    "daniel-cote",
+    "hydro-quebec"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.ledevoir.com/politique/quebec/1031561/gouvernement-accuse-coucher-devant-federal-dossier-port-quebec",
+   "entities": [
+    "qsl",
+    "jean-pellerin",
+    "bape",
+    "apq",
+    "aeic",
+    "qs",
+    "sol-zanetti",
+    "etienne-grandmont",
+    "pq"
+   ],
+   "dossiers": []
   }
  ]
 }
