@@ -4419,6 +4419,27 @@
     "AEIC",
     "Impact Assessment Agency of Canada"
    ]
+  },
+  "cag": {
+   "name": "Centre d’acquisition gouvernementale",
+   "type": "organization",
+   "aliases": [
+    "Centre d’acquisitions gouvernementales"
+   ]
+  },
+  "mes": {
+   "name": "Ministère de l’Enseignement supérieur",
+   "type": "organization",
+   "aliases": [
+    "Enseignement supérieur"
+   ]
+  },
+  "mtess": {
+   "name": "Ministère du Travail",
+   "type": "organization",
+   "aliases": [
+    "ministère du Travail"
+   ]
   }
  },
  "stories": [
@@ -10424,6 +10445,125 @@
     "sol-zanetti",
     "etienne-grandmont",
     "pq"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen",
+   "entities": [
+    "anne-nguyen",
+    "alain-therrien",
+    "sct",
+    "surete-quebec",
+    "revenu-quebec",
+    "commission-gallant",
+    "pq",
+    "pcq",
+    "cag",
+    "mes"
+   ],
+   "dossiers": [
+    "it-procurement"
+   ]
+  },
+  {
+   "match": "https://www.noovo.info/nouvelles/patrouille/article/un-ex-employe-de-la-saaq-accuse-davoir-exfiltre-des-donnees-confidentielles",
+   "entities": [
+    "saaq",
+    "clcc",
+    "cai"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees",
+   "entities": [
+    "google",
+    "hydro-quebec",
+    "regie-energie"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306548/consignaction-sorel-tracy-usine-projet-pause",
+   "entities": [
+    "consignaction",
+    "jean-pellerin",
+    "plq",
+    "pspp",
+    "recyc-quebec"
+   ],
+   "dossiers": [
+    "deposit-system"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306351/mise-jour-economique-pq-marceau",
+   "entities": [
+    "nicolas-marceau",
+    "pspp",
+    "pq",
+    "plq",
+    "pcq",
+    "qs",
+    "charles-milliard"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306547/accusation-fraude-fonctionnaire-revenu-quebec",
+   "entities": [
+    "revenu-quebec",
+    "upac",
+    "sct",
+    "sqdc"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.ledevoir.com/politique/quebec/1031783/depart-politique-fitzgibbon-sous-loupe-commissaire-ethique",
+   "entities": [
+    "ariane-mignolet",
+    "commissaire-ethique-an",
+    "domtar"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.ledevoir.com/politique/quebec/1031684/quebec-propose-deroger-nouveau-chartes-proteger-lois-francais",
+   "entities": [
+    "pascal-berube",
+    "charles-milliard",
+    "plq",
+    "pcq",
+    "qs",
+    "catherine-gentilcore"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306461/immigration-peq-non-phase-2-gentilcore",
+   "entities": [
+    "catherine-gentilcore",
+    "pspp",
+    "pq",
+    "qs"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.ledevoir.com/politique/quebec/1031912/fini-missions-etranger-apres-defaite-electorale-elus-quebecois",
+   "entities": [
+    "nathalie-roy",
+    "pspp",
+    "pcq",
+    "assemblee-nationale"
    ],
    "dossiers": []
   }

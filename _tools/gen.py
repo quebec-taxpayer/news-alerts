@@ -36,7 +36,8 @@ FR_MONTHS = ["janvier","février","mars","avril","mai","juin","juillet","août",
 EN_MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 
 # Per-day topic tags (only when clearly applicable): it-digital, crown-corporations, procurement
-TAGS = {"2026-10-21": ["crown-corporations"],
+TAGS = {"2026-12-11": ["it-digital", "crown-corporations"],
+ "2026-10-21": ["crown-corporations"],
         "2026-10-22": ["it-digital", "crown-corporations"],
         "2026-10-23": ["it-digital", "crown-corporations", "procurement"],
         "2026-10-24": ["it-digital", "crown-corporations"],
@@ -89,6 +90,8 @@ TAGS = {"2026-10-21": ["crown-corporations"],
         "2026-12-10": ["it-digital", "crown-corporations"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
+ "2026-12-11": ("Dans sa mise à jour économique, le PQ repousse d’un an l’équilibre budgétaire; selon un document interne, six projets informatiques de l’État seront déjà désuets à leur mise en œuvre; Google a proposé de payer des suppléments pour l’électricité de son centre de données.",
+                "In its economic update, the PQ pushes back its balanced budget by a year; according to an internal document, six state IT projects will already be obsolete when implemented; Google offered to pay extra for electricity for its data centre."),
  "2026-10-21": ("Lion Électrique : perquisition de la GRC et dossiers de l’AMF; nouveau Conseil des ministres; tarifs d’Hydro-Québec pour les centres de données.",
                 "Lion Électrique: RCMP search and AMF cases; new cabinet; Hydro-Québec data-centre rates."),
  "2026-10-22": ("Nominations dans la haute fonction publique; faille PHP : la SAQ, la STM et la SAAQ ferment leurs sites; suivis sur Lion Électrique et les recomptages.",
