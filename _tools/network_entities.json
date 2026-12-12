@@ -1391,7 +1391,8 @@
    "name": "Directeur des poursuites criminelles et pénales",
    "type": "organization",
    "aliases": [
-    "DPCP"
+    "DPCP",
+    "Crown prosecutor's office"
    ]
   },
   "qsl": {
@@ -4440,6 +4441,77 @@
    "aliases": [
     "ministère du Travail"
    ]
+  },
+  "fde": {
+   "name": "Fonds du développement économique",
+   "type": "organization",
+   "aliases": [
+    "FDE",
+    "Economic Development Fund"
+   ]
+  },
+  "commission-charbonneau": {
+   "name": "Commission d’enquête sur l’octroi et la gestion des contrats publics dans l’industrie de la construction",
+   "type": "organization",
+   "aliases": [
+    "commission Charbonneau",
+    "Charbonneau Commission"
+   ]
+  },
+  "cegq": {
+   "name": "Corporation des entrepreneurs généraux du Québec",
+   "type": "organization",
+   "aliases": [
+    "CEGQ"
+   ]
+  },
+  "acq-construction": {
+   "name": "Association de la construction du Québec",
+   "type": "organization",
+   "aliases": []
+  },
+  "ophq": {
+   "name": "Office des personnes handicapées du Québec",
+   "type": "organization",
+   "aliases": [
+    "OPHQ"
+   ]
+  },
+  "sante-quebec-slsj": {
+   "name": "Santé Québec Saguenay–Lac-Saint-Jean",
+   "type": "organization",
+   "aliases": [
+    "Santé Québec Saguenay-Lac-Saint-Jean"
+   ]
+  },
+  "pessamit": {
+   "name": "Conseil des Innus de Pessamit",
+   "type": "organization",
+   "aliases": [
+    "Pessamit"
+   ]
+  },
+  "mrc-manicouagan": {
+   "name": "MRC de Manicouagan",
+   "type": "organization",
+   "aliases": []
+  },
+  "cre": {
+   "name": "Commission de la représentation électorale",
+   "type": "organization",
+   "aliases": [
+    "CRÉ"
+   ]
+  },
+  "jean-francois-blanchet": {
+   "name": "Jean-François Blanchet",
+   "type": "person",
+   "aliases": []
+  },
+  "edith-gravel": {
+   "name": "Édith Gravel",
+   "type": "person",
+   "aliases": []
   }
  },
  "stories": [
@@ -10564,6 +10636,154 @@
     "pspp",
     "pcq",
     "assemblee-nationale"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro",
+   "entities": [
+    "hydro-quebec",
+    "alain-therrien",
+    "conseil-tresor",
+    "pq",
+    "pcq",
+    "qs",
+    "eric-duhaime",
+    "andre-fortin",
+    "pspp",
+    "assemblee-nationale",
+    "amf",
+    "investissement-quebec",
+    "loto-quebec",
+    "mobilite-infra-quebec",
+    "sante-quebec",
+    "saq"
+   ],
+   "dossiers": [
+    "public-pay-top"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec",
+   "entities": [
+    "hydro-quebec",
+    "innergex",
+    "pessamit",
+    "mrc-manicouagan"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php",
+   "entities": [
+    "investissement-quebec",
+    "fde",
+    "caq",
+    "nemaska-lithium",
+    "rio-tinto",
+    "nicolas-marceau",
+    "stephane-paquet",
+    "northvolt",
+    "lion",
+    "assemblee-nationale",
+    "pspp"
+   ],
+   "dossiers": [
+    "forgivable-loans",
+    "nemaska-lithium"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget",
+   "entities": [
+    "marie-karlynn-laflamme",
+    "conseil-tresor",
+    "sante-quebec-slsj"
+   ],
+   "dossiers": [
+    "hospital-projects"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec",
+   "entities": [
+    "mathieu-lebrun",
+    "sebastien-dastous",
+    "caq",
+    "cegq",
+    "acq-construction",
+    "ophq",
+    "apchq"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau",
+   "entities": [
+    "pspp",
+    "pq",
+    "commission-charbonneau",
+    "sebastien-dastous",
+    "nicolas-marceau",
+    "caq",
+    "charles-milliard",
+    "eric-duhaime",
+    "pcq",
+    "qs",
+    "ruba-ghazal",
+    "plq",
+    "marie-karlynn-laflamme",
+    "catherine-gentilcore"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306712/commission-representation-electorale-autre-demission",
+   "entities": [
+    "cre",
+    "jean-francois-blanchet",
+    "edith-gravel",
+    "assemblee-nationale"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306761/moratoire-evictions-prolonge-adoption-projet-loi",
+   "entities": [
+    "qs",
+    "ruba-ghazal",
+    "pq",
+    "schl",
+    "pspp"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/montreal/quebec-conservatives-pq-3-weeks-vacation-9.7457485",
+   "entities": [
+    "mathieu-lebrun",
+    "pq",
+    "pspp",
+    "eric-duhaime",
+    "fcei"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/montreal/quebec-prosecutor-pleads-guilty-to-violating-code-of-conduct-9.7458086",
+   "entities": [
+    "barreau-quebec",
+    "dpcp"
    ],
    "dossiers": []
   }
