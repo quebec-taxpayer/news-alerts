@@ -4512,6 +4512,64 @@
    "name": "Édith Gravel",
    "type": "person",
    "aliases": []
+  },
+  "invenergy": {
+   "name": "Invenergy",
+   "type": "organization",
+   "aliases": []
+  },
+  "association-restauration-quebec": {
+   "name": "Association Restauration Québec",
+   "type": "organization",
+   "aliases": [
+    "ARQ"
+   ]
+  },
+  "cciq": {
+   "name": "Chambre de commerce et d’industrie de Québec",
+   "type": "organization",
+   "aliases": [
+    "CCIQ",
+    "Quebec City Chamber of Commerce and Industry"
+   ]
+  },
+  "arrondissement-rpp": {
+   "name": "Arrondissement de Rosemont–La Petite-Patrie",
+   "type": "organization",
+   "aliases": [
+    "Rosemont–La Petite-Patrie"
+   ]
+  },
+  "astral": {
+   "name": "Astral",
+   "type": "organization",
+   "aliases": [
+    "Astral Affichage"
+   ]
+  },
+  "pattison": {
+   "name": "Pattison",
+   "type": "organization",
+   "aliases": [
+    "Pattison Affichage extérieur"
+   ]
+  },
+  "joseph-christopher-luamba": {
+   "name": "Joseph-Christopher Luamba",
+   "type": "person",
+   "aliases": []
+  },
+  "sainte-monique": {
+   "name": "Municipalité de Sainte-Monique",
+   "type": "organization",
+   "aliases": [
+    "Sainte-Monique"
+   ]
+  },
+  "mario-desbiens": {
+   "name": "Mario Desbiens",
+   "type": "person",
+   "aliases": []
   }
  },
  "stories": [
@@ -10784,6 +10842,100 @@
    "entities": [
     "barreau-quebec",
     "dpcp"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306842/deficit-stq-rapport-gestion",
+   "entities": [
+    "stq",
+    "assemblee-nationale"
+   ],
+   "dossiers": [
+    "stq-isle-aux-coudres"
+   ]
+  },
+  {
+   "match": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/",
+   "entities": [
+    "hydro-quebec",
+    "mrnf",
+    "cptaq",
+    "innergex",
+    "invenergy",
+    "boralex"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/12/eolien-les-opposants-durcissent-le-ton-G2HWJ347RZFNJKOUJ54WWAPQEQ/",
+   "entities": [
+    "innergex",
+    "mrc-coaticook"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/",
+   "entities": [
+    "stephane-paquet",
+    "mathieu-lebrun",
+    "eric-duhaime",
+    "pcq",
+    "pq",
+    "association-restauration-quebec"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306941/fin-peq-familles",
+   "entities": [
+    "catherine-gentilcore",
+    "pq",
+    "cciq"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/montreal/preparez-vous-a-voir-le-camion-a-ordures-moins-souvent.php",
+   "entities": [
+    "ville-montreal",
+    "gabrielle-rousseau-belanger"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306931/eaux-usees-village-lac-saint-jean-primeau-quebec",
+   "entities": [
+    "sainte-monique",
+    "mario-desbiens"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301",
+   "entities": [
+    "cour-supreme-canada",
+    "cour-superieure",
+    "cour-appel-quebec",
+    "joseph-christopher-luamba"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php",
+   "entities": [
+    "cour-superieure",
+    "arrondissement-rpp",
+    "astral",
+    "pattison",
+    "cour-appel-quebec"
    ],
    "dossiers": []
   }

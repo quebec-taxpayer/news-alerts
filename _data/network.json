@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-12T15:31:31Z",
+ "generated": "2026-12-13T15:25:54Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 524,
+ "story_count": 533,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -5617,6 +5617,97 @@
      ]
     }
    ]
+  },
+  "2026-12-13": {
+   "post": "/2026/12/13/digest/",
+   "stories": [
+    {
+     "headline": "La Société des traversiers du Québec enregistre un déficit de 46 M$",
+     "url": "https://ici.radio-canada.ca/article/info/2306842/deficit-stq-rapport-gestion",
+     "entities": [
+      "assemblee-nationale",
+      "stq"
+     ]
+    },
+    {
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/",
+     "entities": [
+      "boralex",
+      "cptaq",
+      "hydro-quebec",
+      "innergex",
+      "invenergy",
+      "mrnf"
+     ]
+    },
+    {
+     "headline": "Éolien: les opposants durcissent le ton",
+     "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/12/eolien-les-opposants-durcissent-le-ton-G2HWJ347RZFNJKOUJ54WWAPQEQ/",
+     "entities": [
+      "innergex",
+      "mrc-coaticook"
+     ]
+    },
+    {
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/",
+     "entities": [
+      "association-restauration-quebec",
+      "eric-duhaime",
+      "mathieu-lebrun",
+      "pcq",
+      "pq",
+      "stephane-paquet"
+     ]
+    },
+    {
+     "headline": "Fin précipitée du PEQ: « une tempête » pour des immigrants plongés dans l’incertitude",
+     "url": "https://ici.radio-canada.ca/article/info/2306941/fin-peq-familles",
+     "entities": [
+      "catherine-gentilcore",
+      "cciq",
+      "pq"
+     ]
+    },
+    {
+     "headline": "Montréal – Préparez-vous à voir le camion à ordures moins souvent",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/montreal/preparez-vous-a-voir-le-camion-a-ordures-moins-souvent.php",
+     "entities": [
+      "gabrielle-rousseau-belanger",
+      "ville-montreal"
+     ]
+    },
+    {
+     "headline": "Sainte-Monique toujours en attente de soutien pour son usine de traitement des eaux",
+     "url": "https://ici.radio-canada.ca/article/info/2306931/eaux-usees-village-lac-saint-jean-primeau-quebec",
+     "entities": [
+      "mario-desbiens",
+      "sainte-monique"
+     ]
+    },
+    {
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301",
+     "entities": [
+      "cour-appel-quebec",
+      "cour-superieure",
+      "cour-supreme-canada",
+      "joseph-christopher-luamba"
+     ]
+    },
+    {
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php",
+     "entities": [
+      "arrondissement-rpp",
+      "astral",
+      "cour-appel-quebec",
+      "cour-superieure",
+      "pattison"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -6256,7 +6347,7 @@
     "Parti québécois",
     "péquiste"
    ],
-   "mentions": 82,
+   "mentions": 84,
    "stories": [
     {
      "date": "2026-10-21",
@@ -6667,6 +6758,16 @@
      "date": "2026-12-12",
      "headline": "Quebec bill would give workers 3 weeks of vacation after 1st year of employment",
      "url": "https://www.cbc.ca/news/canada/montreal/quebec-conservatives-pq-3-weeks-vacation-9.7457485"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Fin précipitée du PEQ: « une tempête » pour des immigrants plongés dans l’incertitude",
+     "url": "https://ici.radio-canada.ca/article/info/2306941/fin-peq-familles"
     }
    ]
   },
@@ -6677,7 +6778,7 @@
    "aliases": [
     "HQ"
    ],
-   "mentions": 56,
+   "mentions": 57,
    "stories": [
     {
      "date": "2026-10-21",
@@ -6958,6 +7059,11 @@
      "date": "2026-12-12",
      "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
      "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
     }
    ]
   },
@@ -7576,7 +7682,7 @@
     "Assemblée nationale",
     "National Assembly"
    ],
-   "mentions": 32,
+   "mentions": 33,
    "stories": [
     {
      "date": "2026-10-27",
@@ -7737,6 +7843,11 @@
      "date": "2026-12-12",
      "headline": "Une autre démission à la Commission de la représentation électorale",
      "url": "https://ici.radio-canada.ca/article/info/2306712/commission-representation-electorale-autre-demission"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "La Société des traversiers du Québec enregistre un déficit de 46 M$",
+     "url": "https://ici.radio-canada.ca/article/info/2306842/deficit-stq-rapport-gestion"
     }
    ]
   },
@@ -8037,7 +8148,7 @@
     "conservateurs",
     "conservatrice"
    ],
-   "mentions": 25,
+   "mentions": 26,
    "stories": [
     {
      "date": "2026-10-21",
@@ -8163,6 +8274,11 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
     }
    ]
   },
@@ -8305,6 +8421,140 @@
    ]
   },
   {
+   "id": "eric-duhaime",
+   "name": "Éric Duhaime",
+   "type": "person",
+   "aliases": [],
+   "mentions": 25,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Sommet Canada-Union européenne – Carney réplique à St-Pierre Plamondon : « C’est sa décision de laisser une chaise vide encore »",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-27/sommet-canada-union-europeenne/carney-replique-a-st-pierre-plamondon-c-est-sa-decision-de-laisser-une-chaise-vide-encore.php"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-01",
+     "headline": "Non, Jacinthe-Eve Arel n’a pas dit vouloir céder son droit de vote à Éric Duhaime",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297244/jacinthe-eve-arel-duhaime-vote-femmes-faux"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "PQ government to table bill restricting access to English-language CEGEPs — but will it pass?",
+     "url": "https://www.cbc.ca/news/canada/montreal/pq-quebec-language-bills-2027-berube-9.7418373"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Caucus présessionnel du Parti libéral – Milliard critique les premières semaines au pouvoir du PQ",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-13/caucus-presessionnel-du-parti-liberal/milliard-critique-les-premieres-semaines-au-pouvoir-du-pq.php"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Éric Duhaime annonce trois nominations avant la rentrée parlementaire",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/eric-duhaime-annonce-trois-nominations-avant-la-rentree-parlementaire.php"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
+     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Discours d’ouverture du premier ministre – Un État « efficace » et centré sur « l’essentiel », promet St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/discours-d-ouverture-du-premier-ministre/un-etat-efficace-et-centre-sur-l-essentiel-promet-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "GNL vers l’Europe – Ottawa et l’UE cherchent la meilleure route pendant que Québec reste à quai",
+     "url": "https://www.lapresse.ca/affaires/economie/2026-12-03/gnl-vers-l-europe/ottawa-et-l-ue-cherchent-la-meilleure-route-pendant-que-quebec-reste-a-quai.php"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
+     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Une ex-députée de la CAQ a commis un manquement à l’éthique",
+     "url": "https://ici.radio-canada.ca/article/info/2305128/commissaire-ethique-rapport-enquete-stephanie-lachance"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
+     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Quebec bill would give workers 3 weeks of vacation after 1st year of employment",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-conservatives-pq-3-weeks-vacation-9.7457485"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
+    }
+   ]
+  },
+  {
    "id": "nicolas-marceau",
    "name": "Nicolas Marceau",
    "type": "person",
@@ -8436,142 +8686,13 @@
    ]
   },
   {
-   "id": "eric-duhaime",
-   "name": "Éric Duhaime",
-   "type": "person",
-   "aliases": [],
-   "mentions": 24,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Sommet Canada-Union européenne – Carney réplique à St-Pierre Plamondon : « C’est sa décision de laisser une chaise vide encore »",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-27/sommet-canada-union-europeenne/carney-replique-a-st-pierre-plamondon-c-est-sa-decision-de-laisser-une-chaise-vide-encore.php"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-01",
-     "headline": "Non, Jacinthe-Eve Arel n’a pas dit vouloir céder son droit de vote à Éric Duhaime",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297244/jacinthe-eve-arel-duhaime-vote-femmes-faux"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "PQ government to table bill restricting access to English-language CEGEPs — but will it pass?",
-     "url": "https://www.cbc.ca/news/canada/montreal/pq-quebec-language-bills-2027-berube-9.7418373"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Caucus présessionnel du Parti libéral – Milliard critique les premières semaines au pouvoir du PQ",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-13/caucus-presessionnel-du-parti-liberal/milliard-critique-les-premieres-semaines-au-pouvoir-du-pq.php"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Éric Duhaime annonce trois nominations avant la rentrée parlementaire",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/eric-duhaime-annonce-trois-nominations-avant-la-rentree-parlementaire.php"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
-     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Discours d’ouverture du premier ministre – Un État « efficace » et centré sur « l’essentiel », promet St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/discours-d-ouverture-du-premier-ministre/un-etat-efficace-et-centre-sur-l-essentiel-promet-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "GNL vers l’Europe – Ottawa et l’UE cherchent la meilleure route pendant que Québec reste à quai",
-     "url": "https://www.lapresse.ca/affaires/economie/2026-12-03/gnl-vers-l-europe/ottawa-et-l-ue-cherchent-la-meilleure-route-pendant-que-quebec-reste-a-quai.php"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
-     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Une ex-députée de la CAQ a commis un manquement à l’éthique",
-     "url": "https://ici.radio-canada.ca/article/info/2305128/commissaire-ethique-rapport-enquete-stephanie-lachance"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
-     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
-     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Quebec bill would give workers 3 weeks of vacation after 1st year of employment",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-conservatives-pq-3-weeks-vacation-9.7457485"
-    }
-   ]
-  },
-  {
    "id": "ville-montreal",
    "name": "Ville de Montréal",
    "type": "organization",
    "aliases": [
     "City of Montreal"
    ],
-   "mentions": 23,
+   "mentions": 24,
    "stories": [
     {
      "date": "2026-10-22",
@@ -8687,6 +8808,252 @@
      "date": "2026-12-07",
      "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Montréal – Préparez-vous à voir le camion à ordures moins souvent",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/montreal/preparez-vous-a-voir-le-camion-a-ordures-moins-souvent.php"
+    }
+   ]
+  },
+  {
+   "id": "cour-superieure",
+   "name": "Cour supérieure du Québec",
+   "type": "organization",
+   "aliases": [
+    "Cour supérieure",
+    "Superior Court"
+   ],
+   "mentions": 22,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
+     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
+     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
+     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
+     "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Un juge de la Cour supérieure demande sa réintégration",
+     "url": "https://ici.radio-canada.ca/article/info/2299668/juge-claude-villeneuve-fonctions-reintegration"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
+     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
+     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    }
+   ]
+  },
+  {
+   "id": "stephane-paquet",
+   "name": "Stéphane Paquet",
+   "type": "person",
+   "aliases": [],
+   "mentions": 22,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "La mairesse de Montréal se réjouit des sommes allouées par Québec pour l’itinérance",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294881/conseil-ministre-grand-montreal-itinerance"
+    },
+    {
+     "date": "2026-10-23",
+     "headline": "L’abolition du ministère du Tourisme au Québec inquiète l’industrie",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295001/absence-ministere-tourisme-quebec-inquiete-industrie"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
+     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
+    },
+    {
+     "date": "2026-11-07",
+     "headline": "« Nemaska Lithium, l'exemple d'un changement de cap en matière économique », déclare le premier ministre du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/nemaska-lithium-lexemple-dun-changement-de-cap-en-matiere-economique-declare-le-premier-ministre-du-quebec-72936"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Québec met fin au bar ouvert des prêts pardonnables",
+     "url": "https://www.journaldemontreal.com/2026/11/09/quebec-met-fin-au-bar-ouvert-des-prets-pardonnables"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Près d'une centaine de mises à pied chez Nemaska Lithium",
+     "url": "https://www.tvanouvelles.ca/2026/11/10/pres-dune-centaine-de-mises-a-pied-chez-nemaska-lithium"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "François Legault défend le programme de prêts pardonnables que vient d’abolir le Parti Québécois",
+     "url": "https://www.journaldemontreal.com/2026/11/09/francois-legault-defend-les-prets-pardonnables-que-vient-dabolir-le-parti-quebecois"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Québec confirme le ralentissement du chantier de Nemaska Lithium",
+     "url": "https://ici.radio-canada.ca/article/info/2299594/ralentissement-chantier-nemaska-lithium-usine"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Québec ne ferme pas la porte à une participation publique pour sauver le CF Montréal",
+     "url": "https://ici.radio-canada.ca/article/info/2299701/aide-quebec-pspp-cf-montreal"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
+     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
+     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Hydro-Québec crée un poste sur mesure pour l’ancien sous-ministre de Fitzgibbon",
+     "url": "https://www.journaldemontreal.com/2026/11/19/hydro-quebec-fait-une-place-a-lancien-sous-ministre-de-fitzgibbon"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Churchil Falls : « Nous avons l’obligation de bloquer cette entente! »",
+     "url": "https://ici.radio-canada.ca/article/info/2303175/rassemblement-citoyen-anti-churchill-falls-referendum"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "De nouveaux camions à Sainte-Thérèse – Ottawa et Québec offrent 11 millions à Paccar",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-04/de-nouveaux-camions-a-sainte-therese/ottawa-et-quebec-offrent-11-millions-a-paccar.php"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "105 millions aux technos québécoises – Québec veut sortir plus d’entreprises des labos",
+     "url": "https://www.lapresse.ca/affaires/economie/2026-12-05/105-millions-aux-technos-quebecoises/quebec-veut-sortir-plus-d-entreprises-des-labos.php"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Analyse, Quelle est la vision économique du Parti québécois?",
+     "url": "https://ici.radio-canada.ca/article/info/2305221/vision-economique-parti-quebecois"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Mise à jour économique : la fin de la TVQ sur les biens usagés attendra",
+     "url": "https://www.tvanouvelles.ca/2026/12/10/mise-a-jour-economique--la-fin-de-la-tvq-sur-les-biens-usages-attendra"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
+     "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
     }
    ]
   },
@@ -8807,120 +9174,6 @@
    ]
   },
   {
-   "id": "stephane-paquet",
-   "name": "Stéphane Paquet",
-   "type": "person",
-   "aliases": [],
-   "mentions": 21,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "La mairesse de Montréal se réjouit des sommes allouées par Québec pour l’itinérance",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294881/conseil-ministre-grand-montreal-itinerance"
-    },
-    {
-     "date": "2026-10-23",
-     "headline": "L’abolition du ministère du Tourisme au Québec inquiète l’industrie",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295001/absence-ministere-tourisme-quebec-inquiete-industrie"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
-     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
-    },
-    {
-     "date": "2026-11-07",
-     "headline": "« Nemaska Lithium, l'exemple d'un changement de cap en matière économique », déclare le premier ministre du Québec",
-     "url": "https://www.quebec.ca/nouvelles/actualites/details/nemaska-lithium-lexemple-dun-changement-de-cap-en-matiere-economique-declare-le-premier-ministre-du-quebec-72936"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Québec met fin au bar ouvert des prêts pardonnables",
-     "url": "https://www.journaldemontreal.com/2026/11/09/quebec-met-fin-au-bar-ouvert-des-prets-pardonnables"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Près d'une centaine de mises à pied chez Nemaska Lithium",
-     "url": "https://www.tvanouvelles.ca/2026/11/10/pres-dune-centaine-de-mises-a-pied-chez-nemaska-lithium"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "François Legault défend le programme de prêts pardonnables que vient d’abolir le Parti Québécois",
-     "url": "https://www.journaldemontreal.com/2026/11/09/francois-legault-defend-les-prets-pardonnables-que-vient-dabolir-le-parti-quebecois"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Québec confirme le ralentissement du chantier de Nemaska Lithium",
-     "url": "https://ici.radio-canada.ca/article/info/2299594/ralentissement-chantier-nemaska-lithium-usine"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Québec ne ferme pas la porte à une participation publique pour sauver le CF Montréal",
-     "url": "https://ici.radio-canada.ca/article/info/2299701/aide-quebec-pspp-cf-montreal"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
-     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
-     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Hydro-Québec crée un poste sur mesure pour l’ancien sous-ministre de Fitzgibbon",
-     "url": "https://www.journaldemontreal.com/2026/11/19/hydro-quebec-fait-une-place-a-lancien-sous-ministre-de-fitzgibbon"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Churchil Falls : « Nous avons l’obligation de bloquer cette entente! »",
-     "url": "https://ici.radio-canada.ca/article/info/2303175/rassemblement-citoyen-anti-churchill-falls-referendum"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "De nouveaux camions à Sainte-Thérèse – Ottawa et Québec offrent 11 millions à Paccar",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-04/de-nouveaux-camions-a-sainte-therese/ottawa-et-quebec-offrent-11-millions-a-paccar.php"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "105 millions aux technos québécoises – Québec veut sortir plus d’entreprises des labos",
-     "url": "https://www.lapresse.ca/affaires/economie/2026-12-05/105-millions-aux-technos-quebecoises/quebec-veut-sortir-plus-d-entreprises-des-labos.php"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Analyse, Quelle est la vision économique du Parti québécois?",
-     "url": "https://ici.radio-canada.ca/article/info/2305221/vision-economique-parti-quebecois"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Mise à jour économique : la fin de la TVQ sur les biens usagés attendra",
-     "url": "https://www.tvanouvelles.ca/2026/12/10/mise-a-jour-economique--la-fin-de-la-tvq-sur-les-biens-usages-attendra"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
-     "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
-    }
-   ]
-  },
-  {
    "id": "conseil-tresor",
    "name": "Conseil du trésor",
    "type": "organization",
@@ -9028,118 +9281,6 @@
      "date": "2026-12-12",
      "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
      "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
-    }
-   ]
-  },
-  {
-   "id": "cour-superieure",
-   "name": "Cour supérieure du Québec",
-   "type": "organization",
-   "aliases": [
-    "Cour supérieure",
-    "Superior Court"
-   ],
-   "mentions": 20,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
-     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
-     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
-     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
-     "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Un juge de la Cour supérieure demande sa réintégration",
-     "url": "https://ici.radio-canada.ca/article/info/2299668/juge-claude-villeneuve-fonctions-reintegration"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
-     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
-     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
     }
    ]
   },
@@ -9635,7 +9776,7 @@
    "aliases": [
     "Gentilcore"
    ],
-   "mentions": 14,
+   "mentions": 15,
    "stories": [
     {
      "date": "2026-10-22",
@@ -9706,6 +9847,11 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Fin précipitée du PEQ: « une tempête » pour des immigrants plongés dans l’incertitude",
+     "url": "https://ici.radio-canada.ca/article/info/2306941/fin-peq-familles"
     }
    ]
   },
@@ -10211,6 +10357,72 @@
      "date": "2026-12-08",
      "headline": "St-Pierre Plamondon se montre rassurant sur l'entente de Churchill Falls",
      "url": "https://www.noovo.info/nouvelles/politique/article/st-pierre-plamondon-se-montre-rassurant-sur-lentente-de-churchill-falls/"
+    }
+   ]
+  },
+  {
+   "id": "stq",
+   "name": "Société des traversiers du Québec",
+   "type": "organization",
+   "aliases": [
+    "STQ"
+   ],
+   "mentions": 11,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Vulnérabilité critique de PHP - Les applications informatiques touchées à nouveau accessibles",
+     "url": "https://www.newswire.ca/fr/news-releases/vulnerabilite-critique-de-php-les-applications-informatiques-touchees-a-nouveau-accessibles-805224510.html"
+    },
+    {
+     "date": "2026-10-30",
+     "headline": "La Société des traversiers du Québec a contourné ses propres règles, constate l’AMP après une enquête",
+     "url": "https://www.journaldequebec.com/2026/10/29/la-societe-des-traversiers-du-quebec-a-contourne-ses-propres-regles-constate-lamp-apres-une-enquete"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Isle-aux-Coudres, Que., declares local state of emergency after ferry breaks down",
+     "url": "https://www.cbc.ca/news/canada/montreal/isle-aux-coudres-state-of-emergency-broken-ferry-9.7405331"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Le long fleuve (pas toujours) tranquille des traversiers de L’Isle-aux-Coudres",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299200/probleme-traversiers-isle-aux-coudres-harvey"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Les déboires en série des traversiers mettent en lumière la vulnérabilité de L’Isle-aux-Coudres",
+     "url": "https://www.ledevoir.com/actualites/societe/1023602/deboires-serie-traversiers-mettent-lumiere-vulnerabilite-isle-coudres"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Ratés à la STQ : « C’est un dossier prioritaire », prévient Nicolas Girard",
+     "url": "https://ici.radio-canada.ca/article/info/2299552/rates-stq-dossier-prioritaire-nicolas-girard"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
+     "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Remplacer trois traversiers de la STQ coûtera deux fois plus cher que prévu",
+     "url": "https://ici.radio-canada.ca/article/info/2301874/couts-remplacement-traversiers-stq"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
+     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Traversier : les élus de Rivière-du-Loup veulent un moratoire",
+     "url": "https://ici.radio-canada.ca/article/info/2305918/gouvernement-demenagement-traversier-cacouna"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "La Société des traversiers du Québec enregistre un déficit de 46 M$",
+     "url": "https://ici.radio-canada.ca/article/info/2306842/deficit-stq-rapport-gestion"
     }
    ]
   },
@@ -10826,67 +11038,6 @@
    ]
   },
   {
-   "id": "stq",
-   "name": "Société des traversiers du Québec",
-   "type": "organization",
-   "aliases": [
-    "STQ"
-   ],
-   "mentions": 10,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Vulnérabilité critique de PHP - Les applications informatiques touchées à nouveau accessibles",
-     "url": "https://www.newswire.ca/fr/news-releases/vulnerabilite-critique-de-php-les-applications-informatiques-touchees-a-nouveau-accessibles-805224510.html"
-    },
-    {
-     "date": "2026-10-30",
-     "headline": "La Société des traversiers du Québec a contourné ses propres règles, constate l’AMP après une enquête",
-     "url": "https://www.journaldequebec.com/2026/10/29/la-societe-des-traversiers-du-quebec-a-contourne-ses-propres-regles-constate-lamp-apres-une-enquete"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Isle-aux-Coudres, Que., declares local state of emergency after ferry breaks down",
-     "url": "https://www.cbc.ca/news/canada/montreal/isle-aux-coudres-state-of-emergency-broken-ferry-9.7405331"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Le long fleuve (pas toujours) tranquille des traversiers de L’Isle-aux-Coudres",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299200/probleme-traversiers-isle-aux-coudres-harvey"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Les déboires en série des traversiers mettent en lumière la vulnérabilité de L’Isle-aux-Coudres",
-     "url": "https://www.ledevoir.com/actualites/societe/1023602/deboires-serie-traversiers-mettent-lumiere-vulnerabilite-isle-coudres"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Ratés à la STQ : « C’est un dossier prioritaire », prévient Nicolas Girard",
-     "url": "https://ici.radio-canada.ca/article/info/2299552/rates-stq-dossier-prioritaire-nicolas-girard"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
-     "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Remplacer trois traversiers de la STQ coûtera deux fois plus cher que prévu",
-     "url": "https://ici.radio-canada.ca/article/info/2301874/couts-remplacement-traversiers-stq"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
-     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Traversier : les élus de Rivière-du-Loup veulent un moratoire",
-     "url": "https://ici.radio-canada.ca/article/info/2305918/gouvernement-demenagement-traversier-cacouna"
-    }
-   ]
-  },
-  {
    "id": "upac",
    "name": "Unité permanente anticorruption",
    "type": "organization",
@@ -10944,6 +11095,63 @@
      "date": "2026-12-11",
      "headline": "Soupçonnée de fraude envers le gouvernement et engagée par Revenu Québec",
      "url": "https://ici.radio-canada.ca/article/info/2306547/accusation-fraude-fonctionnaire-revenu-quebec"
+    }
+   ]
+  },
+  {
+   "id": "cour-appel-quebec",
+   "name": "Cour d’appel du Québec",
+   "type": "organization",
+   "aliases": [
+    "Cour d’appel",
+    "Court of Appeal"
+   ],
+   "mentions": 9,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
+     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
     }
    ]
   },
@@ -11418,53 +11626,6 @@
      "date": "2026-12-11",
      "headline": "Consignaction : le projet d’usine à Sorel-Tracy mis à l’arrêt",
      "url": "https://ici.radio-canada.ca/article/info/2306548/consignaction-sorel-tracy-usine-projet-pause"
-    }
-   ]
-  },
-  {
-   "id": "cour-appel-quebec",
-   "name": "Cour d’appel du Québec",
-   "type": "organization",
-   "aliases": [
-    "Cour d’appel",
-    "Court of Appeal"
-   ],
-   "mentions": 7,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
-     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
     }
    ]
   },
@@ -12250,6 +12411,49 @@
    ]
   },
   {
+   "id": "mrnf",
+   "name": "Ministère des Ressources naturelles et des Forêts",
+   "type": "organization",
+   "aliases": [
+    "MRNF",
+    "Ministry of Natural Resources",
+    "Ressources naturelles et des Forêts"
+   ],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-11-11",
+     "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
+     "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
+    },
+    {
+     "date": "2026-11-15",
+     "headline": "Fermeture de la scierie Outardes : des « divergences subsistent », justifie le ministère",
+     "url": "https://ici.radio-canada.ca/article/info/2300758/ministere-foret-domtar-fermeture-scierie-outardes"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Scierie Outardes : le ministère des Ressources naturelles et des Forêts se défend",
+     "url": "https://ici.radio-canada.ca/article/info/2302433/scierie-outardes-ministere-elus-domtar"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Quebec's $1.26B toxic legacy: Documents reveal toll, price tag of 336 abandoned mines",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-abandoned-mines-9.7441876"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Le Forestier en chef diminue de 24 % les possibilités forestières du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306186/recolte-bois-foresterie-rendement"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    }
+   ]
+  },
+  {
    "id": "pierre-fitzgibbon",
    "name": "Pierre Fitzgibbon",
    "type": "person",
@@ -12710,6 +12914,80 @@
    ]
   },
   {
+   "id": "cptaq",
+   "name": "Commission de protection du territoire agricole du Québec",
+   "type": "organization",
+   "aliases": [
+    "Commission de la protection du territoire agricole",
+    "CPTAQ"
+   ],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-11-25",
+     "headline": "Réseau électrique en zone agricole – Hydro-Québec et l’UPA s’entendent",
+     "url": "https://www.lapresse.ca/affaires/2026-11-25/reseau-electrique-en-zone-agricole/hydro-quebec-et-l-upa-s-entendent.php"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
+     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    }
+   ]
+  },
+  {
+   "id": "cour-supreme-canada",
+   "name": "Cour suprême du Canada",
+   "type": "organization",
+   "aliases": [
+    "Cour suprême",
+    "Supreme Court"
+   ],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-11-18",
+     "headline": "Contestation de la loi 21 : Ottawa a déboursé environ 3,45 millions $ en frais juridiques",
+     "url": "https://ici.radio-canada.ca/article/info/2301280/loi-21-laicite-contestation-frais-canada"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "Loi sur la laïcité de l’État : la Cour suprême rendra son jugement vendredi prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2302128/loi-21-jugement-cour-supreme"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    }
+   ]
+  },
+  {
    "id": "grc",
    "name": "Gendarmerie royale du Canada",
    "type": "organization",
@@ -12925,6 +13203,40 @@
    ]
   },
   {
+   "id": "mathieu-lebrun",
+   "name": "Mathieu Lebrun",
+   "type": "person",
+   "aliases": [],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-10-25",
+     "headline": "Quebec’s new government pledges three weeks of paid vacation for all workers",
+     "url": "https://www.ctvnews.ca/montreal/article/quebecs-new-government-pledges-three-weeks-of-paid-vacation-for-all-workers/"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Droit de grève limité – St-Pierre Plamondon remet en question une loi caquiste",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-17/droit-de-greve-limite/st-pierre-plamondon-remet-en-question-une-loi-caquiste.php"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec reporte l’entrée en vigueur du nouveau Code du bâtiment",
+     "url": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Quebec bill would give workers 3 weeks of vacation after 1st year of employment",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-conservatives-pq-3-weeks-vacation-9.7457485"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
+    }
+   ]
+  },
+  {
    "id": "msss",
    "name": "Ministère de la Santé et des Services sociaux",
    "type": "organization",
@@ -12959,44 +13271,6 @@
      "date": "2026-11-10",
      "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
      "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    }
-   ]
-  },
-  {
-   "id": "mrnf",
-   "name": "Ministère des Ressources naturelles et des Forêts",
-   "type": "organization",
-   "aliases": [
-    "MRNF",
-    "Ministry of Natural Resources",
-    "Ressources naturelles et des Forêts"
-   ],
-   "mentions": 5,
-   "stories": [
-    {
-     "date": "2026-11-11",
-     "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
-     "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
-    },
-    {
-     "date": "2026-11-15",
-     "headline": "Fermeture de la scierie Outardes : des « divergences subsistent », justifie le ministère",
-     "url": "https://ici.radio-canada.ca/article/info/2300758/ministere-foret-domtar-fermeture-scierie-outardes"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Scierie Outardes : le ministère des Ressources naturelles et des Forêts se défend",
-     "url": "https://ici.radio-canada.ca/article/info/2302433/scierie-outardes-ministere-elus-domtar"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Quebec's $1.26B toxic legacy: Documents reveal toll, price tag of 336 abandoned mines",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-abandoned-mines-9.7441876"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Le Forestier en chef diminue de 24 % les possibilités forestières du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306186/recolte-bois-foresterie-rendement"
     }
    ]
   },
@@ -13361,38 +13635,6 @@
    ]
   },
   {
-   "id": "cptaq",
-   "name": "Commission de protection du territoire agricole du Québec",
-   "type": "organization",
-   "aliases": [
-    "Commission de la protection du territoire agricole",
-    "CPTAQ"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-11-25",
-     "headline": "Réseau électrique en zone agricole – Hydro-Québec et l’UPA s’entendent",
-     "url": "https://www.lapresse.ca/affaires/2026-11-25/reseau-electrique-en-zone-agricole/hydro-quebec-et-l-upa-s-entendent.php"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
-     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
-     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
-    }
-   ]
-  },
-  {
    "id": "cai",
    "name": "Commission d’accès à l’information",
    "type": "organization",
@@ -13484,38 +13726,6 @@
    ]
   },
   {
-   "id": "cour-supreme-canada",
-   "name": "Cour suprême du Canada",
-   "type": "organization",
-   "aliases": [
-    "Cour suprême",
-    "Supreme Court"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-11-18",
-     "headline": "Contestation de la loi 21 : Ottawa a déboursé environ 3,45 millions $ en frais juridiques",
-     "url": "https://ici.radio-canada.ca/article/info/2301280/loi-21-laicite-contestation-frais-canada"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "Loi sur la laïcité de l’État : la Cour suprême rendra son jugement vendredi prochain",
-     "url": "https://ici.radio-canada.ca/article/info/2302128/loi-21-jugement-cour-supreme"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
-     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
-    }
-   ]
-  },
-  {
    "id": "ensemble-montreal",
    "name": "Ensemble Montréal",
    "type": "organization",
@@ -13574,31 +13784,31 @@
    ]
   },
   {
-   "id": "mathieu-lebrun",
-   "name": "Mathieu Lebrun",
-   "type": "person",
+   "id": "innergex",
+   "name": "Innergex",
+   "type": "organization",
    "aliases": [],
    "mentions": 4,
    "stories": [
     {
-     "date": "2026-10-25",
-     "headline": "Quebec’s new government pledges three weeks of paid vacation for all workers",
-     "url": "https://www.ctvnews.ca/montreal/article/quebecs-new-government-pledges-three-weeks-of-paid-vacation-for-all-workers/"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Droit de grève limité – St-Pierre Plamondon remet en question une loi caquiste",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-17/droit-de-greve-limite/st-pierre-plamondon-remet-en-question-une-loi-caquiste.php"
+     "date": "2026-10-24",
+     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
     },
     {
      "date": "2026-12-12",
-     "headline": "Québec reporte l’entrée en vigueur du nouveau Code du bâtiment",
-     "url": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec"
+     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
+     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
     },
     {
-     "date": "2026-12-12",
-     "headline": "Quebec bill would give workers 3 weeks of vacation after 1st year of employment",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-conservatives-pq-3-weeks-vacation-9.7457485"
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Éolien: les opposants durcissent le ton",
+     "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/12/eolien-les-opposants-durcissent-le-ton-G2HWJ347RZFNJKOUJ54WWAPQEQ/"
     }
    ]
   },
@@ -15455,6 +15665,25 @@
    ]
   },
   {
+   "id": "boralex",
+   "name": "Boralex",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-01",
+     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
+     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    }
+   ]
+  },
+  {
    "id": "caroline-simard",
    "name": "Caroline Simard",
    "type": "person",
@@ -15955,6 +16184,25 @@
    ]
   },
   {
+   "id": "gabrielle-rousseau-belanger",
+   "name": "Gabrielle Rousseau-Bélanger",
+   "type": "person",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-26",
+     "headline": "Jardin botanique – Montréal défend la reconstruction des serres pour 290 millions",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-25/jardin-botanique/montreal-defend-la-reconstruction-des-serres-pour-290-millions.php"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Montréal – Préparez-vous à voir le camion à ordures moins souvent",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/montreal/preparez-vous-a-voir-le-camion-a-ordures-moins-souvent.php"
+    }
+   ]
+  },
+  {
    "id": "genevieve-guilbault",
    "name": "Geneviève Guilbault",
    "type": "person",
@@ -16134,25 +16382,6 @@
      "date": "2026-11-24",
      "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
      "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
-    }
-   ]
-  },
-  {
-   "id": "innergex",
-   "name": "Innergex",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
-     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
     }
    ]
   },
@@ -16378,6 +16607,25 @@
      "date": "2026-12-01",
      "headline": "Un tracé d'Hydro-Québec fait monter la tension dans Brome-Missisquoi",
      "url": "https://www.tvanouvelles.ca/2026/12/01/un-trace-dhydro-quebec-fait-monter-la-tension-dans-brome-missisquoi"
+    }
+   ]
+  },
+  {
+   "id": "mrc-coaticook",
+   "name": "MRC de Coaticook",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Éolien: les opposants durcissent le ton",
+     "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/12/eolien-les-opposants-durcissent-le-ton-G2HWJ347RZFNJKOUJ54WWAPQEQ/"
     }
    ]
   },
@@ -17611,6 +17859,22 @@
    ]
   },
   {
+   "id": "arrondissement-rpp",
+   "name": "Arrondissement de Rosemont–La Petite-Patrie",
+   "type": "organization",
+   "aliases": [
+    "Rosemont–La Petite-Patrie"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    }
+   ]
+  },
+  {
    "id": "apn",
    "name": "Assemblée des Premières Nations",
    "type": "organization",
@@ -17624,6 +17888,22 @@
      "date": "2026-10-26",
      "headline": "La Réunion des Premières Nations et des premiers ministres a lieu lundi à Ottawa",
      "url": "https://ici.radio-canada.ca/espaces-autochtones/2295767/reunion-premieres-nations-premiers-ministres-ottawa"
+    }
+   ]
+  },
+  {
+   "id": "association-restauration-quebec",
+   "name": "Association Restauration Québec",
+   "type": "organization",
+   "aliases": [
+    "ARQ"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
     }
    ]
   },
@@ -17832,6 +18112,22 @@
    ]
   },
   {
+   "id": "astral",
+   "name": "Astral",
+   "type": "organization",
+   "aliases": [
+    "Astral Affichage"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    }
+   ]
+  },
+  {
    "id": "atkinsrealis",
    "name": "AtkinsRéalis",
    "type": "organization",
@@ -18003,20 +18299,6 @@
      "date": "2026-12-07",
      "headline": "Investissement Québec a déployé 4 G$ pour aider les PME à être plus productives",
      "url": "https://www.noovo.info/nouvelles/economie/article/investissement-quebec-a-deploye-4-g-pour-aider-les-pme-a-etre-plus-productives/"
-    }
-   ]
-  },
-  {
-   "id": "boralex",
-   "name": "Boralex",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-01",
-     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
-     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
     }
    ]
   },
@@ -18371,6 +18653,23 @@
      "date": "2026-11-14",
      "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
      "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
+    }
+   ]
+  },
+  {
+   "id": "cciq",
+   "name": "Chambre de commerce et d’industrie de Québec",
+   "type": "organization",
+   "aliases": [
+    "CCIQ",
+    "Quebec City Chamber of Commerce and Industry"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Fin précipitée du PEQ: « une tempête » pour des immigrants plongés dans l’incertitude",
+     "url": "https://ici.radio-canada.ca/article/info/2306941/fin-peq-familles"
     }
    ]
   },
@@ -19595,20 +19894,6 @@
    ]
   },
   {
-   "id": "gabrielle-rousseau-belanger",
-   "name": "Gabrielle Rousseau-Bélanger",
-   "type": "person",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-26",
-     "headline": "Jardin botanique – Montréal défend la reconstruction des serres pour 290 millions",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-25/jardin-botanique/montreal-defend-la-reconstruction-des-serres-pour-290-millions.php"
-    }
-   ]
-  },
-  {
    "id": "gatineau-ensemble",
    "name": "Gatineau ensemble",
    "type": "organization",
@@ -20083,6 +20368,20 @@
      "date": "2026-11-08",
      "headline": "Monarchie : plutôt que l’abolition, la « démonarchisation » progressive?",
      "url": "https://ici.radio-canada.ca/nouvelle/2299108/demonarchisation-quebec-monarchie-canada"
+    }
+   ]
+  },
+  {
+   "id": "invenergy",
+   "name": "Invenergy",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
     }
    ]
   },
@@ -20577,6 +20876,20 @@
      "date": "2026-12-03",
      "headline": "GNL vers l’Europe – Ottawa et l’UE cherchent la meilleure route pendant que Québec reste à quai",
      "url": "https://www.lapresse.ca/affaires/economie/2026-12-03/gnl-vers-l-europe/ottawa-et-l-ue-cherchent-la-meilleure-route-pendant-que-quebec-reste-a-quai.php"
+    }
+   ]
+  },
+  {
+   "id": "joseph-christopher-luamba",
+   "name": "Joseph-Christopher Luamba",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
     }
    ]
   },
@@ -21082,20 +21395,6 @@
    ]
   },
   {
-   "id": "mrc-coaticook",
-   "name": "MRC de Coaticook",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
-    }
-   ]
-  },
-  {
    "id": "mrc-drummond",
    "name": "MRC de Drummond",
    "type": "organization",
@@ -21396,6 +21695,20 @@
      "date": "2026-12-09",
      "headline": "Traversier : les élus de Rivière-du-Loup veulent un moratoire",
      "url": "https://ici.radio-canada.ca/article/info/2305918/gouvernement-demenagement-traversier-cacouna"
+    }
+   ]
+  },
+  {
+   "id": "mario-desbiens",
+   "name": "Mario Desbiens",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Sainte-Monique toujours en attente de soutien pour son usine de traitement des eaux",
+     "url": "https://ici.radio-canada.ca/article/info/2306931/eaux-usees-village-lac-saint-jean-primeau-quebec"
     }
    ]
   },
@@ -21895,6 +22208,22 @@
    ]
   },
   {
+   "id": "sainte-monique",
+   "name": "Municipalité de Sainte-Monique",
+   "type": "organization",
+   "aliases": [
+    "Sainte-Monique"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Sainte-Monique toujours en attente de soutien pour son usine de traitement des eaux",
+     "url": "https://ici.radio-canada.ca/article/info/2306931/eaux-usees-village-lac-saint-jean-primeau-quebec"
+    }
+   ]
+  },
+  {
    "id": "stoneham-tewkesbury",
    "name": "Municipalité des cantons unis de Stoneham-et-Tewkesbury",
    "type": "organization",
@@ -22271,6 +22600,22 @@
      "date": "2026-10-30",
      "headline": "« Beaucoup plus que du rubber stamping », se défend la lieutenante-gouverneure",
      "url": "https://ici.radio-canada.ca/nouvelle/2296958/lieutenante-gouverneure-manon-jeannotte-monarchie-reconciliation"
+    }
+   ]
+  },
+  {
+   "id": "pattison",
+   "name": "Pattison",
+   "type": "organization",
+   "aliases": [
+    "Pattison Affichage extérieur"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
     }
    ]
   },
@@ -25013,7 +25358,7 @@
   {
    "source": "pcq",
    "target": "pq",
-   "weight": 16,
+   "weight": 17,
    "stories": [
     {
      "date": "2026-10-21",
@@ -25094,6 +25439,11 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
     }
    ]
   },
@@ -25493,6 +25843,83 @@
    ]
   },
   {
+   "source": "eric-duhaime",
+   "target": "pq",
+   "weight": 14,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "PQ government to table bill restricting access to English-language CEGEPs — but will it pass?",
+     "url": "https://www.cbc.ca/news/canada/montreal/pq-quebec-language-bills-2027-berube-9.7418373"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
+     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Discours d’ouverture du premier ministre – Un État « efficace » et centré sur « l’essentiel », promet St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/discours-d-ouverture-du-premier-ministre/un-etat-efficace-et-centre-sur-l-essentiel-promet-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
+     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Quebec bill would give workers 3 weeks of vacation after 1st year of employment",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-conservatives-pq-3-weeks-vacation-9.7457485"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
+    }
+   ]
+  },
+  {
    "source": "pcq",
    "target": "qs",
    "weight": 14,
@@ -25642,78 +26069,6 @@
    ]
   },
   {
-   "source": "eric-duhaime",
-   "target": "pq",
-   "weight": 13,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "PQ government to table bill restricting access to English-language CEGEPs — but will it pass?",
-     "url": "https://www.cbc.ca/news/canada/montreal/pq-quebec-language-bills-2027-berube-9.7418373"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
-     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Discours d’ouverture du premier ministre – Un État « efficace » et centré sur « l’essentiel », promet St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/discours-d-ouverture-du-premier-ministre/un-etat-efficace-et-centre-sur-l-essentiel-promet-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
-     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Quebec bill would give workers 3 weeks of vacation after 1st year of employment",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-conservatives-pq-3-weeks-vacation-9.7457485"
-    }
-   ]
-  },
-  {
    "source": "nicolas-marceau",
    "target": "pq",
    "weight": 13,
@@ -25849,6 +26204,73 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    }
+   ]
+  },
+  {
+   "source": "catherine-gentilcore",
+   "target": "pq",
+   "weight": 12,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Reconnaissance de Québec solidaire : rien n’a été déterminé, dit le PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2300353/quebec-solidaire-parti-reconnu-parlement"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
+     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "Quebec's popular PEQ program is closed — again. People counting on it want answers",
+     "url": "https://www.cbc.ca/news/canada/montreal/peq-program-application-windows-government-immigration-9.7424661"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
+     "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Immigration : pas de phase 2 pour le PEQ, annonce la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2306461/immigration-peq-non-phase-2-gentilcore"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
+     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Fin précipitée du PEQ: « une tempête » pour des immigrants plongés dans l’incertitude",
+     "url": "https://ici.radio-canada.ca/article/info/2306941/fin-peq-familles"
     }
    ]
   },
@@ -26121,68 +26543,6 @@
    ]
   },
   {
-   "source": "catherine-gentilcore",
-   "target": "pq",
-   "weight": 11,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Reconnaissance de Québec solidaire : rien n’a été déterminé, dit le PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2300353/quebec-solidaire-parti-reconnu-parlement"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
-     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Quebec's popular PEQ program is closed — again. People counting on it want answers",
-     "url": "https://www.cbc.ca/news/canada/montreal/peq-program-application-windows-government-immigration-9.7424661"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
-     "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Immigration : pas de phase 2 pour le PEQ, annonce la ministre Gentilcore",
-     "url": "https://ici.radio-canada.ca/article/info/2306461/immigration-peq-non-phase-2-gentilcore"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
-     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    }
-   ]
-  },
-  {
    "source": "eric-duhaime",
    "target": "qs",
    "weight": 11,
@@ -26365,6 +26725,63 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    }
+   ]
+  },
+  {
+   "source": "eric-duhaime",
+   "target": "pcq",
+   "weight": 10,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Éric Duhaime annonce trois nominations avant la rentrée parlementaire",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/eric-duhaime-annonce-trois-nominations-avant-la-rentree-parlementaire.php"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
+     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
+     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
+     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
     }
    ]
   },
@@ -26795,58 +27212,6 @@
    ]
   },
   {
-   "source": "eric-duhaime",
-   "target": "pcq",
-   "weight": 9,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Éric Duhaime annonce trois nominations avant la rentrée parlementaire",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/eric-duhaime-annonce-trois-nominations-avant-la-rentree-parlementaire.php"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
-     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
-     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
-     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
-     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    }
-   ]
-  },
-  {
    "source": "pspp",
    "target": "sante-quebec",
    "weight": 9,
@@ -27135,6 +27500,53 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "cour-superieure",
+   "weight": 8,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
     }
    ]
   },
@@ -28281,43 +28693,6 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    }
-   ]
-  },
-  {
-   "source": "cour-appel-quebec",
-   "target": "cour-superieure",
-   "weight": 6,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
     }
    ]
   },
@@ -29790,6 +30165,38 @@
    ]
   },
   {
+   "source": "pq",
+   "target": "stephane-paquet",
+   "weight": 5,
+   "stories": [
+    {
+     "date": "2026-11-10",
+     "headline": "François Legault défend le programme de prêts pardonnables que vient d’abolir le Parti Québécois",
+     "url": "https://www.journaldemontreal.com/2026/11/09/francois-legault-defend-les-prets-pardonnables-que-vient-dabolir-le-parti-quebecois"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Analyse, Quelle est la vision économique du Parti québécois?",
+     "url": "https://ici.radio-canada.ca/article/info/2305221/vision-economique-parti-quebecois"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Mise à jour économique : la fin de la TVQ sur les biens usagés attendra",
+     "url": "https://www.tvanouvelles.ca/2026/12/10/mise-a-jour-economique--la-fin-de-la-tvq-sur-les-biens-usages-attendra"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
+    }
+   ]
+  },
+  {
    "source": "projet-montreal",
    "target": "ville-montreal",
    "weight": 5,
@@ -31227,33 +31634,6 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    }
-   ]
-  },
-  {
-   "source": "pq",
-   "target": "stephane-paquet",
-   "weight": 4,
-   "stories": [
-    {
-     "date": "2026-11-10",
-     "headline": "François Legault défend le programme de prêts pardonnables que vient d’abolir le Parti Québécois",
-     "url": "https://www.journaldemontreal.com/2026/11/09/francois-legault-defend-les-prets-pardonnables-que-vient-dabolir-le-parti-quebecois"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Analyse, Quelle est la vision économique du Parti québécois?",
-     "url": "https://ici.radio-canada.ca/article/info/2305221/vision-economique-parti-quebecois"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Mise à jour économique : la fin de la TVQ sur les biens usagés attendra",
-     "url": "https://www.tvanouvelles.ca/2026/12/10/mise-a-jour-economique--la-fin-de-la-tvq-sur-les-biens-usages-attendra"
     }
    ]
   },
@@ -32731,6 +33111,28 @@
   },
   {
    "source": "cptaq",
+   "target": "hydro-quebec",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-11-25",
+     "headline": "Réseau électrique en zone agricole – Hydro-Québec et l’UPA s’entendent",
+     "url": "https://www.lapresse.ca/affaires/2026-11-25/reseau-electrique-en-zone-agricole/hydro-quebec-et-l-upa-s-entendent.php"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
+     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    }
+   ]
+  },
+  {
+   "source": "cptaq",
    "target": "upa",
    "weight": 3,
    "stories": [
@@ -33166,6 +33568,28 @@
      "date": "2026-11-08",
      "headline": "Fady Dagher visé par des plaintes internes, le ministre de la Sécurité intérieure réagit",
      "url": "https://ici.radio-canada.ca/nouvelle/2298956/fady-dagher-plaintes-spvm"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
+   "target": "innergex",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
+     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
     }
    ]
   },
@@ -33782,6 +34206,28 @@
      "date": "2026-11-27",
      "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
      "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
+    }
+   ]
+  },
+  {
+   "source": "mathieu-lebrun",
+   "target": "pq",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-11-17",
+     "headline": "Droit de grève limité – St-Pierre Plamondon remet en question une loi caquiste",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-17/droit-de-greve-limite/st-pierre-plamondon-remet-en-question-une-loi-caquiste.php"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Quebec bill would give workers 3 weeks of vacation after 1st year of employment",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-conservatives-pq-3-weeks-vacation-9.7457485"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
     }
    ]
   },
@@ -35551,6 +35997,40 @@
    ]
   },
   {
+   "source": "boralex",
+   "target": "cptaq",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-01",
+     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
+     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    }
+   ]
+  },
+  {
+   "source": "boralex",
+   "target": "hydro-quebec",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-01",
+     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
+     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    }
+   ]
+  },
+  {
    "source": "bruno-marchand",
    "target": "nicolas-girard",
    "weight": 2,
@@ -37217,23 +37697,6 @@
    ]
   },
   {
-   "source": "cptaq",
-   "target": "hydro-quebec",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-11-25",
-     "headline": "Réseau électrique en zone agricole – Hydro-Québec et l’UPA s’entendent",
-     "url": "https://www.lapresse.ca/affaires/2026-11-25/reseau-electrique-en-zone-agricole/hydro-quebec-et-l-upa-s-entendent.php"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
-     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
-    }
-   ]
-  },
-  {
    "source": "csn",
    "target": "spgq",
    "weight": 2,
@@ -37570,6 +38033,23 @@
      "date": "2026-12-03",
      "headline": "GNL vers l’Europe – Ottawa et l’UE cherchent la meilleure route pendant que Québec reste à quai",
      "url": "https://www.lapresse.ca/affaires/economie/2026-12-03/gnl-vers-l-europe/ottawa-et-l-ue-cherchent-la-meilleure-route-pendant-que-quebec-reste-a-quai.php"
+    }
+   ]
+  },
+  {
+   "source": "eric-duhaime",
+   "target": "mathieu-lebrun",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-12",
+     "headline": "Quebec bill would give workers 3 weeks of vacation after 1st year of employment",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-conservatives-pq-3-weeks-vacation-9.7457485"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
     }
    ]
   },
@@ -38238,23 +38718,6 @@
   },
   {
    "source": "hydro-quebec",
-   "target": "innergex",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
-     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
-    }
-   ]
-  },
-  {
-   "source": "hydro-quebec",
    "target": "john-hogan",
    "weight": 2,
    "stories": [
@@ -38556,6 +39019,23 @@
      "date": "2026-11-30",
      "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
      "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    }
+   ]
+  },
+  {
+   "source": "innergex",
+   "target": "mrc-coaticook",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Éolien: les opposants durcissent le ton",
+     "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/12/eolien-les-opposants-durcissent-le-ton-G2HWJ347RZFNJKOUJ54WWAPQEQ/"
     }
    ]
   },
@@ -39355,23 +39835,6 @@
      "date": "2026-12-03",
      "headline": "GNL vers l’Europe – Ottawa et l’UE cherchent la meilleure route pendant que Québec reste à quai",
      "url": "https://www.lapresse.ca/affaires/economie/2026-12-03/gnl-vers-l-europe/ottawa-et-l-ue-cherchent-la-meilleure-route-pendant-que-quebec-reste-a-quai.php"
-    }
-   ]
-  },
-  {
-   "source": "mathieu-lebrun",
-   "target": "pq",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-11-17",
-     "headline": "Droit de grève limité – St-Pierre Plamondon remet en question une loi caquiste",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-17/droit-de-greve-limite/st-pierre-plamondon-remet-en-question-une-loi-caquiste.php"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Quebec bill would give workers 3 weeks of vacation after 1st year of employment",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-conservatives-pq-3-weeks-vacation-9.7457485"
     }
    ]
   },
@@ -44804,6 +45267,54 @@
    ]
   },
   {
+   "source": "arrondissement-rpp",
+   "target": "astral",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    }
+   ]
+  },
+  {
+   "source": "arrondissement-rpp",
+   "target": "cour-appel-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    }
+   ]
+  },
+  {
+   "source": "arrondissement-rpp",
+   "target": "cour-superieure",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    }
+   ]
+  },
+  {
+   "source": "arrondissement-rpp",
+   "target": "pattison",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    }
+   ]
+  },
+  {
    "source": "artm",
    "target": "exo",
    "weight": 1,
@@ -45525,6 +46036,18 @@
   },
   {
    "source": "assemblee-nationale",
+   "target": "stq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "La Société des traversiers du Québec enregistre un déficit de 46 M$",
+     "url": "https://ici.radio-canada.ca/article/info/2306842/deficit-stq-rapport-gestion"
+    }
+   ]
+  },
+  {
+   "source": "assemblee-nationale",
    "target": "union-europeenne",
    "weight": 1,
    "stories": [
@@ -45556,6 +46079,102 @@
      "date": "2026-11-02",
      "headline": "Les pompiers de Montréal mettent de plus en plus de temps pour répondre aux appels",
      "url": "https://www.journaldemontreal.com/2026/11/02/les-pompiers-de-montreal-mettent-de-plus-en-plus-de-temps-pour-repondre-aux-appels"
+    }
+   ]
+  },
+  {
+   "source": "association-restauration-quebec",
+   "target": "eric-duhaime",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
+    }
+   ]
+  },
+  {
+   "source": "association-restauration-quebec",
+   "target": "mathieu-lebrun",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
+    }
+   ]
+  },
+  {
+   "source": "association-restauration-quebec",
+   "target": "pcq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
+    }
+   ]
+  },
+  {
+   "source": "association-restauration-quebec",
+   "target": "pq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
+    }
+   ]
+  },
+  {
+   "source": "association-restauration-quebec",
+   "target": "stephane-paquet",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
+    }
+   ]
+  },
+  {
+   "source": "astral",
+   "target": "cour-appel-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    }
+   ]
+  },
+  {
+   "source": "astral",
+   "target": "cour-superieure",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    }
+   ]
+  },
+  {
+   "source": "astral",
+   "target": "pattison",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
     }
    ]
   },
@@ -46905,25 +47524,37 @@
   },
   {
    "source": "boralex",
-   "target": "cptaq",
+   "target": "innergex",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-12-01",
-     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
-     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
     }
    ]
   },
   {
    "source": "boralex",
-   "target": "hydro-quebec",
+   "target": "invenergy",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-12-01",
-     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
-     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    }
+   ]
+  },
+  {
+   "source": "boralex",
+   "target": "mrnf",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
     }
    ]
   },
@@ -49113,6 +49744,18 @@
   },
   {
    "source": "catherine-gentilcore",
+   "target": "cciq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Fin précipitée du PEQ: « une tempête » pour des immigrants plongés dans l’incertitude",
+     "url": "https://ici.radio-canada.ca/article/info/2306941/fin-peq-familles"
+    }
+   ]
+  },
+  {
+   "source": "catherine-gentilcore",
    "target": "christine-frechette",
    "weight": 1,
    "stories": [
@@ -49360,6 +50003,18 @@
      "date": "2026-11-08",
      "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
      "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
+    }
+   ]
+  },
+  {
+   "source": "cciq",
+   "target": "pq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Fin précipitée du PEQ: « une tempête » pour des immigrants plongés dans l’incertitude",
+     "url": "https://ici.radio-canada.ca/article/info/2306941/fin-peq-familles"
     }
    ]
   },
@@ -52881,6 +53536,18 @@
   },
   {
    "source": "cour-appel-quebec",
+   "target": "cour-supreme-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
    "target": "daniel-turp",
    "weight": 1,
    "stories": [
@@ -52905,6 +53572,18 @@
   },
   {
    "source": "cour-appel-quebec",
+   "target": "joseph-christopher-luamba",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
    "target": "marie-anne-alepin",
    "weight": 1,
    "stories": [
@@ -52924,6 +53603,18 @@
      "date": "2026-11-25",
      "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
      "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "pattison",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
     }
    ]
   },
@@ -53049,6 +53740,18 @@
   },
   {
    "source": "cour-superieure",
+   "target": "cour-supreme-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
    "target": "cqde",
    "weight": 1,
    "stories": [
@@ -53169,6 +53872,18 @@
   },
   {
    "source": "cour-superieure",
+   "target": "joseph-christopher-luamba",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
    "target": "keel",
    "weight": 1,
    "stories": [
@@ -53284,6 +53999,18 @@
      "date": "2026-11-14",
      "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
      "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
+   "target": "pattison",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
     }
    ]
   },
@@ -53416,6 +54143,18 @@
      "date": "2026-11-27",
      "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
      "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
+    }
+   ]
+  },
+  {
+   "source": "cour-supreme-canada",
+   "target": "joseph-christopher-luamba",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
     }
    ]
   },
@@ -53637,6 +54376,30 @@
   },
   {
    "source": "cptaq",
+   "target": "innergex",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    }
+   ]
+  },
+  {
+   "source": "cptaq",
+   "target": "invenergy",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    }
+   ]
+  },
+  {
+   "source": "cptaq",
    "target": "jean-pellerin",
    "weight": 1,
    "stories": [
@@ -53656,6 +54419,18 @@
      "date": "2026-12-02",
      "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
      "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
+    }
+   ]
+  },
+  {
+   "source": "cptaq",
+   "target": "mrnf",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
     }
    ]
   },
@@ -57045,18 +57820,6 @@
   },
   {
    "source": "eric-duhaime",
-   "target": "mathieu-lebrun",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-12",
-     "headline": "Quebec bill would give workers 3 weeks of vacation after 1st year of employment",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-conservatives-pq-3-weeks-vacation-9.7457485"
-    }
-   ]
-  },
-  {
-   "source": "eric-duhaime",
    "target": "mobilite-infra-quebec",
    "weight": 1,
    "stories": [
@@ -57112,6 +57875,18 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    }
+   ]
+  },
+  {
+   "source": "eric-duhaime",
+   "target": "stephane-paquet",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
     }
    ]
   },
@@ -59348,6 +60123,18 @@
    ]
   },
   {
+   "source": "gabrielle-rousseau-belanger",
+   "target": "ville-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Montréal – Préparez-vous à voir le camion à ordures moins souvent",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/montreal/preparez-vous-a-voir-le-camion-a-ordures-moins-souvent.php"
+    }
+   ]
+  },
+  {
    "source": "gaetan-drouin",
    "target": "hydro-sherbrooke",
    "weight": 1,
@@ -60945,6 +61732,18 @@
   },
   {
    "source": "hydro-quebec",
+   "target": "invenergy",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
    "target": "jean-pellerin",
    "weight": 1,
    "stories": [
@@ -61120,6 +61919,18 @@
      "date": "2026-12-12",
      "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
      "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
+   "target": "mrnf",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
     }
    ]
   },
@@ -61653,13 +62464,13 @@
   },
   {
    "source": "innergex",
-   "target": "mrc-coaticook",
+   "target": "invenergy",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-10-24",
-     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
     }
    ]
   },
@@ -61672,6 +62483,18 @@
      "date": "2026-12-12",
      "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
      "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+    }
+   ]
+  },
+  {
+   "source": "innergex",
+   "target": "mrnf",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
     }
    ]
   },
@@ -61756,6 +62579,18 @@
      "date": "2026-10-31",
      "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
      "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    }
+   ]
+  },
+  {
+   "source": "invenergy",
+   "target": "mrnf",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
     }
    ]
   },
@@ -65948,6 +66783,18 @@
    ]
   },
   {
+   "source": "mario-desbiens",
+   "target": "sainte-monique",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Sainte-Monique toujours en attente de soutien pour son usine de traitement des eaux",
+     "url": "https://ici.radio-canada.ca/article/info/2306931/eaux-usees-village-lac-saint-jean-primeau-quebec"
+    }
+   ]
+  },
+  {
    "source": "mark-carney",
    "target": "martin-soucy",
    "weight": 1,
@@ -66501,6 +67348,18 @@
   },
   {
    "source": "mathieu-lebrun",
+   "target": "pcq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
+    }
+   ]
+  },
+  {
+   "source": "mathieu-lebrun",
    "target": "sebastien-dastous",
    "weight": 1,
    "stories": [
@@ -66508,6 +67367,18 @@
      "date": "2026-12-12",
      "headline": "Québec reporte l’entrée en vigueur du nouveau Code du bâtiment",
      "url": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec"
+    }
+   ]
+  },
+  {
+   "source": "mathieu-lebrun",
+   "target": "stephane-paquet",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
     }
    ]
   },
@@ -69112,6 +69983,18 @@
      "date": "2026-10-30",
      "headline": "Jacinthe-Eve Arel nommée directrice de cabinet du ministre de l’Efficacité gouvernementale",
      "url": "https://ici.radio-canada.ca/nouvelle/2296992/jacinthe-eve-arel-directrice-cabinet-ministre-efficacite-gouvernementale"
+    }
+   ]
+  },
+  {
+   "source": "pcq",
+   "target": "stephane-paquet",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-13",
+     "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
+     "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
     }
    ]
   },

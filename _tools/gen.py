@@ -36,7 +36,8 @@ FR_MONTHS = ["janvier","février","mars","avril","mai","juin","juillet","août",
 EN_MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 
 # Per-day topic tags (only when clearly applicable): it-digital, crown-corporations, procurement
-TAGS = {"2026-12-12": ["crown-corporations", "procurement"],
+TAGS = {"2026-12-13": ["crown-corporations"],
+        "2026-12-12": ["crown-corporations", "procurement"],
         "2026-12-11": ["it-digital", "crown-corporations"],
  "2026-10-21": ["crown-corporations"],
         "2026-10-22": ["it-digital", "crown-corporations"],
@@ -91,6 +92,7 @@ TAGS = {"2026-12-12": ["crown-corporations", "procurement"],
         "2026-12-10": ["it-digital", "crown-corporations"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
+ "2026-12-13": ("La Société des traversiers du Québec affiche un déficit de 46 M$; Hydro-Québec multiplie les permis de mesure des vents sur les terres publiques; pas de compensation aux entreprises pour la troisième semaine de vacances.", "The Société des traversiers du Québec posts a $46M deficit; Hydro-Québec multiplies wind-measurement permits on public lands; no compensation for businesses for the third week of vacation."),
  "2026-12-12": ("Le Fonds du développement économique a encore exigé 1,1 milliard de fonds publics; faute d’adoption du gel salarial, les dirigeants d’Hydro-Québec auront leur hausse le 1er janvier; Québec relance l’appel d’offres de l’urgence de Jonquière.", "The Economic Development Fund again needed $1.1 billion in public money; with the pay freeze not passed, Hydro-Québec executives will get their raise on Jan. 1; Quebec relaunches the tender for the Jonquière emergency room."),
  "2026-12-11": ("Dans sa mise à jour économique, le PQ repousse d’un an l’équilibre budgétaire; selon un document interne, six projets informatiques de l’État seront déjà désuets à leur mise en œuvre; Google a proposé de payer des suppléments pour l’électricité de son centre de données.",
                 "In its economic update, the PQ pushes back its balanced budget by a year; according to an internal document, six state IT projects will already be obsolete when implemented; Google offered to pay extra for electricity for its data centre."),
