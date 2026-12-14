@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-13T15:25:54Z",
+ "generated": "2026-12-14T15:29:29Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 533,
+ "story_count": 543,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -5708,6 +5708,112 @@
      ]
     }
    ]
+  },
+  "2026-12-14": {
+   "post": "/2026/12/14/digest/",
+   "stories": [
+    {
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec",
+     "entities": [
+      "alain-therrien",
+      "conseil-tresor",
+      "mcn",
+      "mjq",
+      "sante-quebec",
+      "surete-quebec"
+     ]
+    },
+    {
+     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
+     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq",
+     "entities": [
+      "garde-cotiere",
+      "louise-newbury",
+      "notre-dame-des-sept-douleurs",
+      "stq"
+     ]
+    },
+    {
+     "headline": "Un homme accusé pour fraude de plus de 100 000$ envers le programme Roulez-Vert",
+     "url": "https://www.noovo.info/nouvelles/justice/article/un-homme-accuse-pour-fraude-de-plus-de-100-000-envers-le-programme-roulez-vert/",
+     "entities": [
+      "clcc",
+      "fonds-ftq",
+      "melccfp"
+     ]
+    },
+    {
+     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767",
+     "entities": [
+      "cour-supreme-canada",
+      "fae",
+      "frederic-berard",
+      "pspp"
+     ]
+    },
+    {
+     "headline": "Retour en cour en février pour un ex-policier du SPVM accusé de voies de fait",
+     "url": "https://www.noovo.info/nouvelles/justice/article/un-troisieme-ex-policier-du-spvm-comparaitra-devant-le-tribunal-lundi/",
+     "entities": [
+      "spvm"
+     ]
+    },
+    {
+     "headline": "Budget à Montréal : le Programme d’acquisition des milieux naturels disparaît complètement",
+     "url": "https://ici.radio-canada.ca/article/info/2306674/budget-montreal-programme-milieux-naturels-proteges",
+     "entities": [
+      "cre-montreal",
+      "ville-montreal"
+     ]
+    },
+    {
+     "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
+     "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032",
+     "entities": [
+      "christopher-mccray",
+      "ocpm",
+      "projet-montreal",
+      "soraya-martinez-ferrada"
+     ]
+    },
+    {
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/",
+     "entities": [
+      "atikamekw-nation",
+      "constant-awashish",
+      "essipit",
+      "kino-aski-lng",
+      "lac-simon",
+      "lucien-wabanonik",
+      "marinvest-energy",
+      "mashteuiatsh",
+      "pessamit",
+      "yves-crits"
+     ]
+    },
+    {
+     "headline": "Daniel Côté dénonce un écart « injustifiable » de 25 ¢/L en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts",
+     "entities": [
+      "bureau-concurrence",
+      "daniel-cote",
+      "regie-energie"
+     ]
+    },
+    {
+     "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
+     "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape",
+     "entities": [
+      "bape",
+      "corporation-port-baie-comeau",
+      "karine-otis",
+      "snap-quebec"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -5719,7 +5825,7 @@
     "PSPP",
     "St-Pierre Plamondon"
    ],
-   "mentions": 123,
+   "mentions": 124,
    "stories": [
     {
      "date": "2026-10-21",
@@ -6335,6 +6441,11 @@
      "date": "2026-12-12",
      "headline": "Quebec bill would give workers 3 weeks of vacation after 1st year of employment",
      "url": "https://www.cbc.ca/news/canada/montreal/quebec-conservatives-pq-3-weeks-vacation-9.7457485"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
     }
    ]
   },
@@ -7072,7 +7183,7 @@
    "name": "Santé Québec",
    "type": "organization",
    "aliases": [],
-   "mentions": 43,
+   "mentions": 44,
    "stories": [
     {
      "date": "2026-10-21",
@@ -7288,6 +7399,11 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
     }
    ]
   },
@@ -7858,7 +7974,7 @@
    "aliases": [
     "Martinez Ferrada"
    ],
-   "mentions": 27,
+   "mentions": 28,
    "stories": [
     {
      "date": "2026-10-22",
@@ -7994,6 +8110,11 @@
      "date": "2026-12-05",
      "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
+     "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032"
     }
    ]
   },
@@ -8421,6 +8542,142 @@
    ]
   },
   {
+   "id": "ville-montreal",
+   "name": "Ville de Montréal",
+   "type": "organization",
+   "aliases": [
+    "City of Montreal"
+   ],
+   "mentions": 25,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "La mairesse de Montréal se réjouit des sommes allouées par Québec pour l’itinérance",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294881/conseil-ministre-grand-montreal-itinerance"
+    },
+    {
+     "date": "2026-10-26",
+     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
+     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Crise de l’itinérance à Montréal – « Ça ressemble à des bidonvilles »",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-27/crise-de-l-itinerance-a-montreal/ca-ressemble-a-des-bidonvilles.php"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
+     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "Le SPVM ajoute des caméras de type Flock dans son arsenal",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297813/cameras-flock-spvm-surveillance-montreal"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "La Fraternité des policiers de Montréal conteste le congédiement de 7 de ses membres",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297932/fraternite-policiers-conteste-congediement-administratif-spvm"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Une coroner recommande d’interdire l’accès à la digue bordant la plage de Verdun",
+     "url": "https://www.ledevoir.com/actualites/societe/1023305/coroner-recommande-interdire-acces-digue-bordant-plage-verdun"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
+     "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
+     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Locker room at Montreal’s Olympic sports complex 'falling apart' just months after reno",
+     "url": "https://www.cbc.ca/news/canada/montreal/complexe-sportif-claude-robillard-locker-room-issues-9.7427080"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Montréal prévoit une hausse de 9,8 % des taxes résidentielles en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2302439/budget-2027-taxe-martinez-ferrada-hausse"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Infrastructures: Paul St-Pierre Plamondon laisse entrevoir un répit pour les villes",
+     "url": "https://www.noovo.info/nouvelles/politique/article/infrastructures-paul-st-pierre-plamondon-laisse-entrevoir-un-repit-pour-les-villes/"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Québec recrute un sous-ministre à 700 000 $ de fonds publics",
+     "url": "https://www.tvanouvelles.ca/2026/11/25/quebec-recrute-un-sous-ministre-a-700000--de-fonds-publics"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
+     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Montréal – Les deux tiers des HLM sont en mauvais état, selon l’Office municipal d’habitation",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-26/montreal/les-deux-tiers-des-hlm-sont-en-mauvais-etat-selon-l-office-municipal-d-habitation.php"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Les automobilistes vont passer au cash à Montréal",
+     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "La mairesse d’Outremont quitte le parti de Soraya Martinez Ferrada",
+     "url": "https://ici.radio-canada.ca/article/info/2303905/martinez-ferrada-braun-outrement-budget-montreal"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
+     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Mondiaux de cyclisme : près de 100 000 heures supplémentaires pour les policiers du SPVM",
+     "url": "https://ici.radio-canada.ca/article/info/2303535/mondiaux-cyclisme-policiers-montreal-spvm"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Montréal – Préparez-vous à voir le camion à ordures moins souvent",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/montreal/preparez-vous-a-voir-le-camion-a-ordures-moins-souvent.php"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Budget à Montréal : le Programme d’acquisition des milieux naturels disparaît complètement",
+     "url": "https://ici.radio-canada.ca/article/info/2306674/budget-montreal-programme-milieux-naturels-proteges"
+    }
+   ]
+  },
+  {
    "id": "eric-duhaime",
    "name": "Éric Duhaime",
    "type": "person",
@@ -8686,133 +8943,123 @@
    ]
   },
   {
-   "id": "ville-montreal",
-   "name": "Ville de Montréal",
-   "type": "organization",
+   "id": "alain-therrien",
+   "name": "Alain Therrien",
+   "type": "person",
    "aliases": [
-    "City of Montreal"
+    "Therrien"
    ],
-   "mentions": 24,
+   "mentions": 22,
    "stories": [
     {
+     "date": "2026-10-21",
+     "headline": "Conseil des ministres : de l’expérience aux postes clés",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
+    },
+    {
      "date": "2026-10-22",
-     "headline": "La mairesse de Montréal se réjouit des sommes allouées par Québec pour l’itinérance",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294881/conseil-ministre-grand-montreal-itinerance"
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
     },
     {
-     "date": "2026-10-26",
-     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
-     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
+     "date": "2026-10-24",
+     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
     },
     {
-     "date": "2026-10-27",
-     "headline": "Crise de l’itinérance à Montréal – « Ça ressemble à des bidonvilles »",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-27/crise-de-l-itinerance-a-montreal/ca-ressemble-a-des-bidonvilles.php"
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
+     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
+     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
     },
     {
      "date": "2026-11-03",
-     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
-     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
+     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
+     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
     },
     {
      "date": "2026-11-03",
-     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
     },
     {
      "date": "2026-11-04",
-     "headline": "Le SPVM ajoute des caméras de type Flock dans son arsenal",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297813/cameras-flock-spvm-surveillance-montreal"
+     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
     },
     {
-     "date": "2026-11-04",
-     "headline": "La Fraternité des policiers de Montréal conteste le congédiement de 7 de ses membres",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297932/fraternite-policiers-conteste-congediement-administratif-spvm"
+     "date": "2026-11-10",
+     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
     },
     {
-     "date": "2026-11-09",
-     "headline": "Une coroner recommande d’interdire l’accès à la digue bordant la plage de Verdun",
-     "url": "https://www.ledevoir.com/actualites/societe/1023305/coroner-recommande-interdire-acces-digue-bordant-plage-verdun"
+     "date": "2026-11-16",
+     "headline": "Toujours plus de bureaux ouverts dans la fonction publique, en dépit des enjeux de bruit",
+     "url": "https://ici.radio-canada.ca/article/info/2300380/bureaux-aire-ouverte-edifice-marie-guyart"
     },
     {
-     "date": "2026-11-11",
-     "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
-     "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
-     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Locker room at Montreal’s Olympic sports complex 'falling apart' just months after reno",
-     "url": "https://www.cbc.ca/news/canada/montreal/complexe-sportif-claude-robillard-locker-room-issues-9.7427080"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Montréal prévoit une hausse de 9,8 % des taxes résidentielles en 2027",
-     "url": "https://ici.radio-canada.ca/article/info/2302439/budget-2027-taxe-martinez-ferrada-hausse"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Infrastructures: Paul St-Pierre Plamondon laisse entrevoir un répit pour les villes",
-     "url": "https://www.noovo.info/nouvelles/politique/article/infrastructures-paul-st-pierre-plamondon-laisse-entrevoir-un-repit-pour-les-villes/"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Québec recrute un sous-ministre à 700 000 $ de fonds publics",
-     "url": "https://www.tvanouvelles.ca/2026/11/25/quebec-recrute-un-sous-ministre-a-700000--de-fonds-publics"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
-     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Montréal – Les deux tiers des HLM sont en mauvais état, selon l’Office municipal d’habitation",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-26/montreal/les-deux-tiers-des-hlm-sont-en-mauvais-etat-selon-l-office-municipal-d-habitation.php"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "Les automobilistes vont passer au cash à Montréal",
-     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "La mairesse d’Outremont quitte le parti de Soraya Martinez Ferrada",
-     "url": "https://ici.radio-canada.ca/article/info/2303905/martinez-ferrada-braun-outrement-budget-montreal"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
-     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Mondiaux de cyclisme : près de 100 000 heures supplémentaires pour les policiers du SPVM",
-     "url": "https://ici.radio-canada.ca/article/info/2303535/mondiaux-cyclisme-policiers-montreal-spvm"
+     "date": "2026-12-04",
+     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
+     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
     },
     {
      "date": "2026-12-05",
-     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
+     "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
+     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
     },
     {
      "date": "2026-12-07",
-     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
     },
     {
-     "date": "2026-12-13",
-     "headline": "Montréal – Préparez-vous à voir le camion à ordures moins souvent",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/montreal/preparez-vous-a-voir-le-camion-a-ordures-moins-souvent.php"
+     "date": "2026-12-08",
+     "headline": "Des bonis en hausse de 11 % à la SAQ",
+     "url": "https://www.tvanouvelles.ca/2026/12/08/des-bonis-en-hausse-de-11--a-la-saq"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
+     "url": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
     }
    ]
   },
@@ -9058,129 +9305,13 @@
    ]
   },
   {
-   "id": "alain-therrien",
-   "name": "Alain Therrien",
-   "type": "person",
-   "aliases": [
-    "Therrien"
-   ],
-   "mentions": 21,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Conseil des ministres : de l’expérience aux postes clés",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
-    },
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
-     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
-     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
-     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Toujours plus de bureaux ouverts dans la fonction publique, en dépit des enjeux de bruit",
-     "url": "https://ici.radio-canada.ca/article/info/2300380/bureaux-aire-ouverte-edifice-marie-guyart"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
-     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
-     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
-     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Des bonis en hausse de 11 % à la SAQ",
-     "url": "https://www.tvanouvelles.ca/2026/12/08/des-bonis-en-hausse-de-11--a-la-saq"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
-     "url": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    }
-   ]
-  },
-  {
    "id": "conseil-tresor",
    "name": "Conseil du trésor",
    "type": "organization",
    "aliases": [
     "Treasury Board"
    ],
-   "mentions": 20,
+   "mentions": 21,
    "stories": [
     {
      "date": "2026-10-22",
@@ -9281,6 +9412,117 @@
      "date": "2026-12-12",
      "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
      "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    }
+   ]
+  },
+  {
+   "id": "spvm",
+   "name": "Service de police de la Ville de Montréal",
+   "type": "organization",
+   "aliases": [
+    "SPVM"
+   ],
+   "mentions": 19,
+   "stories": [
+    {
+     "date": "2026-10-25",
+     "headline": "Montrealers rally against alleged humiliation of unhoused, racialized citizens by police officers",
+     "url": "https://www.cbc.ca/news/canada/montreal/montrealers-outrage-alleged-act-of-humiliation-police-9.7394794"
+    },
+    {
+     "date": "2026-10-26",
+     "headline": "Le Commissaire à la déontologie et le BEI enquêtent sur un policier du SPVM",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295729/commissaire-deontologie-bei-enquete-policier-spvm"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Le SPVM précise pourquoi il a fallu une journée pour démanteler une unité du poste 39",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296791/svpm-demantelement-racisme-poste-39"
+    },
+    {
+     "date": "2026-10-30",
+     "headline": "Un policier du SPVM aurait effacé la preuve fournie par une victime de violence conjugale",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296894/policier-spvm-destruction-preuve-violence-conjugale"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "Montreal police chief defends push to change SPVM culture, weed out bad apples",
+     "url": "https://www.cbc.ca/news/canada/montreal/montreal-police-chief-spvm-9.7403416"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Les pompiers de Montréal mettent de plus en plus de temps pour répondre aux appels",
+     "url": "https://www.journaldemontreal.com/2026/11/02/les-pompiers-de-montreal-mettent-de-plus-en-plus-de-temps-pour-repondre-aux-appels"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "Le SPVM ajoute des caméras de type Flock dans son arsenal",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297813/cameras-flock-spvm-surveillance-montreal"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "La Fraternité des policiers de Montréal conteste le congédiement de 7 de ses membres",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297932/fraternite-policiers-conteste-congediement-administratif-spvm"
+    },
+    {
+     "date": "2026-11-08",
+     "headline": "Fady Dagher visé par des plaintes internes, le ministre de la Sécurité intérieure réagit",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298956/fady-dagher-plaintes-spvm"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Manifestation contre le SPVM: les congédiements ne sont «absolument pas suffisants», dit un participant",
+     "url": "https://www.tvanouvelles.ca/2026/11/08/manifestation-contre-le-spvm-les-congediements-ne-sont-absolument-pas-suffisants-dit-un-participant"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Montreal students reeling from police violence at Nov. 13 education austerity protest",
+     "url": "https://www.cbc.ca/news/canada/montreal/student-protest-police-violence-9.7422991"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "Allégations de racisme au poste 39 – Deux ex-policiers du SPVM accusés au criminel",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-21/allegations-de-racisme-au-poste-39/deux-ex-policiers-du-spvm-accuses-au-criminel.php"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "3rd former Montreal police officer arrested and charged in connection with racism scandal",
+     "url": "https://www.cbc.ca/news/canada/montreal/spvm-scandal-police-9.7435632"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Pas de poursuite contre des policiers qui ont blessé deux civils lors d’une fusillade",
+     "url": "https://ici.radio-canada.ca/article/info/2303099/poursuite-dpcp-analyse-policiers-spvm-famile-abdallah"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Mondiaux de cyclisme : près de 100 000 heures supplémentaires pour les policiers du SPVM",
+     "url": "https://ici.radio-canada.ca/article/info/2303535/mondiaux-cyclisme-policiers-montreal-spvm"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Crise au SPVM : Québec dit avoir confiance en l’observatrice spéciale",
+     "url": "https://ici.radio-canada.ca/article/info/2305207/crise-spvm-quebec-confiance-observatrice-speciale"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Retour en cour en février pour un ex-policier du SPVM accusé de voies de fait",
+     "url": "https://www.noovo.info/nouvelles/justice/article/un-troisieme-ex-policier-du-spvm-comparaitra-devant-le-tribunal-lundi/"
     }
    ]
   },
@@ -9380,107 +9622,6 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    }
-   ]
-  },
-  {
-   "id": "spvm",
-   "name": "Service de police de la Ville de Montréal",
-   "type": "organization",
-   "aliases": [
-    "SPVM"
-   ],
-   "mentions": 18,
-   "stories": [
-    {
-     "date": "2026-10-25",
-     "headline": "Montrealers rally against alleged humiliation of unhoused, racialized citizens by police officers",
-     "url": "https://www.cbc.ca/news/canada/montreal/montrealers-outrage-alleged-act-of-humiliation-police-9.7394794"
-    },
-    {
-     "date": "2026-10-26",
-     "headline": "Le Commissaire à la déontologie et le BEI enquêtent sur un policier du SPVM",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295729/commissaire-deontologie-bei-enquete-policier-spvm"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Le SPVM précise pourquoi il a fallu une journée pour démanteler une unité du poste 39",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296791/svpm-demantelement-racisme-poste-39"
-    },
-    {
-     "date": "2026-10-30",
-     "headline": "Un policier du SPVM aurait effacé la preuve fournie par une victime de violence conjugale",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296894/policier-spvm-destruction-preuve-violence-conjugale"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "Montreal police chief defends push to change SPVM culture, weed out bad apples",
-     "url": "https://www.cbc.ca/news/canada/montreal/montreal-police-chief-spvm-9.7403416"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Les pompiers de Montréal mettent de plus en plus de temps pour répondre aux appels",
-     "url": "https://www.journaldemontreal.com/2026/11/02/les-pompiers-de-montreal-mettent-de-plus-en-plus-de-temps-pour-repondre-aux-appels"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "Le SPVM ajoute des caméras de type Flock dans son arsenal",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297813/cameras-flock-spvm-surveillance-montreal"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "La Fraternité des policiers de Montréal conteste le congédiement de 7 de ses membres",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297932/fraternite-policiers-conteste-congediement-administratif-spvm"
-    },
-    {
-     "date": "2026-11-08",
-     "headline": "Fady Dagher visé par des plaintes internes, le ministre de la Sécurité intérieure réagit",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298956/fady-dagher-plaintes-spvm"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Manifestation contre le SPVM: les congédiements ne sont «absolument pas suffisants», dit un participant",
-     "url": "https://www.tvanouvelles.ca/2026/11/08/manifestation-contre-le-spvm-les-congediements-ne-sont-absolument-pas-suffisants-dit-un-participant"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Montreal students reeling from police violence at Nov. 13 education austerity protest",
-     "url": "https://www.cbc.ca/news/canada/montreal/student-protest-police-violence-9.7422991"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Allégations de racisme au poste 39 – Deux ex-policiers du SPVM accusés au criminel",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-21/allegations-de-racisme-au-poste-39/deux-ex-policiers-du-spvm-accuses-au-criminel.php"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "3rd former Montreal police officer arrested and charged in connection with racism scandal",
-     "url": "https://www.cbc.ca/news/canada/montreal/spvm-scandal-police-9.7435632"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Pas de poursuite contre des policiers qui ont blessé deux civils lors d’une fusillade",
-     "url": "https://ici.radio-canada.ca/article/info/2303099/poursuite-dpcp-analyse-policiers-spvm-famile-abdallah"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Mondiaux de cyclisme : près de 100 000 heures supplémentaires pour les policiers du SPVM",
-     "url": "https://ici.radio-canada.ca/article/info/2303535/mondiaux-cyclisme-policiers-montreal-spvm"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Crise au SPVM : Québec dit avoir confiance en l’observatrice spéciale",
-     "url": "https://ici.radio-canada.ca/article/info/2305207/crise-spvm-quebec-confiance-observatrice-speciale"
     }
    ]
   },
@@ -10092,6 +10233,148 @@
    ]
   },
   {
+   "id": "bape",
+   "name": "Bureau d’audiences publiques sur l’environnement",
+   "type": "organization",
+   "aliases": [
+    "BAPE"
+   ],
+   "mentions": 12,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Terminal de conteneurs : le PQ appelé à déclencher un BAPE « au plus vite »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296467/bape-qsl-terminal-conteneurs-quebec-solidaire"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Vers un décret pour le projet Horne 5 de Falco?",
+     "url": "https://ici.radio-canada.ca/article/info/2299975/mine-rouyn-noranda-falco-horne5"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Accueil mitigé pour l’étude d’HQ sur l’éolien au Bas-Saint-Laurent",
+     "url": "https://ici.radio-canada.ca/article/info/2303345/reactions-etude-hydro-quebec-effets-cumulatifs-eolien"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Résistance électrique : l’opposition aux éoliennes s’intensifie au Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2305130/resistance-electrique-opposition-eoliennes-quebec"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Les audiences du BAPE sur TES Canada prolongées de deux mois",
+     "url": "https://ici.radio-canada.ca/article/info/2305513/projet-tes-canada-audiences-calendrier"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "L’échéancier avant le démantèlement du projet de TES Canada critiqué",
+     "url": "https://ici.radio-canada.ca/article/info/2306044/audiences-publiques-bape-echeancier-projet"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
+     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Il n’y aura pas de BAPE sur le projet de terminal de conteneurs au port de Québec",
+     "url": "https://www.ledevoir.com/politique/quebec/1031561/gouvernement-accuse-coucher-devant-federal-dossier-port-quebec"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
+     "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
+    }
+   ]
+  },
+  {
+   "id": "stq",
+   "name": "Société des traversiers du Québec",
+   "type": "organization",
+   "aliases": [
+    "STQ"
+   ],
+   "mentions": 12,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Vulnérabilité critique de PHP - Les applications informatiques touchées à nouveau accessibles",
+     "url": "https://www.newswire.ca/fr/news-releases/vulnerabilite-critique-de-php-les-applications-informatiques-touchees-a-nouveau-accessibles-805224510.html"
+    },
+    {
+     "date": "2026-10-30",
+     "headline": "La Société des traversiers du Québec a contourné ses propres règles, constate l’AMP après une enquête",
+     "url": "https://www.journaldequebec.com/2026/10/29/la-societe-des-traversiers-du-quebec-a-contourne-ses-propres-regles-constate-lamp-apres-une-enquete"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Isle-aux-Coudres, Que., declares local state of emergency after ferry breaks down",
+     "url": "https://www.cbc.ca/news/canada/montreal/isle-aux-coudres-state-of-emergency-broken-ferry-9.7405331"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Le long fleuve (pas toujours) tranquille des traversiers de L’Isle-aux-Coudres",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299200/probleme-traversiers-isle-aux-coudres-harvey"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Les déboires en série des traversiers mettent en lumière la vulnérabilité de L’Isle-aux-Coudres",
+     "url": "https://www.ledevoir.com/actualites/societe/1023602/deboires-serie-traversiers-mettent-lumiere-vulnerabilite-isle-coudres"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Ratés à la STQ : « C’est un dossier prioritaire », prévient Nicolas Girard",
+     "url": "https://ici.radio-canada.ca/article/info/2299552/rates-stq-dossier-prioritaire-nicolas-girard"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
+     "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Remplacer trois traversiers de la STQ coûtera deux fois plus cher que prévu",
+     "url": "https://ici.radio-canada.ca/article/info/2301874/couts-remplacement-traversiers-stq"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
+     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Traversier : les élus de Rivière-du-Loup veulent un moratoire",
+     "url": "https://ici.radio-canada.ca/article/info/2305918/gouvernement-demenagement-traversier-cacouna"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "La Société des traversiers du Québec enregistre un déficit de 46 M$",
+     "url": "https://ici.radio-canada.ca/article/info/2306842/deficit-stq-rapport-gestion"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
+     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
+    }
+   ]
+  },
+  {
    "id": "sebastien-dastous",
    "name": "Sébastien D’Astous",
    "type": "person",
@@ -10229,72 +10512,6 @@
    ]
   },
   {
-   "id": "bape",
-   "name": "Bureau d’audiences publiques sur l’environnement",
-   "type": "organization",
-   "aliases": [
-    "BAPE"
-   ],
-   "mentions": 11,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Terminal de conteneurs : le PQ appelé à déclencher un BAPE « au plus vite »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296467/bape-qsl-terminal-conteneurs-quebec-solidaire"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
-     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Vers un décret pour le projet Horne 5 de Falco?",
-     "url": "https://ici.radio-canada.ca/article/info/2299975/mine-rouyn-noranda-falco-horne5"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Accueil mitigé pour l’étude d’HQ sur l’éolien au Bas-Saint-Laurent",
-     "url": "https://ici.radio-canada.ca/article/info/2303345/reactions-etude-hydro-quebec-effets-cumulatifs-eolien"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Résistance électrique : l’opposition aux éoliennes s’intensifie au Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2305130/resistance-electrique-opposition-eoliennes-quebec"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
-     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Les audiences du BAPE sur TES Canada prolongées de deux mois",
-     "url": "https://ici.radio-canada.ca/article/info/2305513/projet-tes-canada-audiences-calendrier"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "L’échéancier avant le démantèlement du projet de TES Canada critiqué",
-     "url": "https://ici.radio-canada.ca/article/info/2306044/audiences-publiques-bape-echeancier-projet"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
-     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Il n’y aura pas de BAPE sur le projet de terminal de conteneurs au port de Québec",
-     "url": "https://www.ledevoir.com/politique/quebec/1031561/gouvernement-accuse-coucher-devant-federal-dossier-port-quebec"
-    }
-   ]
-  },
-  {
    "id": "christine-frechette",
    "name": "Christine Fréchette",
    "type": "person",
@@ -10361,68 +10578,136 @@
    ]
   },
   {
-   "id": "stq",
-   "name": "Société des traversiers du Québec",
+   "id": "melccfp",
+   "name": "Ministère de l’Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs",
    "type": "organization",
    "aliases": [
-    "STQ"
+    "ministère de l’Environnement",
+    "Environment ministry"
    ],
    "mentions": 11,
    "stories": [
     {
-     "date": "2026-10-24",
-     "headline": "Vulnérabilité critique de PHP - Les applications informatiques touchées à nouveau accessibles",
-     "url": "https://www.newswire.ca/fr/news-releases/vulnerabilite-critique-de-php-les-applications-informatiques-touchees-a-nouveau-accessibles-805224510.html"
-    },
-    {
-     "date": "2026-10-30",
-     "headline": "La Société des traversiers du Québec a contourné ses propres règles, constate l’AMP après une enquête",
-     "url": "https://www.journaldequebec.com/2026/10/29/la-societe-des-traversiers-du-quebec-a-contourne-ses-propres-regles-constate-lamp-apres-une-enquete"
-    },
-    {
      "date": "2026-11-02",
-     "headline": "Isle-aux-Coudres, Que., declares local state of emergency after ferry breaks down",
-     "url": "https://www.cbc.ca/news/canada/montreal/isle-aux-coudres-state-of-emergency-broken-ferry-9.7405331"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Le long fleuve (pas toujours) tranquille des traversiers de L’Isle-aux-Coudres",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299200/probleme-traversiers-isle-aux-coudres-harvey"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Les déboires en série des traversiers mettent en lumière la vulnérabilité de L’Isle-aux-Coudres",
-     "url": "https://www.ledevoir.com/actualites/societe/1023602/deboires-serie-traversiers-mettent-lumiere-vulnerabilite-isle-coudres"
+     "headline": "Gisement d’or Windfall | Feu vert à un projet de 3 milliards",
+     "url": "https://www.lapresse.ca/affaires/2026-11-02/gisement-d-or-windfall/feu-vert-a-un-projet-de-3-milliards.php"
     },
     {
      "date": "2026-11-11",
-     "headline": "Ratés à la STQ : « C’est un dossier prioritaire », prévient Nicolas Girard",
-     "url": "https://ici.radio-canada.ca/article/info/2299552/rates-stq-dossier-prioritaire-nicolas-girard"
+     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
     },
     {
      "date": "2026-11-12",
-     "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
-     "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
+     "headline": "Vers un décret pour le projet Horne 5 de Falco?",
+     "url": "https://ici.radio-canada.ca/article/info/2299975/mine-rouyn-noranda-falco-horne5"
     },
     {
-     "date": "2026-11-20",
-     "headline": "Remplacer trois traversiers de la STQ coûtera deux fois plus cher que prévu",
-     "url": "https://ici.radio-canada.ca/article/info/2301874/couts-remplacement-traversiers-stq"
+     "date": "2026-11-13",
+     "headline": "Sainte-Flavie – Une autorisation qui se fait attendre depuis 447 jours",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-13/sainte-flavie/une-autorisation-qui-se-fait-attendre-depuis-447-jours.php"
     },
     {
-     "date": "2026-11-21",
-     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
-     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
+     "date": "2026-11-13",
+     "headline": "Le développement éolien retardé par des délais jugés trop longs",
+     "url": "https://ici.radio-canada.ca/article/info/2300208/delais-ministeres-frein-developpement-eolien"
+    },
+    {
+     "date": "2026-11-13",
+     "headline": "Saguenay fait l’acquisition d’une rue d’un parc industriel sans analyse par ses ingénieurs",
+     "url": "https://ici.radio-canada.ca/article/info/2299503/alfred-boivin-rue-ingenieurs-saguenay"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Les audiences du BAPE sur TES Canada prolongées de deux mois",
+     "url": "https://ici.radio-canada.ca/article/info/2305513/projet-tes-canada-audiences-calendrier"
     },
     {
      "date": "2026-12-09",
-     "headline": "Traversier : les élus de Rivière-du-Loup veulent un moratoire",
-     "url": "https://ici.radio-canada.ca/article/info/2305918/gouvernement-demenagement-traversier-cacouna"
+     "headline": "Le Fonds vert a versé 10 millions $ à des coquilles vides pour des camions électriques... qui ne roulent pas",
+     "url": "https://www.journaldequebec.com/2026/12/09/le-fonds-vert-a-verse-10-millions--a-des-coquilles-vides-pour-des-camions-electriques-immobilises"
     },
     {
-     "date": "2026-12-13",
-     "headline": "La Société des traversiers du Québec enregistre un déficit de 46 M$",
-     "url": "https://ici.radio-canada.ca/article/info/2306842/deficit-stq-rapport-gestion"
+     "date": "2026-12-09",
+     "headline": "L’échéancier avant le démantèlement du projet de TES Canada critiqué",
+     "url": "https://ici.radio-canada.ca/article/info/2306044/audiences-publiques-bape-echeancier-projet"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Ratés de Consignaction : la PDG de Recyc-Québec limogée",
+     "url": "https://ici.radio-canada.ca/article/info/2306213/recyc-quebec-consignaction-martin-letourneau"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Un homme accusé pour fraude de plus de 100 000$ envers le programme Roulez-Vert",
+     "url": "https://www.noovo.info/nouvelles/justice/article/un-homme-accuse-pour-fraude-de-plus-de-100-000-envers-le-programme-roulez-vert/"
+    }
+   ]
+  },
+  {
+   "id": "regie-energie",
+   "name": "Régie de l’énergie",
+   "type": "organization",
+   "aliases": [
+    "Régie de l'énergie",
+    "Régie"
+   ],
+   "mentions": 11,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Hydro-Québec accusée de vouloir vendre aux enchères l’électricité",
+     "url": "https://ici.radio-canada.ca/nouvelle/2292422/centres-donnees-tarif-electricite-hydro-quebec-encheres"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Fini le gaz américain chez Énergir",
+     "url": "https://www.journaldequebec.com/2026/10/23/fini-le-gaz-americain-chez-energir"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
+     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Hausse de production | Hydro-Québec manque de jus",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-03/hausse-de-production/hydro-quebec-manque-de-jus.php"
+    },
+    {
+     "date": "2026-11-05",
+     "headline": "Hydro-Québec to sell part of New York power line to Kahnawà:ke",
+     "url": "https://www.cbc.ca/news/canada/montreal/hydro-quebec-to-sell-part-of-new-york-power-line-to-kahnawa-ke-9.7410211"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Équiterre exige un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
+     "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
+     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
+     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Daniel Côté dénonce un écart « injustifiable » de 25 ¢/L en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts"
     }
    ]
   },
@@ -10670,64 +10955,66 @@
    ]
   },
   {
-   "id": "melccfp",
-   "name": "Ministère de l’Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs",
+   "id": "mcn",
+   "name": "Ministère de la Cybersécurité et du Numérique",
    "type": "organization",
    "aliases": [
-    "ministère de l’Environnement",
-    "Environment ministry"
+    "MCN",
+    "ministère de la Cybersécurité et du Numérique",
+    "Ministry of Cybersecurity and Digital Affairs",
+    "ancien MCN"
    ],
    "mentions": 10,
    "stories": [
     {
      "date": "2026-11-02",
-     "headline": "Gisement d’or Windfall | Feu vert à un projet de 3 milliards",
-     "url": "https://www.lapresse.ca/affaires/2026-11-02/gisement-d-or-windfall/feu-vert-a-un-projet-de-3-milliards.php"
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Départs hâtifs et primes de départ: coup de balai dans la haute fonction publique",
+     "url": "https://www.journaldequebec.com/2026/11/03/departs-hatifs-et-primes-de-depart-coup-de-balai-dans-la-haute-fonction-publique"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
     },
     {
      "date": "2026-11-11",
-     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
-     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
+     "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
+     "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
     },
     {
-     "date": "2026-11-12",
-     "headline": "Vers un décret pour le projet Horne 5 de Falco?",
-     "url": "https://ici.radio-canada.ca/article/info/2299975/mine-rouyn-noranda-falco-horne5"
+     "date": "2026-12-04",
+     "headline": "Le Vérificateur général du Québec présente le tome de décembre 2026 de son rapport à l’Assemblée nationale",
+     "url": "https://www.vgq.qc.ca/fr/communique/C2026-4"
     },
     {
-     "date": "2026-11-13",
-     "headline": "Sainte-Flavie – Une autorisation qui se fait attendre depuis 447 jours",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-13/sainte-flavie/une-autorisation-qui-se-fait-attendre-depuis-447-jours.php"
+     "date": "2026-12-04",
+     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
+     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
     },
     {
-     "date": "2026-11-13",
-     "headline": "Le développement éolien retardé par des délais jugés trop longs",
-     "url": "https://ici.radio-canada.ca/article/info/2300208/delais-ministeres-frein-developpement-eolien"
-    },
-    {
-     "date": "2026-11-13",
-     "headline": "Saguenay fait l’acquisition d’une rue d’un parc industriel sans analyse par ses ingénieurs",
-     "url": "https://ici.radio-canada.ca/article/info/2299503/alfred-boivin-rue-ingenieurs-saguenay"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Les audiences du BAPE sur TES Canada prolongées de deux mois",
-     "url": "https://ici.radio-canada.ca/article/info/2305513/projet-tes-canada-audiences-calendrier"
+     "date": "2026-12-05",
+     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
+     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
     },
     {
      "date": "2026-12-09",
-     "headline": "Le Fonds vert a versé 10 millions $ à des coquilles vides pour des camions électriques... qui ne roulent pas",
-     "url": "https://www.journaldequebec.com/2026/12/09/le-fonds-vert-a-verse-10-millions--a-des-coquilles-vides-pour-des-camions-electriques-immobilises"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "L’échéancier avant le démantèlement du projet de TES Canada critiqué",
-     "url": "https://ici.radio-canada.ca/article/info/2306044/audiences-publiques-bape-echeancier-projet"
+     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
+     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
     },
     {
      "date": "2026-12-10",
-     "headline": "Ratés de Consignaction : la PDG de Recyc-Québec limogée",
-     "url": "https://ici.radio-canada.ca/article/info/2306213/recyc-quebec-consignaction-martin-letourneau"
+     "headline": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
+     "url": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
     }
    ]
   },
@@ -10850,68 +11137,6 @@
      "date": "2026-12-12",
      "headline": "Le moratoire sur les « rénovictions » de locataires prolongé de 2 ans au Québec",
      "url": "https://ici.radio-canada.ca/article/info/2306761/moratoire-evictions-prolonge-adoption-projet-loi"
-    }
-   ]
-  },
-  {
-   "id": "regie-energie",
-   "name": "Régie de l’énergie",
-   "type": "organization",
-   "aliases": [
-    "Régie de l'énergie",
-    "Régie"
-   ],
-   "mentions": 10,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Hydro-Québec accusée de vouloir vendre aux enchères l’électricité",
-     "url": "https://ici.radio-canada.ca/nouvelle/2292422/centres-donnees-tarif-electricite-hydro-quebec-encheres"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Fini le gaz américain chez Énergir",
-     "url": "https://www.journaldequebec.com/2026/10/23/fini-le-gaz-americain-chez-energir"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
-     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Hausse de production | Hydro-Québec manque de jus",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-03/hausse-de-production/hydro-quebec-manque-de-jus.php"
-    },
-    {
-     "date": "2026-11-05",
-     "headline": "Hydro-Québec to sell part of New York power line to Kahnawà:ke",
-     "url": "https://www.cbc.ca/news/canada/montreal/hydro-quebec-to-sell-part-of-new-york-power-line-to-kahnawa-ke-9.7410211"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Équiterre exige un moratoire sur les centres de données",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
-     "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
-     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
-     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
     }
    ]
   },
@@ -11327,65 +11552,6 @@
    ]
   },
   {
-   "id": "mcn",
-   "name": "Ministère de la Cybersécurité et du Numérique",
-   "type": "organization",
-   "aliases": [
-    "MCN",
-    "ministère de la Cybersécurité et du Numérique",
-    "Ministry of Cybersecurity and Digital Affairs",
-    "ancien MCN"
-   ],
-   "mentions": 9,
-   "stories": [
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Départs hâtifs et primes de départ: coup de balai dans la haute fonction publique",
-     "url": "https://www.journaldequebec.com/2026/11/03/departs-hatifs-et-primes-de-depart-coup-de-balai-dans-la-haute-fonction-publique"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
-     "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Le Vérificateur général du Québec présente le tome de décembre 2026 de son rapport à l’Assemblée nationale",
-     "url": "https://www.vgq.qc.ca/fr/communique/C2026-4"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
-     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
-     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
-     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
-     "url": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau"
-    }
-   ]
-  },
-  {
    "id": "rio-tinto",
    "name": "Rio Tinto",
    "type": "organization",
@@ -11440,6 +11606,106 @@
    ]
   },
   {
+   "id": "clcc",
+   "name": "Commissaire à la lutte contre la corruption",
+   "type": "organization",
+   "aliases": [
+    "CLCC"
+   ],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "L'ancien maire suppléant de Chandler Bruno-Pierre Godbout reconnu coupable de fraude envers la municipalité",
+     "url": "https://www.newswire.ca/fr/news-releases/l-ancien-maire-suppleant-de-chandler-bruno-pierre-godbout-reconnu-coupable-de-fraude-envers-la-municipalite-847915018.html"
+    },
+    {
+     "date": "2026-11-05",
+     "headline": "Immigration | Une ex-fonctionnaire accusée d’avoir livré plus d’une centaine de faux certificats de sélection",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-04/immigration/une-ex-fonctionnaire-accusee-d-avoir-livre-plus-d-une-centaine-de-faux-certificats-de-selection.php"
+    },
+    {
+     "date": "2026-11-08",
+     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Une ex-employée et deux complices accusés de vol de données de la SAAQ",
+     "url": "https://www.noovo.info/nouvelles/justice/article/une-ex-employee-et-deux-complices-accuses-de-vol-de-donnees-de-la-saaq/"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
+     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Une Gaspésienne accusée de fraude à l’endroit de Santé Québec Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2302505/fabrication-document-lutte-corruption-gaspesie"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Un ex-employé de la SAAQ accusé d’avoir exfiltré des données confidentielles",
+     "url": "https://www.noovo.info/nouvelles/patrouille/article/un-ex-employe-de-la-saaq-accuse-davoir-exfiltre-des-donnees-confidentielles"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Un homme accusé pour fraude de plus de 100 000$ envers le programme Roulez-Vert",
+     "url": "https://www.noovo.info/nouvelles/justice/article/un-homme-accuse-pour-fraude-de-plus-de-100-000-envers-le-programme-roulez-vert/"
+    }
+   ]
+  },
+  {
+   "id": "projet-montreal",
+   "name": "Projet Montréal",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-10-26",
+     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
+     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Le SPVM précise pourquoi il a fallu une journée pour démanteler une unité du poste 39",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296791/svpm-demantelement-racisme-poste-39"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
+     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
+     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
+     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
+     "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032"
+    }
+   ]
+  },
+  {
    "id": "tony-wakeham",
    "name": "Tony Wakeham",
    "type": "person",
@@ -11487,52 +11753,6 @@
      "date": "2026-12-08",
      "headline": "St-Pierre Plamondon se montre rassurant sur l'entente de Churchill Falls",
      "url": "https://www.noovo.info/nouvelles/politique/article/st-pierre-plamondon-se-montre-rassurant-sur-lentente-de-churchill-falls/"
-    }
-   ]
-  },
-  {
-   "id": "clcc",
-   "name": "Commissaire à la lutte contre la corruption",
-   "type": "organization",
-   "aliases": [
-    "CLCC"
-   ],
-   "mentions": 7,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "L'ancien maire suppléant de Chandler Bruno-Pierre Godbout reconnu coupable de fraude envers la municipalité",
-     "url": "https://www.newswire.ca/fr/news-releases/l-ancien-maire-suppleant-de-chandler-bruno-pierre-godbout-reconnu-coupable-de-fraude-envers-la-municipalite-847915018.html"
-    },
-    {
-     "date": "2026-11-05",
-     "headline": "Immigration | Une ex-fonctionnaire accusée d’avoir livré plus d’une centaine de faux certificats de sélection",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-04/immigration/une-ex-fonctionnaire-accusee-d-avoir-livre-plus-d-une-centaine-de-faux-certificats-de-selection.php"
-    },
-    {
-     "date": "2026-11-08",
-     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Une ex-employée et deux complices accusés de vol de données de la SAAQ",
-     "url": "https://www.noovo.info/nouvelles/justice/article/une-ex-employee-et-deux-complices-accuses-de-vol-de-donnees-de-la-saaq/"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
-     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Une Gaspésienne accusée de fraude à l’endroit de Santé Québec Gaspésie",
-     "url": "https://ici.radio-canada.ca/article/info/2302505/fabrication-document-lutte-corruption-gaspesie"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Un ex-employé de la SAAQ accusé d’avoir exfiltré des données confidentielles",
-     "url": "https://www.noovo.info/nouvelles/patrouille/article/un-ex-employe-de-la-saaq-accuse-davoir-exfiltre-des-donnees-confidentielles"
     }
    ]
   },
@@ -11857,50 +12077,6 @@
    ]
   },
   {
-   "id": "projet-montreal",
-   "name": "Projet Montréal",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 7,
-   "stories": [
-    {
-     "date": "2026-10-26",
-     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
-     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Le SPVM précise pourquoi il a fallu une journée pour démanteler une unité du poste 39",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296791/svpm-demantelement-racisme-poste-39"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
-     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
-     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
-     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
-    }
-   ]
-  },
-  {
    "id": "stm",
    "name": "Société de transport de Montréal",
    "type": "organization",
@@ -11989,6 +12165,53 @@
      "date": "2026-12-02",
      "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
      "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
+    }
+   ]
+  },
+  {
+   "id": "surete-quebec",
+   "name": "Sûreté du Québec",
+   "type": "organization",
+   "aliases": [
+    "SQ",
+    "Quebec provincial police"
+   ],
+   "mentions": 7,
+   "stories": [
+    {
+     "date": "2026-10-27",
+     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Série d’incendies criminels : le ministre de la Sécurité intérieure dépêché à Ormstown",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299328/incendies-criminels-ormstown-ministre-securite-interieure-lapointe"
+    },
+    {
+     "date": "2026-11-15",
+     "headline": "Un employé civil de la SQ congédié pour son amitié avec un homme lié au crime organisé",
+     "url": "https://www.tvanouvelles.ca/2026/11/30/un-employe-civil-de-la-sq-congedie-pour-son-amitie-avec-un-homme-lie-au-crime-organise"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Court OKs class action alleging SQ discrimination against Indigenous people in Val-d’Or, Que.",
+     "url": "https://www.cbc.ca/news/canada/montreal/class-action-sq-discrimination-indigenous-val-dor-9.7420935"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "Constables spéciaux comme gardes du corps – La police n’assurera plus la protection rapprochée de Paul St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/constables-speciaux-comme-gardes-du-corps/la-police-n-assurera-plus-la-protection-rapprochee-de-paul-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
     }
    ]
   },
@@ -12242,6 +12465,48 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    }
+   ]
+  },
+  {
+   "id": "cour-supreme-canada",
+   "name": "Cour suprême du Canada",
+   "type": "organization",
+   "aliases": [
+    "Cour suprême",
+    "Supreme Court"
+   ],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-11-18",
+     "headline": "Contestation de la loi 21 : Ottawa a déboursé environ 3,45 millions $ en frais juridiques",
+     "url": "https://ici.radio-canada.ca/article/info/2301280/loi-21-laicite-contestation-frais-canada"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "Loi sur la laïcité de l’État : la Cour suprême rendra son jugement vendredi prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2302128/loi-21-jugement-cour-supreme"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
     }
    ]
   },
@@ -12612,48 +12877,6 @@
    ]
   },
   {
-   "id": "surete-quebec",
-   "name": "Sûreté du Québec",
-   "type": "organization",
-   "aliases": [
-    "SQ",
-    "Quebec provincial police"
-   ],
-   "mentions": 6,
-   "stories": [
-    {
-     "date": "2026-10-27",
-     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Série d’incendies criminels : le ministre de la Sécurité intérieure dépêché à Ormstown",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299328/incendies-criminels-ormstown-ministre-securite-interieure-lapointe"
-    },
-    {
-     "date": "2026-11-15",
-     "headline": "Un employé civil de la SQ congédié pour son amitié avec un homme lié au crime organisé",
-     "url": "https://www.tvanouvelles.ca/2026/11/30/un-employe-civil-de-la-sq-congedie-pour-son-amitie-avec-un-homme-lie-au-crime-organise"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Court OKs class action alleging SQ discrimination against Indigenous people in Val-d’Or, Que.",
-     "url": "https://www.cbc.ca/news/canada/montreal/class-action-sq-discrimination-indigenous-val-dor-9.7420935"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "Constables spéciaux comme gardes du corps – La police n’assurera plus la protection rapprochée de Paul St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/constables-speciaux-comme-gardes-du-corps/la-police-n-assurera-plus-la-protection-rapprochee-de-paul-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
-    }
-   ]
-  },
-  {
    "id": "tes-canada",
    "name": "TES Canada",
    "type": "organization",
@@ -12947,43 +13170,6 @@
      "date": "2026-12-13",
      "headline": "Des terres publiques «alléchantes» pour l’éolien",
      "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
-    }
-   ]
-  },
-  {
-   "id": "cour-supreme-canada",
-   "name": "Cour suprême du Canada",
-   "type": "organization",
-   "aliases": [
-    "Cour suprême",
-    "Supreme Court"
-   ],
-   "mentions": 5,
-   "stories": [
-    {
-     "date": "2026-11-18",
-     "headline": "Contestation de la loi 21 : Ottawa a déboursé environ 3,45 millions $ en frais juridiques",
-     "url": "https://ici.radio-canada.ca/article/info/2301280/loi-21-laicite-contestation-frais-canada"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "Loi sur la laïcité de l’État : la Cour suprême rendra son jugement vendredi prochain",
-     "url": "https://ici.radio-canada.ca/article/info/2302128/loi-21-jugement-cour-supreme"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
-     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
-     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
     }
    ]
   },
@@ -13722,6 +13908,35 @@
      "date": "2026-12-08",
      "headline": "Un ex-chercheur d’Hydro-Québec acquitté d’espionnage économique",
      "url": "https://www.ledevoir.com/actualites/justice/1030685/ex-chercheur-hydro-quebec-acquitte-espionnage-economique"
+    }
+   ]
+  },
+  {
+   "id": "daniel-cote",
+   "name": "Daniel Côté",
+   "type": "person",
+   "aliases": [],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-11-20",
+     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
+     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "« Impuissant » face à Osisko, le maire de Murdochville démissionne",
+     "url": "https://ici.radio-canada.ca/article/info/2304369/metaux-osisko-demenagement-maisons-murdochville"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Ralentissement majeur des activités chez GE Vernova de Gaspé",
+     "url": "https://ici.radio-canada.ca/article/info/2306087/ralentissement-fabrication-pale-eoliennes-commandes"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Daniel Côté dénonce un écart « injustifiable » de 25 ¢/L en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts"
     }
    ]
   },
@@ -14723,30 +14938,6 @@
    ]
   },
   {
-   "id": "daniel-cote",
-   "name": "Daniel Côté",
-   "type": "person",
-   "aliases": [],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-11-20",
-     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
-     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "« Impuissant » face à Osisko, le maire de Murdochville démissionne",
-     "url": "https://ici.radio-canada.ca/article/info/2304369/metaux-osisko-demenagement-maisons-murdochville"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Ralentissement majeur des activités chez GE Vernova de Gaspé",
-     "url": "https://ici.radio-canada.ca/article/info/2306087/ralentissement-fabrication-pale-eoliennes-commandes"
-    }
-   ]
-  },
-  {
    "id": "doug-ford",
    "name": "Doug Ford",
    "type": "person",
@@ -14769,6 +14960,32 @@
      "date": "2026-12-02",
      "headline": "Un casino à Niagara intéresse des investisseurs internationaux, mais pas le Québec",
      "url": "https://www.ledevoir.com/economie/1029302/casino-niagara-interesse-investisseurs-internationaux-mais-pas-quebec"
+    }
+   ]
+  },
+  {
+   "id": "fonds-ftq",
+   "name": "Fonds de solidarité FTQ",
+   "type": "organization",
+   "aliases": [
+    "Fonds FTQ"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-10-27",
+     "headline": "Après quatre jours, la GRC a enfin terminé sa perquisition chez Lion Électrique",
+     "url": "https://www.journaldemontreal.com/2026/10/26/filiere-batterie-la-grc-a-termine-sa-perquisition-chez-lion-electrique"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Mine de fer du lac Bloom – Champion frappe à la porte de Québec",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-03/mine-de-fer-du-lac-bloom/champion-frappe-a-la-porte-de-quebec.php"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Un homme accusé pour fraude de plus de 100 000$ envers le programme Roulez-Vert",
+     "url": "https://www.noovo.info/nouvelles/justice/article/un-homme-accuse-pour-fraude-de-plus-de-100-000-envers-le-programme-roulez-vert/"
     }
    ]
   },
@@ -14821,6 +15038,32 @@
      "date": "2026-12-09",
      "headline": "Quebec's $1.26B toxic legacy: Documents reveal toll, price tag of 336 abandoned mines",
      "url": "https://www.cbc.ca/news/canada/montreal/quebec-abandoned-mines-9.7441876"
+    }
+   ]
+  },
+  {
+   "id": "fae",
+   "name": "Fédération autonome de l’enseignement",
+   "type": "organization",
+   "aliases": [
+    "FAE"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-11-26",
+     "headline": "Violence à l’école – Les accidents de travail ont quadruplé en 10 ans",
+     "url": "https://www.lapresse.ca/actualites/education/2026-11-26/violence-a-l-ecole/les-accidents-de-travail-ont-quadruple-en-10-ans.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
     }
    ]
   },
@@ -15891,6 +16134,27 @@
    ]
   },
   {
+   "id": "pessamit",
+   "name": "Conseil des Innus de Pessamit",
+   "type": "organization",
+   "aliases": [
+    "Pessamit"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-12",
+     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
+     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
    "id": "conseil-protection-malades",
    "name": "Conseil pour la protection des malades",
    "type": "organization",
@@ -16015,27 +16279,6 @@
    ]
   },
   {
-   "id": "fonds-ftq",
-   "name": "Fonds de solidarité FTQ",
-   "type": "organization",
-   "aliases": [
-    "Fonds FTQ"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-10-27",
-     "headline": "Après quatre jours, la GRC a enfin terminé sa perquisition chez Lion Électrique",
-     "url": "https://www.journaldemontreal.com/2026/10/26/filiere-batterie-la-grc-a-termine-sa-perquisition-chez-lion-electrique"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Mine de fer du lac Bloom – Champion frappe à la porte de Québec",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-03/mine-de-fer-du-lac-bloom/champion-frappe-a-la-porte-de-quebec.php"
-    }
-   ]
-  },
-  {
    "id": "fccrq",
    "name": "Fraternité des constables du contrôle routier du Québec",
    "type": "organization",
@@ -16095,27 +16338,6 @@
      "date": "2026-11-09",
      "headline": "Contenants consignés: les Québécois jettent 100M$ par année aux poubelles",
      "url": "https://www.journaldemontreal.com/2026/11/09/contenants-consignes-les-quebecois-jettent-100m-par-annee-aux-poubelles"
-    }
-   ]
-  },
-  {
-   "id": "fae",
-   "name": "Fédération autonome de l’enseignement",
-   "type": "organization",
-   "aliases": [
-    "FAE"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-11-26",
-     "headline": "Violence à l’école – Les accidents de travail ont quadruplé en 10 ans",
-     "url": "https://www.lapresse.ca/actualites/education/2026-11-26/violence-a-l-ecole/les-accidents-de-travail-ont-quadruple-en-10-ans.php"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
-     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
     }
    ]
   },
@@ -16730,6 +16952,28 @@
    ]
   },
   {
+   "id": "mjq",
+   "name": "Ministère de la Justice du Québec",
+   "type": "organization",
+   "aliases": [
+    "ministère de la Justice",
+    "Justice Department"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-09",
+     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
+     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    }
+   ]
+  },
+  {
    "id": "mii",
    "name": "Ministère de l’Immigration et de l’Intégration",
    "type": "organization",
@@ -16996,6 +17240,27 @@
      "date": "2026-12-08",
      "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
      "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
+    }
+   ]
+  },
+  {
+   "id": "snap-quebec",
+   "name": "SNAP Québec",
+   "type": "organization",
+   "aliases": [
+    "SNAP Quebec"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-01",
+     "headline": "Environment takes centre stage at first-ever Laurentians Summit",
+     "url": "https://www.cbc.ca/news/canada/montreal/laurentians-summit-environment-focus-9.7399955"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
+     "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
     }
    ]
   },
@@ -18128,6 +18393,22 @@
    ]
   },
   {
+   "id": "atikamekw-nation",
+   "name": "Atikamekw Nation",
+   "type": "organization",
+   "aliases": [
+    "Nation atikamekw"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
    "id": "atkinsrealis",
    "name": "AtkinsRéalis",
    "type": "organization",
@@ -18313,6 +18594,23 @@
      "date": "2026-10-24",
      "headline": "L'ancien maire suppléant de Chandler Bruno-Pierre Godbout reconnu coupable de fraude envers la municipalité",
      "url": "https://www.newswire.ca/fr/news-releases/l-ancien-maire-suppleant-de-chandler-bruno-pierre-godbout-reconnu-coupable-de-fraude-envers-la-municipalite-847915018.html"
+    }
+   ]
+  },
+  {
+   "id": "bureau-concurrence",
+   "name": "Bureau de la concurrence du Canada",
+   "type": "organization",
+   "aliases": [
+    "Bureau de la concurrence",
+    "Competition Bureau"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Daniel Côté dénonce un écart « injustifiable » de 25 ¢/L en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts"
     }
    ]
   },
@@ -18718,6 +19016,20 @@
    ]
   },
   {
+   "id": "christopher-mccray",
+   "name": "Christopher McCray",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
+     "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032"
+    }
+   ]
+  },
+  {
    "id": "cindy-woodhouse-nepinak",
    "name": "Cindy Woodhouse Nepinak",
    "type": "person",
@@ -18973,22 +19285,6 @@
    ]
   },
   {
-   "id": "pessamit",
-   "name": "Conseil des Innus de Pessamit",
-   "type": "organization",
-   "aliases": [
-    "Pessamit"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-12",
-     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
-     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
-    }
-   ]
-  },
-  {
    "id": "ceteq",
    "name": "Conseil des entreprises en technologies environnementales du Québec (CETEQ)",
    "type": "organization",
@@ -19001,6 +19297,52 @@
      "date": "2026-11-04",
      "headline": "L’élargissement de la consigne pourrait encore être reporté",
      "url": "https://www.journaldequebec.com/2026/11/06/lelargissement-de-la-consigne-pourrait-encore-etre-reporte"
+    }
+   ]
+  },
+  {
+   "id": "cre-montreal",
+   "name": "Conseil régional de l’environnement de Montréal",
+   "type": "organization",
+   "aliases": [
+    "CRE-Montréal"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Budget à Montréal : le Programme d’acquisition des milieux naturels disparaît complètement",
+     "url": "https://ici.radio-canada.ca/article/info/2306674/budget-montreal-programme-milieux-naturels-proteges"
+    }
+   ]
+  },
+  {
+   "id": "constant-awashish",
+   "name": "Constant Awashish",
+   "type": "person",
+   "aliases": [
+    "Awashish"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "id": "corporation-port-baie-comeau",
+   "name": "Corporation de gestion du port de Baie-Comeau",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
+     "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
     }
    ]
   },
@@ -19484,6 +19826,20 @@
    ]
   },
   {
+   "id": "essipit",
+   "name": "Essipit",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
    "id": "fnz",
    "name": "FNZ",
    "type": "organization",
@@ -19708,6 +20064,22 @@
    ]
   },
   {
+   "id": "frederic-berard",
+   "name": "Frédéric Bérard",
+   "type": "person",
+   "aliases": [
+    "Bérard"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
+    }
+   ]
+  },
+  {
    "id": "frederic-laplante",
    "name": "Frédéric Laplante",
    "type": "person",
@@ -19890,6 +20262,24 @@
      "date": "2026-12-10",
      "headline": "Ralentissement majeur des activités chez GE Vernova de Gaspé",
      "url": "https://ici.radio-canada.ca/article/info/2306087/ralentissement-fabrication-pale-eoliennes-commandes"
+    }
+   ]
+  },
+  {
+   "id": "garde-cotiere",
+   "name": "Garde côtière canadienne",
+   "type": "organization",
+   "aliases": [
+    "Garde côtière du Canada",
+    "Garde côtière",
+    "Canadian Coast Guard"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
+     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
     }
    ]
   },
@@ -20994,6 +21384,20 @@
    ]
   },
   {
+   "id": "karine-otis",
+   "name": "Karine Otis",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
+     "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
+    }
+   ]
+  },
+  {
    "id": "keolis-canada",
    "name": "Keolis Canada",
    "type": "organization",
@@ -21038,6 +21442,22 @@
    ]
   },
   {
+   "id": "kino-aski-lng",
+   "name": "Kino Aski LNG",
+   "type": "organization",
+   "aliases": [
+    "Kino Aski"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
    "id": "kokou-nouwozan-langueh",
    "name": "Kokou Nouwozan Langueh",
    "type": "person",
@@ -21048,6 +21468,22 @@
      "date": "2026-10-22",
      "headline": "Placements sans prospectus – Le TMF impose des mesures à Kokou Nouwozan Langueh et à Magasin Bryan inc.",
      "url": "https://lautorite.qc.ca/grand-public/salle-de-presse/actualites/fiche-dactualite/placements-sans-prospectus-le-tmf-impose-des-mesures-a-kokou-nouwozan-langueh-et-a-magasin-bryan-inc"
+    }
+   ]
+  },
+  {
+   "id": "lac-simon",
+   "name": "Lac Simon Anishnabe Nation",
+   "type": "organization",
+   "aliases": [
+    "Lac Simon"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
     }
    ]
   },
@@ -21364,6 +21800,22 @@
    ]
   },
   {
+   "id": "louise-newbury",
+   "name": "Louise Newbury",
+   "type": "person",
+   "aliases": [
+    "Newbury"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
+     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
+    }
+   ]
+  },
+  {
    "id": "luc-monty",
    "name": "Luc Monty",
    "type": "person",
@@ -21374,6 +21826,22 @@
      "date": "2026-12-01",
      "headline": "Hausse des taxes limitée à 3,2 % à Québec",
      "url": "https://ici.radio-canada.ca/article/info/2304089/hausse-taxes-municipales-quebec-inflation"
+    }
+   ]
+  },
+  {
+   "id": "lucien-wabanonik",
+   "name": "Lucien Wabanonik",
+   "type": "person",
+   "aliases": [
+    "Wabanonik"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
     }
    ]
   },
@@ -21685,6 +22153,23 @@
    ]
   },
   {
+   "id": "marinvest-energy",
+   "name": "Marinvest Energy",
+   "type": "organization",
+   "aliases": [
+    "Marinvest Energy Canada",
+    "Marinvest"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
    "id": "mario-bastille",
    "name": "Mario Bastille",
    "type": "person",
@@ -21839,6 +22324,20 @@
      "date": "2026-11-01",
      "headline": "Bas-Saint-Laurent – Une base navale dans la ligne de mire",
      "url": "https://www.lapresse.ca/actualites/regional/2026-11-01/bas-saint-laurent/une-base-navale-dans-la-ligne-de-mire.php"
+    }
+   ]
+  },
+  {
+   "id": "mashteuiatsh",
+   "name": "Mashteuiatsh",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
     }
    ]
   },
@@ -22063,23 +22562,6 @@
    ]
   },
   {
-   "id": "mjq",
-   "name": "Ministère de la Justice du Québec",
-   "type": "organization",
-   "aliases": [
-    "ministère de la Justice",
-    "Justice Department"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-09",
-     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
-     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
-    }
-   ]
-  },
-  {
    "id": "mess",
    "name": "Ministère de l’Emploi et de la Solidarité sociale",
    "type": "organization",
@@ -22188,6 +22670,22 @@
      "date": "2026-10-28",
      "headline": "Crise de l’itinérance – Une feuille de route pour Paul St-Pierre Plamondon",
      "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/crise-de-l-itinerance/une-feuille-de-route-pour-paul-st-pierre-plamondon.php"
+    }
+   ]
+  },
+  {
+   "id": "notre-dame-des-sept-douleurs",
+   "name": "Municipalité de Notre-Dame-des-Sept-Douleurs",
+   "type": "organization",
+   "aliases": [
+    "Notre-Dame-des-Sept-Douleurs"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
+     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
     }
    ]
   },
@@ -22388,6 +22886,22 @@
      "date": "2026-11-22",
      "headline": "30 ans plus tard, quel est le bilan de la Loi sur l’équité salariale?",
      "url": "https://ici.radio-canada.ca/article/info/2302297/equite-salariale-30-ans-quebec-lois"
+    }
+   ]
+  },
+  {
+   "id": "ocpm",
+   "name": "Office de consultation publique de Montréal",
+   "type": "organization",
+   "aliases": [
+    "OCPM"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
+     "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032"
     }
    ]
   },
@@ -23074,22 +23588,6 @@
      "date": "2026-10-28",
      "headline": "Un couple qui attend après Hydro pourrait passer l’hiver sans électricité dans leur maison neuve",
      "url": "https://www.journaldequebec.com/2026/10/28/un-couple-qui-attend-apres-hydro-pourrait-passer-lhiver-sans-electricite-dans-leur-maison-neuve"
-    }
-   ]
-  },
-  {
-   "id": "snap-quebec",
-   "name": "SNAP Québec",
-   "type": "organization",
-   "aliases": [
-    "SNAP Quebec"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-01",
-     "headline": "Environment takes centre stage at first-ever Laurentians Summit",
-     "url": "https://www.cbc.ca/news/canada/montreal/laurentians-summit-environment-focus-9.7399955"
     }
    ]
   },
@@ -24169,6 +24667,22 @@
      "date": "2026-12-05",
      "headline": "Le provincial a remboursé le RTC pour les travaux du garage Newton",
      "url": "https://ici.radio-canada.ca/article/info/2305133/garage-newton-rtc-remboursement-gouvernement"
+    }
+   ]
+  },
+  {
+   "id": "yves-crits",
+   "name": "Yves Crits",
+   "type": "person",
+   "aliases": [
+    "Crits"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
     }
    ]
   },
@@ -26729,6 +27243,63 @@
    ]
   },
   {
+   "source": "alain-therrien",
+   "target": "conseil-tresor",
+   "weight": 10,
+   "stories": [
+    {
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
+     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
+     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    }
+   ]
+  },
+  {
    "source": "eric-duhaime",
    "target": "pcq",
    "weight": 10,
@@ -26891,58 +27462,6 @@
      "date": "2026-12-08",
      "headline": "Churchill Falls : le nouvel accord ne servirait toujours pas les intérêts de T.-N.-L.",
      "url": "https://ici.radio-canada.ca/article/info/2305778/nouvelle-enetente-churchill-falls-rapport-experts-insatisfaits"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    }
-   ]
-  },
-  {
-   "source": "alain-therrien",
-   "target": "conseil-tresor",
-   "weight": 9,
-   "stories": [
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
-     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
-     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
     },
     {
      "date": "2026-12-12",
@@ -28169,6 +28688,48 @@
    ]
   },
   {
+   "source": "projet-montreal",
+   "target": "soraya-martinez-ferrada",
+   "weight": 7,
+   "stories": [
+    {
+     "date": "2026-10-26",
+     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
+     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
+     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
+     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
+     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
+     "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032"
+    }
+   ]
+  },
+  {
    "source": "pspp",
    "target": "ruba-ghazal",
    "weight": 7,
@@ -28360,6 +28921,43 @@
      "date": "2026-12-03",
      "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
      "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
+    }
+   ]
+  },
+  {
+   "source": "alain-therrien",
+   "target": "sante-quebec",
+   "weight": 6,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Conseil des ministres : de l’expérience aux postes clés",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
+     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
+     "url": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
     }
    ]
   },
@@ -29067,43 +29665,6 @@
    ]
   },
   {
-   "source": "projet-montreal",
-   "target": "soraya-martinez-ferrada",
-   "weight": 6,
-   "stories": [
-    {
-     "date": "2026-10-26",
-     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
-     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
-     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
-     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
-     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
-    }
-   ]
-  },
-  {
    "source": "pspp",
    "target": "union-europeenne",
    "weight": 6,
@@ -29292,38 +29853,6 @@
      "date": "2026-12-05",
      "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
      "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    }
-   ]
-  },
-  {
-   "source": "alain-therrien",
-   "target": "sante-quebec",
-   "weight": 5,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Conseil des ministres : de l’expérience aux postes clés",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
-    },
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
-     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
-     "url": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau"
     },
     {
      "date": "2026-12-12",
@@ -29713,6 +30242,38 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    }
+   ]
+  },
+  {
+   "source": "conseil-tresor",
+   "target": "mcn",
+   "weight": 5,
+   "stories": [
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
+     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
+     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
     }
    ]
   },
@@ -30284,6 +30845,33 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    }
+   ]
+  },
+  {
+   "source": "alain-therrien",
+   "target": "mcn",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
+     "url": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
     }
    ]
   },
@@ -30878,33 +31466,6 @@
      "date": "2026-11-24",
      "headline": "Une Gaspésienne accusée de fraude à l’endroit de Santé Québec Gaspésie",
      "url": "https://ici.radio-canada.ca/article/info/2302505/fabrication-document-lutte-corruption-gaspesie"
-    }
-   ]
-  },
-  {
-   "source": "conseil-tresor",
-   "target": "mcn",
-   "weight": 4,
-   "stories": [
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
-     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
-     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
     }
    ]
   },
@@ -31808,28 +32369,6 @@
      "date": "2026-10-24",
      "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
      "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
-    }
-   ]
-  },
-  {
-   "source": "alain-therrien",
-   "target": "mcn",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
-     "url": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau"
     }
    ]
   },
@@ -34277,6 +34816,28 @@
   },
   {
    "source": "mcn",
+   "target": "sante-quebec",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-11-03",
+     "headline": "Départs hâtifs et primes de départ: coup de balai dans la haute fonction publique",
+     "url": "https://www.journaldequebec.com/2026/11/03/departs-hatifs-et-primes-de-depart-coup-de-balai-dans-la-haute-fonction-publique"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
+     "url": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    }
+   ]
+  },
+  {
+   "source": "mcn",
    "target": "vgq",
    "weight": 3,
    "stories": [
@@ -35211,6 +35772,23 @@
      "date": "2026-11-16",
      "headline": "Toujours plus de bureaux ouverts dans la fonction publique, en dépit des enjeux de bruit",
      "url": "https://ici.radio-canada.ca/article/info/2300380/bureaux-aire-ouverte-edifice-marie-guyart"
+    }
+   ]
+  },
+  {
+   "source": "alain-therrien",
+   "target": "surete-quebec",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-11",
+     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
     }
    ]
   },
@@ -37477,6 +38055,23 @@
   },
   {
    "source": "conseil-tresor",
+   "target": "sante-quebec",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    }
+   ]
+  },
+  {
+   "source": "conseil-tresor",
    "target": "sebastien-dastous",
    "weight": 2,
    "stories": [
@@ -37681,6 +38276,23 @@
   },
   {
    "source": "cour-supreme-canada",
+   "target": "fae",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
+    }
+   ]
+  },
+  {
+   "source": "cour-supreme-canada",
    "target": "francois-legault",
    "weight": 2,
    "stories": [
@@ -37693,6 +38305,23 @@
      "date": "2026-11-21",
      "headline": "Loi sur la laïcité de l’État : la Cour suprême rendra son jugement vendredi prochain",
      "url": "https://ici.radio-canada.ca/article/info/2302128/loi-21-jugement-cour-supreme"
+    }
+   ]
+  },
+  {
+   "source": "cour-supreme-canada",
+   "target": "pspp",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
     }
    ]
   },
@@ -38220,6 +38849,23 @@
      "date": "2026-11-04",
      "headline": "La Fraternité des policiers de Montréal conteste le congédiement de 7 de ses membres",
      "url": "https://ici.radio-canada.ca/nouvelle/2297932/fraternite-policiers-conteste-congediement-administratif-spvm"
+    }
+   ]
+  },
+  {
+   "source": "fae",
+   "target": "pspp",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
     }
    ]
   },
@@ -39891,6 +40537,23 @@
   },
   {
    "source": "mcn",
+   "target": "mjq",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-09",
+     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
+     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    }
+   ]
+  },
+  {
+   "source": "mcn",
    "target": "pspp",
    "weight": 2,
    "stories": [
@@ -39898,23 +40561,6 @@
      "date": "2026-11-03",
      "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
      "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
-     "url": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau"
-    }
-   ]
-  },
-  {
-   "source": "mcn",
-   "target": "sante-quebec",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-11-03",
-     "headline": "Départs hâtifs et primes de départ: coup de balai dans la haute fonction publique",
-     "url": "https://www.journaldequebec.com/2026/11/03/departs-hatifs-et-primes-de-depart-coup-de-balai-dans-la-haute-fonction-publique"
     },
     {
      "date": "2026-12-10",
@@ -42760,6 +43406,18 @@
   },
   {
    "source": "alain-therrien",
+   "target": "mjq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    }
+   ]
+  },
+  {
+   "source": "alain-therrien",
    "target": "msss",
    "weight": 1,
    "stories": [
@@ -42887,18 +43545,6 @@
      "date": "2026-11-02",
      "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
      "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    }
-   ]
-  },
-  {
-   "source": "alain-therrien",
-   "target": "surete-quebec",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-11",
-     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
     }
    ]
   },
@@ -46227,6 +46873,114 @@
    ]
   },
   {
+   "source": "atikamekw-nation",
+   "target": "constant-awashish",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "atikamekw-nation",
+   "target": "essipit",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "atikamekw-nation",
+   "target": "kino-aski-lng",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "atikamekw-nation",
+   "target": "lac-simon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "atikamekw-nation",
+   "target": "lucien-wabanonik",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "atikamekw-nation",
+   "target": "marinvest-energy",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "atikamekw-nation",
+   "target": "mashteuiatsh",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "atikamekw-nation",
+   "target": "pessamit",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "atikamekw-nation",
+   "target": "yves-crits",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
    "source": "atkinsrealis",
    "target": "cadence",
    "weight": 1,
@@ -46408,6 +47162,18 @@
   },
   {
    "source": "bape",
+   "target": "corporation-port-baie-comeau",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
+     "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
+    }
+   ]
+  },
+  {
+   "source": "bape",
    "target": "cptaq",
    "weight": 1,
    "stories": [
@@ -46456,6 +47222,18 @@
   },
   {
    "source": "bape",
+   "target": "karine-otis",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
+     "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
+    }
+   ]
+  },
+  {
+   "source": "bape",
    "target": "mrc-coaticook",
    "weight": 1,
    "stories": [
@@ -46499,6 +47277,18 @@
      "date": "2026-12-10",
      "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
      "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    }
+   ]
+  },
+  {
+   "source": "bape",
+   "target": "snap-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
+     "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
     }
    ]
   },
@@ -47915,6 +48705,30 @@
      "date": "2026-11-08",
      "headline": "Des assureurs québécois réintègrent le marché de l’assurance de biens patrimoniaux",
      "url": "https://ici.radio-canada.ca/nouvelle/2298851/assurance-maison-patrimoniale-quebec"
+    }
+   ]
+  },
+  {
+   "source": "bureau-concurrence",
+   "target": "daniel-cote",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Daniel Côté dénonce un écart « injustifiable » de 25 ¢/L en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts"
+    }
+   ]
+  },
+  {
+   "source": "bureau-concurrence",
+   "target": "regie-energie",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Daniel Côté dénonce un écart « injustifiable » de 25 ¢/L en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts"
     }
    ]
   },
@@ -51279,6 +52093,42 @@
    ]
   },
   {
+   "source": "christopher-mccray",
+   "target": "ocpm",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
+     "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032"
+    }
+   ]
+  },
+  {
+   "source": "christopher-mccray",
+   "target": "projet-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
+     "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032"
+    }
+   ]
+  },
+  {
+   "source": "christopher-mccray",
+   "target": "soraya-martinez-ferrada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
+     "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032"
+    }
+   ]
+  },
+  {
    "source": "christyan-dufour",
    "target": "croisieres-aml",
    "weight": 1,
@@ -51539,6 +52389,30 @@
      "date": "2026-10-21",
      "headline": "Hydro-Québec accusée de vouloir vendre aux enchères l’électricité",
      "url": "https://ici.radio-canada.ca/nouvelle/2292422/centres-donnees-tarif-electricite-hydro-quebec-encheres"
+    }
+   ]
+  },
+  {
+   "source": "clcc",
+   "target": "fonds-ftq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Un homme accusé pour fraude de plus de 100 000$ envers le programme Roulez-Vert",
+     "url": "https://www.noovo.info/nouvelles/justice/article/un-homme-accuse-pour-fraude-de-plus-de-100-000-envers-le-programme-roulez-vert/"
+    }
+   ]
+  },
+  {
+   "source": "clcc",
+   "target": "melccfp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Un homme accusé pour fraude de plus de 100 000$ envers le programme Roulez-Vert",
+     "url": "https://www.noovo.info/nouvelles/justice/article/un-homme-accuse-pour-fraude-de-plus-de-100-000-envers-le-programme-roulez-vert/"
     }
    ]
   },
@@ -52984,6 +53858,18 @@
   },
   {
    "source": "conseil-tresor",
+   "target": "mjq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    }
+   ]
+  },
+  {
+   "source": "conseil-tresor",
    "target": "mobilite-infra-quebec",
    "weight": 1,
    "stories": [
@@ -53104,18 +53990,6 @@
   },
   {
    "source": "conseil-tresor",
-   "target": "sante-quebec",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    }
-   ]
-  },
-  {
-   "source": "conseil-tresor",
    "target": "sante-quebec-slsj",
    "weight": 1,
    "stories": [
@@ -53231,6 +54105,18 @@
      "date": "2026-11-21",
      "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
      "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
+    }
+   ]
+  },
+  {
+   "source": "conseil-tresor",
+   "target": "surete-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
     }
    ]
   },
@@ -53423,6 +54309,126 @@
      "date": "2026-11-06",
      "headline": "La pinte de lait, le nouveau défi de la consigne au Québec",
      "url": "https://ici.radio-canada.ca/nouvelle/2298756/lait-jus-contenant-consigne-quebec-environnement"
+    }
+   ]
+  },
+  {
+   "source": "constant-awashish",
+   "target": "essipit",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "constant-awashish",
+   "target": "kino-aski-lng",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "constant-awashish",
+   "target": "lac-simon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "constant-awashish",
+   "target": "lucien-wabanonik",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "constant-awashish",
+   "target": "marinvest-energy",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "constant-awashish",
+   "target": "mashteuiatsh",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "constant-awashish",
+   "target": "pessamit",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "constant-awashish",
+   "target": "yves-crits",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "corporation-port-baie-comeau",
+   "target": "karine-otis",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
+     "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
+    }
+   ]
+  },
+  {
+   "source": "corporation-port-baie-comeau",
+   "target": "snap-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
+     "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
     }
    ]
   },
@@ -54124,13 +55130,13 @@
   },
   {
    "source": "cour-supreme-canada",
-   "target": "fae",
+   "target": "frederic-berard",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-11-28",
-     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
-     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+     "date": "2026-12-14",
+     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
     }
    ]
   },
@@ -54191,18 +55197,6 @@
      "date": "2026-11-27",
      "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
      "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
-    }
-   ]
-  },
-  {
-   "source": "cour-supreme-canada",
-   "target": "pspp",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-28",
-     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
-     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
     }
    ]
   },
@@ -54551,6 +55545,18 @@
      "date": "2026-12-12",
      "headline": "Une autre démission à la Commission de la représentation électorale",
      "url": "https://ici.radio-canada.ca/article/info/2306712/commission-representation-electorale-autre-demission"
+    }
+   ]
+  },
+  {
+   "source": "cre-montreal",
+   "target": "ville-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Budget à Montréal : le Programme d’acquisition des milieux naturels disparaît complètement",
+     "url": "https://ici.radio-canada.ca/article/info/2306674/budget-montreal-programme-milieux-naturels-proteges"
     }
    ]
   },
@@ -55115,6 +56121,18 @@
      "date": "2026-11-20",
      "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
      "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
+    }
+   ]
+  },
+  {
+   "source": "daniel-cote",
+   "target": "regie-energie",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Daniel Côté dénonce un écart « injustifiable » de 25 ¢/L en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts"
     }
    ]
   },
@@ -58059,6 +59077,90 @@
    ]
   },
   {
+   "source": "essipit",
+   "target": "kino-aski-lng",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "essipit",
+   "target": "lac-simon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "essipit",
+   "target": "lucien-wabanonik",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "essipit",
+   "target": "marinvest-energy",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "essipit",
+   "target": "mashteuiatsh",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "essipit",
+   "target": "pessamit",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "essipit",
+   "target": "yves-crits",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
    "source": "etablissement-leclerc",
    "target": "marc-andre-dowd",
    "weight": 1,
@@ -58300,6 +59402,18 @@
   },
   {
    "source": "fae",
+   "target": "frederic-berard",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
+    }
+   ]
+  },
+  {
+   "source": "fae",
    "target": "fse-csq",
    "weight": 1,
    "stories": [
@@ -58313,18 +59427,6 @@
   {
    "source": "fae",
    "target": "mark-carney",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-28",
-     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
-     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
-    }
-   ]
-  },
-  {
-   "source": "fae",
-   "target": "pspp",
    "weight": 1,
    "stories": [
     {
@@ -59027,6 +60129,18 @@
      "date": "2026-10-27",
      "headline": "Après quatre jours, la GRC a enfin terminé sa perquisition chez Lion Électrique",
      "url": "https://www.journaldemontreal.com/2026/10/26/filiere-batterie-la-grc-a-termine-sa-perquisition-chez-lion-electrique"
+    }
+   ]
+  },
+  {
+   "source": "fonds-ftq",
+   "target": "melccfp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Un homme accusé pour fraude de plus de 100 000$ envers le programme Roulez-Vert",
+     "url": "https://www.noovo.info/nouvelles/justice/article/un-homme-accuse-pour-fraude-de-plus-de-100-000-envers-le-programme-roulez-vert/"
     }
    ]
   },
@@ -59895,6 +61009,18 @@
    ]
   },
   {
+   "source": "frederic-berard",
+   "target": "pspp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
+    }
+   ]
+  },
+  {
    "source": "frederic-laplante",
    "target": "guy-lapointe-fils",
    "weight": 1,
@@ -60191,6 +61317,42 @@
      "date": "2026-11-24",
      "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
      "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
+    }
+   ]
+  },
+  {
+   "source": "garde-cotiere",
+   "target": "louise-newbury",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
+     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
+    }
+   ]
+  },
+  {
+   "source": "garde-cotiere",
+   "target": "notre-dame-des-sept-douleurs",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
+     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
+    }
+   ]
+  },
+  {
+   "source": "garde-cotiere",
+   "target": "stq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
+     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
     }
    ]
   },
@@ -64863,6 +66025,18 @@
    ]
   },
   {
+   "source": "karine-otis",
+   "target": "snap-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
+     "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
+    }
+   ]
+  },
+  {
    "source": "keel",
    "target": "laure-letarte-lavoie",
    "weight": 1,
@@ -64931,6 +66105,78 @@
      "date": "2026-11-01",
      "headline": "Environment takes centre stage at first-ever Laurentians Summit",
      "url": "https://www.cbc.ca/news/canada/montreal/laurentians-summit-environment-focus-9.7399955"
+    }
+   ]
+  },
+  {
+   "source": "kino-aski-lng",
+   "target": "lac-simon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "kino-aski-lng",
+   "target": "lucien-wabanonik",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "kino-aski-lng",
+   "target": "marinvest-energy",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "kino-aski-lng",
+   "target": "mashteuiatsh",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "kino-aski-lng",
+   "target": "pessamit",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "kino-aski-lng",
+   "target": "yves-crits",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
     }
    ]
   },
@@ -65051,6 +66297,66 @@
      "date": "2026-10-24",
      "headline": "Fintech FNZ – Des proches de La Caisse appelés devant la justice",
      "url": "https://www.lapresse.ca/affaires/2026-10-23/fintech-fnz/des-proches-de-la-caisse-appeles-devant-la-justice.php"
+    }
+   ]
+  },
+  {
+   "source": "lac-simon",
+   "target": "lucien-wabanonik",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "lac-simon",
+   "target": "marinvest-energy",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "lac-simon",
+   "target": "mashteuiatsh",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "lac-simon",
+   "target": "pessamit",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "lac-simon",
+   "target": "yves-crits",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
     }
    ]
   },
@@ -65835,6 +67141,30 @@
    ]
   },
   {
+   "source": "louise-newbury",
+   "target": "notre-dame-des-sept-douleurs",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
+     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
+    }
+   ]
+  },
+  {
+   "source": "louise-newbury",
+   "target": "stq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
+     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
+    }
+   ]
+  },
+  {
    "source": "luc-boivin",
    "target": "melccfp",
    "weight": 1,
@@ -65891,6 +67221,54 @@
      "date": "2026-12-01",
      "headline": "Hausse des taxes limitée à 3,2 % à Québec",
      "url": "https://ici.radio-canada.ca/article/info/2304089/hausse-taxes-municipales-quebec-inflation"
+    }
+   ]
+  },
+  {
+   "source": "lucien-wabanonik",
+   "target": "marinvest-energy",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "lucien-wabanonik",
+   "target": "mashteuiatsh",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "lucien-wabanonik",
+   "target": "pessamit",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "lucien-wabanonik",
+   "target": "yves-crits",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
     }
    ]
   },
@@ -66759,6 +68137,42 @@
    ]
   },
   {
+   "source": "marinvest-energy",
+   "target": "mashteuiatsh",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "marinvest-energy",
+   "target": "pessamit",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "marinvest-energy",
+   "target": "yves-crits",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
    "source": "mario-bastille",
    "target": "sqi",
    "weight": 1,
@@ -67323,6 +68737,30 @@
    ]
   },
   {
+   "source": "mashteuiatsh",
+   "target": "pessamit",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "mashteuiatsh",
+   "target": "yves-crits",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
    "source": "mathieu-lavoie",
    "target": "sapscq",
    "weight": 1,
@@ -67504,18 +68942,6 @@
   },
   {
    "source": "mcn",
-   "target": "mjq",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-09",
-     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
-     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
-    }
-   ]
-  },
-  {
-   "source": "mcn",
    "target": "mrnf",
    "weight": 1,
    "stories": [
@@ -67595,6 +69021,18 @@
      "date": "2026-11-03",
      "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
      "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
+    }
+   ]
+  },
+  {
+   "source": "mcn",
+   "target": "surete-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
     }
    ]
   },
@@ -68296,6 +69734,18 @@
   },
   {
    "source": "mjq",
+   "target": "sante-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    }
+   ]
+  },
+  {
+   "source": "mjq",
    "target": "sct",
    "weight": 1,
    "stories": [
@@ -68303,6 +69753,18 @@
      "date": "2026-12-09",
      "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
      "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
+    }
+   ]
+  },
+  {
+   "source": "mjq",
+   "target": "surete-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
     }
    ]
   },
@@ -69495,6 +70957,42 @@
    ]
   },
   {
+   "source": "notre-dame-des-sept-douleurs",
+   "target": "stq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
+     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
+    }
+   ]
+  },
+  {
+   "source": "ocpm",
+   "target": "projet-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
+     "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032"
+    }
+   ]
+  },
+  {
+   "source": "ocpm",
+   "target": "soraya-martinez-ferrada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
+     "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032"
+    }
+   ]
+  },
+  {
    "source": "olivier-smith-lauzon",
    "target": "pspp",
    "weight": 1,
@@ -70019,6 +71517,18 @@
      "date": "2026-12-11",
      "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
      "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    }
+   ]
+  },
+  {
+   "source": "pessamit",
+   "target": "yves-crits",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
     }
    ]
   },
@@ -71639,6 +73149,18 @@
      "date": "2026-11-03",
      "headline": "Départs hâtifs et primes de départ: coup de balai dans la haute fonction publique",
      "url": "https://www.journaldequebec.com/2026/11/03/departs-hatifs-et-primes-de-depart-coup-de-balai-dans-la-haute-fonction-publique"
+    }
+   ]
+  },
+  {
+   "source": "sante-quebec",
+   "target": "surete-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
     }
    ]
   },

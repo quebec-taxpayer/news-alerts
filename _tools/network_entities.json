@@ -4570,6 +4570,133 @@
    "name": "Mario Desbiens",
    "type": "person",
    "aliases": []
+  },
+  "kino-aski-lng": {
+   "name": "Kino Aski LNG",
+   "type": "organization",
+   "aliases": [
+    "Kino Aski"
+   ]
+  },
+  "marinvest-energy": {
+   "name": "Marinvest Energy",
+   "type": "organization",
+   "aliases": [
+    "Marinvest Energy Canada",
+    "Marinvest"
+   ]
+  },
+  "constant-awashish": {
+   "name": "Constant Awashish",
+   "type": "person",
+   "aliases": [
+    "Awashish"
+   ]
+  },
+  "yves-crits": {
+   "name": "Yves Crits",
+   "type": "person",
+   "aliases": [
+    "Crits"
+   ]
+  },
+  "lucien-wabanonik": {
+   "name": "Lucien Wabanonik",
+   "type": "person",
+   "aliases": [
+    "Wabanonik"
+   ]
+  },
+  "lac-simon": {
+   "name": "Lac Simon Anishnabe Nation",
+   "type": "organization",
+   "aliases": [
+    "Lac Simon"
+   ]
+  },
+  "atikamekw-nation": {
+   "name": "Atikamekw Nation",
+   "type": "organization",
+   "aliases": [
+    "Nation atikamekw"
+   ]
+  },
+  "essipit": {
+   "name": "Essipit",
+   "type": "organization",
+   "aliases": []
+  },
+  "mashteuiatsh": {
+   "name": "Mashteuiatsh",
+   "type": "organization",
+   "aliases": []
+  },
+  "louise-newbury": {
+   "name": "Louise Newbury",
+   "type": "person",
+   "aliases": [
+    "Newbury"
+   ]
+  },
+  "notre-dame-des-sept-douleurs": {
+   "name": "Municipalité de Notre-Dame-des-Sept-Douleurs",
+   "type": "organization",
+   "aliases": [
+    "Notre-Dame-des-Sept-Douleurs"
+   ]
+  },
+  "garde-cotiere": {
+   "name": "Garde côtière canadienne",
+   "type": "organization",
+   "aliases": [
+    "Garde côtière du Canada",
+    "Garde côtière",
+    "Canadian Coast Guard"
+   ]
+  },
+  "bureau-concurrence": {
+   "name": "Bureau de la concurrence du Canada",
+   "type": "organization",
+   "aliases": [
+    "Bureau de la concurrence",
+    "Competition Bureau"
+   ]
+  },
+  "frederic-berard": {
+   "name": "Frédéric Bérard",
+   "type": "person",
+   "aliases": [
+    "Bérard"
+   ]
+  },
+  "corporation-port-baie-comeau": {
+   "name": "Corporation de gestion du port de Baie-Comeau",
+   "type": "organization",
+   "aliases": []
+  },
+  "karine-otis": {
+   "name": "Karine Otis",
+   "type": "person",
+   "aliases": []
+  },
+  "cre-montreal": {
+   "name": "Conseil régional de l’environnement de Montréal",
+   "type": "organization",
+   "aliases": [
+    "CRE-Montréal"
+   ]
+  },
+  "christopher-mccray": {
+   "name": "Christopher McCray",
+   "type": "person",
+   "aliases": []
+  },
+  "ocpm": {
+   "name": "Office de consultation publique de Montréal",
+   "type": "organization",
+   "aliases": [
+    "OCPM"
+   ]
   }
  },
  "stories": [
@@ -10936,6 +11063,118 @@
     "astral",
     "pattison",
     "cour-appel-quebec"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec",
+   "entities": [
+    "mcn",
+    "conseil-tresor",
+    "alain-therrien",
+    "sante-quebec",
+    "mjq",
+    "surete-quebec"
+   ],
+   "dossiers": [
+    "it-procurement",
+    "sante-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq",
+   "entities": [
+    "stq",
+    "louise-newbury",
+    "notre-dame-des-sept-douleurs",
+    "garde-cotiere"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.noovo.info/nouvelles/justice/article/un-homme-accuse-pour-fraude-de-plus-de-100-000-envers-le-programme-roulez-vert/",
+   "entities": [
+    "clcc",
+    "melccfp",
+    "fonds-ftq"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767",
+   "entities": [
+    "cour-supreme-canada",
+    "frederic-berard",
+    "fae",
+    "pspp"
+   ],
+   "dossiers": [
+    "bill-21"
+   ]
+  },
+  {
+   "match": "https://www.noovo.info/nouvelles/justice/article/un-troisieme-ex-policier-du-spvm-comparaitra-devant-le-tribunal-lundi/",
+   "entities": [
+    "spvm"
+   ],
+   "dossiers": [
+    "spvm-pdq39"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2306674/budget-montreal-programme-milieux-naturels-proteges",
+   "entities": [
+    "ville-montreal",
+    "cre-montreal"
+   ],
+   "dossiers": [
+    "montreal-budget-2027"
+   ]
+  },
+  {
+   "match": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032",
+   "entities": [
+    "soraya-martinez-ferrada",
+    "christopher-mccray",
+    "projet-montreal",
+    "ocpm"
+   ],
+   "dossiers": [
+    "montreal-budget-2027"
+   ]
+  },
+  {
+   "match": "https://globalnews.ca/news/12191517/kino-aski-lng/",
+   "entities": [
+    "kino-aski-lng",
+    "marinvest-energy",
+    "constant-awashish",
+    "yves-crits",
+    "lucien-wabanonik",
+    "lac-simon",
+    "atikamekw-nation",
+    "essipit",
+    "mashteuiatsh",
+    "pessamit"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts",
+   "entities": [
+    "daniel-cote",
+    "bureau-concurrence",
+    "regie-energie"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape",
+   "entities": [
+    "snap-quebec",
+    "bape",
+    "corporation-port-baie-comeau",
+    "karine-otis"
    ],
    "dossiers": []
   }
