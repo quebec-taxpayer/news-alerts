@@ -4697,6 +4697,86 @@
    "aliases": [
     "OCPM"
    ]
+  },
+  "procureur-general-quebec": {
+   "name": "Procureur général du Québec",
+   "type": "organization",
+   "aliases": [
+    "attorney general"
+   ]
+  },
+  "richard-deschamps": {
+   "name": "Richard Deschamps",
+   "type": "person",
+   "aliases": []
+  },
+  "maxime-lapointe": {
+   "name": "Maxime Lapointe",
+   "type": "person",
+   "aliases": []
+  },
+  "lena-metlege-diab": {
+   "name": "Lena Metlege Diab",
+   "type": "person",
+   "aliases": []
+  },
+  "aqaadi": {
+   "name": "Association québécoise des avocates et avocats en droit de l’immigration",
+   "type": "organization",
+   "aliases": [
+    "AQAADI"
+   ]
+  },
+  "chantal-lamarche": {
+   "name": "Chantal Lamarche",
+   "type": "person",
+   "aliases": []
+  },
+  "paul-andre-david": {
+   "name": "Paul-André David",
+   "type": "person",
+   "aliases": []
+  },
+  "appq": {
+   "name": "Association des policières et policiers provinciaux du Québec",
+   "type": "organization",
+   "aliases": [
+    "APPQ"
+   ]
+  },
+  "dominic-roberge": {
+   "name": "Dominic Roberge",
+   "type": "person",
+   "aliases": []
+  },
+  "isabelle-millette": {
+   "name": "Isabelle Millette",
+   "type": "person",
+   "aliases": []
+  },
+  "martin-bonin-charron": {
+   "name": "Martin Bonin-Charron",
+   "type": "person",
+   "aliases": []
+  },
+  "joel-lightbound": {
+   "name": "Joël Lightbound",
+   "type": "person",
+   "aliases": [
+    "Lightbound"
+   ]
+  },
+  "olga-farman": {
+   "name": "Olga Farman",
+   "type": "person",
+   "aliases": [
+    "Farman"
+   ]
+  },
+  "parrish-heimbecker": {
+   "name": "Parrish & Heimbecker",
+   "type": "organization",
+   "aliases": []
   }
  },
  "stories": [
@@ -9863,11 +9943,14 @@
    "match": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363",
    "entities": [
     "cour-superieure",
+    "pq",
+    "procureur-general-quebec",
     "sylvain-lussier",
-    "taq",
-    "pq"
+    "taq"
    ],
-   "dossiers": []
+   "dossiers": [
+    "qpp-disability"
+   ]
   },
   {
    "match": "https://www.vgq.qc.ca/fr/communique/C2026-4",
@@ -11175,6 +11258,109 @@
     "bape",
     "corporation-port-baie-comeau",
     "karine-otis"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php",
+   "entities": [
+    "big-montreal",
+    "stm",
+    "ville-montreal",
+    "soraya-martinez-ferrada"
+   ],
+   "dossiers": [
+    "it-procurement"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor",
+   "entities": [
+    "marie-karlynn-laflamme",
+    "conseil-tresor"
+   ],
+   "dossiers": [
+    "hospital-projects"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php",
+   "entities": [
+    "soraya-martinez-ferrada",
+    "richard-deschamps",
+    "spvm",
+    "ville-montreal"
+   ],
+   "dossiers": [
+    "montreal-budget-2027"
+   ]
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440",
+   "entities": [
+    "procureur-general-quebec",
+    "sylvain-lussier",
+    "cour-superieure",
+    "taq",
+    "cour-appel-quebec",
+    "pq"
+   ],
+   "dossiers": [
+    "qpp-disability"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq",
+   "entities": [
+    "catherine-gentilcore",
+    "maxime-lapointe",
+    "lena-metlege-diab",
+    "mii",
+    "aqaadi"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki",
+   "entities": [
+    "surete-quebec",
+    "msi",
+    "sqi",
+    "chantal-lamarche",
+    "paul-andre-david",
+    "appq",
+    "dominic-roberge",
+    "isabelle-millette"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307346/plaintes-maire-saint-alban-cmq",
+   "entities": [
+    "cmq",
+    "cnesst"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/montreal/police-watchdog-quebec-9.7461762",
+   "entities": [
+    "bei",
+    "martin-bonin-charron"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais",
+   "entities": [
+    "apq",
+    "steven-mackinnon",
+    "joel-lightbound",
+    "qsl",
+    "olga-farman",
+    "parrish-heimbecker"
    ],
    "dossiers": []
   }

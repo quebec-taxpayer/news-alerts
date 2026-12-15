@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-14T15:29:29Z",
+ "generated": "2026-12-15T15:33:32Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 543,
+ "story_count": 552,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -4597,6 +4597,7 @@
      "entities": [
       "cour-superieure",
       "pq",
+      "procureur-general-quebec",
       "sylvain-lussier",
       "taq"
      ]
@@ -5814,6 +5815,104 @@
      ]
     }
    ]
+  },
+  "2026-12-15": {
+   "post": "/2026/12/15/digest/",
+   "stories": [
+    {
+     "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php",
+     "entities": [
+      "big-montreal",
+      "soraya-martinez-ferrada",
+      "stm",
+      "ville-montreal"
+     ]
+    },
+    {
+     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
+     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor",
+     "entities": [
+      "conseil-tresor",
+      "marie-karlynn-laflamme"
+     ]
+    },
+    {
+     "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php",
+     "entities": [
+      "richard-deschamps",
+      "soraya-martinez-ferrada",
+      "spvm",
+      "ville-montreal"
+     ]
+    },
+    {
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais",
+     "entities": [
+      "apq",
+      "joel-lightbound",
+      "olga-farman",
+      "parrish-heimbecker",
+      "qsl",
+      "steven-mackinnon"
+     ]
+    },
+    {
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440",
+     "entities": [
+      "cour-appel-quebec",
+      "cour-superieure",
+      "pq",
+      "procureur-general-quebec",
+      "sylvain-lussier",
+      "taq"
+     ]
+    },
+    {
+     "headline": "Quatre plaintes à la CMQ contre le maire de Saint-Alban",
+     "url": "https://ici.radio-canada.ca/article/info/2307346/plaintes-maire-saint-alban-cmq",
+     "entities": [
+      "cmq",
+      "cnesst"
+     ]
+    },
+    {
+     "headline": "Quebec police watchdog staff turn to pressure tactics amid labour dispute",
+     "url": "https://www.cbc.ca/news/canada/montreal/police-watchdog-quebec-9.7461762",
+     "entities": [
+      "bei",
+      "martin-bonin-charron"
+     ]
+    },
+    {
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq",
+     "entities": [
+      "aqaadi",
+      "catherine-gentilcore",
+      "lena-metlege-diab",
+      "maxime-lapointe",
+      "mii"
+     ]
+    },
+    {
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki",
+     "entities": [
+      "appq",
+      "chantal-lamarche",
+      "dominic-roberge",
+      "isabelle-millette",
+      "msi",
+      "paul-andre-david",
+      "sqi",
+      "surete-quebec"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -6458,7 +6557,7 @@
     "Parti québécois",
     "péquiste"
    ],
-   "mentions": 84,
+   "mentions": 85,
    "stories": [
     {
      "date": "2026-10-21",
@@ -6879,6 +6978,11 @@
      "date": "2026-12-13",
      "headline": "Fin précipitée du PEQ: « une tempête » pour des immigrants plongés dans l’incertitude",
      "url": "https://ici.radio-canada.ca/article/info/2306941/fin-peq-familles"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
     }
    ]
   },
@@ -7974,7 +8078,7 @@
    "aliases": [
     "Martinez Ferrada"
    ],
-   "mentions": 28,
+   "mentions": 30,
    "stories": [
     {
      "date": "2026-10-22",
@@ -8115,6 +8219,162 @@
      "date": "2026-12-14",
      "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
      "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
+    }
+   ]
+  },
+  {
+   "id": "ville-montreal",
+   "name": "Ville de Montréal",
+   "type": "organization",
+   "aliases": [
+    "City of Montreal"
+   ],
+   "mentions": 27,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "La mairesse de Montréal se réjouit des sommes allouées par Québec pour l’itinérance",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294881/conseil-ministre-grand-montreal-itinerance"
+    },
+    {
+     "date": "2026-10-26",
+     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
+     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Crise de l’itinérance à Montréal – « Ça ressemble à des bidonvilles »",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-27/crise-de-l-itinerance-a-montreal/ca-ressemble-a-des-bidonvilles.php"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
+     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "Le SPVM ajoute des caméras de type Flock dans son arsenal",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297813/cameras-flock-spvm-surveillance-montreal"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "La Fraternité des policiers de Montréal conteste le congédiement de 7 de ses membres",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297932/fraternite-policiers-conteste-congediement-administratif-spvm"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Une coroner recommande d’interdire l’accès à la digue bordant la plage de Verdun",
+     "url": "https://www.ledevoir.com/actualites/societe/1023305/coroner-recommande-interdire-acces-digue-bordant-plage-verdun"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
+     "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
+     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Locker room at Montreal’s Olympic sports complex 'falling apart' just months after reno",
+     "url": "https://www.cbc.ca/news/canada/montreal/complexe-sportif-claude-robillard-locker-room-issues-9.7427080"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Montréal prévoit une hausse de 9,8 % des taxes résidentielles en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2302439/budget-2027-taxe-martinez-ferrada-hausse"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Infrastructures: Paul St-Pierre Plamondon laisse entrevoir un répit pour les villes",
+     "url": "https://www.noovo.info/nouvelles/politique/article/infrastructures-paul-st-pierre-plamondon-laisse-entrevoir-un-repit-pour-les-villes/"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Québec recrute un sous-ministre à 700 000 $ de fonds publics",
+     "url": "https://www.tvanouvelles.ca/2026/11/25/quebec-recrute-un-sous-ministre-a-700000--de-fonds-publics"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
+     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Montréal – Les deux tiers des HLM sont en mauvais état, selon l’Office municipal d’habitation",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-26/montreal/les-deux-tiers-des-hlm-sont-en-mauvais-etat-selon-l-office-municipal-d-habitation.php"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Les automobilistes vont passer au cash à Montréal",
+     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "La mairesse d’Outremont quitte le parti de Soraya Martinez Ferrada",
+     "url": "https://ici.radio-canada.ca/article/info/2303905/martinez-ferrada-braun-outrement-budget-montreal"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
+     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Mondiaux de cyclisme : près de 100 000 heures supplémentaires pour les policiers du SPVM",
+     "url": "https://ici.radio-canada.ca/article/info/2303535/mondiaux-cyclisme-policiers-montreal-spvm"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Montréal – Préparez-vous à voir le camion à ordures moins souvent",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/montreal/preparez-vous-a-voir-le-camion-a-ordures-moins-souvent.php"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Budget à Montréal : le Programme d’acquisition des milieux naturels disparaît complètement",
+     "url": "https://ici.radio-canada.ca/article/info/2306674/budget-montreal-programme-milieux-naturels-proteges"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
     }
    ]
   },
@@ -8542,142 +8802,6 @@
    ]
   },
   {
-   "id": "ville-montreal",
-   "name": "Ville de Montréal",
-   "type": "organization",
-   "aliases": [
-    "City of Montreal"
-   ],
-   "mentions": 25,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "La mairesse de Montréal se réjouit des sommes allouées par Québec pour l’itinérance",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294881/conseil-ministre-grand-montreal-itinerance"
-    },
-    {
-     "date": "2026-10-26",
-     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
-     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Crise de l’itinérance à Montréal – « Ça ressemble à des bidonvilles »",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-27/crise-de-l-itinerance-a-montreal/ca-ressemble-a-des-bidonvilles.php"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
-     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "Le SPVM ajoute des caméras de type Flock dans son arsenal",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297813/cameras-flock-spvm-surveillance-montreal"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "La Fraternité des policiers de Montréal conteste le congédiement de 7 de ses membres",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297932/fraternite-policiers-conteste-congediement-administratif-spvm"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Une coroner recommande d’interdire l’accès à la digue bordant la plage de Verdun",
-     "url": "https://www.ledevoir.com/actualites/societe/1023305/coroner-recommande-interdire-acces-digue-bordant-plage-verdun"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
-     "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
-     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Locker room at Montreal’s Olympic sports complex 'falling apart' just months after reno",
-     "url": "https://www.cbc.ca/news/canada/montreal/complexe-sportif-claude-robillard-locker-room-issues-9.7427080"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Montréal prévoit une hausse de 9,8 % des taxes résidentielles en 2027",
-     "url": "https://ici.radio-canada.ca/article/info/2302439/budget-2027-taxe-martinez-ferrada-hausse"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Infrastructures: Paul St-Pierre Plamondon laisse entrevoir un répit pour les villes",
-     "url": "https://www.noovo.info/nouvelles/politique/article/infrastructures-paul-st-pierre-plamondon-laisse-entrevoir-un-repit-pour-les-villes/"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Québec recrute un sous-ministre à 700 000 $ de fonds publics",
-     "url": "https://www.tvanouvelles.ca/2026/11/25/quebec-recrute-un-sous-ministre-a-700000--de-fonds-publics"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
-     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Montréal – Les deux tiers des HLM sont en mauvais état, selon l’Office municipal d’habitation",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-26/montreal/les-deux-tiers-des-hlm-sont-en-mauvais-etat-selon-l-office-municipal-d-habitation.php"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "Les automobilistes vont passer au cash à Montréal",
-     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "La mairesse d’Outremont quitte le parti de Soraya Martinez Ferrada",
-     "url": "https://ici.radio-canada.ca/article/info/2303905/martinez-ferrada-braun-outrement-budget-montreal"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
-     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Mondiaux de cyclisme : près de 100 000 heures supplémentaires pour les policiers du SPVM",
-     "url": "https://ici.radio-canada.ca/article/info/2303535/mondiaux-cyclisme-policiers-montreal-spvm"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Montréal – Préparez-vous à voir le camion à ordures moins souvent",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/montreal/preparez-vous-a-voir-le-camion-a-ordures-moins-souvent.php"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Budget à Montréal : le Programme d’acquisition des milieux naturels disparaît complètement",
-     "url": "https://ici.radio-canada.ca/article/info/2306674/budget-montreal-programme-milieux-naturels-proteges"
-    }
-   ]
-  },
-  {
    "id": "eric-duhaime",
    "name": "Éric Duhaime",
    "type": "person",
@@ -8943,6 +9067,133 @@
    ]
   },
   {
+   "id": "cour-superieure",
+   "name": "Cour supérieure du Québec",
+   "type": "organization",
+   "aliases": [
+    "Cour supérieure",
+    "Superior Court"
+   ],
+   "mentions": 23,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
+     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
+     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
+     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
+     "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Un juge de la Cour supérieure demande sa réintégration",
+     "url": "https://ici.radio-canada.ca/article/info/2299668/juge-claude-villeneuve-fonctions-reintegration"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
+     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
+     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    }
+   ]
+  },
+  {
    "id": "alain-therrien",
    "name": "Alain Therrien",
    "type": "person",
@@ -9064,124 +9315,123 @@
    ]
   },
   {
-   "id": "cour-superieure",
-   "name": "Cour supérieure du Québec",
+   "id": "conseil-tresor",
+   "name": "Conseil du trésor",
    "type": "organization",
    "aliases": [
-    "Cour supérieure",
-    "Superior Court"
+    "Treasury Board"
    ],
    "mentions": 22,
    "stories": [
     {
-     "date": "2026-10-21",
-     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
-     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
+     "date": "2026-10-22",
+     "headline": "Nominations du Conseil des ministres",
+     "url": "https://www.newswire.ca/fr/news-releases/nominations-du-conseil-des-ministres-883250338.html"
     },
     {
      "date": "2026-10-27",
-     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
-     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+     "headline": "Stade olympique – Travaux d’urgence en raison d’infiltrations",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-26/stade-olympique/travaux-d-urgence-en-raison-d-infiltrations.php"
     },
     {
-     "date": "2026-10-29",
-     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
+     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
     },
     {
      "date": "2026-11-03",
-     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
-     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
+     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
+     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
     },
     {
      "date": "2026-11-04",
-     "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
-     "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
+     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
     },
     {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+     "date": "2026-11-10",
+     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
     },
     {
-     "date": "2026-11-11",
-     "headline": "Un juge de la Cour supérieure demande sa réintégration",
-     "url": "https://ici.radio-canada.ca/article/info/2299668/juge-claude-villeneuve-fonctions-reintegration"
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
     },
     {
-     "date": "2026-11-14",
-     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
+     "date": "2026-11-13",
+     "headline": "Le PQ accorde une majoration de salaire à cinq hauts fonctionnaires",
+     "url": "https://www.ledevoir.com/politique/quebec/1024649/pq-accorde-cinq-hauts-fonctionnaires-salaire-plus-important-maximum-prevu"
     },
     {
-     "date": "2026-11-14",
-     "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
+     "date": "2026-11-21",
+     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
+     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
     },
     {
-     "date": "2026-11-19",
-     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
-     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+     "date": "2026-11-22",
+     "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
+     "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
     },
     {
      "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+     "headline": "La consultation sur la performance de l’État lance ses travaux sur le thème de l’alcool",
+     "url": "https://www.ledevoir.com/politique/quebec/1028795/consultation-performance-etat-lance-travaux-theme-alcool"
     },
     {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+     "date": "2026-12-04",
+     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
+     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
     },
     {
-     "date": "2026-12-08",
-     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
-     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
+     "date": "2026-12-04",
+     "headline": "50 % de hausse de salaire en 8 ans pour la négociatrice en chef du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2304208/hausse-salaire-negociatrice-chef-quebec"
     },
     {
-     "date": "2026-12-13",
-     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
-     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+     "date": "2026-12-05",
+     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
+     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
     },
     {
-     "date": "2026-12-13",
-     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
+     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
+     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
     }
    ]
   },
@@ -9305,129 +9555,13 @@
    ]
   },
   {
-   "id": "conseil-tresor",
-   "name": "Conseil du trésor",
-   "type": "organization",
-   "aliases": [
-    "Treasury Board"
-   ],
-   "mentions": 21,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Nominations du Conseil des ministres",
-     "url": "https://www.newswire.ca/fr/news-releases/nominations-du-conseil-des-ministres-883250338.html"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Stade olympique – Travaux d’urgence en raison d’infiltrations",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-26/stade-olympique/travaux-d-urgence-en-raison-d-infiltrations.php"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
-     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
-     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    },
-    {
-     "date": "2026-11-13",
-     "headline": "Le PQ accorde une majoration de salaire à cinq hauts fonctionnaires",
-     "url": "https://www.ledevoir.com/politique/quebec/1024649/pq-accorde-cinq-hauts-fonctionnaires-salaire-plus-important-maximum-prevu"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
-     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
-     "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La consultation sur la performance de l’État lance ses travaux sur le thème de l’alcool",
-     "url": "https://www.ledevoir.com/politique/quebec/1028795/consultation-performance-etat-lance-travaux-theme-alcool"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
-     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "50 % de hausse de salaire en 8 ans pour la négociatrice en chef du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2304208/hausse-salaire-negociatrice-chef-quebec"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
-     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
-     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
-    }
-   ]
-  },
-  {
    "id": "spvm",
    "name": "Service de police de la Ville de Montréal",
    "type": "organization",
    "aliases": [
     "SPVM"
    ],
-   "mentions": 19,
+   "mentions": 20,
    "stories": [
     {
      "date": "2026-10-25",
@@ -9523,6 +9657,11 @@
      "date": "2026-12-14",
      "headline": "Retour en cour en février pour un ex-policier du SPVM accusé de voies de fait",
      "url": "https://www.noovo.info/nouvelles/justice/article/un-troisieme-ex-policier-du-spvm-comparaitra-devant-le-tribunal-lundi/"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
     }
    ]
   },
@@ -9632,7 +9771,7 @@
    "aliases": [
     "Laflamme"
    ],
-   "mentions": 17,
+   "mentions": 18,
    "stories": [
     {
      "date": "2026-10-21",
@@ -9718,6 +9857,11 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
+     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
     }
    ]
   },
@@ -9820,6 +9964,97 @@
    ]
   },
   {
+   "id": "catherine-gentilcore",
+   "name": "Catherine Gentilcore",
+   "type": "person",
+   "aliases": [
+    "Gentilcore"
+   ],
+   "mentions": 16,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-08",
+     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Reconnaissance de Québec solidaire : rien n’a été déterminé, dit le PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2300353/quebec-solidaire-parti-reconnu-parlement"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
+     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "Quebec's popular PEQ program is closed — again. People counting on it want answers",
+     "url": "https://www.cbc.ca/news/canada/montreal/peq-program-application-windows-government-immigration-9.7424661"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
+     "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Des centaines d’« orphelins » du PEQ réclament la réouverture du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2305305/programme-experience-quebecoise-immigration-manifestation"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Québec propose de déroger de nouveau aux chartes pour protéger les lois sur le français",
+     "url": "https://www.ledevoir.com/politique/quebec/1031684/quebec-propose-deroger-nouveau-chartes-proteger-lois-francais"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Immigration : pas de phase 2 pour le PEQ, annonce la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2306461/immigration-peq-non-phase-2-gentilcore"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
+     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Fin précipitée du PEQ: « une tempête » pour des immigrants plongés dans l’incertitude",
+     "url": "https://ici.radio-canada.ca/article/info/2306941/fin-peq-familles"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
+    }
+   ]
+  },
+  {
    "id": "investissement-quebec",
    "name": "Investissement Québec",
    "type": "organization",
@@ -9907,92 +10142,6 @@
      "date": "2026-12-12",
      "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
      "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
-    }
-   ]
-  },
-  {
-   "id": "catherine-gentilcore",
-   "name": "Catherine Gentilcore",
-   "type": "person",
-   "aliases": [
-    "Gentilcore"
-   ],
-   "mentions": 15,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-08",
-     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Reconnaissance de Québec solidaire : rien n’a été déterminé, dit le PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2300353/quebec-solidaire-parti-reconnu-parlement"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
-     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Quebec's popular PEQ program is closed — again. People counting on it want answers",
-     "url": "https://www.cbc.ca/news/canada/montreal/peq-program-application-windows-government-immigration-9.7424661"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
-     "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Des centaines d’« orphelins » du PEQ réclament la réouverture du programme",
-     "url": "https://ici.radio-canada.ca/article/info/2305305/programme-experience-quebecoise-immigration-manifestation"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Québec propose de déroger de nouveau aux chartes pour protéger les lois sur le français",
-     "url": "https://www.ledevoir.com/politique/quebec/1031684/quebec-propose-deroger-nouveau-chartes-proteger-lois-francais"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Immigration : pas de phase 2 pour le PEQ, annonce la ministre Gentilcore",
-     "url": "https://ici.radio-canada.ca/article/info/2306461/immigration-peq-non-phase-2-gentilcore"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
-     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Fin précipitée du PEQ: « une tempête » pour des immigrants plongés dans l’incertitude",
-     "url": "https://ici.radio-canada.ca/article/info/2306941/fin-peq-familles"
     }
    ]
   },
@@ -10712,6 +10861,68 @@
    ]
   },
   {
+   "id": "cour-appel-quebec",
+   "name": "Cour d’appel du Québec",
+   "type": "organization",
+   "aliases": [
+    "Cour d’appel",
+    "Court of Appeal"
+   ],
+   "mentions": 10,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
+     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    }
+   ]
+  },
+  {
    "id": "dpcp",
    "name": "Directeur des poursuites criminelles et pénales",
    "type": "organization",
@@ -11324,63 +11535,6 @@
    ]
   },
   {
-   "id": "cour-appel-quebec",
-   "name": "Cour d’appel du Québec",
-   "type": "organization",
-   "aliases": [
-    "Cour d’appel",
-    "Court of Appeal"
-   ],
-   "mentions": 9,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
-     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
-     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
-    }
-   ]
-  },
-  {
    "id": "guy-lapointe-fils",
    "name": "Guy Lapointe fils",
    "type": "person",
@@ -11657,6 +11811,106 @@
    ]
   },
   {
+   "id": "cnesst",
+   "name": "Commission des normes, de l’équité, de la santé et de la sécurité du travail",
+   "type": "organization",
+   "aliases": [
+    "CNESST"
+   ],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-10-26",
+     "headline": "Un entrepreneur perd sa licence pour « extrême négligence »",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-26/construction/un-entrepreneur-perd-sa-licence-pour-extreme-negligence.php"
+    },
+    {
+     "date": "2026-11-01",
+     "headline": "Décès au travail: cinq morts en cinq ans chez le recycleur AIM",
+     "url": "https://www.journaldemontreal.com/2026/12/25/deces-au-travail-5-mort-en-5-ans-chez-le-recycleur-aim"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "30 ans plus tard, quel est le bilan de la Loi sur l’équité salariale?",
+     "url": "https://ici.radio-canada.ca/article/info/2302297/equite-salariale-30-ans-quebec-lois"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "Les heures de maladie et d’invalidité en hausse chez les infirmières de la région",
+     "url": "https://ici.radio-canada.ca/article/info/2302309/infirmier-hausse-conge-maladie-invalidite"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Violence à l’école – Les accidents de travail ont quadruplé en 10 ans",
+     "url": "https://www.lapresse.ca/actualites/education/2026-11-26/violence-a-l-ecole/les-accidents-de-travail-ont-quadruple-en-10-ans.php"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
+     "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quatre plaintes à la CMQ contre le maire de Saint-Alban",
+     "url": "https://ici.radio-canada.ca/article/info/2307346/plaintes-maire-saint-alban-cmq"
+    }
+   ]
+  },
+  {
+   "id": "msi",
+   "name": "Ministère de la Sécurité intérieure",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-10-25",
+     "headline": "3 mois après le glissement de terrain, L’Ascension attend encore de remplir son gouffre",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295592/lascension-gouffre-trou-glissement-terrain"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
+     "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
+     "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Près de mille livraisons par drone dans les prisons en cinq ans",
+     "url": "https://ici.radio-canada.ca/article/info/2301126/incendie-prison-trois-rivieres-drone"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "Constables spéciaux comme gardes du corps – La police n’assurera plus la protection rapprochée de Paul St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/constables-speciaux-comme-gardes-du-corps/la-police-n-assurera-plus-la-protection-rapprochee-de-paul-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Québec rénovera sa principale prison pour femmes plutôt que d’en construire une nouvelle",
+     "url": "https://ici.radio-canada.ca/article/info/2304705/prison-leclerc-femmes-renovations"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
    "id": "projet-montreal",
    "name": "Projet Montréal",
    "type": "organization",
@@ -11702,6 +11956,109 @@
      "date": "2026-12-14",
      "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
      "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032"
+    }
+   ]
+  },
+  {
+   "id": "stm",
+   "name": "Société de transport de Montréal",
+   "type": "organization",
+   "aliases": [
+    "STM"
+   ],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Retards, annulations et bogues : explosion des plaintes au RTC à la rentrée 2026",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296254/nomade-retard-annulation-autobus-transport"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "L’électrification des autobus n’est plus une priorité du gouvernement du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2299596/electrification-flotte-transport-collectif"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Une centaine de postes seront abolis à la STM",
+     "url": "https://www.tvanouvelles.ca/2026/11/19/une-centaine-de-postes-sera-abolie-a-la-stm"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Tramway de Québec, VIA Rail, métro de Montréal : Alstom voit grand à La Pocatière",
+     "url": "https://ici.radio-canada.ca/article/info/2303131/alstom-la-pocatiere-metro-tramway-viarail"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Baisse de l’entretien – La fiabilité du métro ne sera pas affectée, promet la STM",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-27/baisse-de-l-entretien/la-fiabilite-du-metro-ne-sera-pas-affectee-promet-la-stm.php"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Pour limiter les hausses de taxes – Québec veut donner « plus de marge » aux villes",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/pour-limiter-les-hausses-de-taxes/quebec-veut-donner-plus-de-marge-aux-villes.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php"
+    }
+   ]
+  },
+  {
+   "id": "surete-quebec",
+   "name": "Sûreté du Québec",
+   "type": "organization",
+   "aliases": [
+    "SQ",
+    "Quebec provincial police"
+   ],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-10-27",
+     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Série d’incendies criminels : le ministre de la Sécurité intérieure dépêché à Ormstown",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299328/incendies-criminels-ormstown-ministre-securite-interieure-lapointe"
+    },
+    {
+     "date": "2026-11-15",
+     "headline": "Un employé civil de la SQ congédié pour son amitié avec un homme lié au crime organisé",
+     "url": "https://www.tvanouvelles.ca/2026/11/30/un-employe-civil-de-la-sq-congedie-pour-son-amitie-avec-un-homme-lie-au-crime-organise"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Court OKs class action alleging SQ discrimination against Indigenous people in Val-d’Or, Que.",
+     "url": "https://www.cbc.ca/news/canada/montreal/class-action-sq-discrimination-indigenous-val-dor-9.7420935"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "Constables spéciaux comme gardes du corps – La police n’assurera plus la protection rapprochée de Paul St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/constables-speciaux-comme-gardes-du-corps/la-police-n-assurera-plus-la-protection-rapprochee-de-paul-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
     }
    ]
   },
@@ -11753,52 +12110,6 @@
      "date": "2026-12-08",
      "headline": "St-Pierre Plamondon se montre rassurant sur l'entente de Churchill Falls",
      "url": "https://www.noovo.info/nouvelles/politique/article/st-pierre-plamondon-se-montre-rassurant-sur-lentente-de-churchill-falls/"
-    }
-   ]
-  },
-  {
-   "id": "cnesst",
-   "name": "Commission des normes, de l’équité, de la santé et de la sécurité du travail",
-   "type": "organization",
-   "aliases": [
-    "CNESST"
-   ],
-   "mentions": 7,
-   "stories": [
-    {
-     "date": "2026-10-26",
-     "headline": "Un entrepreneur perd sa licence pour « extrême négligence »",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-26/construction/un-entrepreneur-perd-sa-licence-pour-extreme-negligence.php"
-    },
-    {
-     "date": "2026-11-01",
-     "headline": "Décès au travail: cinq morts en cinq ans chez le recycleur AIM",
-     "url": "https://www.journaldemontreal.com/2026/12/25/deces-au-travail-5-mort-en-5-ans-chez-le-recycleur-aim"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "30 ans plus tard, quel est le bilan de la Loi sur l’équité salariale?",
-     "url": "https://ici.radio-canada.ca/article/info/2302297/equite-salariale-30-ans-quebec-lois"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Les heures de maladie et d’invalidité en hausse chez les infirmières de la région",
-     "url": "https://ici.radio-canada.ca/article/info/2302309/infirmier-hausse-conge-maladie-invalidite"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Violence à l’école – Les accidents de travail ont quadruplé en 10 ans",
-     "url": "https://www.lapresse.ca/actualites/education/2026-11-26/violence-a-l-ecole/les-accidents-de-travail-ont-quadruple-en-10-ans.php"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
-     "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
     }
    ]
   },
@@ -12033,92 +12344,48 @@
    ]
   },
   {
-   "id": "msi",
-   "name": "Ministère de la Sécurité intérieure",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 7,
-   "stories": [
-    {
-     "date": "2026-10-25",
-     "headline": "3 mois après le glissement de terrain, L’Ascension attend encore de remplir son gouffre",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295592/lascension-gouffre-trou-glissement-terrain"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
-     "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
-     "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Près de mille livraisons par drone dans les prisons en cinq ans",
-     "url": "https://ici.radio-canada.ca/article/info/2301126/incendie-prison-trois-rivieres-drone"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "Constables spéciaux comme gardes du corps – La police n’assurera plus la protection rapprochée de Paul St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/constables-speciaux-comme-gardes-du-corps/la-police-n-assurera-plus-la-protection-rapprochee-de-paul-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Québec rénovera sa principale prison pour femmes plutôt que d’en construire une nouvelle",
-     "url": "https://ici.radio-canada.ca/article/info/2304705/prison-leclerc-femmes-renovations"
-    }
-   ]
-  },
-  {
-   "id": "stm",
-   "name": "Société de transport de Montréal",
+   "id": "sqi",
+   "name": "Société québécoise des infrastructures",
    "type": "organization",
    "aliases": [
-    "STM"
+    "SQI"
    ],
    "mentions": 7,
    "stories": [
     {
-     "date": "2026-10-22",
-     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
+     "date": "2026-11-05",
+     "headline": "L'avis de grève émis par LANEQ auprès de la SQI a été annulé",
+     "url": "https://www.newswire.ca/news-releases/l-avis-de-greve-emis-par-laneq-aupres-de-la-sqi-a-ete-annule-836839883.html"
     },
     {
-     "date": "2026-10-28",
-     "headline": "Retards, annulations et bogues : explosion des plaintes au RTC à la rentrée 2026",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296254/nomade-retard-annulation-autobus-transport"
+     "date": "2026-11-16",
+     "headline": "Toujours plus de bureaux ouverts dans la fonction publique, en dépit des enjeux de bruit",
+     "url": "https://ici.radio-canada.ca/article/info/2300380/bureaux-aire-ouverte-edifice-marie-guyart"
     },
     {
-     "date": "2026-11-11",
-     "headline": "L’électrification des autobus n’est plus une priorité du gouvernement du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2299596/electrification-flotte-transport-collectif"
+     "date": "2026-11-22",
+     "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
+     "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
     },
     {
-     "date": "2026-11-20",
-     "headline": "Une centaine de postes seront abolis à la STM",
-     "url": "https://www.tvanouvelles.ca/2026/11/19/une-centaine-de-postes-sera-abolie-a-la-stm"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Tramway de Québec, VIA Rail, métro de Montréal : Alstom voit grand à La Pocatière",
-     "url": "https://ici.radio-canada.ca/article/info/2303131/alstom-la-pocatiere-metro-tramway-viarail"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Baisse de l’entretien – La fiabilité du métro ne sera pas affectée, promet la STM",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-27/baisse-de-l-entretien/la-fiabilite-du-metro-ne-sera-pas-affectee-promet-la-stm.php"
+     "date": "2026-11-22",
+     "headline": "La présence d’amiante sur le chantier de Maisonneuve-Rosemont inquiète un CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2302122/hmr-chantier-amiante-hopital-maisonneuve-rosemont"
     },
     {
      "date": "2026-12-02",
-     "headline": "Pour limiter les hausses de taxes – Québec veut donner « plus de marge » aux villes",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/pour-limiter-les-hausses-de-taxes/quebec-veut-donner-plus-de-marge-aux-villes.php"
+     "headline": "Hôpital d’Amos : des soins menacés si les travaux ne sont pas devancés",
+     "url": "https://ici.radio-canada.ca/article/info/2304323/hopital-amos-urgence-travaux-ministre"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Traversier : les élus de Rivière-du-Loup veulent un moratoire",
+     "url": "https://ici.radio-canada.ca/article/info/2305918/gouvernement-demenagement-traversier-cacouna"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
     }
    ]
   },
@@ -12165,53 +12432,6 @@
      "date": "2026-12-02",
      "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
      "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
-    }
-   ]
-  },
-  {
-   "id": "surete-quebec",
-   "name": "Sûreté du Québec",
-   "type": "organization",
-   "aliases": [
-    "SQ",
-    "Quebec provincial police"
-   ],
-   "mentions": 7,
-   "stories": [
-    {
-     "date": "2026-10-27",
-     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Série d’incendies criminels : le ministre de la Sécurité intérieure dépêché à Ormstown",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299328/incendies-criminels-ormstown-ministre-securite-interieure-lapointe"
-    },
-    {
-     "date": "2026-11-15",
-     "headline": "Un employé civil de la SQ congédié pour son amitié avec un homme lié au crime organisé",
-     "url": "https://www.tvanouvelles.ca/2026/11/30/un-employe-civil-de-la-sq-congedie-pour-son-amitie-avec-un-homme-lie-au-crime-organise"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Court OKs class action alleging SQ discrimination against Indigenous people in Val-d’Or, Que.",
-     "url": "https://www.cbc.ca/news/canada/montreal/class-action-sq-discrimination-indigenous-val-dor-9.7420935"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "Constables spéciaux comme gardes du corps – La police n’assurera plus la protection rapprochée de Paul St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/constables-speciaux-comme-gardes-du-corps/la-police-n-assurera-plus-la-protection-rapprochee-de-paul-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
     }
    ]
   },
@@ -12793,47 +13013,6 @@
      "date": "2026-12-11",
      "headline": "Soupçonnée de fraude envers le gouvernement et engagée par Revenu Québec",
      "url": "https://ici.radio-canada.ca/article/info/2306547/accusation-fraude-fonctionnaire-revenu-quebec"
-    }
-   ]
-  },
-  {
-   "id": "sqi",
-   "name": "Société québécoise des infrastructures",
-   "type": "organization",
-   "aliases": [
-    "SQI"
-   ],
-   "mentions": 6,
-   "stories": [
-    {
-     "date": "2026-11-05",
-     "headline": "L'avis de grève émis par LANEQ auprès de la SQI a été annulé",
-     "url": "https://www.newswire.ca/news-releases/l-avis-de-greve-emis-par-laneq-aupres-de-la-sqi-a-ete-annule-836839883.html"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Toujours plus de bureaux ouverts dans la fonction publique, en dépit des enjeux de bruit",
-     "url": "https://ici.radio-canada.ca/article/info/2300380/bureaux-aire-ouverte-edifice-marie-guyart"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
-     "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "La présence d’amiante sur le chantier de Maisonneuve-Rosemont inquiète un CPE",
-     "url": "https://ici.radio-canada.ca/article/info/2302122/hmr-chantier-amiante-hopital-maisonneuve-rosemont"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Hôpital d’Amos : des soins menacés si les travaux ne sont pas devancés",
-     "url": "https://ici.radio-canada.ca/article/info/2304323/hopital-amos-urgence-travaux-ministre"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Traversier : les élus de Rivière-du-Loup veulent un moratoire",
-     "url": "https://ici.radio-canada.ca/article/info/2305918/gouvernement-demenagement-traversier-cacouna"
     }
    ]
   },
@@ -13693,6 +13872,37 @@
      "date": "2026-12-09",
      "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
      "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
+    }
+   ]
+  },
+  {
+   "id": "bei",
+   "name": "Bureau des enquêtes indépendantes",
+   "type": "organization",
+   "aliases": [
+    "BEI"
+   ],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-10-26",
+     "headline": "Le Commissaire à la déontologie et le BEI enquêtent sur un policier du SPVM",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295729/commissaire-deontologie-bei-enquete-policier-spvm"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Intervention mortelle à Salluit : aucune accusation contre les policiers impliqués",
+     "url": "https://ici.radio-canada.ca/article/autochtones/2301385/intervention-mortelle-salluit-aucune-accusation-police-nunavik"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Quebec minister rejects calls for public inquiry into Montreal police racism allegations",
+     "url": "https://globalnews.ca/news/12186700/quebec-minister-rejects-public-inquiry-montreal-police-racism/"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec police watchdog staff turn to pressure tactics amid labour dispute",
+     "url": "https://www.cbc.ca/news/canada/montreal/police-watchdog-quebec-9.7461762"
     }
    ]
   },
@@ -14716,32 +14926,6 @@
    ]
   },
   {
-   "id": "bei",
-   "name": "Bureau des enquêtes indépendantes",
-   "type": "organization",
-   "aliases": [
-    "BEI"
-   ],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-10-26",
-     "headline": "Le Commissaire à la déontologie et le BEI enquêtent sur un policier du SPVM",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295729/commissaire-deontologie-bei-enquete-policier-spvm"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Intervention mortelle à Salluit : aucune accusation contre les policiers impliqués",
-     "url": "https://ici.radio-canada.ca/article/autochtones/2301385/intervention-mortelle-salluit-aucune-accusation-police-nunavik"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Quebec minister rejects calls for public inquiry into Montreal police racism allegations",
-     "url": "https://globalnews.ca/news/12186700/quebec-minister-rejects-public-inquiry-montreal-police-racism/"
-    }
-   ]
-  },
-  {
    "id": "bureau-coroner",
    "name": "Bureau du coroner",
    "type": "organization",
@@ -15344,6 +15528,34 @@
    ]
   },
   {
+   "id": "mii",
+   "name": "Ministère de l’Immigration et de l’Intégration",
+   "type": "organization",
+   "aliases": [
+    "MII",
+    "MIFI",
+    "ministère de l’Immigration"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-11-05",
+     "headline": "Immigration | Une ex-fonctionnaire accusée d’avoir livré plus d’une centaine de faux certificats de sélection",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-04/immigration/une-ex-fonctionnaire-accusee-d-avoir-livre-plus-d-une-centaine-de-faux-certificats-de-selection.php"
+    },
+    {
+     "date": "2026-11-08",
+     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
+    }
+   ]
+  },
+  {
    "id": "ministere-finances-quebec",
    "name": "Ministère des Finances du Québec",
    "type": "organization",
@@ -15548,6 +15760,30 @@
    ]
   },
   {
+   "id": "qsl",
+   "name": "QSL",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-10-29",
+     "headline": "Terminal de conteneurs : le PQ appelé à déclencher un BAPE « au plus vite »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296467/bape-qsl-terminal-conteneurs-quebec-solidaire"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Il n’y aura pas de BAPE sur le projet de terminal de conteneurs au port de Québec",
+     "url": "https://www.ledevoir.com/politique/quebec/1031561/gouvernement-accuse-coucher-devant-federal-dossier-port-quebec"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
    "id": "sante-quebec-gaspesie",
    "name": "Santé Québec Gaspésie",
    "type": "organization",
@@ -15570,6 +15806,32 @@
      "date": "2026-11-26",
      "headline": "Octroi de contrats : l’AMP réprimande Santé Québec Gaspésie",
      "url": "https://ici.radio-canada.ca/article/info/2302959/octroi-contrats-gre-a-gre-appel-offres-lacunes"
+    }
+   ]
+  },
+  {
+   "id": "steven-mackinnon",
+   "name": "Steven MacKinnon",
+   "type": "person",
+   "aliases": [
+    "MacKinnon"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "Projet de TGV : « Le Québec sort grand gagnant », soutient MacKinnon",
+     "url": "https://ici.radio-canada.ca/article/info/2303667/tgv-quebec-mackinnon-pspp-expropriation"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "TGV : le dévoilement d’un tracé plus précis reporté à 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2303926/tvg-alto-trace-corridor-train"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
     }
    ]
   },
@@ -15720,6 +15982,28 @@
      "date": "2026-12-10",
      "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
      "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    }
+   ]
+  },
+  {
+   "id": "apq",
+   "name": "Administration portuaire de Québec",
+   "type": "organization",
+   "aliases": [
+    "APQ",
+    "Port de Québec"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-10",
+     "headline": "Il n’y aura pas de BAPE sur le projet de terminal de conteneurs au port de Québec",
+     "url": "https://www.ledevoir.com/politique/quebec/1031561/gouvernement-accuse-coucher-devant-federal-dossier-port-quebec"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
     }
    ]
   },
@@ -15927,6 +16211,28 @@
    ]
   },
   {
+   "id": "big-montreal",
+   "name": "Bureau de l’inspecteur général de la Ville de Montréal",
+   "type": "organization",
+   "aliases": [
+    "inspector general",
+    "inspecteur général"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-19",
+     "headline": "Locker room at Montreal’s Olympic sports complex 'falling apart' just months after reno",
+     "url": "https://www.cbc.ca/news/canada/montreal/complexe-sportif-claude-robillard-locker-room-issues-9.7427080"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php"
+    }
+   ]
+  },
+  {
    "id": "caroline-simard",
    "name": "Caroline Simard",
    "type": "person",
@@ -16087,6 +16393,27 @@
      "date": "2026-12-11",
      "headline": "Le départ de la politique d’un ex-ministre de l’Économie sous la loupe de la commissaire à l’éthique",
      "url": "https://www.ledevoir.com/politique/quebec/1031783/depart-politique-fitzgibbon-sous-loupe-commissaire-ethique"
+    }
+   ]
+  },
+  {
+   "id": "cmq",
+   "name": "Commission municipale du Québec",
+   "type": "organization",
+   "aliases": [
+    "CMQ"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-21",
+     "headline": "Amende de 2990 $ – Le maire de Westmount a manqué de respect à des employés, tranche la commission municipale",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-20/amende-de-2990/le-maire-de-westmount-a-manque-de-respect-a-des-employes-tranche-la-commission-municipale.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quatre plaintes à la CMQ contre le maire de Saint-Alban",
+     "url": "https://ici.radio-canada.ca/article/info/2307346/plaintes-maire-saint-alban-cmq"
     }
    ]
   },
@@ -16974,29 +17301,6 @@
    ]
   },
   {
-   "id": "mii",
-   "name": "Ministère de l’Immigration et de l’Intégration",
-   "type": "organization",
-   "aliases": [
-    "MII",
-    "MIFI",
-    "ministère de l’Immigration"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-11-05",
-     "headline": "Immigration | Une ex-fonctionnaire accusée d’avoir livré plus d’une centaine de faux certificats de sélection",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-04/immigration/une-ex-fonctionnaire-accusee-d-avoir-livre-plus-d-une-centaine-de-faux-certificats-de-selection.php"
-    },
-    {
-     "date": "2026-11-08",
-     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
-    }
-   ]
-  },
-  {
    "id": "mohawk-council-kahnawake",
    "name": "Mohawk Council of Kahnawà:ke",
    "type": "organization",
@@ -17098,21 +17402,23 @@
    ]
   },
   {
-   "id": "qsl",
-   "name": "QSL",
+   "id": "procureur-general-quebec",
+   "name": "Procureur général du Québec",
    "type": "organization",
-   "aliases": [],
+   "aliases": [
+    "attorney general"
+   ],
    "mentions": 2,
    "stories": [
     {
-     "date": "2026-10-29",
-     "headline": "Terminal de conteneurs : le PQ appelé à déclencher un BAPE « au plus vite »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296467/bape-qsl-terminal-conteneurs-quebec-solidaire"
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
     },
     {
-     "date": "2026-12-10",
-     "headline": "Il n’y aura pas de BAPE sur le projet de terminal de conteneurs au port de Québec",
-     "url": "https://www.ledevoir.com/politique/quebec/1031561/gouvernement-accuse-coucher-devant-federal-dossier-port-quebec"
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
     }
    ]
   },
@@ -17411,27 +17717,6 @@
    ]
   },
   {
-   "id": "steven-mackinnon",
-   "name": "Steven MacKinnon",
-   "type": "person",
-   "aliases": [
-    "MacKinnon"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-11-29",
-     "headline": "Projet de TGV : « Le Québec sort grand gagnant », soutient MacKinnon",
-     "url": "https://ici.radio-canada.ca/article/info/2303667/tgv-quebec-mackinnon-pspp-expropriation"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "TGV : le dévoilement d’un tracé plus précis reporté à 2027",
-     "url": "https://ici.radio-canada.ca/article/info/2303926/tvg-alto-trace-corridor-train"
-    }
-   ]
-  },
-  {
    "id": "stephane-lachance",
    "name": "Stéphane Lachance",
    "type": "person",
@@ -17468,6 +17753,27 @@
      "date": "2026-11-03",
      "headline": "Départs hâtifs et primes de départ: coup de balai dans la haute fonction publique",
      "url": "https://www.journaldequebec.com/2026/11/03/departs-hatifs-et-primes-de-depart-coup-de-balai-dans-la-haute-fonction-publique"
+    }
+   ]
+  },
+  {
+   "id": "sylvain-lussier",
+   "name": "Sylvain Lussier",
+   "type": "person",
+   "aliases": [
+    "Lussier"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
     }
    ]
   },
@@ -17551,6 +17857,27 @@
      "date": "2026-10-23",
      "headline": "Manquements liés à une entente d’indication de client – Le TMF impose des mesures à Marie-Josée Tremblay et à Steeve Poulin",
      "url": "https://lautorite.qc.ca/grand-public/salle-de-presse/actualites/fiche-dactualite/manquements-lies-a-une-entente-dindication-de-client-le-tmf-impose-des-mesures-a-marie-josee-tremblay-et-a-steeve-poulin"
+    }
+   ]
+  },
+  {
+   "id": "taq",
+   "name": "Tribunal administratif du Québec",
+   "type": "organization",
+   "aliases": [
+    "TAQ"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
     }
    ]
   },
@@ -17796,23 +18123,6 @@
      "date": "2026-10-24",
      "headline": "Aide d’urgence en itinérance: Québec débloque 28 millions $ supplémentaires",
      "url": "https://ici.radio-canada.ca/nouvelle/2295257/itinerance-pspp-budget-urgence-deces-sorel"
-    }
-   ]
-  },
-  {
-   "id": "apq",
-   "name": "Administration portuaire de Québec",
-   "type": "organization",
-   "aliases": [
-    "APQ",
-    "Port de Québec"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-10",
-     "headline": "Il n’y aura pas de BAPE sur le projet de terminal de conteneurs au port de Québec",
-     "url": "https://www.ledevoir.com/politique/quebec/1031561/gouvernement-accuse-coucher-devant-federal-dossier-port-quebec"
     }
    ]
   },
@@ -18281,6 +18591,22 @@
    ]
   },
   {
+   "id": "appq",
+   "name": "Association des policières et policiers provinciaux du Québec",
+   "type": "organization",
+   "aliases": [
+    "APPQ"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
    "id": "association-pompiers-montreal",
    "name": "Association des pompiers de Montréal",
    "type": "organization",
@@ -18357,6 +18683,22 @@
      "date": "2026-11-23",
      "headline": "[CARTE INTERACTIVE] Voici 63 chantiers routiers partout au Québec reportés d'un an en raison de la grève des ingénieurs de l'été dernier",
      "url": "https://www.tvanouvelles.ca/2026/11/23/report-a-lan-prochain-de-63-chantiers-routiers-en-raison-de-la-greve-des-ingenieurs"
+    }
+   ]
+  },
+  {
+   "id": "aqaadi",
+   "name": "Association québécoise des avocates et avocats en droit de l’immigration",
+   "type": "organization",
+   "aliases": [
+    "AQAADI"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
     }
    ]
   },
@@ -18611,23 +18953,6 @@
      "date": "2026-12-14",
      "headline": "Daniel Côté dénonce un écart « injustifiable » de 25 ¢/L en Gaspésie",
      "url": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts"
-    }
-   ]
-  },
-  {
-   "id": "big-montreal",
-   "name": "Bureau de l’inspecteur général de la Ville de Montréal",
-   "type": "organization",
-   "aliases": [
-    "inspector general",
-    "inspecteur général"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-19",
-     "headline": "Locker room at Montreal’s Olympic sports complex 'falling apart' just months after reno",
-     "url": "https://www.cbc.ca/news/canada/montreal/complexe-sportif-claude-robillard-locker-room-issues-9.7427080"
     }
    ]
   },
@@ -18988,6 +19313,20 @@
    ]
   },
   {
+   "id": "chantal-lamarche",
+   "name": "Chantal Lamarche",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
    "id": "charbone",
    "name": "Charbone",
    "type": "organization",
@@ -19216,22 +19555,6 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    }
-   ]
-  },
-  {
-   "id": "cmq",
-   "name": "Commission municipale du Québec",
-   "type": "organization",
-   "aliases": [
-    "CMQ"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-21",
-     "headline": "Amende de 2990 $ – Le maire de Westmount a manqué de respect à des employés, tranche la commission municipale",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-20/amende-de-2990/le-maire-de-westmount-a-manque-de-respect-a-des-employes-tranche-la-commission-municipale.php"
     }
    ]
   },
@@ -19658,6 +19981,20 @@
      "date": "2026-11-06",
      "headline": "Mark Carney et PSPP prennent rendez-vous à Phnom Penh",
      "url": "https://ici.radio-canada.ca/nouvelle/2298553/premiere-rencontre-mark-carney-pspp"
+    }
+   ]
+  },
+  {
+   "id": "dominic-roberge",
+   "name": "Dominic Roberge",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
     }
    ]
   },
@@ -20834,6 +21171,20 @@
    ]
   },
   {
+   "id": "isabelle-millette",
+   "name": "Isabelle Millette",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
    "id": "jacques-bergeron",
    "name": "Jacques Bergeron",
    "type": "person",
@@ -21284,6 +21635,22 @@
    ]
   },
   {
+   "id": "joel-lightbound",
+   "name": "Joël Lightbound",
+   "type": "person",
+   "aliases": [
+    "Lightbound"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
    "id": "julie-gingras",
    "name": "Julie Gingras",
    "type": "person",
@@ -21562,6 +21929,20 @@
      "date": "2026-11-06",
      "headline": "Fermé depuis 2020: des fenêtres mal conçues ont retardé les travaux de l'observatoire du stade olympique",
      "url": "https://www.journaldemontreal.com/2026/11/06/ferme-depuis-2020-des-fenetres-mal-concues-ont-retarde-les-travaux-de-lobservatoire-du-stade-olympique"
+    }
+   ]
+  },
+  {
+   "id": "lena-metlege-diab",
+   "name": "Lena Metlege Diab",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
     }
    ]
   },
@@ -22226,6 +22607,20 @@
    ]
   },
   {
+   "id": "martin-bonin-charron",
+   "name": "Martin Bonin-Charron",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec police watchdog staff turn to pressure tactics amid labour dispute",
+     "url": "https://www.cbc.ca/news/canada/montreal/police-watchdog-quebec-9.7461762"
+    }
+   ]
+  },
+  {
    "id": "martin-caron",
    "name": "Martin Caron",
    "type": "person",
@@ -22410,6 +22805,20 @@
      "date": "2026-12-01",
      "headline": "Hausse des taxes limitée à 3,2 % à Québec",
      "url": "https://ici.radio-canada.ca/article/info/2304089/hausse-taxes-municipales-quebec-inflation"
+    }
+   ]
+  },
+  {
+   "id": "maxime-lapointe",
+   "name": "Maxime Lapointe",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
     }
    ]
   },
@@ -22938,6 +23347,22 @@
    ]
   },
   {
+   "id": "olga-farman",
+   "name": "Olga Farman",
+   "type": "person",
+   "aliases": [
+    "Farman"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
    "id": "oliver-wyman",
    "name": "Oliver Wyman",
    "type": "organization",
@@ -23011,6 +23436,20 @@
      "date": "2026-12-05",
      "headline": "De nouveaux camions à Sainte-Thérèse – Ottawa et Québec offrent 11 millions à Paccar",
      "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-04/de-nouveaux-camions-a-sainte-therese/ottawa-et-quebec-offrent-11-millions-a-paccar.php"
+    }
+   ]
+  },
+  {
+   "id": "parrish-heimbecker",
+   "name": "Parrish & Heimbecker",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
     }
    ]
   },
@@ -23130,6 +23569,20 @@
      "date": "2026-12-13",
      "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    }
+   ]
+  },
+  {
+   "id": "paul-andre-david",
+   "name": "Paul-André David",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
     }
    ]
   },
@@ -23431,6 +23884,20 @@
      "date": "2026-11-18",
      "headline": "Contestation de la loi 21 : Ottawa a déboursé environ 3,45 millions $ en frais juridiques",
      "url": "https://ici.radio-canada.ca/article/info/2301280/loi-21-laicite-contestation-frais-canada"
+    }
+   ]
+  },
+  {
+   "id": "richard-deschamps",
+   "name": "Richard Deschamps",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
     }
    ]
   },
@@ -24178,22 +24645,6 @@
    ]
   },
   {
-   "id": "sylvain-lussier",
-   "name": "Sylvain Lussier",
-   "type": "person",
-   "aliases": [
-    "Lussier"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
-    }
-   ]
-  },
-  {
    "id": "sapscq",
    "name": "Syndicat des agents de la paix en services correctionnels du Québec",
    "type": "organization",
@@ -24324,22 +24775,6 @@
      "date": "2026-11-01",
      "headline": "Décès au travail: cinq morts en cinq ans chez le recycleur AIM",
      "url": "https://www.journaldemontreal.com/2026/12/25/deces-au-travail-5-mort-en-5-ans-chez-le-recycleur-aim"
-    }
-   ]
-  },
-  {
-   "id": "taq",
-   "name": "Tribunal administratif du Québec",
-   "type": "organization",
-   "aliases": [
-    "TAQ"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
     }
    ]
   },
@@ -26511,6 +26946,83 @@
    ]
   },
   {
+   "source": "soraya-martinez-ferrada",
+   "target": "ville-montreal",
+   "weight": 14,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "La mairesse de Montréal se réjouit des sommes allouées par Québec pour l’itinérance",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294881/conseil-ministre-grand-montreal-itinerance"
+    },
+    {
+     "date": "2026-10-26",
+     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
+     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
+     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Montréal prévoit une hausse de 9,8 % des taxes résidentielles en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2302439/budget-2027-taxe-martinez-ferrada-hausse"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Infrastructures: Paul St-Pierre Plamondon laisse entrevoir un répit pour les villes",
+     "url": "https://www.noovo.info/nouvelles/politique/article/infrastructures-paul-st-pierre-plamondon-laisse-entrevoir-un-repit-pour-les-villes/"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Québec recrute un sous-ministre à 700 000 $ de fonds publics",
+     "url": "https://www.tvanouvelles.ca/2026/11/25/quebec-recrute-un-sous-ministre-a-700000--de-fonds-publics"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
+     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Les automobilistes vont passer au cash à Montréal",
+     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "La mairesse d’Outremont quitte le parti de Soraya Martinez Ferrada",
+     "url": "https://ici.radio-canada.ca/article/info/2303905/martinez-ferrada-braun-outrement-budget-montreal"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
+     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
+    }
+   ]
+  },
+  {
    "source": "assemblee-nationale",
    "target": "pspp",
    "weight": 13,
@@ -26986,73 +27498,6 @@
      "date": "2026-12-12",
      "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
      "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
-    }
-   ]
-  },
-  {
-   "source": "soraya-martinez-ferrada",
-   "target": "ville-montreal",
-   "weight": 12,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "La mairesse de Montréal se réjouit des sommes allouées par Québec pour l’itinérance",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294881/conseil-ministre-grand-montreal-itinerance"
-    },
-    {
-     "date": "2026-10-26",
-     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
-     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
-     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Montréal prévoit une hausse de 9,8 % des taxes résidentielles en 2027",
-     "url": "https://ici.radio-canada.ca/article/info/2302439/budget-2027-taxe-martinez-ferrada-hausse"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Infrastructures: Paul St-Pierre Plamondon laisse entrevoir un répit pour les villes",
-     "url": "https://www.noovo.info/nouvelles/politique/article/infrastructures-paul-st-pierre-plamondon-laisse-entrevoir-un-repit-pour-les-villes/"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Québec recrute un sous-ministre à 700 000 $ de fonds publics",
-     "url": "https://www.tvanouvelles.ca/2026/11/25/quebec-recrute-un-sous-ministre-a-700000--de-fonds-publics"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
-     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "Les automobilistes vont passer au cash à Montréal",
-     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "La mairesse d’Outremont quitte le parti de Soraya Martinez Ferrada",
-     "url": "https://ici.radio-canada.ca/article/info/2303905/martinez-ferrada-braun-outrement-budget-montreal"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
-     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
     }
    ]
   },
@@ -27731,6 +28176,58 @@
    ]
   },
   {
+   "source": "cour-appel-quebec",
+   "target": "cour-superieure",
+   "weight": 9,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    }
+   ]
+  },
+  {
    "source": "pspp",
    "target": "sante-quebec",
    "weight": 9,
@@ -27831,6 +28328,58 @@
      "date": "2026-12-12",
      "headline": "Le moratoire sur les « rénovictions » de locataires prolongé de 2 ans au Québec",
      "url": "https://ici.radio-canada.ca/article/info/2306761/moratoire-evictions-prolonge-adoption-projet-loi"
+    }
+   ]
+  },
+  {
+   "source": "soraya-martinez-ferrada",
+   "target": "spvm",
+   "weight": 9,
+   "stories": [
+    {
+     "date": "2026-10-25",
+     "headline": "Montrealers rally against alleged humiliation of unhoused, racialized citizens by police officers",
+     "url": "https://www.cbc.ca/news/canada/montreal/montrealers-outrage-alleged-act-of-humiliation-police-9.7394794"
+    },
+    {
+     "date": "2026-10-26",
+     "headline": "Le Commissaire à la déontologie et le BEI enquêtent sur un policier du SPVM",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295729/commissaire-deontologie-bei-enquete-policier-spvm"
+    },
+    {
+     "date": "2026-10-30",
+     "headline": "Un policier du SPVM aurait effacé la preuve fournie par une victime de violence conjugale",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296894/policier-spvm-destruction-preuve-violence-conjugale"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "Montreal police chief defends push to change SPVM culture, weed out bad apples",
+     "url": "https://www.cbc.ca/news/canada/montreal/montreal-police-chief-spvm-9.7403416"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
+    },
+    {
+     "date": "2026-11-08",
+     "headline": "Fady Dagher visé par des plaintes internes, le ministre de la Sécurité intérieure réagit",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298956/fady-dagher-plaintes-spvm"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "Allégations de racisme au poste 39 – Deux ex-policiers du SPVM accusés au criminel",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-21/allegations-de-racisme-au-poste-39/deux-ex-policiers-du-spvm-accuses-au-criminel.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
     }
    ]
   },
@@ -28019,53 +28568,6 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    }
-   ]
-  },
-  {
-   "source": "cour-appel-quebec",
-   "target": "cour-superieure",
-   "weight": 8,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
-     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
     }
    ]
   },
@@ -28305,53 +28807,6 @@
    ]
   },
   {
-   "source": "soraya-martinez-ferrada",
-   "target": "spvm",
-   "weight": 8,
-   "stories": [
-    {
-     "date": "2026-10-25",
-     "headline": "Montrealers rally against alleged humiliation of unhoused, racialized citizens by police officers",
-     "url": "https://www.cbc.ca/news/canada/montreal/montrealers-outrage-alleged-act-of-humiliation-police-9.7394794"
-    },
-    {
-     "date": "2026-10-26",
-     "headline": "Le Commissaire à la déontologie et le BEI enquêtent sur un policier du SPVM",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295729/commissaire-deontologie-bei-enquete-policier-spvm"
-    },
-    {
-     "date": "2026-10-30",
-     "headline": "Un policier du SPVM aurait effacé la preuve fournie par une victime de violence conjugale",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296894/policier-spvm-destruction-preuve-violence-conjugale"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "Montreal police chief defends push to change SPVM culture, weed out bad apples",
-     "url": "https://www.cbc.ca/news/canada/montreal/montreal-police-chief-spvm-9.7403416"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
-    },
-    {
-     "date": "2026-11-08",
-     "headline": "Fady Dagher visé par des plaintes internes, le ministre de la Sécurité intérieure réagit",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298956/fady-dagher-plaintes-spvm"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Allégations de racisme au poste 39 – Deux ex-policiers du SPVM accusés au criminel",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-21/allegations-de-racisme-au-poste-39/deux-ex-policiers-du-spvm-accuses-au-criminel.php"
-    }
-   ]
-  },
-  {
    "source": "charles-milliard",
    "target": "plq",
    "weight": 7,
@@ -28474,6 +28929,48 @@
      "date": "2026-12-01",
      "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
      "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
+   "target": "pq",
+   "weight": 7,
+   "stories": [
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
+     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
     }
    ]
   },
@@ -29291,43 +29788,6 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    }
-   ]
-  },
-  {
-   "source": "cour-superieure",
-   "target": "pq",
-   "weight": 6,
-   "stories": [
-    {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
-     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
     }
    ]
   },
@@ -30311,6 +30771,38 @@
   },
   {
    "source": "cour-appel-quebec",
+   "target": "pq",
+   "weight": 5,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
+     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
    "target": "pspp",
    "weight": 5,
    "stories": [
@@ -30818,6 +31310,38 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    }
+   ]
+  },
+  {
+   "source": "spvm",
+   "target": "ville-montreal",
+   "weight": 5,
+   "stories": [
+    {
+     "date": "2026-11-03",
+     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "Le SPVM ajoute des caméras de type Flock dans son arsenal",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297813/cameras-flock-spvm-surveillance-montreal"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "La Fraternité des policiers de Montréal conteste le congédiement de 7 de ses membres",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297932/fraternite-policiers-conteste-congediement-administratif-spvm"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Mondiaux de cyclisme : près de 100 000 heures supplémentaires pour les policiers du SPVM",
+     "url": "https://ici.radio-canada.ca/article/info/2303535/mondiaux-cyclisme-policiers-montreal-spvm"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
     }
    ]
   },
@@ -31524,33 +32048,6 @@
    ]
   },
   {
-   "source": "cour-appel-quebec",
-   "target": "pq",
-   "weight": 4,
-   "stories": [
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
-     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
-    }
-   ]
-  },
-  {
    "source": "cour-superieure",
    "target": "marie-claude-sarrazin",
    "weight": 4,
@@ -32249,33 +32746,6 @@
      "date": "2026-12-12",
      "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
      "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
-    }
-   ]
-  },
-  {
-   "source": "spvm",
-   "target": "ville-montreal",
-   "weight": 4,
-   "stories": [
-    {
-     "date": "2026-11-03",
-     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "Le SPVM ajoute des caméras de type Flock dans son arsenal",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297813/cameras-flock-spvm-surveillance-montreal"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "La Fraternité des policiers de Montréal conteste le congédiement de 7 de ses membres",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297932/fraternite-policiers-conteste-congediement-administratif-spvm"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Mondiaux de cyclisme : près de 100 000 heures supplémentaires pour les policiers du SPVM",
-     "url": "https://ici.radio-canada.ca/article/info/2303535/mondiaux-cyclisme-policiers-montreal-spvm"
     }
    ]
   },
@@ -33403,6 +33873,28 @@
      "date": "2026-12-08",
      "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
      "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
+    }
+   ]
+  },
+  {
+   "source": "conseil-tresor",
+   "target": "marie-karlynn-laflamme",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
+     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
+     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
     }
    ]
   },
@@ -36184,6 +36676,23 @@
    ]
   },
   {
+   "source": "apq",
+   "target": "qsl",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-10",
+     "headline": "Il n’y aura pas de BAPE sur le projet de terminal de conteneurs au port de Québec",
+     "url": "https://www.ledevoir.com/politique/quebec/1031561/gouvernement-accuse-coucher-devant-federal-dossier-port-quebec"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
    "source": "apts",
    "target": "csn",
    "weight": 2,
@@ -36503,6 +37012,23 @@
      "date": "2026-12-10",
      "headline": "Quebec minister rejects calls for public inquiry into Montreal police racism allegations",
      "url": "https://globalnews.ca/news/12186700/quebec-minister-rejects-public-inquiry-montreal-police-racism/"
+    }
+   ]
+  },
+  {
+   "source": "big-montreal",
+   "target": "ville-montreal",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-19",
+     "headline": "Locker room at Montreal’s Olympic sports complex 'falling apart' just months after reno",
+     "url": "https://www.cbc.ca/news/canada/montreal/complexe-sportif-claude-robillard-locker-room-issues-9.7427080"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php"
     }
    ]
   },
@@ -37183,6 +37709,23 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    }
+   ]
+  },
+  {
+   "source": "catherine-gentilcore",
+   "target": "mii",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-08",
+     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
     }
    ]
   },
@@ -38004,23 +38547,6 @@
   },
   {
    "source": "conseil-tresor",
-   "target": "marie-karlynn-laflamme",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
-     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
-    }
-   ]
-  },
-  {
-   "source": "conseil-tresor",
    "target": "nicolas-paradis",
    "weight": 2,
    "stories": [
@@ -38225,6 +38751,23 @@
   },
   {
    "source": "cour-superieure",
+   "target": "procureur-general-quebec",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
    "target": "regie-energie",
    "weight": 2,
    "stories": [
@@ -38254,6 +38797,40 @@
      "date": "2026-11-30",
      "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
      "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
+   "target": "sylvain-lussier",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
+   "target": "taq",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
     }
    ]
   },
@@ -40893,6 +41470,23 @@
    ]
   },
   {
+   "source": "msi",
+   "target": "surete-quebec",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-21",
+     "headline": "Constables spéciaux comme gardes du corps – La police n’assurera plus la protection rapprochée de Paul St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/constables-speciaux-comme-gardes-du-corps/la-police-n-assurera-plus-la-protection-rapprochee-de-paul-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
    "source": "msss",
    "target": "pspp",
    "weight": 2,
@@ -41370,6 +41964,23 @@
   },
   {
    "source": "pq",
+   "target": "procureur-general-quebec",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    }
+   ]
+  },
+  {
+   "source": "pq",
    "target": "qsl",
    "weight": 2,
    "stories": [
@@ -41489,6 +42100,40 @@
   },
   {
    "source": "pq",
+   "target": "sylvain-lussier",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    }
+   ]
+  },
+  {
+   "source": "pq",
+   "target": "taq",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    }
+   ]
+  },
+  {
+   "source": "pq",
    "target": "tony-wakeham",
    "weight": 2,
    "stories": [
@@ -41501,6 +42146,40 @@
      "date": "2026-12-04",
      "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
      "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
+    }
+   ]
+  },
+  {
+   "source": "procureur-general-quebec",
+   "target": "sylvain-lussier",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    }
+   ]
+  },
+  {
+   "source": "procureur-general-quebec",
+   "target": "taq",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
     }
    ]
   },
@@ -41943,6 +42622,23 @@
      "date": "2026-11-26",
      "headline": "Churchil Falls : « Nous avons l’obligation de bloquer cette entente! »",
      "url": "https://ici.radio-canada.ca/article/info/2303175/rassemblement-citoyen-anti-churchill-falls-referendum"
+    }
+   ]
+  },
+  {
+   "source": "sylvain-lussier",
+   "target": "taq",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
     }
    ]
   },
@@ -45361,6 +46057,90 @@
    ]
   },
   {
+   "source": "appq",
+   "target": "chantal-lamarche",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "appq",
+   "target": "dominic-roberge",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "appq",
+   "target": "isabelle-millette",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "appq",
+   "target": "msi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "appq",
+   "target": "paul-andre-david",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "appq",
+   "target": "sqi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "appq",
+   "target": "surete-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
    "source": "apq",
    "target": "bape",
    "weight": 1,
@@ -45398,6 +46178,42 @@
   },
   {
    "source": "apq",
+   "target": "joel-lightbound",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
+   "source": "apq",
+   "target": "olga-farman",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
+   "source": "apq",
+   "target": "parrish-heimbecker",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
+   "source": "apq",
    "target": "pq",
    "weight": 1,
    "stories": [
@@ -45422,7 +46238,7 @@
   },
   {
    "source": "apq",
-   "target": "qsl",
+   "target": "sol-zanetti",
    "weight": 1,
    "stories": [
     {
@@ -45434,13 +46250,13 @@
   },
   {
    "source": "apq",
-   "target": "sol-zanetti",
+   "target": "steven-mackinnon",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-12-10",
-     "headline": "Il n’y aura pas de BAPE sur le projet de terminal de conteneurs au port de Québec",
-     "url": "https://www.ledevoir.com/politique/quebec/1031561/gouvernement-accuse-coucher-devant-federal-dossier-port-quebec"
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
     }
    ]
   },
@@ -45513,6 +46329,54 @@
      "date": "2026-11-20",
      "headline": "Des centaines d’employés du siège social de Santé Québec tentent de se syndiquer",
      "url": "https://ici.radio-canada.ca/article/info/2302026/syndicalisation-siege-social-sante-quebec"
+    }
+   ]
+  },
+  {
+   "source": "aqaadi",
+   "target": "catherine-gentilcore",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
+    }
+   ]
+  },
+  {
+   "source": "aqaadi",
+   "target": "lena-metlege-diab",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
+    }
+   ]
+  },
+  {
+   "source": "aqaadi",
+   "target": "maxime-lapointe",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
+    }
+   ]
+  },
+  {
+   "source": "aqaadi",
+   "target": "mii",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
     }
    ]
   },
@@ -47498,6 +48362,18 @@
   },
   {
    "source": "bei",
+   "target": "martin-bonin-charron",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec police watchdog staff turn to pressure tactics amid labour dispute",
+     "url": "https://www.cbc.ca/news/canada/montreal/police-watchdog-quebec-9.7461762"
+    }
+   ]
+  },
+  {
+   "source": "bei",
    "target": "qs",
    "weight": 1,
    "stories": [
@@ -48074,13 +48950,25 @@
   },
   {
    "source": "big-montreal",
-   "target": "ville-montreal",
+   "target": "soraya-martinez-ferrada",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-11-19",
-     "headline": "Locker room at Montreal’s Olympic sports complex 'falling apart' just months after reno",
-     "url": "https://www.cbc.ca/news/canada/montreal/complexe-sportif-claude-robillard-locker-room-issues-9.7427080"
+     "date": "2026-12-15",
+     "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php"
+    }
+   ]
+  },
+  {
+   "source": "big-montreal",
+   "target": "stm",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php"
     }
    ]
   },
@@ -50726,6 +51614,18 @@
   },
   {
    "source": "catherine-gentilcore",
+   "target": "lena-metlege-diab",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
+    }
+   ]
+  },
+  {
+   "source": "catherine-gentilcore",
    "target": "lori-renee-weitzman",
    "weight": 1,
    "stories": [
@@ -50738,13 +51638,13 @@
   },
   {
    "source": "catherine-gentilcore",
-   "target": "mii",
+   "target": "maxime-lapointe",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-11-08",
-     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
     }
    ]
   },
@@ -51477,6 +52377,78 @@
      "date": "2026-12-01",
      "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
      "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
+    }
+   ]
+  },
+  {
+   "source": "chantal-lamarche",
+   "target": "dominic-roberge",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "chantal-lamarche",
+   "target": "isabelle-millette",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "chantal-lamarche",
+   "target": "msi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "chantal-lamarche",
+   "target": "paul-andre-david",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "chantal-lamarche",
+   "target": "sqi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "chantal-lamarche",
+   "target": "surete-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
     }
    ]
   },
@@ -52437,6 +53409,18 @@
      "date": "2026-10-24",
      "headline": "L'ancien maire suppléant de Chandler Bruno-Pierre Godbout reconnu coupable de fraude envers la municipalité",
      "url": "https://www.newswire.ca/fr/news-releases/l-ancien-maire-suppleant-de-chandler-bruno-pierre-godbout-reconnu-coupable-de-fraude-envers-la-municipalite-847915018.html"
+    }
+   ]
+  },
+  {
+   "source": "cmq",
+   "target": "cnesst",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Quatre plaintes à la CMQ contre le maire de Saint-Alban",
+     "url": "https://ici.radio-canada.ca/article/info/2307346/plaintes-maire-saint-alban-cmq"
     }
    ]
   },
@@ -54626,6 +55610,18 @@
   },
   {
    "source": "cour-appel-quebec",
+   "target": "procureur-general-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
    "target": "ssjb-montreal",
    "weight": 1,
    "stories": [
@@ -54633,6 +55629,30 @@
      "date": "2026-11-29",
      "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
      "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "sylvain-lussier",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "taq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
     }
    ]
   },
@@ -55089,30 +56109,6 @@
      "date": "2026-11-09",
      "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
      "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
-    }
-   ]
-  },
-  {
-   "source": "cour-superieure",
-   "target": "sylvain-lussier",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
-    }
-   ]
-  },
-  {
-   "source": "cour-superieure",
-   "target": "taq",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
     }
    ]
   },
@@ -57081,6 +58077,66 @@
      "date": "2026-11-19",
      "headline": "Dans quoi a investi ce fonds financé par vos impôts ?",
      "url": "https://www.journaldemontreal.com/2026/11/19/dans-quoi-a-investi-ce-fonds-finance-par-vos-impots"
+    }
+   ]
+  },
+  {
+   "source": "dominic-roberge",
+   "target": "isabelle-millette",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "dominic-roberge",
+   "target": "msi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "dominic-roberge",
+   "target": "paul-andre-david",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "dominic-roberge",
+   "target": "sqi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "dominic-roberge",
+   "target": "surete-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
     }
    ]
   },
@@ -64189,6 +65245,54 @@
    ]
   },
   {
+   "source": "isabelle-millette",
+   "target": "msi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "isabelle-millette",
+   "target": "paul-andre-david",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "isabelle-millette",
+   "target": "sqi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "isabelle-millette",
+   "target": "surete-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
    "source": "isq",
    "target": "joel-arseneau",
    "weight": 1,
@@ -65425,6 +66529,54 @@
    ]
   },
   {
+   "source": "joel-lightbound",
+   "target": "olga-farman",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
+   "source": "joel-lightbound",
+   "target": "parrish-heimbecker",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
+   "source": "joel-lightbound",
+   "target": "qsl",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
+   "source": "joel-lightbound",
+   "target": "steven-mackinnon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
    "source": "joey-saputo",
    "target": "pspp",
    "weight": 1,
@@ -66525,6 +67677,30 @@
      "date": "2026-11-06",
      "headline": "Fermé depuis 2020: des fenêtres mal conçues ont retardé les travaux de l'observatoire du stade olympique",
      "url": "https://www.journaldemontreal.com/2026/11/06/ferme-depuis-2020-des-fenetres-mal-concues-ont-retarde-les-travaux-de-lobservatoire-du-stade-olympique"
+    }
+   ]
+  },
+  {
+   "source": "lena-metlege-diab",
+   "target": "maxime-lapointe",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
+    }
+   ]
+  },
+  {
+   "source": "lena-metlege-diab",
+   "target": "mii",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
     }
    ]
   },
@@ -68929,6 +70105,18 @@
    ]
   },
   {
+   "source": "maxime-lapointe",
+   "target": "mii",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
+    }
+   ]
+  },
+  {
    "source": "mckinsey",
    "target": "oliver-wyman",
    "weight": 1,
@@ -70070,6 +71258,18 @@
   },
   {
    "source": "msi",
+   "target": "paul-andre-david",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "msi",
    "target": "protecteur-citoyen",
    "weight": 1,
    "stories": [
@@ -70082,6 +71282,18 @@
   },
   {
    "source": "msi",
+   "target": "sqi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "msi",
    "target": "stq",
    "weight": 1,
    "stories": [
@@ -70089,18 +71301,6 @@
      "date": "2026-11-12",
      "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
      "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
-    }
-   ]
-  },
-  {
-   "source": "msi",
-   "target": "surete-quebec",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-21",
-     "headline": "Constables spéciaux comme gardes du corps – La police n’assurera plus la protection rapprochée de Paul St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/constables-speciaux-comme-gardes-du-corps/la-police-n-assurera-plus-la-protection-rapprochee-de-paul-st-pierre-plamondon.php"
     }
    ]
   },
@@ -70993,6 +72193,42 @@
    ]
   },
   {
+   "source": "olga-farman",
+   "target": "parrish-heimbecker",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
+   "source": "olga-farman",
+   "target": "qsl",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
+   "source": "olga-farman",
+   "target": "steven-mackinnon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
    "source": "olivier-smith-lauzon",
    "target": "pspp",
    "weight": 1,
@@ -71073,6 +72309,30 @@
      "date": "2026-11-06",
      "headline": "Fermé depuis 2020: des fenêtres mal conçues ont retardé les travaux de l'observatoire du stade olympique",
      "url": "https://www.journaldemontreal.com/2026/11/06/ferme-depuis-2020-des-fenetres-mal-concues-ont-retarde-les-travaux-de-lobservatoire-du-stade-olympique"
+    }
+   ]
+  },
+  {
+   "source": "parrish-heimbecker",
+   "target": "qsl",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
+   "source": "parrish-heimbecker",
+   "target": "steven-mackinnon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
     }
    ]
   },
@@ -71277,6 +72537,30 @@
      "date": "2026-10-30",
      "headline": "« Beaucoup plus que du rubber stamping », se défend la lieutenante-gouverneure",
      "url": "https://ici.radio-canada.ca/nouvelle/2296958/lieutenante-gouverneure-manon-jeannotte-monarchie-reconciliation"
+    }
+   ]
+  },
+  {
+   "source": "paul-andre-david",
+   "target": "sqi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
+   "source": "paul-andre-david",
+   "target": "surete-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
     }
    ]
   },
@@ -71894,30 +73178,6 @@
   },
   {
    "source": "pq",
-   "target": "sylvain-lussier",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
-    }
-   ]
-  },
-  {
-   "source": "pq",
-   "target": "taq",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
-    }
-   ]
-  },
-  {
-   "source": "pq",
    "target": "tat",
    "weight": 1,
    "stories": [
@@ -72529,6 +73789,18 @@
    ]
   },
   {
+   "source": "qsl",
+   "target": "steven-mackinnon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
    "source": "quebec-meilleure-mine",
    "target": "rodrigue-turgeon",
    "weight": 1,
@@ -72897,6 +74169,42 @@
      "date": "2026-11-18",
      "headline": "Contestation de la loi 21 : Ottawa a déboursé environ 3,45 millions $ en frais juridiques",
      "url": "https://ici.radio-canada.ca/article/info/2301280/loi-21-laicite-contestation-frais-canada"
+    }
+   ]
+  },
+  {
+   "source": "richard-deschamps",
+   "target": "soraya-martinez-ferrada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
+    }
+   ]
+  },
+  {
+   "source": "richard-deschamps",
+   "target": "spvm",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
+    }
+   ]
+  },
+  {
+   "source": "richard-deschamps",
+   "target": "ville-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
     }
    ]
   },
@@ -73550,6 +74858,18 @@
   },
   {
    "source": "soraya-martinez-ferrada",
+   "target": "stm",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php"
+    }
+   ]
+  },
+  {
+   "source": "soraya-martinez-ferrada",
    "target": "sylvain-lambert",
    "weight": 1,
    "stories": [
@@ -73729,6 +75049,18 @@
    ]
   },
   {
+   "source": "sqi",
+   "target": "surete-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    }
+   ]
+  },
+  {
    "source": "stantec",
    "target": "ville-quebec",
    "weight": 1,
@@ -73849,6 +75181,18 @@
    ]
   },
   {
+   "source": "stm",
+   "target": "ville-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php"
+    }
+   ]
+  },
+  {
    "source": "stq",
    "target": "techsol-marine",
    "weight": 1,
@@ -73941,18 +75285,6 @@
      "date": "2026-10-31",
      "headline": "Officials say Loto-Québec reneging on conditions for gambling hall in Rimouski, Que.",
      "url": "https://www.cbc.ca/news/canada/montreal/rimouski-video-slot-machine-loto-quebec-9.7399700"
-    }
-   ]
-  },
-  {
-   "source": "sylvain-lussier",
-   "target": "taq",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
     }
    ]
   },

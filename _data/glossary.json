@@ -711,6 +711,24 @@
    "match_fr": [
     "PRIMEAU"
    ]
+  },
+  {
+   "id": "big",
+   "term_en": "Office of the Inspector General (Montreal)",
+   "term_fr": "Bureau de l’inspecteur général (BIG)",
+   "def_en": "An office that monitors how the City of Montreal and its related bodies award and carry out contracts. It conducts administrative investigations, not criminal ones, and recommends measures to city council.",
+   "def_fr": "Bureau qui surveille l’octroi et l’exécution des contrats par la Ville de Montréal et les organismes qui lui sont liés. Il mène des enquêtes administratives, et non criminelles, et recommande des mesures au conseil.",
+   "source_label": "Bureau de l’inspecteur général de la Ville de Montréal",
+   "source_en": "https://www.bigmtl.ca/",
+   "source_fr": "https://www.bigmtl.ca/",
+   "match_en": [
+    "Office of the Inspector General",
+    "inspector general"
+   ],
+   "match_fr": [
+    "Bureau de l’inspecteur général",
+    "inspecteur général"
+   ]
   }
  ]
 }
