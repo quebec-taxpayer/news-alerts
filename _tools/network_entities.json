@@ -4777,6 +4777,49 @@
    "name": "Parrish & Heimbecker",
    "type": "organization",
    "aliases": []
+  },
+  "edgenda": {
+   "name": "Edgenda",
+   "type": "organization",
+   "aliases": []
+  },
+  "sante-quebec-outaouais": {
+   "name": "Santé Québec Outaouais",
+   "type": "organization",
+   "aliases": [
+    "SQO"
+   ]
+  },
+  "marc-bilodeau": {
+   "name": "Marc Bilodeau",
+   "type": "person",
+   "aliases": [
+    "Bilodeau"
+   ]
+  },
+  "jean-francois-coude": {
+   "name": "Jean-François Coudé",
+   "type": "person",
+   "aliases": [
+    "Coudé"
+   ]
+  },
+  "fmsq": {
+   "name": "Fédération des médecins spécialistes du Québec",
+   "type": "organization",
+   "aliases": [
+    "FMSQ"
+   ]
+  },
+  "backbone": {
+   "name": "Backbone",
+   "type": "organization",
+   "aliases": []
+  },
+  "droits-collectifs-quebec": {
+   "name": "Droits collectifs Québec",
+   "type": "organization",
+   "aliases": []
   }
  },
  "stories": [
@@ -11361,6 +11404,111 @@
     "qsl",
     "olga-farman",
     "parrish-heimbecker"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307555/amp-favoritisme-sqi-edgenda",
+   "entities": [
+    "amp",
+    "sqi",
+    "edgenda"
+   ],
+   "dossiers": [
+    "it-procurement"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/ancien-terrain-de-northvolt/hydro-quebec-rachete-a-moitie-prix.php",
+   "entities": [
+    "hydro-quebec",
+    "northvolt"
+   ],
+   "dossiers": [
+    "battery-sector",
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou",
+   "entities": [
+    "sante-quebec-outaouais",
+    "marc-bilodeau",
+    "sqi",
+    "marie-karlynn-laflamme",
+    "camille-pellerin-forget"
+   ],
+   "dossiers": [
+    "hospital-projects"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux",
+   "entities": [
+    "cegerco",
+    "sqi",
+    "marie-karlynn-laflamme",
+    "jean-francois-coude",
+    "conseil-tresor"
+   ],
+   "dossiers": [
+    "hospital-projects"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307502/primes-regions-medecins-specialistes-fmsq-pratique",
+   "entities": [
+    "fmsq"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.noovo.info/nouvelles/economie/article/hydro-quebec-lance-un-dernier-appel-pour-les-centres-de-donnees/",
+   "entities": [
+    "hydro-quebec",
+    "regie-energie",
+    "google"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke",
+   "entities": [
+    "ville-sherbrooke",
+    "marie-claude-bibeau",
+    "keel",
+    "backbone"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/politique/2026-12-16/anne-nguyen/les-diplomes-d-une-ministre-mis-en-doute.php",
+   "entities": [
+    "pspp"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161",
+   "entities": [
+    "sylvain-lussier",
+    "conseil-magistrature",
+    "daniel-turp",
+    "droits-collectifs-quebec",
+    "simon-jolin-barrette",
+    "marie-claude-sarrazin"
+   ],
+   "dossiers": [
+    "bill-21"
+   ]
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/cra-covid-subsidy-wage-program-fraud-12-charged-9.7463208",
+   "entities": [
+    "grc",
+    "arc"
    ],
    "dossiers": []
   }

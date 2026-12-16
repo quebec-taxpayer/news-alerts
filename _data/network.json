@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-15T15:33:32Z",
+ "generated": "2026-12-16T15:31:26Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 552,
+ "story_count": 562,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -5913,6 +5913,103 @@
      ]
     }
    ]
+  },
+  "2026-12-16": {
+   "post": "/2026/12/16/digest/",
+   "stories": [
+    {
+     "headline": "La SQI épinglée pour avoir favorisé une entreprise en technologies de l’information",
+     "url": "https://ici.radio-canada.ca/article/info/2307555/amp-favoritisme-sqi-edgenda",
+     "entities": [
+      "amp",
+      "edgenda",
+      "sqi"
+     ]
+    },
+    {
+     "headline": "Ancien terrain de Northvolt – Hydro-Québec le rachète à moitié prix",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/ancien-terrain-de-northvolt/hydro-quebec-rachete-a-moitie-prix.php",
+     "entities": [
+      "hydro-quebec",
+      "northvolt"
+     ]
+    },
+    {
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou",
+     "entities": [
+      "camille-pellerin-forget",
+      "marc-bilodeau",
+      "marie-karlynn-laflamme",
+      "sante-quebec-outaouais",
+      "sqi"
+     ]
+    },
+    {
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux",
+     "entities": [
+      "cegerco",
+      "conseil-tresor",
+      "jean-francois-coude",
+      "marie-karlynn-laflamme",
+      "sqi"
+     ]
+    },
+    {
+     "headline": "Primes en région : grogne parmi les médecins spécialistes au Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2307502/primes-regions-medecins-specialistes-fmsq-pratique",
+     "entities": [
+      "fmsq"
+     ]
+    },
+    {
+     "headline": "Hydro-Québec lance un dernier appel pour les centres de données",
+     "url": "https://www.noovo.info/nouvelles/economie/article/hydro-quebec-lance-un-dernier-appel-pour-les-centres-de-donnees/",
+     "entities": [
+      "google",
+      "hydro-quebec",
+      "regie-energie"
+     ]
+    },
+    {
+     "headline": "Les élus sherbrookois confirment vouloir imposer un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke",
+     "entities": [
+      "backbone",
+      "keel",
+      "marie-claude-bibeau",
+      "ville-sherbrooke"
+     ]
+    },
+    {
+     "headline": "Les diplômes d’une ministre mis en doute",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-16/anne-nguyen/les-diplomes-d-une-ministre-mis-en-doute.php",
+     "entities": [
+      "pspp"
+     ]
+    },
+    {
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161",
+     "entities": [
+      "conseil-magistrature",
+      "daniel-turp",
+      "droits-collectifs-quebec",
+      "marie-claude-sarrazin",
+      "simon-jolin-barrette",
+      "sylvain-lussier"
+     ]
+    },
+    {
+     "headline": "RCMP charge 12 people with fraud and money laundering connected to pandemic-era subsidy program",
+     "url": "https://www.cbc.ca/news/canada/cra-covid-subsidy-wage-program-fraud-12-charged-9.7463208",
+     "entities": [
+      "arc",
+      "grc"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -5924,7 +6021,7 @@
     "PSPP",
     "St-Pierre Plamondon"
    ],
-   "mentions": 124,
+   "mentions": 125,
    "stories": [
     {
      "date": "2026-10-21",
@@ -6545,6 +6642,11 @@
      "date": "2026-12-14",
      "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
      "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Les diplômes d’une ministre mis en doute",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-16/anne-nguyen/les-diplomes-d-une-ministre-mis-en-doute.php"
     }
    ]
   },
@@ -6993,7 +7095,7 @@
    "aliases": [
     "HQ"
    ],
-   "mentions": 57,
+   "mentions": 59,
    "stories": [
     {
      "date": "2026-10-21",
@@ -7279,6 +7381,16 @@
      "date": "2026-12-13",
      "headline": "Des terres publiques «alléchantes» pour l’éolien",
      "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Ancien terrain de Northvolt – Hydro-Québec le rachète à moitié prix",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/ancien-terrain-de-northvolt/hydro-quebec-rachete-a-moitie-prix.php"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Hydro-Québec lance un dernier appel pour les centres de données",
+     "url": "https://www.noovo.info/nouvelles/economie/article/hydro-quebec-lance-un-dernier-appel-pour-les-centres-de-donnees/"
     }
    ]
   },
@@ -9067,6 +9179,132 @@
    ]
   },
   {
+   "id": "conseil-tresor",
+   "name": "Conseil du trésor",
+   "type": "organization",
+   "aliases": [
+    "Treasury Board"
+   ],
+   "mentions": 23,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Nominations du Conseil des ministres",
+     "url": "https://www.newswire.ca/fr/news-releases/nominations-du-conseil-des-ministres-883250338.html"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Stade olympique – Travaux d’urgence en raison d’infiltrations",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-26/stade-olympique/travaux-d-urgence-en-raison-d-infiltrations.php"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
+     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
+     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-11-13",
+     "headline": "Le PQ accorde une majoration de salaire à cinq hauts fonctionnaires",
+     "url": "https://www.ledevoir.com/politique/quebec/1024649/pq-accorde-cinq-hauts-fonctionnaires-salaire-plus-important-maximum-prevu"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
+     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
+     "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La consultation sur la performance de l’État lance ses travaux sur le thème de l’alcool",
+     "url": "https://www.ledevoir.com/politique/quebec/1028795/consultation-performance-etat-lance-travaux-theme-alcool"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
+     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "50 % de hausse de salaire en 8 ans pour la négociatrice en chef du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2304208/hausse-salaire-negociatrice-chef-quebec"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
+     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
+     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
+     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
+    }
+   ]
+  },
+  {
    "id": "cour-superieure",
    "name": "Cour supérieure du Québec",
    "type": "organization",
@@ -9315,127 +9553,6 @@
    ]
   },
   {
-   "id": "conseil-tresor",
-   "name": "Conseil du trésor",
-   "type": "organization",
-   "aliases": [
-    "Treasury Board"
-   ],
-   "mentions": 22,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Nominations du Conseil des ministres",
-     "url": "https://www.newswire.ca/fr/news-releases/nominations-du-conseil-des-ministres-883250338.html"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Stade olympique – Travaux d’urgence en raison d’infiltrations",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-26/stade-olympique/travaux-d-urgence-en-raison-d-infiltrations.php"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
-     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
-     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    },
-    {
-     "date": "2026-11-13",
-     "headline": "Le PQ accorde une majoration de salaire à cinq hauts fonctionnaires",
-     "url": "https://www.ledevoir.com/politique/quebec/1024649/pq-accorde-cinq-hauts-fonctionnaires-salaire-plus-important-maximum-prevu"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
-     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
-     "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La consultation sur la performance de l’État lance ses travaux sur le thème de l’alcool",
-     "url": "https://www.ledevoir.com/politique/quebec/1028795/consultation-performance-etat-lance-travaux-theme-alcool"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
-     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "50 % de hausse de salaire en 8 ans pour la négociatrice en chef du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2304208/hausse-salaire-negociatrice-chef-quebec"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
-     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
-     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
-     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
-    }
-   ]
-  },
-  {
    "id": "stephane-paquet",
    "name": "Stéphane Paquet",
    "type": "person",
@@ -9551,6 +9668,117 @@
      "date": "2026-12-13",
      "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
      "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
+    }
+   ]
+  },
+  {
+   "id": "marie-karlynn-laflamme",
+   "name": "Marie-Karlynn Laflamme",
+   "type": "person",
+   "aliases": [
+    "Laflamme"
+   ],
+   "mentions": 20,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Conseil des ministres : de l’expérience aux postes clés",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "La ministre Marie-Karlynn Laflamme veut décentraliser le réseau de la santé",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294891/ministre-sante-marie-karlynn-laflamme-decentralisation"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Cabinet fantôme libéral : Charles Milliard choisit l’expérience pour affronter le PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295224/parti-liberal-charles-milliard-cabinet-fantome"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "«Santé Québec ne fait plus partie des cartons», assure la nouvelle ministre de la Santé",
+     "url": "https://www.noovo.info/nouvelles/sante/article/sante-quebec-ne-fait-plus-partie-des-cartons-assure-la-nouvelle-ministre-de-la-sante/"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
+    },
+    {
+     "date": "2026-10-30",
+     "headline": "Avenir de Santé Québec – L’ex-ministre Dubé veut un groupe d’experts indépendants",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-10-30/avenir-de-sante-quebec/l-ex-ministre-dube-veut-un-groupe-d-experts-independants.php"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "Mobilisation à Victoriaville pour le maintien des services en santé",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296929/victoriaville-medecin-hotel-dieu-mobilisation"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Hôtel-Dieu de Lévis : l’abolition de postes aux soins palliatifs crée des remous",
+     "url": "https://ici.radio-canada.ca/article/info/2300494/hotel-dieux-levis-abolition-soins-palliatifs-remous"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Entrevue avec la ministre de la Santé – La haute direction de Santé Québec sera abolie",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/entrevue-avec-la-ministre-de-la-sante/la-haute-direction-de-sante-quebec-sera-abolie.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Geneviève Biron quittera Santé Québec en mai 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2302870/genevieve-biron-quitte-sante-quebec"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Visites médicales – Deux fois moins chères en coopérative que dans le réseau public, selon une analyse",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-26/visites-medicales/deux-fois-moins-cheres-en-cooperative-que-dans-le-reseau-public-selon-une-analyse.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Service d’hémodialyse à Dolbeau : Québec maintient sa décision malgré les critiques",
+     "url": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
+     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
+     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
+     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
     }
    ]
   },
@@ -9761,107 +9989,6 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    }
-   ]
-  },
-  {
-   "id": "marie-karlynn-laflamme",
-   "name": "Marie-Karlynn Laflamme",
-   "type": "person",
-   "aliases": [
-    "Laflamme"
-   ],
-   "mentions": 18,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Conseil des ministres : de l’expérience aux postes clés",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
-    },
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-22",
-     "headline": "La ministre Marie-Karlynn Laflamme veut décentraliser le réseau de la santé",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294891/ministre-sante-marie-karlynn-laflamme-decentralisation"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Cabinet fantôme libéral : Charles Milliard choisit l’expérience pour affronter le PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295224/parti-liberal-charles-milliard-cabinet-fantome"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "«Santé Québec ne fait plus partie des cartons», assure la nouvelle ministre de la Santé",
-     "url": "https://www.noovo.info/nouvelles/sante/article/sante-quebec-ne-fait-plus-partie-des-cartons-assure-la-nouvelle-ministre-de-la-sante/"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
-    },
-    {
-     "date": "2026-10-30",
-     "headline": "Avenir de Santé Québec – L’ex-ministre Dubé veut un groupe d’experts indépendants",
-     "url": "https://www.lapresse.ca/actualites/sante/2026-10-30/avenir-de-sante-quebec/l-ex-ministre-dube-veut-un-groupe-d-experts-independants.php"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "Mobilisation à Victoriaville pour le maintien des services en santé",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296929/victoriaville-medecin-hotel-dieu-mobilisation"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "« Transformation » ou « abolition » : confusion sur le sort de Santé Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2299873/gouvernement-transformation-sante-quebec-abolition"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Hôtel-Dieu de Lévis : l’abolition de postes aux soins palliatifs crée des remous",
-     "url": "https://ici.radio-canada.ca/article/info/2300494/hotel-dieux-levis-abolition-soins-palliatifs-remous"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Entrevue avec la ministre de la Santé – La haute direction de Santé Québec sera abolie",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-16/entrevue-avec-la-ministre-de-la-sante/la-haute-direction-de-sante-quebec-sera-abolie.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Geneviève Biron quittera Santé Québec en mai 2027",
-     "url": "https://ici.radio-canada.ca/article/info/2302870/genevieve-biron-quitte-sante-quebec"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Visites médicales – Deux fois moins chères en coopérative que dans le réseau public, selon une analyse",
-     "url": "https://www.lapresse.ca/actualites/sante/2026-11-26/visites-medicales/deux-fois-moins-cheres-en-cooperative-que-dans-le-reseau-public-selon-une-analyse.php"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Service d’hémodialyse à Dolbeau : Québec maintient sa décision malgré les critiques",
-     "url": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
-     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
-     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
-     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
     }
    ]
   },
@@ -10453,6 +10580,78 @@
    ]
   },
   {
+   "id": "regie-energie",
+   "name": "Régie de l’énergie",
+   "type": "organization",
+   "aliases": [
+    "Régie de l'énergie",
+    "Régie"
+   ],
+   "mentions": 12,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Hydro-Québec accusée de vouloir vendre aux enchères l’électricité",
+     "url": "https://ici.radio-canada.ca/nouvelle/2292422/centres-donnees-tarif-electricite-hydro-quebec-encheres"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Fini le gaz américain chez Énergir",
+     "url": "https://www.journaldequebec.com/2026/10/23/fini-le-gaz-americain-chez-energir"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
+     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Hausse de production | Hydro-Québec manque de jus",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-03/hausse-de-production/hydro-quebec-manque-de-jus.php"
+    },
+    {
+     "date": "2026-11-05",
+     "headline": "Hydro-Québec to sell part of New York power line to Kahnawà:ke",
+     "url": "https://www.cbc.ca/news/canada/montreal/hydro-quebec-to-sell-part-of-new-york-power-line-to-kahnawa-ke-9.7410211"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Équiterre exige un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
+     "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
+     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
+     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Daniel Côté dénonce un écart « injustifiable » de 25 ¢/L en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Hydro-Québec lance un dernier appel pour les centres de données",
+     "url": "https://www.noovo.info/nouvelles/economie/article/hydro-quebec-lance-un-dernier-appel-pour-les-centres-de-donnees/"
+    }
+   ]
+  },
+  {
    "id": "stq",
    "name": "Société des traversiers du Québec",
    "type": "organization",
@@ -10794,73 +10993,6 @@
    ]
   },
   {
-   "id": "regie-energie",
-   "name": "Régie de l’énergie",
-   "type": "organization",
-   "aliases": [
-    "Régie de l'énergie",
-    "Régie"
-   ],
-   "mentions": 11,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Hydro-Québec accusée de vouloir vendre aux enchères l’électricité",
-     "url": "https://ici.radio-canada.ca/nouvelle/2292422/centres-donnees-tarif-electricite-hydro-quebec-encheres"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Fini le gaz américain chez Énergir",
-     "url": "https://www.journaldequebec.com/2026/10/23/fini-le-gaz-americain-chez-energir"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
-     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Hausse de production | Hydro-Québec manque de jus",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-03/hausse-de-production/hydro-quebec-manque-de-jus.php"
-    },
-    {
-     "date": "2026-11-05",
-     "headline": "Hydro-Québec to sell part of New York power line to Kahnawà:ke",
-     "url": "https://www.cbc.ca/news/canada/montreal/hydro-quebec-to-sell-part-of-new-york-power-line-to-kahnawa-ke-9.7410211"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Équiterre exige un moratoire sur les centres de données",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
-     "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
-     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
-     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Daniel Côté dénonce un écart « injustifiable » de 25 ¢/L en Gaspésie",
-     "url": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts"
-    }
-   ]
-  },
-  {
    "id": "cour-appel-quebec",
    "name": "Cour d’appel du Québec",
    "type": "organization",
@@ -11162,6 +11294,67 @@
      "date": "2026-12-06",
      "headline": "Des centaines d’« orphelins » du PEQ réclament la réouverture du programme",
      "url": "https://ici.radio-canada.ca/article/info/2305305/programme-experience-quebecoise-immigration-manifestation"
+    }
+   ]
+  },
+  {
+   "id": "marie-claude-sarrazin",
+   "name": "Marie-Claude Sarrazin",
+   "type": "person",
+   "aliases": [
+    "Sarrazin"
+   ],
+   "mentions": 10,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Elle obtient 7 rôles au sein du Conseil des ministres : «J’aime les défis», dit Marie-Claude Sarrazin",
+     "url": "https://www.tvanouvelles.ca/2026/10/22/elle-obtient-7-roles-au-sein-du-conseil-des-ministres--jaime-les-defis-dit-marie-claude-sarrazin"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Paul St-Pierre Plamondon ne pourra pas prendre la parole au sommet Canada-UE",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296129/sommet-canada-ue-pspp-parti-quebecois"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
+     "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Québec crée une cellule de crise pour lutter contre les féminicides",
+     "url": "https://ici.radio-canada.ca/article/info/2305330/quebec-cellule-crise-feminicides"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
     }
    ]
   },
@@ -11474,6 +11667,67 @@
    ]
   },
   {
+   "id": "sqi",
+   "name": "Société québécoise des infrastructures",
+   "type": "organization",
+   "aliases": [
+    "SQI"
+   ],
+   "mentions": 10,
+   "stories": [
+    {
+     "date": "2026-11-05",
+     "headline": "L'avis de grève émis par LANEQ auprès de la SQI a été annulé",
+     "url": "https://www.newswire.ca/news-releases/l-avis-de-greve-emis-par-laneq-aupres-de-la-sqi-a-ete-annule-836839883.html"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Toujours plus de bureaux ouverts dans la fonction publique, en dépit des enjeux de bruit",
+     "url": "https://ici.radio-canada.ca/article/info/2300380/bureaux-aire-ouverte-edifice-marie-guyart"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
+     "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "La présence d’amiante sur le chantier de Maisonneuve-Rosemont inquiète un CPE",
+     "url": "https://ici.radio-canada.ca/article/info/2302122/hmr-chantier-amiante-hopital-maisonneuve-rosemont"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Hôpital d’Amos : des soins menacés si les travaux ne sont pas devancés",
+     "url": "https://ici.radio-canada.ca/article/info/2304323/hopital-amos-urgence-travaux-ministre"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Traversier : les élus de Rivière-du-Loup veulent un moratoire",
+     "url": "https://ici.radio-canada.ca/article/info/2305918/gouvernement-demenagement-traversier-cacouna"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "La SQI épinglée pour avoir favorisé une entreprise en technologies de l’information",
+     "url": "https://ici.radio-canada.ca/article/info/2307555/amp-favoritisme-sqi-edgenda"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
+    }
+   ]
+  },
+  {
    "id": "upac",
    "name": "Unité permanente anticorruption",
    "type": "organization",
@@ -11646,62 +11900,6 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    }
-   ]
-  },
-  {
-   "id": "marie-claude-sarrazin",
-   "name": "Marie-Claude Sarrazin",
-   "type": "person",
-   "aliases": [
-    "Sarrazin"
-   ],
-   "mentions": 9,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Elle obtient 7 rôles au sein du Conseil des ministres : «J’aime les défis», dit Marie-Claude Sarrazin",
-     "url": "https://www.tvanouvelles.ca/2026/10/22/elle-obtient-7-roles-au-sein-du-conseil-des-ministres--jaime-les-defis-dit-marie-claude-sarrazin"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Paul St-Pierre Plamondon ne pourra pas prendre la parole au sommet Canada-UE",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296129/sommet-canada-ue-pspp-parti-quebecois"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
-     "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Québec crée une cellule de crise pour lutter contre les féminicides",
-     "url": "https://ici.radio-canada.ca/article/info/2305330/quebec-cellule-crise-feminicides"
     }
    ]
   },
@@ -12344,52 +12542,6 @@
    ]
   },
   {
-   "id": "sqi",
-   "name": "Société québécoise des infrastructures",
-   "type": "organization",
-   "aliases": [
-    "SQI"
-   ],
-   "mentions": 7,
-   "stories": [
-    {
-     "date": "2026-11-05",
-     "headline": "L'avis de grève émis par LANEQ auprès de la SQI a été annulé",
-     "url": "https://www.newswire.ca/news-releases/l-avis-de-greve-emis-par-laneq-aupres-de-la-sqi-a-ete-annule-836839883.html"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Toujours plus de bureaux ouverts dans la fonction publique, en dépit des enjeux de bruit",
-     "url": "https://ici.radio-canada.ca/article/info/2300380/bureaux-aire-ouverte-edifice-marie-guyart"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
-     "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "La présence d’amiante sur le chantier de Maisonneuve-Rosemont inquiète un CPE",
-     "url": "https://ici.radio-canada.ca/article/info/2302122/hmr-chantier-amiante-hopital-maisonneuve-rosemont"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Hôpital d’Amos : des soins menacés si les travaux ne sont pas devancés",
-     "url": "https://ici.radio-canada.ca/article/info/2304323/hopital-amos-urgence-travaux-ministre"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Traversier : les élus de Rivière-du-Loup veulent un moratoire",
-     "url": "https://ici.radio-canada.ca/article/info/2305918/gouvernement-demenagement-traversier-cacouna"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
-     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
-    }
-   ]
-  },
-  {
    "id": "spgq",
    "name": "Syndicat de professionnelles et professionnels du gouvernement du Québec",
    "type": "organization",
@@ -12689,6 +12841,45 @@
    ]
   },
   {
+   "id": "camille-pellerin-forget",
+   "name": "Camille Pellerin-Forget",
+   "type": "person",
+   "aliases": [],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-12-01",
+     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Le Sommet sur l’itinérance aura lieu les 15 et 16 avril 2027 à Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2304409/sommet-itinerance-quebec-15-16-avril"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Voies de fait sur un ado en ressource intermédiaire : les réactions fusent",
+     "url": "https://ici.radio-canada.ca/article/info/2305292/violence-dpj-sante-quebec-lac-saint-jean-plainte-police"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
+     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
+    }
+   ]
+  },
+  {
    "id": "cour-supreme-canada",
    "name": "Cour suprême du Canada",
    "type": "organization",
@@ -12766,6 +12957,50 @@
      "date": "2026-12-11",
      "headline": "Le départ de la politique d’un ex-ministre de l’Économie sous la loupe de la commissaire à l’éthique",
      "url": "https://www.ledevoir.com/politique/quebec/1031783/depart-politique-fitzgibbon-sous-loupe-commissaire-ethique"
+    }
+   ]
+  },
+  {
+   "id": "grc",
+   "name": "Gendarmerie royale du Canada",
+   "type": "organization",
+   "aliases": [
+    "GRC",
+    "RCMP",
+    "Royal Canadian Mounted Police",
+    "Integrated Market Enforcement Team"
+   ],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Allégations de fraude à l’investissement | Lion Électrique dans la ligne de mire de la GRC",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-21/allegations-de-fraude-a-l-investissement/lion-electrique-dans-la-ligne-de-mire-de-la-grc.php"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "Police raid Saint-Jérôme, Que., headquarters of EV manufacturer Lion Electric",
+     "url": "https://www.cbc.ca/news/canada/montreal/police-search-saint-jerome-que-company-lion-electric-9.7390125"
+    },
+    {
+     "date": "2026-10-23",
+     "headline": "Perquisition de la GRC – Lion Électrique toujours au neutre",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-22/perquisition-de-la-grc/lion-electrique-toujours-au-neutre.php"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Après quatre jours, la GRC a enfin terminé sa perquisition chez Lion Électrique",
+     "url": "https://www.journaldemontreal.com/2026/10/26/filiere-batterie-la-grc-a-termine-sa-perquisition-chez-lion-electrique"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Un ex-chercheur d’Hydro-Québec acquitté d’espionnage économique",
+     "url": "https://www.ledevoir.com/actualites/justice/1030685/ex-chercheur-hydro-quebec-acquitte-espionnage-economique"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "RCMP charge 12 people with fraud and money laundering connected to pandemic-era subsidy program",
+     "url": "https://www.cbc.ca/news/canada/cra-covid-subsidy-wage-program-fraud-12-charged-9.7463208"
     }
    ]
   },
@@ -12852,6 +13087,47 @@
    ]
   },
   {
+   "id": "keel",
+   "name": "Keel Infrastructure",
+   "type": "organization",
+   "aliases": [
+    "Keel"
+   ],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Hydro-Québec accusée de vouloir vendre aux enchères l’électricité",
+     "url": "https://ici.radio-canada.ca/nouvelle/2292422/centres-donnees-tarif-electricite-hydro-quebec-encheres"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
+     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    },
+    {
+     "date": "2026-10-30",
+     "headline": "Critics renew concern over Quebec data centre project as U.S. developer cancels open house",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centre-sherbrooke-u-s-developer-keel-infrastructure-9.7400499"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
+     "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Les élus sherbrookois confirment vouloir imposer un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke"
+    }
+   ]
+  },
+  {
    "id": "la-caisse",
    "name": "La Caisse (Caisse de dépôt et placement du Québec)",
    "type": "organization",
@@ -12896,6 +13172,47 @@
    ]
   },
   {
+   "id": "marie-claude-bibeau",
+   "name": "Marie-Claude Bibeau",
+   "type": "person",
+   "aliases": [
+    "Bibeau"
+   ],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-10-30",
+     "headline": "Critics renew concern over Quebec data centre project as U.S. developer cancels open house",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centre-sherbrooke-u-s-developer-keel-infrastructure-9.7400499"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Équiterre exige un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le transport en commun québécois souffre de la réduction de l'aide du gouvernement",
+     "url": "https://www.journaldequebec.com/2026/11/23/le-transport-en-commun-quebecois-souffre-de-la-reduction-de-laide-du-gouvernement"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
+     "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Les élus sherbrookois confirment vouloir imposer un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke"
+    }
+   ]
+  },
+  {
    "id": "mrnf",
    "name": "Ministère des Ressources naturelles et des Forêts",
    "type": "organization",
@@ -12935,6 +13252,45 @@
      "date": "2026-12-13",
      "headline": "Des terres publiques «alléchantes» pour l’éolien",
      "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    }
+   ]
+  },
+  {
+   "id": "northvolt",
+   "name": "Northvolt",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-11-07",
+     "headline": "Hydro-Québec achète l’ancien terrain de Northvolt",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298943/hydro-quebec-achete-terrain-northvolt"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "François Legault défend le programme de prêts pardonnables que vient d’abolir le Parti Québécois",
+     "url": "https://www.journaldemontreal.com/2026/11/09/francois-legault-defend-les-prets-pardonnables-que-vient-dabolir-le-parti-quebecois"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Documents obtenus par La Presse – Northvolt a failli aboutir au Saguenay",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-01/documents-obtenus-par-la-presse/northvolt-a-failli-aboutir-au-saguenay.php"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
+     "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Ancien terrain de Northvolt – Hydro-Québec le rachète à moitié prix",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/ancien-terrain-de-northvolt/hydro-quebec-rachete-a-moitie-prix.php"
     }
    ]
   },
@@ -13211,36 +13567,38 @@
    ]
   },
   {
-   "id": "camille-pellerin-forget",
-   "name": "Camille Pellerin-Forget",
-   "type": "person",
-   "aliases": [],
+   "id": "amp",
+   "name": "Autorité des marchés publics",
+   "type": "organization",
+   "aliases": [
+    "AMP"
+   ],
    "mentions": 5,
    "stories": [
     {
-     "date": "2026-12-01",
-     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
-     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
+     "date": "2026-10-30",
+     "headline": "La Société des traversiers du Québec a contourné ses propres règles, constate l’AMP après une enquête",
+     "url": "https://www.journaldequebec.com/2026/10/29/la-societe-des-traversiers-du-quebec-a-contourne-ses-propres-regles-constate-lamp-apres-une-enquete"
     },
     {
-     "date": "2026-12-02",
-     "headline": "Le Sommet sur l’itinérance aura lieu les 15 et 16 avril 2027 à Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2304409/sommet-itinerance-quebec-15-16-avril"
+     "date": "2026-11-17",
+     "headline": "Fiasco SAAQclic: la firme d’une consultante exclue des contrats publics pour cinq ans",
+     "url": "https://www.tvanouvelles.ca/2026/11/17/fiasco-saaqclic--loulou--bannie-des-contrats-publics-pour-cinq-ans"
     },
     {
-     "date": "2026-12-06",
-     "headline": "Voies de fait sur un ado en ressource intermédiaire : les réactions fusent",
-     "url": "https://ici.radio-canada.ca/article/info/2305292/violence-dpj-sante-quebec-lac-saint-jean-plainte-police"
+     "date": "2026-11-26",
+     "headline": "Octroi de contrats : l’AMP réprimande Santé Québec Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2302959/octroi-contrats-gre-a-gre-appel-offres-lacunes"
     },
     {
-     "date": "2026-12-07",
-     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
-     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+     "date": "2026-12-09",
+     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
+     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
     },
     {
-     "date": "2026-12-08",
-     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
-     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
+     "date": "2026-12-16",
+     "headline": "La SQI épinglée pour avoir favorisé une entreprise en technologies de l’information",
+     "url": "https://ici.radio-canada.ca/article/info/2307555/amp-favoritisme-sqi-edgenda"
     }
    ]
   },
@@ -13353,45 +13711,6 @@
    ]
   },
   {
-   "id": "grc",
-   "name": "Gendarmerie royale du Canada",
-   "type": "organization",
-   "aliases": [
-    "GRC",
-    "RCMP",
-    "Royal Canadian Mounted Police",
-    "Integrated Market Enforcement Team"
-   ],
-   "mentions": 5,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Allégations de fraude à l’investissement | Lion Électrique dans la ligne de mire de la GRC",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-21/allegations-de-fraude-a-l-investissement/lion-electrique-dans-la-ligne-de-mire-de-la-grc.php"
-    },
-    {
-     "date": "2026-10-22",
-     "headline": "Police raid Saint-Jérôme, Que., headquarters of EV manufacturer Lion Electric",
-     "url": "https://www.cbc.ca/news/canada/montreal/police-search-saint-jerome-que-company-lion-electric-9.7390125"
-    },
-    {
-     "date": "2026-10-23",
-     "headline": "Perquisition de la GRC – Lion Électrique toujours au neutre",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-22/perquisition-de-la-grc/lion-electrique-toujours-au-neutre.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Après quatre jours, la GRC a enfin terminé sa perquisition chez Lion Électrique",
-     "url": "https://www.journaldemontreal.com/2026/10/26/filiere-batterie-la-grc-a-termine-sa-perquisition-chez-lion-electrique"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Un ex-chercheur d’Hydro-Québec acquitté d’espionnage économique",
-     "url": "https://www.ledevoir.com/actualites/justice/1030685/ex-chercheur-hydro-quebec-acquitte-espionnage-economique"
-    }
-   ]
-  },
-  {
    "id": "genevieve-biron",
    "name": "Geneviève Biron",
    "type": "person",
@@ -13492,78 +13811,6 @@
      "date": "2026-12-06",
      "headline": "Québec crée une cellule de crise pour lutter contre les féminicides",
      "url": "https://ici.radio-canada.ca/article/info/2305330/quebec-cellule-crise-feminicides"
-    }
-   ]
-  },
-  {
-   "id": "keel",
-   "name": "Keel Infrastructure",
-   "type": "organization",
-   "aliases": [
-    "Keel"
-   ],
-   "mentions": 5,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Hydro-Québec accusée de vouloir vendre aux enchères l’électricité",
-     "url": "https://ici.radio-canada.ca/nouvelle/2292422/centres-donnees-tarif-electricite-hydro-quebec-encheres"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
-     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
-    },
-    {
-     "date": "2026-10-30",
-     "headline": "Critics renew concern over Quebec data centre project as U.S. developer cancels open house",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centre-sherbrooke-u-s-developer-keel-infrastructure-9.7400499"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
-     "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
-    }
-   ]
-  },
-  {
-   "id": "marie-claude-bibeau",
-   "name": "Marie-Claude Bibeau",
-   "type": "person",
-   "aliases": [
-    "Bibeau"
-   ],
-   "mentions": 5,
-   "stories": [
-    {
-     "date": "2026-10-30",
-     "headline": "Critics renew concern over Quebec data centre project as U.S. developer cancels open house",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centre-sherbrooke-u-s-developer-keel-infrastructure-9.7400499"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Équiterre exige un moratoire sur les centres de données",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Le transport en commun québécois souffre de la réduction de l'aide du gouvernement",
-     "url": "https://www.journaldequebec.com/2026/11/23/le-transport-en-commun-quebecois-souffre-de-la-reduction-de-laide-du-gouvernement"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
-     "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
     }
    ]
   },
@@ -13746,40 +13993,6 @@
    ]
   },
   {
-   "id": "northvolt",
-   "name": "Northvolt",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 5,
-   "stories": [
-    {
-     "date": "2026-11-07",
-     "headline": "Hydro-Québec achète l’ancien terrain de Northvolt",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298943/hydro-quebec-achete-terrain-northvolt"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "François Legault défend le programme de prêts pardonnables que vient d’abolir le Parti Québécois",
-     "url": "https://www.journaldemontreal.com/2026/11/09/francois-legault-defend-les-prets-pardonnables-que-vient-dabolir-le-parti-quebecois"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Documents obtenus par La Presse – Northvolt a failli aboutir au Saguenay",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-01/documents-obtenus-par-la-presse/northvolt-a-failli-aboutir-au-saguenay.php"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
-     "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
-    }
-   ]
-  },
-  {
    "id": "upa",
    "name": "Union des producteurs agricoles",
    "type": "organization",
@@ -13841,37 +14054,6 @@
      "date": "2026-12-11",
      "headline": "Le départ de la politique d’un ex-ministre de l’Économie sous la loupe de la commissaire à l’éthique",
      "url": "https://www.ledevoir.com/politique/quebec/1031783/depart-politique-fitzgibbon-sous-loupe-commissaire-ethique"
-    }
-   ]
-  },
-  {
-   "id": "amp",
-   "name": "Autorité des marchés publics",
-   "type": "organization",
-   "aliases": [
-    "AMP"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-10-30",
-     "headline": "La Société des traversiers du Québec a contourné ses propres règles, constate l’AMP après une enquête",
-     "url": "https://www.journaldequebec.com/2026/10/29/la-societe-des-traversiers-du-quebec-a-contourne-ses-propres-regles-constate-lamp-apres-une-enquete"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Fiasco SAAQclic: la firme d’une consultante exclue des contrats publics pour cinq ans",
-     "url": "https://www.tvanouvelles.ca/2026/11/17/fiasco-saaqclic--loulou--bannie-des-contrats-publics-pour-cinq-ans"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Octroi de contrats : l’AMP réprimande Santé Québec Gaspésie",
-     "url": "https://ici.radio-canada.ca/article/info/2302959/octroi-contrats-gre-a-gre-appel-offres-lacunes"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
-     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
     }
    ]
   },
@@ -14697,6 +14879,37 @@
    ]
   },
   {
+   "id": "ville-sherbrooke",
+   "name": "Ville de Sherbrooke",
+   "type": "organization",
+   "aliases": [
+    "Sherbrooke"
+   ],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-10-30",
+     "headline": "Critics renew concern over Quebec data centre project as U.S. developer cancels open house",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centre-sherbrooke-u-s-developer-keel-infrastructure-9.7400499"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Équiterre exige un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
+     "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Les élus sherbrookois confirment vouloir imposer un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke"
+    }
+   ]
+  },
+  {
    "id": "alliance-energie-est",
    "name": "Alliance de l’énergie de l’Est",
    "type": "organization",
@@ -15306,6 +15519,30 @@
    ]
   },
   {
+   "id": "google",
+   "name": "Google",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Google, other industry actors prepare to face Hydro-Québec in data centres hearing",
+     "url": "https://globalnews.ca/news/12181692/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Hydro-Québec lance un dernier appel pour les centres de données",
+     "url": "https://www.noovo.info/nouvelles/economie/article/hydro-quebec-lance-un-dernier-appel-pour-les-centres-de-donnees/"
+    }
+   ]
+  },
+  {
    "id": "gouv-canada",
    "name": "Gouvernement du Canada",
    "type": "organization",
@@ -15810,6 +16047,32 @@
    ]
   },
   {
+   "id": "simon-jolin-barrette",
+   "name": "Simon Jolin-Barrette",
+   "type": "person",
+   "aliases": [
+    "Jolin-Barrette"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-10-30",
+     "headline": "Jacinthe-Eve Arel nommée directrice de cabinet du ministre de l’Efficacité gouvernementale",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296992/jacinthe-eve-arel-directrice-cabinet-ministre-efficacite-gouvernementale"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "Loi sur la laïcité de l’État : la Cour suprême rendra son jugement vendredi prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2302128/loi-21-jugement-cour-supreme"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
    "id": "steven-mackinnon",
    "name": "Steven MacKinnon",
    "type": "person",
@@ -15856,6 +16119,32 @@
      "date": "2026-11-30",
      "headline": "Budget 2027 – Les taxes en hausse de 6,5 % à Longueuil",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-30/budget-2027/les-taxes-en-hausse-de-6-5-a-longueuil.php"
+    }
+   ]
+  },
+  {
+   "id": "sylvain-lussier",
+   "name": "Sylvain Lussier",
+   "type": "person",
+   "aliases": [
+    "Lussier"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
     }
    ]
   },
@@ -15908,32 +16197,6 @@
      "date": "2026-12-02",
      "headline": "Pour limiter les hausses de taxes – Québec veut donner « plus de marge » aux villes",
      "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/pour-limiter-les-hausses-de-taxes/quebec-veut-donner-plus-de-marge-aux-villes.php"
-    }
-   ]
-  },
-  {
-   "id": "ville-sherbrooke",
-   "name": "Ville de Sherbrooke",
-   "type": "organization",
-   "aliases": [
-    "Sherbrooke"
-   ],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-10-30",
-     "headline": "Critics renew concern over Quebec data centre project as U.S. developer cancels open house",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centre-sherbrooke-u-s-developer-keel-infrastructure-9.7400499"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Équiterre exige un moratoire sur les centres de données",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
-     "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
     }
    ]
   },
@@ -16025,6 +16288,28 @@
      "date": "2026-10-23",
      "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
      "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
+    }
+   ]
+  },
+  {
+   "id": "arc",
+   "name": "Agence du revenu du Canada",
+   "type": "organization",
+   "aliases": [
+    "ARC",
+    "Canada Revenue Agency"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-01",
+     "headline": "La gestion de la TPS retirée au Québec? Le Canada impose une enquête de crédit aux fonctionnaires québécois",
+     "url": "https://www.tvanouvelles.ca/2026/12/01/la-gestion-de-la-tps-retiree-au-quebec-le-canada-impose-une-enquete-de-credit-aux-fonctionnaires-quebecois"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "RCMP charge 12 people with fraud and money laundering connected to pandemic-era subsidy program",
+     "url": "https://www.cbc.ca/news/canada/cra-covid-subsidy-wage-program-fraud-12-charged-9.7463208"
     }
    ]
   },
@@ -16229,6 +16514,25 @@
      "date": "2026-12-15",
      "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php"
+    }
+   ]
+  },
+  {
+   "id": "cegerco",
+   "name": "CEGERCO",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
     }
    ]
   },
@@ -16461,6 +16765,27 @@
    ]
   },
   {
+   "id": "conseil-magistrature",
+   "name": "Conseil de la magistrature du Québec",
+   "type": "organization",
+   "aliases": [
+    "Conseil de la magistrature"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-25",
+     "headline": "Un ex-juge de Longueuil coupable de fraude",
+     "url": "https://www.journaldemontreal.com/2026/11/24/un-ex-juge-de-longueuil-coupable-de-fraude"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
    "id": "pessamit",
    "name": "Conseil des Innus de Pessamit",
    "type": "organization",
@@ -16518,6 +16843,25 @@
      "date": "2026-11-10",
      "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
      "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
+    }
+   ]
+  },
+  {
+   "id": "daniel-turp",
+   "name": "Daniel Turp",
+   "type": "person",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
     }
    ]
   },
@@ -16811,25 +17155,6 @@
      "date": "2026-11-17",
      "headline": "Moratoire sur la construction : une entreprise réclame 21 M$ de plus à la Ville de Lévis",
      "url": "https://ici.radio-canada.ca/article/info/2301110/moratoire-logement-poursuite-levis"
-    }
-   ]
-  },
-  {
-   "id": "google",
-   "name": "Google",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-12-07",
-     "headline": "Google, other industry actors prepare to face Hydro-Québec in data centres hearing",
-     "url": "https://globalnews.ca/news/12181692/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
     }
    ]
   },
@@ -17592,27 +17917,6 @@
    ]
   },
   {
-   "id": "simon-jolin-barrette",
-   "name": "Simon Jolin-Barrette",
-   "type": "person",
-   "aliases": [
-    "Jolin-Barrette"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-10-30",
-     "headline": "Jacinthe-Eve Arel nommée directrice de cabinet du ministre de l’Efficacité gouvernementale",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296992/jacinthe-eve-arel-directrice-cabinet-ministre-efficacite-gouvernementale"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "Loi sur la laïcité de l’État : la Cour suprême rendra son jugement vendredi prochain",
-     "url": "https://ici.radio-canada.ca/article/info/2302128/loi-21-jugement-cour-supreme"
-    }
-   ]
-  },
-  {
    "id": "schl",
    "name": "Société canadienne d’hypothèques et de logement",
    "type": "organization",
@@ -17753,27 +18057,6 @@
      "date": "2026-11-03",
      "headline": "Départs hâtifs et primes de départ: coup de balai dans la haute fonction publique",
      "url": "https://www.journaldequebec.com/2026/11/03/departs-hatifs-et-primes-de-depart-coup-de-balai-dans-la-haute-fonction-publique"
-    }
-   ]
-  },
-  {
-   "id": "sylvain-lussier",
-   "name": "Sylvain Lussier",
-   "type": "person",
-   "aliases": [
-    "Lussier"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
     }
    ]
   },
@@ -18155,23 +18438,6 @@
      "date": "2026-11-12",
      "headline": "Une ex-employée et deux complices accusés de vol de données de la SAAQ",
      "url": "https://www.noovo.info/nouvelles/justice/article/une-ex-employee-et-deux-complices-accuses-de-vol-de-donnees-de-la-saaq/"
-    }
-   ]
-  },
-  {
-   "id": "arc",
-   "name": "Agence du revenu du Canada",
-   "type": "organization",
-   "aliases": [
-    "ARC",
-    "Canada Revenue Agency"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-01",
-     "headline": "La gestion de la TPS retirée au Québec? Le Canada impose une enquête de crédit aux fonctionnaires québécois",
-     "url": "https://www.tvanouvelles.ca/2026/12/01/la-gestion-de-la-tps-retiree-au-quebec-le-canada-impose-une-enquete-de-credit-aux-fonctionnaires-quebecois"
     }
    ]
   },
@@ -18796,6 +19062,20 @@
    ]
   },
   {
+   "id": "backbone",
+   "name": "Backbone",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Les élus sherbrookois confirment vouloir imposer un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke"
+    }
+   ]
+  },
+  {
    "id": "banques-alimentaires-quebec",
    "name": "Banques alimentaires du Québec",
    "type": "organization",
@@ -18986,20 +19266,6 @@
      "date": "2026-11-08",
      "headline": "Des assureurs québécois réintègrent le marché de l’assurance de biens patrimoniaux",
      "url": "https://ici.radio-canada.ca/nouvelle/2298851/assurance-maison-patrimoniale-quebec"
-    }
-   ]
-  },
-  {
-   "id": "cegerco",
-   "name": "CEGERCO",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
     }
    ]
   },
@@ -19592,22 +19858,6 @@
    ]
   },
   {
-   "id": "conseil-magistrature",
-   "name": "Conseil de la magistrature du Québec",
-   "type": "organization",
-   "aliases": [
-    "Conseil de la magistrature"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-25",
-     "headline": "Un ex-juge de Longueuil coupable de fraude",
-     "url": "https://www.journaldemontreal.com/2026/11/24/un-ex-juge-de-longueuil-coupable-de-fraude"
-    }
-   ]
-  },
-  {
    "id": "ceteq",
    "name": "Conseil des entreprises en technologies environnementales du Québec (CETEQ)",
    "type": "organization",
@@ -19803,20 +20053,6 @@
      "date": "2026-11-03",
      "headline": "Départs hâtifs et primes de départ: coup de balai dans la haute fonction publique",
      "url": "https://www.journaldequebec.com/2026/11/03/departs-hatifs-et-primes-de-depart-coup-de-balai-dans-la-haute-fonction-publique"
-    }
-   ]
-  },
-  {
-   "id": "daniel-turp",
-   "name": "Daniel Turp",
-   "type": "person",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-29",
-     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
     }
    ]
   },
@@ -20027,6 +20263,20 @@
    ]
   },
   {
+   "id": "droits-collectifs-quebec",
+   "name": "Droits collectifs Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
    "id": "ebc",
    "name": "EBC",
    "type": "organization",
@@ -20081,6 +20331,20 @@
      "date": "2026-11-01",
      "headline": "Bas-Saint-Laurent – Une base navale dans la ligne de mire",
      "url": "https://www.lapresse.ca/actualites/regional/2026-11-01/bas-saint-laurent/une-base-navale-dans-la-ligne-de-mire.php"
+    }
+   ]
+  },
+  {
+   "id": "edgenda",
+   "name": "Edgenda",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "La SQI épinglée pour avoir favorisé une entreprise en technologies de l’information",
+     "url": "https://ici.radio-canada.ca/article/info/2307555/amp-favoritisme-sqi-edgenda"
     }
    ]
   },
@@ -20489,6 +20753,22 @@
      "date": "2026-12-07",
      "headline": "Les garderies familiales pâtissent elles aussi des défaillances d’un portail mis en place par Québec",
      "url": "https://www.ledevoir.com/actualites/education/1030520/garderies-familiales-patissent-elles-aussi-defaillances-portail-mis-place-quebec"
+    }
+   ]
+  },
+  {
+   "id": "fmsq",
+   "name": "Fédération des médecins spécialistes du Québec",
+   "type": "organization",
+   "aliases": [
+    "FMSQ"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Primes en région : grogne parmi les médecins spécialistes au Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2307502/primes-regions-medecins-specialistes-fmsq-pratique"
     }
    ]
   },
@@ -21411,6 +21691,22 @@
      "date": "2026-11-12",
      "headline": "Des contrats renouvelés au cabinet du maire de Saguenay",
      "url": "https://ici.radio-canada.ca/article/info/2299859/dg-avocat-ville-cabinet-luc-boivin"
+    }
+   ]
+  },
+  {
+   "id": "jean-francois-coude",
+   "name": "Jean-François Coudé",
+   "type": "person",
+   "aliases": [
+    "Coudé"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
     }
    ]
   },
@@ -22356,6 +22652,22 @@
      "date": "2026-11-18",
      "headline": "Intervention mortelle à Salluit : aucune accusation contre les policiers impliqués",
      "url": "https://ici.radio-canada.ca/article/autochtones/2301385/intervention-mortelle-salluit-aucune-accusation-police-nunavik"
+    }
+   ]
+  },
+  {
+   "id": "marc-bilodeau",
+   "name": "Marc Bilodeau",
+   "type": "person",
+   "aliases": [
+    "Bilodeau"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
     }
    ]
   },
@@ -24125,6 +24437,22 @@
      "date": "2026-11-29",
      "headline": "Hôpital Pierre-Boucher – Les vestiaires des employés et la buanderie bientôt aménagés pour accueillir des cliniques",
      "url": "https://www.lapresse.ca/actualites/sante/2026-11-29/hopital-pierre-boucher/les-vestiaires-des-employes-et-la-buanderie-bientot-amenages-pour-accueillir-des-cliniques.php"
+    }
+   ]
+  },
+  {
+   "id": "sante-quebec-outaouais",
+   "name": "Santé Québec Outaouais",
+   "type": "organization",
+   "aliases": [
+    "SQO"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
     }
    ]
   },
@@ -28619,6 +28947,53 @@
    ]
   },
   {
+   "source": "hydro-quebec",
+   "target": "regie-energie",
+   "weight": 8,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Hydro-Québec accusée de vouloir vendre aux enchères l’électricité",
+     "url": "https://ici.radio-canada.ca/nouvelle/2292422/centres-donnees-tarif-electricite-hydro-quebec-encheres"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
+     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Hausse de production | Hydro-Québec manque de jus",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-03/hausse-de-production/hydro-quebec-manque-de-jus.php"
+    },
+    {
+     "date": "2026-11-05",
+     "headline": "Hydro-Québec to sell part of New York power line to Kahnawà:ke",
+     "url": "https://www.cbc.ca/news/canada/montreal/hydro-quebec-to-sell-part-of-new-york-power-line-to-kahnawa-ke-9.7410211"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Équiterre exige un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
+     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Hydro-Québec lance un dernier appel pour les centres de données",
+     "url": "https://www.noovo.info/nouvelles/economie/article/hydro-quebec-lance-un-dernier-appel-pour-les-centres-de-donnees/"
+    }
+   ]
+  },
+  {
    "source": "nemaska-lithium",
    "target": "rio-tinto",
    "weight": 8,
@@ -29055,48 +29430,6 @@
      "date": "2026-12-10",
      "headline": "Il n’y aura pas de BAPE sur le projet de terminal de conteneurs au port de Québec",
      "url": "https://www.ledevoir.com/politique/quebec/1031561/gouvernement-accuse-coucher-devant-federal-dossier-port-quebec"
-    }
-   ]
-  },
-  {
-   "source": "hydro-quebec",
-   "target": "regie-energie",
-   "weight": 7,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Hydro-Québec accusée de vouloir vendre aux enchères l’électricité",
-     "url": "https://ici.radio-canada.ca/nouvelle/2292422/centres-donnees-tarif-electricite-hydro-quebec-encheres"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
-     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Hausse de production | Hydro-Québec manque de jus",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-03/hausse-de-production/hydro-quebec-manque-de-jus.php"
-    },
-    {
-     "date": "2026-11-05",
-     "headline": "Hydro-Québec to sell part of New York power line to Kahnawà:ke",
-     "url": "https://www.cbc.ca/news/canada/montreal/hydro-quebec-to-sell-part-of-new-york-power-line-to-kahnawa-ke-9.7410211"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Équiterre exige un moratoire sur les centres de données",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
-     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
     }
    ]
   },
@@ -31995,6 +32328,33 @@
   },
   {
    "source": "conseil-tresor",
+   "target": "marie-karlynn-laflamme",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
+     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
+     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
+    }
+   ]
+  },
+  {
+   "source": "conseil-tresor",
    "target": "qs",
    "weight": 4,
    "stories": [
@@ -32373,6 +32733,33 @@
   },
   {
    "source": "hydro-quebec",
+   "target": "northvolt",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-11-07",
+     "headline": "Hydro-Québec achète l’ancien terrain de Northvolt",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298943/hydro-quebec-achete-terrain-northvolt"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Documents obtenus par La Presse – Northvolt a failli aboutir au Saguenay",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-01/documents-obtenus-par-la-presse/northvolt-a-failli-aboutir-au-saguenay.php"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Ancien terrain de Northvolt – Hydro-Québec le rachète à moitié prix",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/ancien-terrain-de-northvolt/hydro-quebec-rachete-a-moitie-prix.php"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
    "target": "pq",
    "weight": 4,
    "stories": [
@@ -32503,6 +32890,60 @@
      "date": "2026-11-24",
      "headline": "Le PQ veut interdire aux jeunes l’accès aux réseaux sociaux et prévenir la violence à l'école",
      "url": "https://www.journaldequebec.com/2026/11/24/violence-a-lecole-et-ecrans-le-pq-va-interdire-lacces-des-jeunes-aux-reseaux-sociaux"
+    }
+   ]
+  },
+  {
+   "source": "keel",
+   "target": "marie-claude-bibeau",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-30",
+     "headline": "Critics renew concern over Quebec data centre project as U.S. developer cancels open house",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centre-sherbrooke-u-s-developer-keel-infrastructure-9.7400499"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
+     "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Les élus sherbrookois confirment vouloir imposer un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke"
+    }
+   ]
+  },
+  {
+   "source": "marie-claude-bibeau",
+   "target": "ville-sherbrooke",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-30",
+     "headline": "Critics renew concern over Quebec data centre project as U.S. developer cancels open house",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centre-sherbrooke-u-s-developer-keel-infrastructure-9.7400499"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Équiterre exige un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
+     "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Les élus sherbrookois confirment vouloir imposer un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke"
     }
    ]
   },
@@ -33877,28 +34318,6 @@
    ]
   },
   {
-   "source": "conseil-tresor",
-   "target": "marie-karlynn-laflamme",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
-     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
-     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
-    }
-   ]
-  },
-  {
    "source": "consignaction",
    "target": "karel-menard",
    "weight": 3,
@@ -34581,6 +35000,28 @@
    ]
   },
   {
+   "source": "google",
+   "target": "hydro-quebec",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-12-07",
+     "headline": "Google, other industry actors prepare to face Hydro-Québec in data centres hearing",
+     "url": "https://globalnews.ca/news/12181692/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Hydro-Québec lance un dernier appel pour les centres de données",
+     "url": "https://www.noovo.info/nouvelles/economie/article/hydro-quebec-lance-un-dernier-appel-pour-les-centres-de-donnees/"
+    }
+   ]
+  },
+  {
    "source": "guy-lapointe-fils",
    "target": "soraya-martinez-ferrada",
    "weight": 3,
@@ -34665,28 +35106,6 @@
      "date": "2026-12-04",
      "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
      "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
-    }
-   ]
-  },
-  {
-   "source": "hydro-quebec",
-   "target": "northvolt",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-11-07",
-     "headline": "Hydro-Québec achète l’ancien terrain de Northvolt",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298943/hydro-quebec-achete-terrain-northvolt"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Documents obtenus par La Presse – Northvolt a failli aboutir au Saguenay",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-01/documents-obtenus-par-la-presse/northvolt-a-failli-aboutir-au-saguenay.php"
     }
    ]
   },
@@ -34934,7 +35353,7 @@
   },
   {
    "source": "keel",
-   "target": "marie-claude-bibeau",
+   "target": "ville-sherbrooke",
    "weight": 3,
    "stories": [
     {
@@ -34943,14 +35362,14 @@
      "url": "https://www.cbc.ca/news/canada/montreal/data-centre-sherbrooke-u-s-developer-keel-infrastructure-9.7400499"
     },
     {
-     "date": "2026-11-10",
-     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
-    },
-    {
      "date": "2026-11-24",
      "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
      "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Les élus sherbrookois confirment vouloir imposer un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke"
     }
    ]
   },
@@ -35061,28 +35480,6 @@
      "date": "2026-12-01",
      "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
      "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    }
-   ]
-  },
-  {
-   "source": "marie-claude-bibeau",
-   "target": "ville-sherbrooke",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-10-30",
-     "headline": "Critics renew concern over Quebec data centre project as U.S. developer cancels open house",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centre-sherbrooke-u-s-developer-keel-infrastructure-9.7400499"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Équiterre exige un moratoire sur les centres de données",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
-     "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
     }
    ]
   },
@@ -37764,6 +38161,40 @@
    ]
   },
   {
+   "source": "cegerco",
+   "target": "conseil-tresor",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
+    }
+   ]
+  },
+  {
+   "source": "cegerco",
+   "target": "marie-karlynn-laflamme",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
+    }
+   ]
+  },
+  {
    "source": "cendrix-bouchard",
    "target": "hydro-quebec",
    "weight": 2,
@@ -38610,6 +39041,23 @@
      "date": "2026-12-01",
      "headline": "La consultation sur la performance de l’État lance ses travaux sur le thème de l’alcool",
      "url": "https://www.ledevoir.com/politique/quebec/1028795/consultation-performance-etat-lance-travaux-theme-alcool"
+    }
+   ]
+  },
+  {
+   "source": "conseil-tresor",
+   "target": "sqi",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-22",
+     "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
+     "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
     }
    ]
   },
@@ -39822,18 +40270,18 @@
   },
   {
    "source": "google",
-   "target": "hydro-quebec",
+   "target": "regie-energie",
    "weight": 2,
    "stories": [
-    {
-     "date": "2026-12-07",
-     "headline": "Google, other industry actors prepare to face Hydro-Québec in data centres hearing",
-     "url": "https://globalnews.ca/news/12181692/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/"
-    },
     {
      "date": "2026-12-11",
      "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
      "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Hydro-Québec lance un dernier appel pour les centres de données",
+     "url": "https://www.noovo.info/nouvelles/economie/article/hydro-quebec-lance-un-dernier-appel-pour-les-centres-de-donnees/"
     }
    ]
   },
@@ -40671,23 +41119,6 @@
    ]
   },
   {
-   "source": "keel",
-   "target": "ville-sherbrooke",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-10-30",
-     "headline": "Critics renew concern over Quebec data centre project as U.S. developer cancels open house",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centre-sherbrooke-u-s-developer-keel-infrastructure-9.7400499"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
-     "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
-    }
-   ]
-  },
-  {
    "source": "lawrence-david",
    "target": "marie-claude-sarrazin",
    "weight": 2,
@@ -40990,6 +41421,23 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    }
+   ]
+  },
+  {
+   "source": "marie-karlynn-laflamme",
+   "target": "sqi",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
     }
    ]
   },
@@ -45218,6 +45666,18 @@
   },
   {
    "source": "amp",
+   "target": "edgenda",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "La SQI épinglée pour avoir favorisé une entreprise en technologies de l’information",
+     "url": "https://ici.radio-canada.ca/article/info/2307555/amp-favoritisme-sqi-edgenda"
+    }
+   ]
+  },
+  {
+   "source": "amp",
    "target": "france-elaine-duranceau",
    "weight": 1,
    "stories": [
@@ -45321,6 +45781,18 @@
      "date": "2026-12-09",
      "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
      "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
+    }
+   ]
+  },
+  {
+   "source": "amp",
+   "target": "sqi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "La SQI épinglée pour avoir favorisé une entreprise en technologies de l’information",
+     "url": "https://ici.radio-canada.ca/article/info/2307555/amp-favoritisme-sqi-edgenda"
     }
    ]
   },
@@ -46473,6 +46945,18 @@
      "date": "2026-10-27",
      "headline": "Stade olympique – Travaux d’urgence en raison d’infiltrations",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-26/stade-olympique/travaux-d-urgence-en-raison-d-infiltrations.php"
+    }
+   ]
+  },
+  {
+   "source": "arc",
+   "target": "grc",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "RCMP charge 12 people with fraud and money laundering connected to pandemic-era subsidy program",
+     "url": "https://www.cbc.ca/news/canada/cra-covid-subsidy-wage-program-fraud-12-charged-9.7463208"
     }
    ]
   },
@@ -48009,6 +48493,42 @@
      "date": "2026-10-30",
      "headline": "Aging water infrastructure is stalling housing construction throughout Quebec",
      "url": "https://www.cbc.ca/news/canada/montreal/aging-water-infrastructure-quebec-9.7401831"
+    }
+   ]
+  },
+  {
+   "source": "backbone",
+   "target": "keel",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Les élus sherbrookois confirment vouloir imposer un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke"
+    }
+   ]
+  },
+  {
+   "source": "backbone",
+   "target": "marie-claude-bibeau",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Les élus sherbrookois confirment vouloir imposer un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke"
+    }
+   ]
+  },
+  {
+   "source": "backbone",
+   "target": "ville-sherbrooke",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Les élus sherbrookois confirment vouloir imposer un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke"
     }
    ]
   },
@@ -50126,6 +50646,18 @@
   },
   {
    "source": "camille-pellerin-forget",
+   "target": "marc-bilodeau",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
+    }
+   ]
+  },
+  {
+   "source": "camille-pellerin-forget",
    "target": "marc-tanguay",
    "weight": 1,
    "stories": [
@@ -50133,6 +50665,18 @@
      "date": "2026-12-08",
      "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
      "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
+    }
+   ]
+  },
+  {
+   "source": "camille-pellerin-forget",
+   "target": "marie-karlynn-laflamme",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
     }
    ]
   },
@@ -50253,6 +50797,30 @@
      "date": "2026-12-06",
      "headline": "Voies de fait sur un ado en ressource intermédiaire : les réactions fusent",
      "url": "https://ici.radio-canada.ca/article/info/2305292/violence-dpj-sante-quebec-lac-saint-jean-plainte-police"
+    }
+   ]
+  },
+  {
+   "source": "camille-pellerin-forget",
+   "target": "sante-quebec-outaouais",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
+    }
+   ]
+  },
+  {
+   "source": "camille-pellerin-forget",
+   "target": "sqi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
     }
    ]
   },
@@ -51914,25 +52482,13 @@
   },
   {
    "source": "cegerco",
-   "target": "conseil-tresor",
+   "target": "jean-francois-coude",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    }
-   ]
-  },
-  {
-   "source": "cegerco",
-   "target": "marie-karlynn-laflamme",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
     }
    ]
   },
@@ -51945,6 +52501,18 @@
      "date": "2026-11-10",
      "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
      "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    }
+   ]
+  },
+  {
+   "source": "cegerco",
+   "target": "sqi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
     }
    ]
   },
@@ -54494,6 +55062,18 @@
   },
   {
    "source": "conseil-magistrature",
+   "target": "daniel-turp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
+   "source": "conseil-magistrature",
    "target": "dannie-leblanc",
    "weight": 1,
    "stories": [
@@ -54506,6 +55086,18 @@
   },
   {
    "source": "conseil-magistrature",
+   "target": "droits-collectifs-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
+   "source": "conseil-magistrature",
    "target": "jean-herbert",
    "weight": 1,
    "stories": [
@@ -54513,6 +55105,42 @@
      "date": "2026-11-25",
      "headline": "Un ex-juge de Longueuil coupable de fraude",
      "url": "https://www.journaldemontreal.com/2026/11/24/un-ex-juge-de-longueuil-coupable-de-fraude"
+    }
+   ]
+  },
+  {
+   "source": "conseil-magistrature",
+   "target": "marie-claude-sarrazin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
+   "source": "conseil-magistrature",
+   "target": "simon-jolin-barrette",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
+   "source": "conseil-magistrature",
+   "target": "sylvain-lussier",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
     }
    ]
   },
@@ -54753,6 +55381,18 @@
      "date": "2026-11-22",
      "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
      "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
+    }
+   ]
+  },
+  {
+   "source": "conseil-tresor",
+   "target": "jean-francois-coude",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
     }
    ]
   },
@@ -55041,18 +55681,6 @@
      "date": "2026-11-02",
      "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
      "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
-    }
-   ]
-  },
-  {
-   "source": "conseil-tresor",
-   "target": "sqi",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-22",
-     "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
-     "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
     }
    ]
   },
@@ -57362,6 +57990,18 @@
   },
   {
    "source": "daniel-turp",
+   "target": "droits-collectifs-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
+   "source": "daniel-turp",
    "target": "marie-anne-alepin",
    "weight": 1,
    "stories": [
@@ -57374,6 +58014,30 @@
   },
   {
    "source": "daniel-turp",
+   "target": "marie-claude-sarrazin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
+   "source": "daniel-turp",
+   "target": "simon-jolin-barrette",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
+   "source": "daniel-turp",
    "target": "ssjb-montreal",
    "weight": 1,
    "stories": [
@@ -57381,6 +58045,18 @@
      "date": "2026-11-29",
      "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
      "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
+   "source": "daniel-turp",
+   "target": "sylvain-lussier",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
     }
    ]
   },
@@ -58417,6 +59093,42 @@
    ]
   },
   {
+   "source": "droits-collectifs-quebec",
+   "target": "marie-claude-sarrazin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
+   "source": "droits-collectifs-quebec",
+   "target": "simon-jolin-barrette",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
+   "source": "droits-collectifs-quebec",
+   "target": "sylvain-lussier",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
    "source": "ebc",
    "target": "suez",
    "weight": 1,
@@ -58605,6 +59317,18 @@
      "date": "2026-11-12",
      "headline": "Quatre parcs éoliens n’entreront pas en service le 1er décembre comme prévu",
      "url": "https://www.ledevoir.com/actualites/environnement/1024211/quatre-parcs-eoliens-entreront-pas-service-1er-decembre-comme-prevu"
+    }
+   ]
+  },
+  {
+   "source": "edgenda",
+   "target": "sqi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "La SQI épinglée pour avoir favorisé une entreprise en technologies de l’information",
+     "url": "https://ici.radio-canada.ca/article/info/2307555/amp-favoritisme-sqi-edgenda"
     }
    ]
   },
@@ -62905,18 +63629,6 @@
    ]
   },
   {
-   "source": "google",
-   "target": "regie-energie",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-11",
-     "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
-    }
-   ]
-  },
-  {
    "source": "gouv-canada",
    "target": "jean-simard",
    "weight": 1,
@@ -65805,6 +66517,30 @@
      "date": "2026-11-12",
      "headline": "Des contrats renouvelés au cabinet du maire de Saguenay",
      "url": "https://ici.radio-canada.ca/article/info/2299859/dg-avocat-ville-cabinet-luc-boivin"
+    }
+   ]
+  },
+  {
+   "source": "jean-francois-coude",
+   "target": "marie-karlynn-laflamme",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
+    }
+   ]
+  },
+  {
+   "source": "jean-francois-coude",
+   "target": "sqi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
     }
    ]
   },
@@ -68821,6 +69557,42 @@
    ]
   },
   {
+   "source": "marc-bilodeau",
+   "target": "marie-karlynn-laflamme",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
+    }
+   ]
+  },
+  {
+   "source": "marc-bilodeau",
+   "target": "sante-quebec-outaouais",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
+    }
+   ]
+  },
+  {
+   "source": "marc-bilodeau",
+   "target": "sqi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
+    }
+   ]
+  },
+  {
    "source": "marc-fortin",
    "target": "rqra",
    "weight": 1,
@@ -69110,6 +69882,18 @@
   },
   {
    "source": "marie-claude-sarrazin",
+   "target": "simon-jolin-barrette",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
+   "source": "marie-claude-sarrazin",
    "target": "spgq",
    "weight": 1,
    "stories": [
@@ -69117,6 +69901,18 @@
      "date": "2026-12-02",
      "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
      "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
+    }
+   ]
+  },
+  {
+   "source": "marie-claude-sarrazin",
+   "target": "sylvain-lussier",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
     }
    ]
   },
@@ -69249,6 +70045,18 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    }
+   ]
+  },
+  {
+   "source": "marie-karlynn-laflamme",
+   "target": "sante-quebec-outaouais",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
     }
    ]
   },
@@ -74533,6 +75341,18 @@
    ]
   },
   {
+   "source": "sante-quebec-outaouais",
+   "target": "sqi",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
+    }
+   ]
+  },
+  {
    "source": "saq",
    "target": "semb-saq",
    "weight": 1,
@@ -74817,6 +75637,18 @@
      "date": "2026-10-27",
      "headline": "Crise de l’itinérance à Montréal – « Ça ressemble à des bidonvilles »",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-27/crise-de-l-itinerance-a-montreal/ca-ressemble-a-des-bidonvilles.php"
+    }
+   ]
+  },
+  {
+   "source": "simon-jolin-barrette",
+   "target": "sylvain-lussier",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
     }
    ]
   },
