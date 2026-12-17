@@ -36,7 +36,8 @@ FR_MONTHS = ["janvier","février","mars","avril","mai","juin","juillet","août",
 EN_MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 
 # Per-day topic tags (only when clearly applicable): it-digital, crown-corporations, procurement
-TAGS = {"2026-12-16": ["it-digital", "crown-corporations", "procurement"],
+TAGS = {"2026-12-17": ["crown-corporations"],
+        "2026-12-16": ["it-digital", "crown-corporations", "procurement"],
         "2026-12-15": ["procurement"],
         "2026-12-14": ["it-digital", "crown-corporations"],
         "2026-12-13": ["crown-corporations"],
@@ -95,6 +96,7 @@ TAGS = {"2026-12-16": ["it-digital", "crown-corporations", "procurement"],
         "2026-12-10": ["it-digital", "crown-corporations"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
+ "2026-12-17": ("Investissement Québec se prépare à des compressions; Rio Tinto se distancie de Nemaska Lithium; le ministère de la Santé rate la majorité de ses cibles; retraite anticipée pour des cadres; budget de Montréal adopté.", "Investissement Québec braces for cuts; Rio Tinto distances itself from Nemaska Lithium; the Health Ministry misses most of its targets; early retirement for managers; Montreal’s budget adopted."),
  "2026-12-16": ("L’AMP ordonne à la SQI de résilier un contrat en TI pour favoritisme; Hydro-Québec rachète l’ancien terrain de Northvolt à moitié prix; l’hôpital de l’Outaouais retardé de deux ans.", "The AMP orders the SQI to terminate an IT contract over favouritism; Hydro-Québec buys the former Northvolt land at half price; the Outaouais hospital is delayed by two years."),
  "2026-12-15": ("L’inspecteur général de Montréal recommande de bannir une firme des contrats pour trois ans; l’urgence de Jonquière retardée d’au plus un an; une commission presse Montréal de mieux contrôler ses dépenses.", "Montreal’s inspector general recommends a three-year contract ban for a firm; the Jonquière ER delayed by one year at most; a committee urges Montreal to better control spending."),
  "2026-12-14": ("Une analyse confidentielle recense 12 projets informatiques à risque de l’État, dont la moitié à Santé Québec; fraude présumée envers Roulez-Vert; Montréal abandonne son programme d’acquisition de milieux naturels.", "A confidential analysis lists 12 high-risk government IT projects, half of them at Santé Québec; alleged fraud against Roulez-Vert; Montreal drops its natural areas acquisition program."),

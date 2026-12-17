@@ -4820,6 +4820,54 @@
    "name": "Droits collectifs Québec",
    "type": "organization",
    "aliases": []
+  },
+  "michel-leblanc-plq": {
+   "name": "Michel Leblanc",
+   "type": "person",
+   "aliases": [
+    "Leblanc"
+   ]
+  },
+  "eurocan-lng": {
+   "name": "EuroCan LNG",
+   "type": "organization",
+   "aliases": []
+  },
+  "tc-energie": {
+   "name": "TC Énergie",
+   "type": "organization",
+   "aliases": [
+    "TC Energy"
+   ]
+  },
+  "damien-dufour": {
+   "name": "Damien Dufour",
+   "type": "person",
+   "aliases": []
+  },
+  "robert-gagne": {
+   "name": "Robert Gagné",
+   "type": "person",
+   "aliases": [
+    "Gagné"
+   ]
+  },
+  "luis-miranda": {
+   "name": "Luis Miranda",
+   "type": "person",
+   "aliases": []
+  },
+  "nancy-blanchette": {
+   "name": "Nancy Blanchette",
+   "type": "person",
+   "aliases": []
+  },
+  "fmoq": {
+   "name": "Fédération des médecins omnipraticiens du Québec",
+   "type": "organization",
+   "aliases": [
+    "FMOQ"
+   ]
   }
  },
  "stories": [
@@ -11509,6 +11557,131 @@
    "entities": [
     "grc",
     "arc"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/2026-12-17/investissement-quebec/le-couperet-se-prepare-a-tomber.php",
+   "entities": [
+    "investissement-quebec",
+    "fde",
+    "nicolas-marceau",
+    "michel-leblanc-plq",
+    "pspp"
+   ],
+   "dossiers": [
+    "forgivable-loans"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/entreprises/2026-12-16/deuxieme-trimestre/le-resultat-net-de-loto-quebec-grimpe-a-398-millions.php",
+   "entities": [
+    "loto-quebec"
+   ],
+   "dossiers": [
+    "loto-quebec"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php",
+   "entities": [
+    "nemaska-lithium",
+    "rio-tinto",
+    "stephane-paquet",
+    "pspp"
+   ],
+   "dossiers": [
+    "nemaska-lithium"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307983/google-regie-energie-centre-donnees",
+   "entities": [
+    "google",
+    "hydro-quebec",
+    "regie-energie"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307994/gaz-naturel-liquefie-usine-becancour",
+   "entities": [
+    "eurocan-lng",
+    "tc-energie",
+    "spipb",
+    "donald-olivier",
+    "damien-dufour"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/politique/2026-12-17/fonction-publique-quebecoise/retraite-anticipee-pour-des-cadres-a-partir-de-juin.php",
+   "entities": [
+    "alain-therrien",
+    "conseil-tresor",
+    "pq"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.ledevoir.com/politique/quebec/1032920/va-couter-argent-rendre-etat-plus-efficace-previent-expert",
+   "entities": [
+    "robert-gagne",
+    "acq-construction",
+    "sebastien-dastous",
+    "pq"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/montreal/anne-nguyen-parti-quebecois-harvard-resume-9.7464704",
+   "entities": [
+    "pspp",
+    "pq",
+    "caq",
+    "maite-blanchette-vezina"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote",
+   "entities": [
+    "soraya-martinez-ferrada",
+    "ensemble-montreal",
+    "projet-montreal",
+    "ericka-alneus",
+    "caroline-braun",
+    "chantal-gagnon",
+    "luis-miranda",
+    "nancy-blanchette"
+   ],
+   "dossiers": [
+    "montreal-budget-2027"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2307944/consignaction-report-reseau-lieux-retour",
+   "entities": [
+    "consignaction",
+    "pq"
+   ],
+   "dossiers": [
+    "deposit-system"
+   ]
+  },
+  {
+   "match": "https://www.ledevoir.com/politique/quebec/1033064/ministere-sante-echoue-atteindre-majorite-cibles",
+   "entities": [
+    "msss",
+    "fmoq"
    ],
    "dossiers": []
   }
