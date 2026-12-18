@@ -4868,6 +4868,28 @@
    "aliases": [
     "FMOQ"
    ]
+  },
+  "ville-saint-pie": {
+   "name": "Ville de Saint-Pie",
+   "type": "organization",
+   "aliases": [
+    "Saint-Pie"
+   ]
+  },
+  "copilotqc": {
+   "name": "CopilotQC",
+   "type": "organization",
+   "aliases": []
+  },
+  "airbnb": {
+   "name": "Airbnb",
+   "type": "organization",
+   "aliases": []
+  },
+  "vrbo": {
+   "name": "Vrbo",
+   "type": "organization",
+   "aliases": []
   }
  },
  "stories": [
@@ -11684,6 +11706,100 @@
     "fmoq"
    ],
    "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon",
+   "entities": [
+    "pspp",
+    "anne-nguyen"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq",
+   "entities": [
+    "pq",
+    "plq",
+    "stephan-fogaing",
+    "affine-lwalalika",
+    "cour-du-quebec",
+    "cour-appel-quebec"
+   ],
+   "dossiers": [
+    "recounts-2026"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/2026-12-17/airbnb-et-vrbo/selon-l-ia-le-tiers-des-logements-sont-non-conformes-a-montreal.php",
+   "entities": [
+    "copilotqc",
+    "airbnb",
+    "vrbo"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-18/les-controles-routiers-aleatoires-favorisent-le-profilage-racial-confirme-la-cour-supreme.php",
+   "entities": [
+    "cour-supreme-canada"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/sante/2026-12-18/nouvel-assistant-ia-au-811/sante-quebec-vise-trois-appels-par-heure-par-infirmiere.php",
+   "entities": [
+    "sante-quebec"
+   ],
+   "dossiers": [
+    "sante-quebec"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/entreprises/2026-12-17/entente-sur-la-bienergie-entre-hydro-quebec-et-energir/des-resultats-mediocres-et-un-cout-eleve.php",
+   "entities": [
+    "hydro-quebec",
+    "energir"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/2026-12-17/chaudiere-appalaches/un-autre-projet-eolien-en-terres-agricoles-compromis.php",
+   "entities": [
+    "cptaq",
+    "hydro-quebec"
+   ],
+   "dossiers": [
+    "hydro-quebec"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/politique/2026-12-17/commission-d-astous/plus-de-gros-bon-sens-dans-la-construction.php",
+   "entities": [
+    "cegq"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.cbc.ca/news/canada/montreal/quebec-caps-tuition-fee-increases-3-per-cent-9.7465987",
+   "entities": [],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.ctvnews.ca/montreal/article/this-quebec-town-is-raising-property-taxes-by-18/",
+   "entities": [
+    "ville-saint-pie"
+   ],
+   "dossiers": [
+    "municipal-budgets-2027"
+   ]
   }
  ]
 }

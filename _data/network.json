@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T15:28:26Z",
+ "generated": "2026-12-18T15:33:16Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 573,
+ "story_count": 583,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -6122,6 +6122,89 @@
      ]
     }
    ]
+  },
+  "2026-12-18": {
+   "post": "/2026/12/18/digest/",
+   "stories": [
+    {
+     "headline": "Paul St-Pierre Plamondon suspend Anne Nguyen de ses fonctions de ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon",
+     "entities": [
+      "anne-nguyen",
+      "pspp"
+     ]
+    },
+    {
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq",
+     "entities": [
+      "affine-lwalalika",
+      "cour-appel-quebec",
+      "cour-du-quebec",
+      "plq",
+      "pq",
+      "stephan-fogaing"
+     ]
+    },
+    {
+     "headline": "Airbnb et Vrbo – Selon l’IA, le tiers des logements sont non conformes à Montréal",
+     "url": "https://www.lapresse.ca/affaires/2026-12-17/airbnb-et-vrbo/selon-l-ia-le-tiers-des-logements-sont-non-conformes-a-montreal.php",
+     "entities": [
+      "airbnb",
+      "copilotqc",
+      "vrbo"
+     ]
+    },
+    {
+     "headline": "Les contrôles routiers aléatoires favorisent le profilage racial, confirme la Cour suprême",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-18/les-controles-routiers-aleatoires-favorisent-le-profilage-racial-confirme-la-cour-supreme.php",
+     "entities": [
+      "cour-supreme-canada"
+     ]
+    },
+    {
+     "headline": "Nouvel assistant IA au 811 – Santé Québec vise trois appels par heure par infirmière",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-12-18/nouvel-assistant-ia-au-811/sante-quebec-vise-trois-appels-par-heure-par-infirmiere.php",
+     "entities": [
+      "sante-quebec"
+     ]
+    },
+    {
+     "headline": "Entente sur la biénergie entre Hydro-Québec et Énergir – Des résultats médiocres et un coût élevé",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-17/entente-sur-la-bienergie-entre-hydro-quebec-et-energir/des-resultats-mediocres-et-un-cout-eleve.php",
+     "entities": [
+      "energir",
+      "hydro-quebec"
+     ]
+    },
+    {
+     "headline": "Chaudière-Appalaches – Un autre projet éolien en terres agricoles compromis",
+     "url": "https://www.lapresse.ca/affaires/2026-12-17/chaudiere-appalaches/un-autre-projet-eolien-en-terres-agricoles-compromis.php",
+     "entities": [
+      "cptaq",
+      "hydro-quebec"
+     ]
+    },
+    {
+     "headline": "Commission D’Astous – Plus de « gros bon sens » dans la construction",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-17/commission-d-astous/plus-de-gros-bon-sens-dans-la-construction.php",
+     "entities": [
+      "cegq"
+     ]
+    },
+    {
+     "headline": "Quebec caps tuition fee increases at 3% for another year",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-caps-tuition-fee-increases-3-per-cent-9.7465987",
+     "entities": []
+    },
+    {
+     "headline": "This Quebec town is raising property taxes by 18%",
+     "url": "https://www.ctvnews.ca/montreal/article/this-quebec-town-is-raising-property-taxes-by-18/",
+     "entities": [
+      "ville-saint-pie"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -6133,7 +6216,7 @@
     "PSPP",
     "St-Pierre Plamondon"
    ],
-   "mentions": 128,
+   "mentions": 129,
    "stories": [
     {
      "date": "2026-10-21",
@@ -6774,6 +6857,11 @@
      "date": "2026-12-17",
      "headline": "Quebec minister says allegations she embellished her résumé are a smear campaign",
      "url": "https://www.cbc.ca/news/canada/montreal/anne-nguyen-parti-quebecois-harvard-resume-9.7464704"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Paul St-Pierre Plamondon suspend Anne Nguyen de ses fonctions de ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon"
     }
    ]
   },
@@ -6786,7 +6874,7 @@
     "Parti québécois",
     "péquiste"
    ],
-   "mentions": 89,
+   "mentions": 90,
    "stories": [
     {
      "date": "2026-10-21",
@@ -7232,6 +7320,11 @@
      "date": "2026-12-17",
      "headline": "Consignaction : Québec repousse l’échéance pour atteindre 400 lieux de retour",
      "url": "https://ici.radio-canada.ca/article/info/2307944/consignaction-report-reseau-lieux-retour"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
     }
    ]
   },
@@ -7242,7 +7335,7 @@
    "aliases": [
     "HQ"
    ],
-   "mentions": 60,
+   "mentions": 62,
    "stories": [
     {
      "date": "2026-10-21",
@@ -7543,6 +7636,16 @@
      "date": "2026-12-17",
      "headline": "Google demande à la Régie de rejeter la hausse des tarifs pour les centres de données",
      "url": "https://ici.radio-canada.ca/article/info/2307983/google-regie-energie-centre-donnees"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Entente sur la biénergie entre Hydro-Québec et Énergir – Des résultats médiocres et un coût élevé",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-17/entente-sur-la-bienergie-entre-hydro-quebec-et-energir/des-resultats-mediocres-et-un-cout-eleve.php"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Chaudière-Appalaches – Un autre projet éolien en terres agricoles compromis",
+     "url": "https://www.lapresse.ca/affaires/2026-12-17/chaudiere-appalaches/un-autre-projet-eolien-en-terres-agricoles-compromis.php"
     }
    ]
   },
@@ -7551,7 +7654,7 @@
    "name": "Santé Québec",
    "type": "organization",
    "aliases": [],
-   "mentions": 44,
+   "mentions": 45,
    "stories": [
     {
      "date": "2026-10-21",
@@ -7772,6 +7875,11 @@
      "date": "2026-12-14",
      "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
      "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Nouvel assistant IA au 811 – Santé Québec vise trois appels par heure par infirmière",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-12-18/nouvel-assistant-ia-au-811/sante-quebec-vise-trois-appels-par-heure-par-infirmiere.php"
     }
    ]
   },
@@ -8938,6 +9046,149 @@
    ]
   },
   {
+   "id": "plq",
+   "name": "Parti libéral du Québec",
+   "type": "organization",
+   "aliases": [
+    "PLQ",
+    "Quebec Liberal Party",
+    "libéraux"
+   ],
+   "mentions": 26,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
+     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
+    },
+    {
+     "date": "2026-10-23",
+     "headline": "« Le PQ semble très mêlé » : l’ajout possible d’un 2e représentant pour Québec critiqué",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295044/nicolas-girard-pq-quebec-region"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Cabinet fantôme libéral : Charles Milliard choisit l’expérience pour affronter le PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295224/parti-liberal-charles-milliard-cabinet-fantome"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Analyse, Le premier discours de PSPP au Salon bleu cause des maux de tête",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296016/discours-ouverture-pspp-assemblee-nationale-constitution-quebec"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Caucus présessionnel du Parti libéral – Milliard critique les premières semaines au pouvoir du PQ",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-13/caucus-presessionnel-du-parti-liberal/milliard-critique-les-premieres-semaines-au-pouvoir-du-pq.php"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Reconnaissance de Québec solidaire : rien n’a été déterminé, dit le PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2300353/quebec-solidaire-parti-reconnu-parlement"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Hôtel-Dieu de Lévis : l’abolition de postes aux soins palliatifs crée des remous",
+     "url": "https://ici.radio-canada.ca/article/info/2300494/hotel-dieux-levis-abolition-soins-palliatifs-remous"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "La CAQ appuie la demande de reconnaissance de QS comme groupe parlementaire",
+     "url": "https://ici.radio-canada.ca/article/info/2301179/caq-appuie-reconnaissance-qs-groupe-parlementaire-politique"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "Québec solidaire n’a pas encore obtenu son statut de groupe parlementaire reconnu",
+     "url": "https://ici.radio-canada.ca/article/info/2302220/quebec-solidaire-statut-groupe-parlementaire"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "Le PQ va de l’avant avec la loi 101 au cégep, même sans appuis chez les partis d’opposition",
+     "url": "https://www.tvanouvelles.ca/2026/11/21/le-pq-va-de-lavant-avec-la-loi-101-au-cegep-meme-sans-appuis-chez-les-partis-dopposition"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "Les libéraux lancent un comité de travail en vue du Sommet sur l’itinérance",
+     "url": "https://www.ledevoir.com/politique/quebec/1026860/liberaux-lancent-comite-travail-vue-sommet-itinerance"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
+     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
+     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Ratés de Consignaction : la PDG de Recyc-Québec limogée",
+     "url": "https://ici.radio-canada.ca/article/info/2306213/recyc-quebec-consignaction-martin-letourneau"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Consignaction : le projet d’usine à Sorel-Tracy mis à l’arrêt",
+     "url": "https://ici.radio-canada.ca/article/info/2306548/consignaction-sorel-tracy-usine-projet-pause"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Déficit zéro : le PQ repousse sa cible d’un an en raison de la « mégadéduction » d’Ottawa",
+     "url": "https://ici.radio-canada.ca/article/info/2306351/mise-jour-economique-pq-marceau"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Québec propose de déroger de nouveau aux chartes pour protéger les lois sur le français",
+     "url": "https://www.ledevoir.com/politique/quebec/1031684/quebec-propose-deroger-nouveau-chartes-proteger-lois-francais"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
+     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    }
+   ]
+  },
+  {
    "id": "nicolas-marceau",
    "name": "Nicolas Marceau",
    "type": "person",
@@ -9070,144 +9321,6 @@
      "date": "2026-12-17",
      "headline": "Investissement Québec – Le couperet se prépare à tomber",
      "url": "https://www.lapresse.ca/affaires/2026-12-17/investissement-quebec/le-couperet-se-prepare-a-tomber.php"
-    }
-   ]
-  },
-  {
-   "id": "plq",
-   "name": "Parti libéral du Québec",
-   "type": "organization",
-   "aliases": [
-    "PLQ",
-    "Quebec Liberal Party",
-    "libéraux"
-   ],
-   "mentions": 25,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
-     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
-    },
-    {
-     "date": "2026-10-23",
-     "headline": "« Le PQ semble très mêlé » : l’ajout possible d’un 2e représentant pour Québec critiqué",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295044/nicolas-girard-pq-quebec-region"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Cabinet fantôme libéral : Charles Milliard choisit l’expérience pour affronter le PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295224/parti-liberal-charles-milliard-cabinet-fantome"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Analyse, Le premier discours de PSPP au Salon bleu cause des maux de tête",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296016/discours-ouverture-pspp-assemblee-nationale-constitution-quebec"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Caucus présessionnel du Parti libéral – Milliard critique les premières semaines au pouvoir du PQ",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-13/caucus-presessionnel-du-parti-liberal/milliard-critique-les-premieres-semaines-au-pouvoir-du-pq.php"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Reconnaissance de Québec solidaire : rien n’a été déterminé, dit le PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2300353/quebec-solidaire-parti-reconnu-parlement"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Hôtel-Dieu de Lévis : l’abolition de postes aux soins palliatifs crée des remous",
-     "url": "https://ici.radio-canada.ca/article/info/2300494/hotel-dieux-levis-abolition-soins-palliatifs-remous"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "La CAQ appuie la demande de reconnaissance de QS comme groupe parlementaire",
-     "url": "https://ici.radio-canada.ca/article/info/2301179/caq-appuie-reconnaissance-qs-groupe-parlementaire-politique"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "Québec solidaire n’a pas encore obtenu son statut de groupe parlementaire reconnu",
-     "url": "https://ici.radio-canada.ca/article/info/2302220/quebec-solidaire-statut-groupe-parlementaire"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "Le PQ va de l’avant avec la loi 101 au cégep, même sans appuis chez les partis d’opposition",
-     "url": "https://www.tvanouvelles.ca/2026/11/21/le-pq-va-de-lavant-avec-la-loi-101-au-cegep-meme-sans-appuis-chez-les-partis-dopposition"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Les libéraux lancent un comité de travail en vue du Sommet sur l’itinérance",
-     "url": "https://www.ledevoir.com/politique/quebec/1026860/liberaux-lancent-comite-travail-vue-sommet-itinerance"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
-     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
-     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Ratés de Consignaction : la PDG de Recyc-Québec limogée",
-     "url": "https://ici.radio-canada.ca/article/info/2306213/recyc-quebec-consignaction-martin-letourneau"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Consignaction : le projet d’usine à Sorel-Tracy mis à l’arrêt",
-     "url": "https://ici.radio-canada.ca/article/info/2306548/consignaction-sorel-tracy-usine-projet-pause"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Déficit zéro : le PQ repousse sa cible d’un an en raison de la « mégadéduction » d’Ottawa",
-     "url": "https://ici.radio-canada.ca/article/info/2306351/mise-jour-economique-pq-marceau"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Québec propose de déroger de nouveau aux chartes pour protéger les lois sur le français",
-     "url": "https://www.ledevoir.com/politique/quebec/1031684/quebec-propose-deroger-nouveau-chartes-proteger-lois-francais"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
-     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
     }
    ]
   },
@@ -11123,6 +11236,73 @@
    ]
   },
   {
+   "id": "cour-appel-quebec",
+   "name": "Cour d’appel du Québec",
+   "type": "organization",
+   "aliases": [
+    "Cour d’appel",
+    "Court of Appeal"
+   ],
+   "mentions": 11,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
+     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    }
+   ]
+  },
+  {
    "id": "melccfp",
    "name": "Ministère de l’Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs",
    "type": "organization",
@@ -11252,68 +11432,6 @@
      "date": "2026-12-17",
      "headline": "Filière batterie québécoise – Rio Tinto se distancie de Nemaska Lithium",
      "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php"
-    }
-   ]
-  },
-  {
-   "id": "cour-appel-quebec",
-   "name": "Cour d’appel du Québec",
-   "type": "organization",
-   "aliases": [
-    "Cour d’appel",
-    "Court of Appeal"
-   ],
-   "mentions": 10,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
-     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
-     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
     }
    ]
   },
@@ -12630,6 +12748,97 @@
    ]
   },
   {
+   "id": "affine-lwalalika",
+   "name": "Affine Lwalalika",
+   "type": "person",
+   "aliases": [],
+   "mentions": 7,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
+     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
+     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    }
+   ]
+  },
+  {
+   "id": "cour-supreme-canada",
+   "name": "Cour suprême du Canada",
+   "type": "organization",
+   "aliases": [
+    "Cour suprême",
+    "Supreme Court"
+   ],
+   "mentions": 7,
+   "stories": [
+    {
+     "date": "2026-11-18",
+     "headline": "Contestation de la loi 21 : Ottawa a déboursé environ 3,45 millions $ en frais juridiques",
+     "url": "https://ici.radio-canada.ca/article/info/2301280/loi-21-laicite-contestation-frais-canada"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "Loi sur la laïcité de l’État : la Cour suprême rendra son jugement vendredi prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2302128/loi-21-jugement-cour-supreme"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Les contrôles routiers aléatoires favorisent le profilage racial, confirme la Cour suprême",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-18/les-controles-routiers-aleatoires-favorisent-le-profilage-racial-confirme-la-cour-supreme.php"
+    }
+   ]
+  },
+  {
    "id": "lawrence-david",
    "name": "Lawrence David",
    "type": "person",
@@ -12765,6 +12974,50 @@
      "date": "2026-11-08",
      "headline": "Monarchie : plutôt que l’abolition, la « démonarchisation » progressive?",
      "url": "https://ici.radio-canada.ca/nouvelle/2299108/demonarchisation-quebec-monarchie-canada"
+    }
+   ]
+  },
+  {
+   "id": "stephan-fogaing",
+   "name": "Stephan Fogaing",
+   "type": "person",
+   "aliases": [],
+   "mentions": 7,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
+     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
+     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
     }
    ]
   },
@@ -12908,45 +13161,6 @@
    ]
   },
   {
-   "id": "affine-lwalalika",
-   "name": "Affine Lwalalika",
-   "type": "person",
-   "aliases": [],
-   "mentions": 6,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
-     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
-     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
-    }
-   ]
-  },
-  {
    "id": "alexandre-leduc",
    "name": "Alexandre Leduc",
    "type": "person",
@@ -13023,6 +13237,45 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    }
+   ]
+  },
+  {
+   "id": "anne-nguyen",
+   "name": "Anne Nguyen",
+   "type": "person",
+   "aliases": [],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: dossiers chauds, gros mandats et diverses missions de l'État",
+     "url": "https://www.journaldemontreal.com/2026/10/24/decouvrez-les-forces-les-parcours-et-les-defis-des-22-ministres-appeles-a-gouverner-le-quebec"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
+     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
+     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Paul St-Pierre Plamondon suspend Anne Nguyen de ses fonctions de ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon"
     }
    ]
   },
@@ -13107,44 +13360,44 @@
    ]
   },
   {
-   "id": "cour-supreme-canada",
-   "name": "Cour suprême du Canada",
+   "id": "cptaq",
+   "name": "Commission de protection du territoire agricole du Québec",
    "type": "organization",
    "aliases": [
-    "Cour suprême",
-    "Supreme Court"
+    "Commission de la protection du territoire agricole",
+    "CPTAQ"
    ],
    "mentions": 6,
    "stories": [
     {
-     "date": "2026-11-18",
-     "headline": "Contestation de la loi 21 : Ottawa a déboursé environ 3,45 millions $ en frais juridiques",
-     "url": "https://ici.radio-canada.ca/article/info/2301280/loi-21-laicite-contestation-frais-canada"
+     "date": "2026-11-25",
+     "headline": "Réseau électrique en zone agricole – Hydro-Québec et l’UPA s’entendent",
+     "url": "https://www.lapresse.ca/affaires/2026-11-25/reseau-electrique-en-zone-agricole/hydro-quebec-et-l-upa-s-entendent.php"
     },
     {
-     "date": "2026-11-21",
-     "headline": "Loi sur la laïcité de l’État : la Cour suprême rendra son jugement vendredi prochain",
-     "url": "https://ici.radio-canada.ca/article/info/2302128/loi-21-jugement-cour-supreme"
+     "date": "2026-12-01",
+     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
+     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
     },
     {
-     "date": "2026-11-27",
-     "headline": "La Cour suprême valide la presque totalité de la Loi sur la laïcité de l’État du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2303429/loi-21-cour-supreme-jugement"
+     "date": "2026-12-02",
+     "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
     },
     {
-     "date": "2026-11-28",
-     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
-     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
     },
     {
      "date": "2026-12-13",
-     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
-     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
     },
     {
-     "date": "2026-12-14",
-     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
-     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
+     "date": "2026-12-18",
+     "headline": "Chaudière-Appalaches – Un autre projet éolien en terres agricoles compromis",
+     "url": "https://www.lapresse.ca/affaires/2026-12-17/chaudiere-appalaches/un-autre-projet-eolien-en-terres-agricoles-compromis.php"
     }
    ]
   },
@@ -13643,45 +13896,6 @@
    ]
   },
   {
-   "id": "stephan-fogaing",
-   "name": "Stephan Fogaing",
-   "type": "person",
-   "aliases": [],
-   "mentions": 6,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
-     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
-     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
-    }
-   ]
-  },
-  {
    "id": "tes-canada",
    "name": "TES Canada",
    "type": "organization",
@@ -13803,40 +14017,6 @@
    ]
   },
   {
-   "id": "anne-nguyen",
-   "name": "Anne Nguyen",
-   "type": "person",
-   "aliases": [],
-   "mentions": 5,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: dossiers chauds, gros mandats et diverses missions de l'État",
-     "url": "https://www.journaldemontreal.com/2026/10/24/decouvrez-les-forces-les-parcours-et-les-defis-des-22-ministres-appeles-a-gouverner-le-quebec"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
-     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
-     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
-    }
-   ]
-  },
-  {
    "id": "amp",
    "name": "Autorité des marchés publics",
    "type": "organization",
@@ -13944,39 +14124,36 @@
    ]
   },
   {
-   "id": "cptaq",
-   "name": "Commission de protection du territoire agricole du Québec",
+   "id": "cour-du-quebec",
+   "name": "Cour du Québec",
    "type": "organization",
-   "aliases": [
-    "Commission de la protection du territoire agricole",
-    "CPTAQ"
-   ],
+   "aliases": [],
    "mentions": 5,
    "stories": [
     {
-     "date": "2026-11-25",
-     "headline": "Réseau électrique en zone agricole – Hydro-Québec et l’UPA s’entendent",
-     "url": "https://www.lapresse.ca/affaires/2026-11-25/reseau-electrique-en-zone-agricole/hydro-quebec-et-l-upa-s-entendent.php"
+     "date": "2026-10-23",
+     "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
     },
     {
-     "date": "2026-12-01",
-     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
-     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
     },
     {
-     "date": "2026-12-02",
-     "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
+     "date": "2026-10-27",
+     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
     },
     {
-     "date": "2026-12-07",
-     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
-     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
+     "date": "2026-12-08",
+     "headline": "Un ex-chercheur d’Hydro-Québec acquitté d’espionnage économique",
+     "url": "https://www.ledevoir.com/actualites/justice/1030685/ex-chercheur-hydro-quebec-acquitte-espionnage-economique"
     },
     {
-     "date": "2026-12-13",
-     "headline": "Des terres publiques «alléchantes» pour l’éolien",
-     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
     }
    ]
   },
@@ -14599,35 +14776,6 @@
    ]
   },
   {
-   "id": "cour-du-quebec",
-   "name": "Cour du Québec",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Un ex-chercheur d’Hydro-Québec acquitté d’espionnage économique",
-     "url": "https://www.ledevoir.com/actualites/justice/1030685/ex-chercheur-hydro-quebec-acquitte-espionnage-economique"
-    }
-   ]
-  },
-  {
    "id": "daniel-cote",
    "name": "Daniel Côté",
    "type": "person",
@@ -15230,6 +15378,35 @@
      "date": "2026-12-16",
      "headline": "Les élus sherbrookois confirment vouloir imposer un moratoire sur les centres de données",
      "url": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke"
+    }
+   ]
+  },
+  {
+   "id": "energir",
+   "name": "Énergir",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Fini le gaz américain chez Énergir",
+     "url": "https://www.journaldequebec.com/2026/10/23/fini-le-gaz-americain-chez-energir"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
+     "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
+     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Entente sur la biénergie entre Hydro-Québec et Énergir – Des résultats médiocres et un coût élevé",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-17/entente-sur-la-bienergie-entre-hydro-quebec-et-energir/des-resultats-mediocres-et-un-cout-eleve.php"
     }
    ]
   },
@@ -16501,30 +16678,6 @@
    ]
   },
   {
-   "id": "energir",
-   "name": "Énergir",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Fini le gaz américain chez Énergir",
-     "url": "https://www.journaldequebec.com/2026/10/23/fini-le-gaz-americain-chez-energir"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
-     "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
-     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
-    }
-   ]
-  },
-  {
    "id": "apq",
    "name": "Administration portuaire de Québec",
    "type": "organization",
@@ -17117,6 +17270,27 @@
      "date": "2026-11-29",
      "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
      "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "id": "cegq",
+   "name": "Corporation des entrepreneurs généraux du Québec",
+   "type": "organization",
+   "aliases": [
+    "CEGQ"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-12",
+     "headline": "Québec reporte l’entrée en vigueur du nouveau Code du bâtiment",
+     "url": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Commission D’Astous – Plus de « gros bon sens » dans la construction",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-17/commission-d-astous/plus-de-gros-bon-sens-dans-la-construction.php"
     }
    ]
   },
@@ -18839,6 +19013,20 @@
    ]
   },
   {
+   "id": "airbnb",
+   "name": "Airbnb",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-18",
+     "headline": "Airbnb et Vrbo – Selon l’IA, le tiers des logements sont non conformes à Montréal",
+     "url": "https://www.lapresse.ca/affaires/2026-12-17/airbnb-et-vrbo/selon-l-ia-le-tiers-des-logements-sont-non-conformes-a-montreal.php"
+    }
+   ]
+  },
+  {
    "id": "alain-cianchini",
    "name": "Alain Cianchini",
    "type": "person",
@@ -20228,6 +20416,20 @@
    ]
   },
   {
+   "id": "copilotqc",
+   "name": "CopilotQC",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-18",
+     "headline": "Airbnb et Vrbo – Selon l’IA, le tiers des logements sont non conformes à Montréal",
+     "url": "https://www.lapresse.ca/affaires/2026-12-17/airbnb-et-vrbo/selon-l-ia-le-tiers-des-logements-sont-non-conformes-a-montreal.php"
+    }
+   ]
+  },
+  {
    "id": "corporation-port-baie-comeau",
    "name": "Corporation de gestion du port de Baie-Comeau",
    "type": "organization",
@@ -20238,22 +20440,6 @@
      "date": "2026-12-14",
      "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
      "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
-    }
-   ]
-  },
-  {
-   "id": "cegq",
-   "name": "Corporation des entrepreneurs généraux du Québec",
-   "type": "organization",
-   "aliases": [
-    "CEGQ"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-12",
-     "headline": "Québec reporte l’entrée en vigueur du nouveau Code du bâtiment",
-     "url": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec"
     }
    ]
   },
@@ -25668,6 +25854,22 @@
    ]
   },
   {
+   "id": "ville-saint-pie",
+   "name": "Ville de Saint-Pie",
+   "type": "organization",
+   "aliases": [
+    "Saint-Pie"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-18",
+     "headline": "This Quebec town is raising property taxes by 18%",
+     "url": "https://www.ctvnews.ca/montreal/article/this-quebec-town-is-raising-property-taxes-by-18/"
+    }
+   ]
+  },
+  {
    "id": "ville-shawinigan",
    "name": "Ville de Shawinigan",
    "type": "organization",
@@ -25769,6 +25971,20 @@
      "date": "2026-10-26",
      "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
      "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
+    }
+   ]
+  },
+  {
+   "id": "vrbo",
+   "name": "Vrbo",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-18",
+     "headline": "Airbnb et Vrbo – Selon l’IA, le tiers des logements sont non conformes à Montréal",
+     "url": "https://www.lapresse.ca/affaires/2026-12-17/airbnb-et-vrbo/selon-l-ia-le-tiers-des-logements-sont-non-conformes-a-montreal.php"
     }
    ]
   },
@@ -27144,7 +27360,7 @@
   {
    "source": "plq",
    "target": "pq",
-   "weight": 16,
+   "weight": 17,
    "stories": [
     {
      "date": "2026-10-22",
@@ -27225,6 +27441,11 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
     }
    ]
   },
@@ -29718,6 +29939,132 @@
    ]
   },
   {
+   "source": "affine-lwalalika",
+   "target": "plq",
+   "weight": 7,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
+     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
+     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    }
+   ]
+  },
+  {
+   "source": "affine-lwalalika",
+   "target": "pq",
+   "weight": 7,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
+     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
+     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    }
+   ]
+  },
+  {
+   "source": "affine-lwalalika",
+   "target": "stephan-fogaing",
+   "weight": 7,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
+     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
+     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    }
+   ]
+  },
+  {
    "source": "charles-milliard",
    "target": "plq",
    "weight": 7,
@@ -30096,6 +30443,90 @@
    ]
   },
   {
+   "source": "plq",
+   "target": "stephan-fogaing",
+   "weight": 7,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
+     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
+     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    }
+   ]
+  },
+  {
+   "source": "pq",
+   "target": "stephan-fogaing",
+   "weight": 7,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
+     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
+     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    }
+   ]
+  },
+  {
    "source": "pspp",
    "target": "ruba-ghazal",
    "weight": 7,
@@ -30176,117 +30607,6 @@
      "date": "2026-12-08",
      "headline": "St-Pierre Plamondon se montre rassurant sur l'entente de Churchill Falls",
      "url": "https://www.noovo.info/nouvelles/politique/article/st-pierre-plamondon-se-montre-rassurant-sur-lentente-de-churchill-falls/"
-    }
-   ]
-  },
-  {
-   "source": "affine-lwalalika",
-   "target": "plq",
-   "weight": 6,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
-     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
-     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
-    }
-   ]
-  },
-  {
-   "source": "affine-lwalalika",
-   "target": "pq",
-   "weight": 6,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
-     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
-     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
-    }
-   ]
-  },
-  {
-   "source": "affine-lwalalika",
-   "target": "stephan-fogaing",
-   "weight": 6,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
-     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
-     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
     }
    ]
   },
@@ -30661,6 +30981,43 @@
    ]
   },
   {
+   "source": "cour-appel-quebec",
+   "target": "pq",
+   "weight": 6,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
+     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    }
+   ]
+  },
+  {
    "source": "eric-duhaime",
    "target": "ruba-ghazal",
    "weight": 6,
@@ -30879,80 +31236,6 @@
      "date": "2026-12-17",
      "headline": "Filière batterie québécoise – Rio Tinto se distancie de Nemaska Lithium",
      "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php"
-    }
-   ]
-  },
-  {
-   "source": "plq",
-   "target": "stephan-fogaing",
-   "weight": 6,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
-     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
-     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
-    }
-   ]
-  },
-  {
-   "source": "pq",
-   "target": "stephan-fogaing",
-   "weight": 6,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
-     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "PLQ's Affine Lwalalika rightful winner of Vachon riding: Quebec court",
-     "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287"
     }
    ]
   },
@@ -31598,38 +31881,6 @@
      "date": "2026-12-11",
      "headline": "Consignaction : le projet d’usine à Sorel-Tracy mis à l’arrêt",
      "url": "https://ici.radio-canada.ca/article/info/2306548/consignaction-sorel-tracy-usine-projet-pause"
-    }
-   ]
-  },
-  {
-   "source": "cour-appel-quebec",
-   "target": "pq",
-   "weight": 5,
-   "stories": [
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
-     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
     }
    ]
   },
@@ -33052,6 +33303,33 @@
    ]
   },
   {
+   "source": "cour-du-quebec",
+   "target": "pq",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    }
+   ]
+  },
+  {
    "source": "cour-superieure",
    "target": "marie-claude-sarrazin",
    "weight": 4,
@@ -33075,6 +33353,33 @@
      "date": "2026-12-01",
      "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
      "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    }
+   ]
+  },
+  {
+   "source": "cptaq",
+   "target": "hydro-quebec",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-11-25",
+     "headline": "Réseau électrique en zone agricole – Hydro-Québec et l’UPA s’entendent",
+     "url": "https://www.lapresse.ca/affaires/2026-11-25/reseau-electrique-en-zone-agricole/hydro-quebec-et-l-upa-s-entendent.php"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
+     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Chaudière-Appalaches – Un autre projet éolien en terres agricoles compromis",
+     "url": "https://www.lapresse.ca/affaires/2026-12-17/chaudiere-appalaches/un-autre-projet-eolien-en-terres-agricoles-compromis.php"
     }
    ]
   },
@@ -33804,6 +34109,28 @@
      "date": "2026-11-20",
      "headline": "Poursuites de promoteurs : la Ville de Lévis rappelle ses élus à l’ordre",
      "url": "https://ici.radio-canada.ca/article/info/2301928/poursuites-promoteurs-elus-ville-levis"
+    }
+   ]
+  },
+  {
+   "source": "affine-lwalalika",
+   "target": "cour-du-quebec",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
     }
    ]
   },
@@ -35019,14 +35346,9 @@
   },
   {
    "source": "cour-du-quebec",
-   "target": "pq",
+   "target": "plq",
    "weight": 3,
    "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
-    },
     {
      "date": "2026-10-24",
      "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
@@ -35036,6 +35358,33 @@
      "date": "2026-10-27",
      "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
      "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    }
+   ]
+  },
+  {
+   "source": "cour-du-quebec",
+   "target": "stephan-fogaing",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
     }
    ]
   },
@@ -35124,28 +35473,6 @@
      "date": "2026-12-01",
      "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
      "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    }
-   ]
-  },
-  {
-   "source": "cptaq",
-   "target": "hydro-quebec",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-11-25",
-     "headline": "Réseau électrique en zone agricole – Hydro-Québec et l’UPA s’entendent",
-     "url": "https://www.lapresse.ca/affaires/2026-11-25/reseau-electrique-en-zone-agricole/hydro-quebec-et-l-upa-s-entendent.php"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Éolien: des décisions du CPTAQ créé de l’incertitude, selon le patron de Boralex",
-     "url": "https://www.noovo.info/nouvelles/environnement/article/eolien-des-decisions-du-cptaq-cree-de-lincertitude-selon-le-patron-de-boralex/"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Des terres publiques «alléchantes» pour l’éolien",
-     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
     }
    ]
   },
@@ -37023,23 +37350,6 @@
   },
   {
    "source": "affine-lwalalika",
-   "target": "cour-du-quebec",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
-    }
-   ]
-  },
-  {
-   "source": "affine-lwalalika",
    "target": "elections-quebec",
    "weight": 2,
    "stories": [
@@ -37647,6 +37957,23 @@
      "date": "2026-12-11",
      "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
      "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    }
+   ]
+  },
+  {
+   "source": "anne-nguyen",
+   "target": "pspp",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: dossiers chauds, gros mandats et diverses missions de l'État",
+     "url": "https://www.journaldemontreal.com/2026/10/24/decouvrez-les-forces-les-parcours-et-les-defis-des-22-ministres-appeles-a-gouverner-le-quebec"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Paul St-Pierre Plamondon suspend Anne Nguyen de ses fonctions de ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon"
     }
    ]
   },
@@ -39840,40 +40167,6 @@
      "date": "2026-11-30",
      "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
      "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    }
-   ]
-  },
-  {
-   "source": "cour-du-quebec",
-   "target": "plq",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
-    }
-   ]
-  },
-  {
-   "source": "cour-du-quebec",
-   "target": "stephan-fogaing",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
     }
    ]
   },
@@ -44475,6 +44768,18 @@
   },
   {
    "source": "affine-lwalalika",
+   "target": "cour-appel-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    }
+   ]
+  },
+  {
+   "source": "affine-lwalalika",
    "target": "cour-superieure",
    "weight": 1,
    "stories": [
@@ -44734,6 +45039,30 @@
      "date": "2026-10-25",
      "headline": "Alto testerait les premiers TGV du pays à l’est d’Ottawa",
      "url": "https://ici.radio-canada.ca/nouvelle/2295314/alto-tgv-tests-trace-train"
+    }
+   ]
+  },
+  {
+   "source": "airbnb",
+   "target": "copilotqc",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-18",
+     "headline": "Airbnb et Vrbo – Selon l’IA, le tiers des logements sont non conformes à Montréal",
+     "url": "https://www.lapresse.ca/affaires/2026-12-17/airbnb-et-vrbo/selon-l-ia-le-tiers-des-logements-sont-non-conformes-a-montreal.php"
+    }
+   ]
+  },
+  {
+   "source": "airbnb",
+   "target": "vrbo",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-18",
+     "headline": "Airbnb et Vrbo – Selon l’IA, le tiers des logements sont non conformes à Montréal",
+     "url": "https://www.lapresse.ca/affaires/2026-12-17/airbnb-et-vrbo/selon-l-ia-le-tiers-des-logements-sont-non-conformes-a-montreal.php"
     }
    ]
   },
@@ -46918,18 +47247,6 @@
      "date": "2026-12-11",
      "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
      "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
-    }
-   ]
-  },
-  {
-   "source": "anne-nguyen",
-   "target": "pspp",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: dossiers chauds, gros mandats et diverses missions de l'État",
-     "url": "https://www.journaldemontreal.com/2026/10/24/decouvrez-les-forces-les-parcours-et-les-defis-des-22-ministres-appeles-a-gouverner-le-quebec"
     }
    ]
   },
@@ -56798,6 +57115,18 @@
    ]
   },
   {
+   "source": "copilotqc",
+   "target": "vrbo",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-18",
+     "headline": "Airbnb et Vrbo – Selon l’IA, le tiers des logements sont non conformes à Montréal",
+     "url": "https://www.lapresse.ca/affaires/2026-12-17/airbnb-et-vrbo/selon-l-ia-le-tiers-des-logements-sont-non-conformes-a-montreal.php"
+    }
+   ]
+  },
+  {
    "source": "corporation-port-baie-comeau",
    "target": "karine-otis",
    "weight": 1,
@@ -56931,6 +57260,18 @@
   },
   {
    "source": "cour-appel-quebec",
+   "target": "cour-du-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
    "target": "cour-supreme-canada",
    "weight": 1,
    "stories": [
@@ -57015,6 +57356,18 @@
   },
   {
    "source": "cour-appel-quebec",
+   "target": "plq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
    "target": "procureur-general-quebec",
    "weight": 1,
    "stories": [
@@ -57034,6 +57387,18 @@
      "date": "2026-11-29",
      "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
      "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "stephan-fogaing",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
     }
    ]
   },
@@ -60874,6 +61239,18 @@
      "date": "2026-10-27",
      "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
      "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    }
+   ]
+  },
+  {
+   "source": "energir",
+   "target": "hydro-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-18",
+     "headline": "Entente sur la biénergie entre Hydro-Québec et Énergir – Des résultats médiocres et un coût élevé",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-17/entente-sur-la-bienergie-entre-hydro-quebec-et-energir/des-resultats-mediocres-et-un-cout-eleve.php"
     }
    ]
   },
