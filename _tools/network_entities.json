@@ -2984,7 +2984,8 @@
    "type": "organization",
    "aliases": [
     "Vérificateur général",
-    "Auditor General"
+    "Auditor General",
+    "vérificatrice générale du Québec"
    ]
   },
   "mobilite-infra-quebec": {
@@ -4889,6 +4890,62 @@
   "vrbo": {
    "name": "Vrbo",
    "type": "organization",
+   "aliases": []
+  },
+  "ciq": {
+   "name": "Conseil de l’innovation du Québec",
+   "type": "organization",
+   "aliases": [
+    "CIQ"
+   ]
+  },
+  "luc-sirois": {
+   "name": "Luc Sirois",
+   "type": "person",
+   "aliases": []
+  },
+  "fiq": {
+   "name": "Fédération interprofessionnelle de la santé du Québec",
+   "type": "organization",
+   "aliases": [
+    "Fédération interprofessionnelle de la santé",
+    "FIQ"
+   ]
+  },
+  "peter-kalichman": {
+   "name": "Peter Kalichman",
+   "type": "person",
+   "aliases": [
+    "juge Peter Kalichman"
+   ]
+  },
+  "volta-canada": {
+   "name": "Solutions énergétiques Volta Canada",
+   "type": "organization",
+   "aliases": [
+    "Volta"
+   ]
+  },
+  "eric-croteau": {
+   "name": "Eric Croteau",
+   "type": "person",
+   "aliases": []
+  },
+  "jean-rene-carriere": {
+   "name": "Jean-René Carrière",
+   "type": "person",
+   "aliases": []
+  },
+  "municipalite-sainte-luce": {
+   "name": "Municipalité de Sainte-Luce",
+   "type": "organization",
+   "aliases": [
+    "Sainte-Luce"
+   ]
+  },
+  "yolande-hould": {
+   "name": "Yolande Hould",
+   "type": "person",
    "aliases": []
   }
  },
@@ -11796,6 +11853,113 @@
    "match": "https://www.ctvnews.ca/montreal/article/this-quebec-town-is-raising-property-taxes-by-18/",
    "entities": [
     "ville-saint-pie"
+   ],
+   "dossiers": [
+    "municipal-budgets-2027"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php",
+   "entities": [
+    "ciq",
+    "stephane-paquet",
+    "anne-nguyen",
+    "luc-sirois",
+    "pspp"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2308482/commission-dastous-reglementation-absurde-alarmant",
+   "entities": [
+    "sebastien-dastous",
+    "acq-construction"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/",
+   "entities": [
+    "elections-quebec",
+    "anne-nguyen",
+    "marc-tanguay",
+    "pspp",
+    "alain-therrien"
+   ],
+   "dossiers": [
+    "pq-transition"
+   ]
+  },
+  {
+   "match": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php",
+   "entities": [
+    "cour-appel-quebec",
+    "cour-superieure",
+    "tat",
+    "fiq"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec",
+   "entities": [
+    "cour-appel-quebec",
+    "droits-collectifs-quebec",
+    "peter-kalichman",
+    "lawrence-david"
+   ],
+   "dossiers": [
+    "oath-king"
+   ]
+  },
+  {
+   "match": "https://www.latribune.ca/actualites/le-fil-des-coops/2026/12/18/filiere-batterie-lusine-volta-demarrera-sa-production-debut-2027-VUAUACRVYVBXDFCRFCN2YGLBUM/",
+   "entities": [
+    "volta-canada",
+    "eric-croteau"
+   ],
+   "dossiers": [
+    "forgivable-loans"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2308418/ges-quebec-emissions-vehicule",
+   "entities": [
+    "melccfp"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://www.ledevoir.com/actualites/sante/1033469/patients-inscrits-collectivement-auront-plus-passer-gap",
+   "entities": [
+    "msss",
+    "fmoq",
+    "vgq"
+   ],
+   "dossiers": []
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation",
+   "entities": [
+    "sante-quebec-outaouais",
+    "isabelle-millette",
+    "jean-rene-carriere",
+    "paul-andre-david",
+    "marc-bilodeau"
+   ],
+   "dossiers": [
+    "sante-quebec"
+   ]
+  },
+  {
+   "match": "https://ici.radio-canada.ca/article/info/2308519/budget-sainte-luce-taxes-coupe-emplois",
+   "entities": [
+    "municipalite-sainte-luce",
+    "yolande-hould"
    ],
    "dossiers": [
     "municipal-budgets-2027"

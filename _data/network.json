@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T15:33:16Z",
+ "generated": "2026-12-19T15:31:28Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 583,
+ "story_count": 593,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -6205,6 +6205,104 @@
      ]
     }
    ]
+  },
+  "2026-12-19": {
+   "post": "/2026/12/19/digest/",
+   "stories": [
+    {
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php",
+     "entities": [
+      "anne-nguyen",
+      "ciq",
+      "luc-sirois",
+      "pspp",
+      "stephane-paquet"
+     ]
+    },
+    {
+     "headline": "Commission D’Astous : les 12 travaux du ministre ne font que commencer",
+     "url": "https://ici.radio-canada.ca/article/info/2308482/commission-dastous-reglementation-absurde-alarmant",
+     "entities": [
+      "acq-construction",
+      "sebastien-dastous"
+     ]
+    },
+    {
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/",
+     "entities": [
+      "alain-therrien",
+      "anne-nguyen",
+      "elections-quebec",
+      "marc-tanguay",
+      "pspp"
+     ]
+    },
+    {
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php",
+     "entities": [
+      "cour-appel-quebec",
+      "cour-superieure",
+      "fiq",
+      "tat"
+     ]
+    },
+    {
+     "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
+     "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec",
+     "entities": [
+      "cour-appel-quebec",
+      "droits-collectifs-quebec",
+      "lawrence-david",
+      "peter-kalichman"
+     ]
+    },
+    {
+     "headline": "Filière batterie: l’usine Volta démarrera sa production début 2027",
+     "url": "https://www.latribune.ca/actualites/le-fil-des-coops/2026/12/18/filiere-batterie-lusine-volta-demarrera-sa-production-debut-2027-VUAUACRVYVBXDFCRFCN2YGLBUM/",
+     "entities": [
+      "eric-croteau",
+      "volta-canada"
+     ]
+    },
+    {
+     "headline": "Le bilan des GES du Québec est plombé par des véhicules plus lourds et plus nombreux",
+     "url": "https://ici.radio-canada.ca/article/info/2308418/ges-quebec-emissions-vehicule",
+     "entities": [
+      "melccfp"
+     ]
+    },
+    {
+     "headline": "Les patients inscrits collectivement n’auront plus à passer par le GAP",
+     "url": "https://www.ledevoir.com/actualites/sante/1033469/patients-inscrits-collectivement-auront-plus-passer-gap",
+     "entities": [
+      "fmoq",
+      "msss",
+      "vgq"
+     ]
+    },
+    {
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation",
+     "entities": [
+      "isabelle-millette",
+      "jean-rene-carriere",
+      "marc-bilodeau",
+      "paul-andre-david",
+      "sante-quebec-outaouais"
+     ]
+    },
+    {
+     "headline": "Hausse de taxe de 4,96 % et 6 emplois supprimés à Sainte-Luce",
+     "url": "https://ici.radio-canada.ca/article/info/2308519/budget-sainte-luce-taxes-coupe-emplois",
+     "entities": [
+      "municipalite-sainte-luce",
+      "yolande-hould"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -6216,7 +6314,7 @@
     "PSPP",
     "St-Pierre Plamondon"
    ],
-   "mentions": 129,
+   "mentions": 131,
    "stories": [
     {
      "date": "2026-10-21",
@@ -6862,6 +6960,16 @@
      "date": "2026-12-18",
      "headline": "Paul St-Pierre Plamondon suspend Anne Nguyen de ses fonctions de ministre",
      "url": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
     }
    ]
   },
@@ -9459,6 +9567,137 @@
    ]
   },
   {
+   "id": "alain-therrien",
+   "name": "Alain Therrien",
+   "type": "person",
+   "aliases": [
+    "Therrien"
+   ],
+   "mentions": 24,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Conseil des ministres : de l’expérience aux postes clés",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
+     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
+     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
+     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Toujours plus de bureaux ouverts dans la fonction publique, en dépit des enjeux de bruit",
+     "url": "https://ici.radio-canada.ca/article/info/2300380/bureaux-aire-ouverte-edifice-marie-guyart"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
+     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
+     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Des bonis en hausse de 11 % à la SAQ",
+     "url": "https://www.tvanouvelles.ca/2026/12/08/des-bonis-en-hausse-de-11--a-la-saq"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
+     "url": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Fonction publique québécoise – Retraite anticipée pour des cadres à partir de juin",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-17/fonction-publique-quebecoise/retraite-anticipee-pour-des-cadres-a-partir-de-juin.php"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
+    }
+   ]
+  },
+  {
    "id": "conseil-tresor",
    "name": "Conseil du trésor",
    "type": "organization",
@@ -9590,132 +9829,6 @@
    ]
   },
   {
-   "id": "alain-therrien",
-   "name": "Alain Therrien",
-   "type": "person",
-   "aliases": [
-    "Therrien"
-   ],
-   "mentions": 23,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Conseil des ministres : de l’expérience aux postes clés",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
-    },
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
-     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
-     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
-     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Toujours plus de bureaux ouverts dans la fonction publique, en dépit des enjeux de bruit",
-     "url": "https://ici.radio-canada.ca/article/info/2300380/bureaux-aire-ouverte-edifice-marie-guyart"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
-     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
-     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
-     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Des bonis en hausse de 11 % à la SAQ",
-     "url": "https://www.tvanouvelles.ca/2026/12/08/des-bonis-en-hausse-de-11--a-la-saq"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
-     "url": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Fonction publique québécoise – Retraite anticipée pour des cadres à partir de juin",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-17/fonction-publique-quebecoise/retraite-anticipee-pour-des-cadres-a-partir-de-juin.php"
-    }
-   ]
-  },
-  {
    "id": "cour-superieure",
    "name": "Cour supérieure du Québec",
    "type": "organization",
@@ -9723,7 +9836,7 @@
     "Cour supérieure",
     "Superior Court"
    ],
-   "mentions": 23,
+   "mentions": 24,
    "stories": [
     {
      "date": "2026-10-21",
@@ -9839,6 +9952,11 @@
      "date": "2026-12-15",
      "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
      "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
     }
    ]
   },
@@ -9847,7 +9965,7 @@
    "name": "Stéphane Paquet",
    "type": "person",
    "aliases": [],
-   "mentions": 23,
+   "mentions": 24,
    "stories": [
     {
      "date": "2026-10-22",
@@ -9963,6 +10081,11 @@
      "date": "2026-12-17",
      "headline": "Filière batterie québécoise – Rio Tinto se distancie de Nemaska Lithium",
      "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
     }
    ]
   },
@@ -10652,6 +10775,87 @@
    ]
   },
   {
+   "id": "sebastien-dastous",
+   "name": "Sébastien D’Astous",
+   "type": "person",
+   "aliases": [
+    "Sébastien D'Astous"
+   ],
+   "mentions": 14,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
+     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
+    },
+    {
+     "date": "2026-10-30",
+     "headline": "Jacinthe-Eve Arel nommée directrice de cabinet du ministre de l’Efficacité gouvernementale",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296992/jacinthe-eve-arel-directrice-cabinet-ministre-efficacite-gouvernementale"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Sébastien D’Astous explique comment il compte «dégraisser» l’État",
+     "url": "https://www.noovo.info/nouvelles/politique/article/sebastien-dastous-explique-comment-il-compte-degraisser-letat/"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Efficacité de l’État: le PQ met sur pied une nouvelle commission",
+     "url": "https://www.noovo.info/nouvelles/politique/article/mesure-concernant-lefficacite-gouvernementale-quannoncera-pspp/"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Pour venir en aide aux villes – Un fonds d’infrastructure pour récompenser les « bons élèves », annonce Québec",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-26/pour-venir-en-aide-aux-villes/un-fonds-d-infrastructure-pour-recompenser-les-bons-eleves-annonce-quebec.php"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La consultation sur la performance de l’État lance ses travaux sur le thème de l’alcool",
+     "url": "https://www.ledevoir.com/politique/quebec/1028795/consultation-performance-etat-lance-travaux-theme-alcool"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Hôpital d’Amos : des soins menacés si les travaux ne sont pas devancés",
+     "url": "https://ici.radio-canada.ca/article/info/2304323/hopital-amos-urgence-travaux-ministre"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "La proximité entre la commission D’Astous et l’industrie de l’alcool est vue d’un mauvais œil",
+     "url": "https://www.ledevoir.com/actualites/sante/1029713/proximite-entre-commission-astous-industrie-alcool-est-vue-mauvais-oeil"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec reporte l’entrée en vigueur du nouveau Code du bâtiment",
+     "url": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
+     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "«Ça va coûter de l’argent» de rendre l’État plus efficace, prévient un expert",
+     "url": "https://www.ledevoir.com/politique/quebec/1032920/va-couter-argent-rendre-etat-plus-efficace-previent-expert"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Commission D’Astous : les 12 travaux du ministre ne font que commencer",
+     "url": "https://ici.radio-canada.ca/article/info/2308482/commission-dastous-reglementation-absurde-alarmant"
+    }
+   ]
+  },
+  {
    "id": "ville-quebec",
    "name": "Ville de Québec",
    "type": "organization",
@@ -10729,6 +10933,83 @@
      "date": "2026-12-04",
      "headline": "1,2 G$ dépensés pour le tramway à la fin 2027",
      "url": "https://ici.radio-canada.ca/article/info/2304908/depenses-tramway-milliard-2027"
+    }
+   ]
+  },
+  {
+   "id": "cour-appel-quebec",
+   "name": "Cour d’appel du Québec",
+   "type": "organization",
+   "aliases": [
+    "Cour d’appel",
+    "Court of Appeal"
+   ],
+   "mentions": 13,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
+     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
+     "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec"
     }
    ]
   },
@@ -10886,82 +11167,6 @@
    ]
   },
   {
-   "id": "sebastien-dastous",
-   "name": "Sébastien D’Astous",
-   "type": "person",
-   "aliases": [
-    "Sébastien D'Astous"
-   ],
-   "mentions": 13,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
-     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
-    },
-    {
-     "date": "2026-10-30",
-     "headline": "Jacinthe-Eve Arel nommée directrice de cabinet du ministre de l’Efficacité gouvernementale",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296992/jacinthe-eve-arel-directrice-cabinet-ministre-efficacite-gouvernementale"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Sébastien D’Astous explique comment il compte «dégraisser» l’État",
-     "url": "https://www.noovo.info/nouvelles/politique/article/sebastien-dastous-explique-comment-il-compte-degraisser-letat/"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Efficacité de l’État: le PQ met sur pied une nouvelle commission",
-     "url": "https://www.noovo.info/nouvelles/politique/article/mesure-concernant-lefficacite-gouvernementale-quannoncera-pspp/"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Pour venir en aide aux villes – Un fonds d’infrastructure pour récompenser les « bons élèves », annonce Québec",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-26/pour-venir-en-aide-aux-villes/un-fonds-d-infrastructure-pour-recompenser-les-bons-eleves-annonce-quebec.php"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La consultation sur la performance de l’État lance ses travaux sur le thème de l’alcool",
-     "url": "https://www.ledevoir.com/politique/quebec/1028795/consultation-performance-etat-lance-travaux-theme-alcool"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Hôpital d’Amos : des soins menacés si les travaux ne sont pas devancés",
-     "url": "https://ici.radio-canada.ca/article/info/2304323/hopital-amos-urgence-travaux-ministre"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "La proximité entre la commission D’Astous et l’industrie de l’alcool est vue d’un mauvais œil",
-     "url": "https://www.ledevoir.com/actualites/sante/1029713/proximite-entre-commission-astous-industrie-alcool-est-vue-mauvais-oeil"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec reporte l’entrée en vigueur du nouveau Code du bâtiment",
-     "url": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
-     "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "«Ça va coûter de l’argent» de rendre l’État plus efficace, prévient un expert",
-     "url": "https://www.ledevoir.com/politique/quebec/1032920/va-couter-argent-rendre-etat-plus-efficace-previent-expert"
-    }
-   ]
-  },
-  {
    "id": "bape",
    "name": "Bureau d’audiences publiques sur l’environnement",
    "type": "organization",
@@ -11029,6 +11234,78 @@
      "date": "2026-12-14",
      "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
      "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
+    }
+   ]
+  },
+  {
+   "id": "melccfp",
+   "name": "Ministère de l’Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs",
+   "type": "organization",
+   "aliases": [
+    "ministère de l’Environnement",
+    "Environment ministry"
+   ],
+   "mentions": 12,
+   "stories": [
+    {
+     "date": "2026-11-02",
+     "headline": "Gisement d’or Windfall | Feu vert à un projet de 3 milliards",
+     "url": "https://www.lapresse.ca/affaires/2026-11-02/gisement-d-or-windfall/feu-vert-a-un-projet-de-3-milliards.php"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Vers un décret pour le projet Horne 5 de Falco?",
+     "url": "https://ici.radio-canada.ca/article/info/2299975/mine-rouyn-noranda-falco-horne5"
+    },
+    {
+     "date": "2026-11-13",
+     "headline": "Sainte-Flavie – Une autorisation qui se fait attendre depuis 447 jours",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-13/sainte-flavie/une-autorisation-qui-se-fait-attendre-depuis-447-jours.php"
+    },
+    {
+     "date": "2026-11-13",
+     "headline": "Le développement éolien retardé par des délais jugés trop longs",
+     "url": "https://ici.radio-canada.ca/article/info/2300208/delais-ministeres-frein-developpement-eolien"
+    },
+    {
+     "date": "2026-11-13",
+     "headline": "Saguenay fait l’acquisition d’une rue d’un parc industriel sans analyse par ses ingénieurs",
+     "url": "https://ici.radio-canada.ca/article/info/2299503/alfred-boivin-rue-ingenieurs-saguenay"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Les audiences du BAPE sur TES Canada prolongées de deux mois",
+     "url": "https://ici.radio-canada.ca/article/info/2305513/projet-tes-canada-audiences-calendrier"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Le Fonds vert a versé 10 millions $ à des coquilles vides pour des camions électriques... qui ne roulent pas",
+     "url": "https://www.journaldequebec.com/2026/12/09/le-fonds-vert-a-verse-10-millions--a-des-coquilles-vides-pour-des-camions-electriques-immobilises"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "L’échéancier avant le démantèlement du projet de TES Canada critiqué",
+     "url": "https://ici.radio-canada.ca/article/info/2306044/audiences-publiques-bape-echeancier-projet"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Ratés de Consignaction : la PDG de Recyc-Québec limogée",
+     "url": "https://ici.radio-canada.ca/article/info/2306213/recyc-quebec-consignaction-martin-letourneau"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Un homme accusé pour fraude de plus de 100 000$ envers le programme Roulez-Vert",
+     "url": "https://www.noovo.info/nouvelles/justice/article/un-homme-accuse-pour-fraude-de-plus-de-100-000-envers-le-programme-roulez-vert/"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Le bilan des GES du Québec est plombé par des véhicules plus lourds et plus nombreux",
+     "url": "https://ici.radio-canada.ca/article/info/2308418/ges-quebec-emissions-vehicule"
     }
    ]
   },
@@ -11232,140 +11509,6 @@
      "date": "2026-12-08",
      "headline": "St-Pierre Plamondon se montre rassurant sur l'entente de Churchill Falls",
      "url": "https://www.noovo.info/nouvelles/politique/article/st-pierre-plamondon-se-montre-rassurant-sur-lentente-de-churchill-falls/"
-    }
-   ]
-  },
-  {
-   "id": "cour-appel-quebec",
-   "name": "Cour d’appel du Québec",
-   "type": "organization",
-   "aliases": [
-    "Cour d’appel",
-    "Court of Appeal"
-   ],
-   "mentions": 11,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
-     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
-     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
-    },
-    {
-     "date": "2026-12-18",
-     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
-     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
-    }
-   ]
-  },
-  {
-   "id": "melccfp",
-   "name": "Ministère de l’Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs",
-   "type": "organization",
-   "aliases": [
-    "ministère de l’Environnement",
-    "Environment ministry"
-   ],
-   "mentions": 11,
-   "stories": [
-    {
-     "date": "2026-11-02",
-     "headline": "Gisement d’or Windfall | Feu vert à un projet de 3 milliards",
-     "url": "https://www.lapresse.ca/affaires/2026-11-02/gisement-d-or-windfall/feu-vert-a-un-projet-de-3-milliards.php"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
-     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Vers un décret pour le projet Horne 5 de Falco?",
-     "url": "https://ici.radio-canada.ca/article/info/2299975/mine-rouyn-noranda-falco-horne5"
-    },
-    {
-     "date": "2026-11-13",
-     "headline": "Sainte-Flavie – Une autorisation qui se fait attendre depuis 447 jours",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-13/sainte-flavie/une-autorisation-qui-se-fait-attendre-depuis-447-jours.php"
-    },
-    {
-     "date": "2026-11-13",
-     "headline": "Le développement éolien retardé par des délais jugés trop longs",
-     "url": "https://ici.radio-canada.ca/article/info/2300208/delais-ministeres-frein-developpement-eolien"
-    },
-    {
-     "date": "2026-11-13",
-     "headline": "Saguenay fait l’acquisition d’une rue d’un parc industriel sans analyse par ses ingénieurs",
-     "url": "https://ici.radio-canada.ca/article/info/2299503/alfred-boivin-rue-ingenieurs-saguenay"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Les audiences du BAPE sur TES Canada prolongées de deux mois",
-     "url": "https://ici.radio-canada.ca/article/info/2305513/projet-tes-canada-audiences-calendrier"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Le Fonds vert a versé 10 millions $ à des coquilles vides pour des camions électriques... qui ne roulent pas",
-     "url": "https://www.journaldequebec.com/2026/12/09/le-fonds-vert-a-verse-10-millions--a-des-coquilles-vides-pour-des-camions-electriques-immobilises"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "L’échéancier avant le démantèlement du projet de TES Canada critiqué",
-     "url": "https://ici.radio-canada.ca/article/info/2306044/audiences-publiques-bape-echeancier-projet"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Ratés de Consignaction : la PDG de Recyc-Québec limogée",
-     "url": "https://ici.radio-canada.ca/article/info/2306213/recyc-quebec-consignaction-martin-letourneau"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Un homme accusé pour fraude de plus de 100 000$ envers le programme Roulez-Vert",
-     "url": "https://www.noovo.info/nouvelles/justice/article/un-homme-accuse-pour-fraude-de-plus-de-100-000-envers-le-programme-roulez-vert/"
     }
    ]
   },
@@ -12342,6 +12485,55 @@
    ]
   },
   {
+   "id": "anne-nguyen",
+   "name": "Anne Nguyen",
+   "type": "person",
+   "aliases": [],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: dossiers chauds, gros mandats et diverses missions de l'État",
+     "url": "https://www.journaldemontreal.com/2026/10/24/decouvrez-les-forces-les-parcours-et-les-defis-des-22-ministres-appeles-a-gouverner-le-quebec"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
+     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
+     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Paul St-Pierre Plamondon suspend Anne Nguyen de ses fonctions de ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
+    }
+   ]
+  },
+  {
    "id": "clcc",
    "name": "Commissaire à la lutte contre la corruption",
    "type": "organization",
@@ -12541,6 +12733,57 @@
      "date": "2026-12-17",
      "headline": "Le budget de l’administration Martinez Ferrada est adopté",
      "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
+    }
+   ]
+  },
+  {
+   "id": "lawrence-david",
+   "name": "Lawrence David",
+   "type": "person",
+   "aliases": [
+    "Me Lawrence David"
+   ],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
+     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
+     "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec"
     }
    ]
   },
@@ -12748,6 +12991,59 @@
    ]
   },
   {
+   "id": "vgq",
+   "name": "Vérificateur général du Québec",
+   "type": "organization",
+   "aliases": [
+    "Vérificateur général",
+    "Auditor General",
+    "vérificatrice générale du Québec"
+   ],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-11-18",
+     "headline": "Il manque 65 milliards de dollars au PQI, selon le ministre Nicolas Marceau",
+     "url": "https://ici.radio-canada.ca/article/info/2301346/plan-quebecois-infrastructures-pqi-marceau"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Octroi de contrats : l’AMP réprimande Santé Québec Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2302959/octroi-contrats-gre-a-gre-appel-offres-lacunes"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Le Vérificateur général du Québec présente le tome de décembre 2026 de son rapport à l’Assemblée nationale",
+     "url": "https://www.vgq.qc.ca/fr/communique/C2026-4"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "GMF : un rendez-vous en inscription collective coûte deux fois plus cher, note la VGQ",
+     "url": "https://ici.radio-canada.ca/article/info/2304999/rapport-verificatrice-generale-quebec-gmf"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
+     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
+     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Filière batterie : l'effet Trump et les coûts de construction pèsent lourd",
+     "url": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Les patients inscrits collectivement n’auront plus à passer par le GAP",
+     "url": "https://www.ledevoir.com/actualites/sante/1033469/patients-inscrits-collectivement-auront-plus-passer-gap"
+    }
+   ]
+  },
+  {
    "id": "affine-lwalalika",
    "name": "Affine Lwalalika",
    "type": "person",
@@ -12835,52 +13131,6 @@
      "date": "2026-12-18",
      "headline": "Les contrôles routiers aléatoires favorisent le profilage racial, confirme la Cour suprême",
      "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-18/les-controles-routiers-aleatoires-favorisent-le-profilage-racial-confirme-la-cour-supreme.php"
-    }
-   ]
-  },
-  {
-   "id": "lawrence-david",
-   "name": "Lawrence David",
-   "type": "person",
-   "aliases": [
-    "Me Lawrence David"
-   ],
-   "mentions": 7,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
-     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
     }
    ]
   },
@@ -12978,6 +13228,54 @@
    ]
   },
   {
+   "id": "msss",
+   "name": "Ministère de la Santé et des Services sociaux",
+   "type": "organization",
+   "aliases": [
+    "ministère de la Santé",
+    "MSSS",
+    "Quebec's Health Ministry"
+   ],
+   "mentions": 7,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Québec prépare l’abolition de Santé Québec",
+     "url": "https://www.journaldequebec.com/2026/10/14/quebec-prepare-labolition-de-sante-quebec"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "La fin d’une prime versée depuis la pandémie inquiète les propriétaires de RPA",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297604/residences-privees-aines-primes-salariales-gouvernement"
+    },
+    {
+     "date": "2026-11-08",
+     "headline": "As flu cases rise, Quebec only province without free flu shots for all",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-flu-shots-9.7412417"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Le ministère de la Santé échoue à atteindre la majorité de ses cibles",
+     "url": "https://www.ledevoir.com/politique/quebec/1033064/ministere-sante-echoue-atteindre-majorite-cibles"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Les patients inscrits collectivement n’auront plus à passer par le GAP",
+     "url": "https://www.ledevoir.com/actualites/sante/1033469/patients-inscrits-collectivement-auront-plus-passer-gap"
+    }
+   ]
+  },
+  {
    "id": "stephan-fogaing",
    "name": "Stephan Fogaing",
    "type": "person",
@@ -13068,49 +13366,46 @@
    ]
   },
   {
-   "id": "vgq",
-   "name": "Vérificateur général du Québec",
+   "id": "tat",
+   "name": "Tribunal administratif du travail",
    "type": "organization",
-   "aliases": [
-    "Vérificateur général",
-    "Auditor General"
-   ],
+   "aliases": [],
    "mentions": 7,
    "stories": [
     {
-     "date": "2026-11-18",
-     "headline": "Il manque 65 milliards de dollars au PQI, selon le ministre Nicolas Marceau",
-     "url": "https://ici.radio-canada.ca/article/info/2301346/plan-quebecois-infrastructures-pqi-marceau"
+     "date": "2026-10-23",
+     "headline": "Hydro-Québec: les employés de métier en grève des heures supplémentaires",
+     "url": "https://www.latribune.ca/affaires/2026/10/22/hydro-quebec-les-employes-de-metier-en-greve-des-heures-supplementaires-6ZAFNOLDZBDHJIERLQ5OBKXFIQ/"
     },
     {
-     "date": "2026-11-26",
-     "headline": "Octroi de contrats : l’AMP réprimande Santé Québec Gaspésie",
-     "url": "https://ici.radio-canada.ca/article/info/2302959/octroi-contrats-gre-a-gre-appel-offres-lacunes"
+     "date": "2026-10-25",
+     "headline": "Maintenant armés, les contrôleurs routiers reprennent progressivement les patrouilles",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295065/controleurs-routiers-arme-routes-infraction"
     },
     {
-     "date": "2026-12-04",
-     "headline": "Le Vérificateur général du Québec présente le tome de décembre 2026 de son rapport à l’Assemblée nationale",
-     "url": "https://www.vgq.qc.ca/fr/communique/C2026-4"
+     "date": "2026-10-28",
+     "headline": "Un couple qui attend après Hydro pourrait passer l’hiver sans électricité dans leur maison neuve",
+     "url": "https://www.journaldequebec.com/2026/10/28/un-couple-qui-attend-apres-hydro-pourrait-passer-lhiver-sans-electricite-dans-leur-maison-neuve"
     },
     {
-     "date": "2026-12-04",
-     "headline": "GMF : un rendez-vous en inscription collective coûte deux fois plus cher, note la VGQ",
-     "url": "https://ici.radio-canada.ca/article/info/2304999/rapport-verificatrice-generale-quebec-gmf"
+     "date": "2026-10-30",
+     "headline": "Services essentiels: Hydro-Québec devra libérer des salariés désignés par le syndicat",
+     "url": "https://lactualite.com/actualites/services-essentiels-hydro-quebec-devra-liberer-des-salaries-designes-par-le-syndicat/"
     },
     {
-     "date": "2026-12-05",
-     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
-     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
+     "date": "2026-11-17",
+     "headline": "Droit de grève limité – St-Pierre Plamondon remet en question une loi caquiste",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-17/droit-de-greve-limite/st-pierre-plamondon-remet-en-question-une-loi-caquiste.php"
     },
     {
-     "date": "2026-12-09",
-     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
-     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
+     "date": "2026-11-19",
+     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
     },
     {
-     "date": "2026-12-09",
-     "headline": "Filière batterie : l'effet Trump et les coûts de construction pèsent lourd",
-     "url": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd"
+     "date": "2026-12-19",
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
     }
    ]
   },
@@ -13237,45 +13532,6 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    }
-   ]
-  },
-  {
-   "id": "anne-nguyen",
-   "name": "Anne Nguyen",
-   "type": "person",
-   "aliases": [],
-   "mentions": 6,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: dossiers chauds, gros mandats et diverses missions de l'État",
-     "url": "https://www.journaldemontreal.com/2026/10/24/decouvrez-les-forces-les-parcours-et-les-defis-des-22-ministres-appeles-a-gouverner-le-quebec"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
-     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
-     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
-    },
-    {
-     "date": "2026-12-18",
-     "headline": "Paul St-Pierre Plamondon suspend Anne Nguyen de ses fonctions de ministre",
-     "url": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon"
     }
    ]
   },
@@ -13693,49 +13949,6 @@
    ]
   },
   {
-   "id": "msss",
-   "name": "Ministère de la Santé et des Services sociaux",
-   "type": "organization",
-   "aliases": [
-    "ministère de la Santé",
-    "MSSS",
-    "Quebec's Health Ministry"
-   ],
-   "mentions": 6,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Québec prépare l’abolition de Santé Québec",
-     "url": "https://www.journaldequebec.com/2026/10/14/quebec-prepare-labolition-de-sante-quebec"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "La fin d’une prime versée depuis la pandémie inquiète les propriétaires de RPA",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297604/residences-privees-aines-primes-salariales-gouvernement"
-    },
-    {
-     "date": "2026-11-08",
-     "headline": "As flu cases rise, Quebec only province without free flu shots for all",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-flu-shots-9.7412417"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Le ministère de la Santé échoue à atteindre la majorité de ses cibles",
-     "url": "https://www.ledevoir.com/politique/quebec/1033064/ministere-sante-echoue-atteindre-majorite-cibles"
-    }
-   ]
-  },
-  {
    "id": "mrnf",
    "name": "Ministère des Ressources naturelles et des Forêts",
    "type": "organization",
@@ -13931,45 +14144,6 @@
      "date": "2026-12-10",
      "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
      "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
-    }
-   ]
-  },
-  {
-   "id": "tat",
-   "name": "Tribunal administratif du travail",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 6,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Hydro-Québec: les employés de métier en grève des heures supplémentaires",
-     "url": "https://www.latribune.ca/affaires/2026/10/22/hydro-quebec-les-employes-de-metier-en-greve-des-heures-supplementaires-6ZAFNOLDZBDHJIERLQ5OBKXFIQ/"
-    },
-    {
-     "date": "2026-10-25",
-     "headline": "Maintenant armés, les contrôleurs routiers reprennent progressivement les patrouilles",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295065/controleurs-routiers-arme-routes-infraction"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Un couple qui attend après Hydro pourrait passer l’hiver sans électricité dans leur maison neuve",
-     "url": "https://www.journaldequebec.com/2026/10/28/un-couple-qui-attend-apres-hydro-pourrait-passer-lhiver-sans-electricite-dans-leur-maison-neuve"
-    },
-    {
-     "date": "2026-10-30",
-     "headline": "Services essentiels: Hydro-Québec devra libérer des salariés désignés par le syndicat",
-     "url": "https://lactualite.com/actualites/services-essentiels-hydro-quebec-devra-liberer-des-salaries-designes-par-le-syndicat/"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Droit de grève limité – St-Pierre Plamondon remet en question une loi caquiste",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-17/droit-de-greve-limite/st-pierre-plamondon-remet-en-question-une-loi-caquiste.php"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
     }
    ]
   },
@@ -15382,6 +15556,35 @@
    ]
   },
   {
+   "id": "elections-quebec",
+   "name": "Élections Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Quebec judge orders judicial recount in Champlain riding after PQ request",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-election-judicial-recount-champlain-9.7389085"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
+     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
+    }
+   ]
+  },
+  {
    "id": "energir",
    "name": "Énergir",
    "type": "organization",
@@ -15535,6 +15738,30 @@
      "date": "2026-12-09",
      "headline": "Quebec's $1.26B toxic legacy: Documents reveal toll, price tag of 336 abandoned mines",
      "url": "https://www.cbc.ca/news/canada/montreal/quebec-abandoned-mines-9.7441876"
+    }
+   ]
+  },
+  {
+   "id": "acq-construction",
+   "name": "Association de la construction du Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-12-12",
+     "headline": "Québec reporte l’entrée en vigueur du nouveau Code du bâtiment",
+     "url": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "«Ça va coûter de l’argent» de rendre l’État plus efficace, prévient un expert",
+     "url": "https://www.ledevoir.com/politique/quebec/1032920/va-couter-argent-rendre-etat-plus-efficace-previent-expert"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Commission D’Astous : les 12 travaux du ministre ne font que commencer",
+     "url": "https://ici.radio-canada.ca/article/info/2308482/commission-dastous-reglementation-absurde-alarmant"
     }
    ]
   },
@@ -16654,30 +16881,6 @@
    ]
   },
   {
-   "id": "elections-quebec",
-   "name": "Élections Québec",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Quebec judge orders judicial recount in Champlain riding after PQ request",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-election-judicial-recount-champlain-9.7389085"
-    },
-    {
-     "date": "2026-10-22",
-     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
-     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    }
-   ]
-  },
-  {
    "id": "apq",
    "name": "Administration portuaire de Québec",
    "type": "organization",
@@ -16796,25 +16999,6 @@
      "date": "2026-12-09",
      "headline": "L’échéancier avant le démantèlement du projet de TES Canada critiqué",
      "url": "https://ici.radio-canada.ca/article/info/2306044/audiences-publiques-bape-echeancier-projet"
-    }
-   ]
-  },
-  {
-   "id": "acq-construction",
-   "name": "Association de la construction du Québec",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-12-12",
-     "headline": "Québec reporte l’entrée en vigueur du nouveau Code du bâtiment",
-     "url": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "«Ça va coûter de l’argent» de rendre l’État plus efficace, prévient un expert",
-     "url": "https://www.ledevoir.com/politique/quebec/1032920/va-couter-argent-rendre-etat-plus-efficace-previent-expert"
     }
    ]
   },
@@ -17396,6 +17580,25 @@
    ]
   },
   {
+   "id": "droits-collectifs-quebec",
+   "name": "Droits collectifs Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
+     "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec"
+    }
+   ]
+  },
+  {
    "id": "ecopro",
    "name": "EcoPro",
    "type": "organization",
@@ -17541,6 +17744,27 @@
      "date": "2026-12-08",
      "headline": "Des bonis en hausse de 11 % à la SAQ",
      "url": "https://www.tvanouvelles.ca/2026/12/08/des-bonis-en-hausse-de-11--a-la-saq"
+    }
+   ]
+  },
+  {
+   "id": "fmoq",
+   "name": "Fédération des médecins omnipraticiens du Québec",
+   "type": "organization",
+   "aliases": [
+    "FMOQ"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-17",
+     "headline": "Le ministère de la Santé échoue à atteindre la majorité de ses cibles",
+     "url": "https://www.ledevoir.com/politique/quebec/1033064/ministere-sante-echoue-atteindre-majorite-cibles"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Les patients inscrits collectivement n’auront plus à passer par le GAP",
+     "url": "https://www.ledevoir.com/actualites/sante/1033469/patients-inscrits-collectivement-auront-plus-passer-gap"
     }
    ]
   },
@@ -17834,6 +18058,25 @@
    ]
   },
   {
+   "id": "isabelle-millette",
+   "name": "Isabelle Millette",
+   "type": "person",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
+    }
+   ]
+  },
+  {
    "id": "jean-francois-bergeron-lq",
    "name": "Jean-François Bergeron",
    "type": "person",
@@ -18029,6 +18272,46 @@
      "date": "2026-12-06",
      "headline": "Crise au SPVM : Québec dit avoir confiance en l’observatrice spéciale",
      "url": "https://ici.radio-canada.ca/article/info/2305207/crise-spvm-quebec-confiance-observatrice-speciale"
+    }
+   ]
+  },
+  {
+   "id": "marc-bilodeau",
+   "name": "Marc Bilodeau",
+   "type": "person",
+   "aliases": [
+    "Bilodeau"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
+    }
+   ]
+  },
+  {
+   "id": "marc-tanguay",
+   "name": "Marc Tanguay",
+   "type": "person",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-08",
+     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
+     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
     }
    ]
   },
@@ -18256,6 +18539,25 @@
    ]
   },
   {
+   "id": "paul-andre-david",
+   "name": "Paul-André David",
+   "type": "person",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
+    }
+   ]
+  },
+  {
    "id": "procureur-general-quebec",
    "name": "Procureur général du Québec",
    "type": "organization",
@@ -18421,6 +18723,27 @@
      "date": "2026-12-14",
      "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
      "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
+    }
+   ]
+  },
+  {
+   "id": "sante-quebec-outaouais",
+   "name": "Santé Québec Outaouais",
+   "type": "organization",
+   "aliases": [
+    "SQO"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
     }
    ]
   },
@@ -20368,6 +20691,22 @@
    ]
   },
   {
+   "id": "ciq",
+   "name": "Conseil de l’innovation du Québec",
+   "type": "organization",
+   "aliases": [
+    "CIQ"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
+    }
+   ]
+  },
+  {
    "id": "ceteq",
    "name": "Conseil des entreprises en technologies environnementales du Québec (CETEQ)",
    "type": "organization",
@@ -20771,20 +21110,6 @@
    ]
   },
   {
-   "id": "droits-collectifs-quebec",
-   "name": "Droits collectifs Québec",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-16",
-     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
-     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
-    }
-   ]
-  },
-  {
    "id": "ebc",
    "name": "EBC",
    "type": "organization",
@@ -20931,6 +21256,20 @@
      "date": "2026-10-23",
      "headline": "Contrats publics: 50% des contrats informatiques de Québec profitent aux sociétés étrangères",
      "url": "https://www.journaldemontreal.com/2026/10/21/contrats-publics-50-des-contrats-ti-de-quebec-profite-aux-societes-etrangeres"
+    }
+   ]
+  },
+  {
+   "id": "eric-croteau",
+   "name": "Eric Croteau",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Filière batterie: l’usine Volta démarrera sa production début 2027",
+     "url": "https://www.latribune.ca/actualites/le-fil-des-coops/2026/12/18/filiere-batterie-lusine-volta-demarrera-sa-production-debut-2027-VUAUACRVYVBXDFCRFCN2YGLBUM/"
     }
    ]
   },
@@ -21262,22 +21601,6 @@
    ]
   },
   {
-   "id": "fmoq",
-   "name": "Fédération des médecins omnipraticiens du Québec",
-   "type": "organization",
-   "aliases": [
-    "FMOQ"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-17",
-     "headline": "Le ministère de la Santé échoue à atteindre la majorité de ses cibles",
-     "url": "https://www.ledevoir.com/politique/quebec/1033064/ministere-sante-echoue-atteindre-majorite-cibles"
-    }
-   ]
-  },
-  {
    "id": "fmsq",
    "name": "Fédération des médecins spécialistes du Québec",
    "type": "organization",
@@ -21336,6 +21659,23 @@
      "date": "2026-11-29",
      "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
      "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "id": "fiq",
+   "name": "Fédération interprofessionnelle de la santé du Québec",
+   "type": "organization",
+   "aliases": [
+    "Fédération interprofessionnelle de la santé",
+    "FIQ"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
     }
    ]
   },
@@ -21972,20 +22312,6 @@
    ]
   },
   {
-   "id": "isabelle-millette",
-   "name": "Isabelle Millette",
-   "type": "person",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-15",
-     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
-     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
-    }
-   ]
-  },
-  {
    "id": "jacques-bergeron",
    "name": "Jacques Bergeron",
    "type": "person",
@@ -22286,6 +22612,20 @@
      "date": "2026-12-08",
      "headline": "Un ex-chercheur d’Hydro-Québec acquitté d’espionnage économique",
      "url": "https://www.ledevoir.com/actualites/justice/1030685/ex-chercheur-hydro-quebec-acquitte-espionnage-economique"
+    }
+   ]
+  },
+  {
+   "id": "jean-rene-carriere",
+   "name": "Jean-René Carrière",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
     }
    ]
   },
@@ -23028,6 +23368,20 @@
    ]
   },
   {
+   "id": "luc-sirois",
+   "name": "Luc Sirois",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
+    }
+   ]
+  },
+  {
    "id": "lucien-wabanonik",
    "name": "Lucien Wabanonik",
    "type": "person",
@@ -23191,22 +23545,6 @@
    ]
   },
   {
-   "id": "marc-bilodeau",
-   "name": "Marc Bilodeau",
-   "type": "person",
-   "aliases": [
-    "Bilodeau"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-16",
-     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
-     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
-    }
-   ]
-  },
-  {
    "id": "marc-fortin",
    "name": "Marc Fortin",
    "type": "person",
@@ -23217,20 +23555,6 @@
      "date": "2026-11-04",
      "headline": "RPA : des services aux aînés menacés par des retards en immigration",
      "url": "https://ici.radio-canada.ca/nouvelle/2297892/residence-aines-travail-etrangers-delais-immigration-ottawa"
-    }
-   ]
-  },
-  {
-   "id": "marc-tanguay",
-   "name": "Marc Tanguay",
-   "type": "person",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-08",
-     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
-     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
     }
    ]
   },
@@ -23964,6 +24288,22 @@
    ]
   },
   {
+   "id": "municipalite-sainte-luce",
+   "name": "Municipalité de Sainte-Luce",
+   "type": "organization",
+   "aliases": [
+    "Sainte-Luce"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Hausse de taxe de 4,96 % et 6 emplois supprimés à Sainte-Luce",
+     "url": "https://ici.radio-canada.ca/article/info/2308519/budget-sainte-luce-taxes-coupe-emplois"
+    }
+   ]
+  },
+  {
    "id": "sainte-monique",
    "name": "Municipalité de Sainte-Monique",
    "type": "organization",
@@ -24436,20 +24776,6 @@
    ]
   },
   {
-   "id": "paul-andre-david",
-   "name": "Paul-André David",
-   "type": "person",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-15",
-     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
-     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
-    }
-   ]
-  },
-  {
    "id": "paule-de-blois",
    "name": "Paule De Blois",
    "type": "person",
@@ -24462,6 +24788,22 @@
      "date": "2026-11-03",
      "headline": "Départs hâtifs et primes de départ: coup de balai dans la haute fonction publique",
      "url": "https://www.journaldequebec.com/2026/11/03/departs-hatifs-et-primes-de-depart-coup-de-balai-dans-la-haute-fonction-publique"
+    }
+   ]
+  },
+  {
+   "id": "peter-kalichman",
+   "name": "Peter Kalichman",
+   "type": "person",
+   "aliases": [
+    "juge Peter Kalichman"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
+     "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec"
     }
    ]
   },
@@ -25008,22 +25350,6 @@
    ]
   },
   {
-   "id": "sante-quebec-outaouais",
-   "name": "Santé Québec Outaouais",
-   "type": "organization",
-   "aliases": [
-    "SQO"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-16",
-     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
-     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
-    }
-   ]
-  },
-  {
    "id": "sante-quebec-slsj",
    "name": "Santé Québec Saguenay–Lac-Saint-Jean",
    "type": "organization",
@@ -25278,6 +25604,22 @@
      "date": "2026-10-28",
      "headline": "Des aînés dans l’incertitude : leur résidence délabrée fermera dans 1 an",
      "url": "https://ici.radio-canada.ca/nouvelle/2296248/residence-aines-val-dor-vetuste-demenagement"
+    }
+   ]
+  },
+  {
+   "id": "volta-canada",
+   "name": "Solutions énergétiques Volta Canada",
+   "type": "organization",
+   "aliases": [
+    "Volta"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Filière batterie: l’usine Volta démarrera sa production début 2027",
+     "url": "https://www.latribune.ca/actualites/le-fil-des-coops/2026/12/18/filiere-batterie-lusine-volta-demarrera-sa-production-debut-2027-VUAUACRVYVBXDFCRFCN2YGLBUM/"
     }
    ]
   },
@@ -26043,6 +26385,20 @@
      "date": "2026-12-05",
      "headline": "Le provincial a remboursé le RTC pour les travaux du garage Newton",
      "url": "https://ici.radio-canada.ca/article/info/2305133/garage-newton-rtc-remboursement-gouvernement"
+    }
+   ]
+  },
+  {
+   "id": "yolande-hould",
+   "name": "Yolande Hould",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Hausse de taxe de 4,96 % et 6 emplois supprimés à Sainte-Luce",
+     "url": "https://ici.radio-canada.ca/article/info/2308519/budget-sainte-luce-taxes-coupe-emplois"
     }
    ]
   },
@@ -27452,7 +27808,7 @@
   {
    "source": "alain-therrien",
    "target": "pspp",
-   "weight": 14,
+   "weight": 15,
    "stories": [
     {
      "date": "2026-10-21",
@@ -27523,6 +27879,11 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
     }
    ]
   },
@@ -27912,6 +28273,83 @@
    ]
   },
   {
+   "source": "pspp",
+   "target": "stephane-paquet",
+   "weight": 14,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "La mairesse de Montréal se réjouit des sommes allouées par Québec pour l’itinérance",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294881/conseil-ministre-grand-montreal-itinerance"
+    },
+    {
+     "date": "2026-10-23",
+     "headline": "L’abolition du ministère du Tourisme au Québec inquiète l’industrie",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295001/absence-ministere-tourisme-quebec-inquiete-industrie"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
+     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
+    },
+    {
+     "date": "2026-11-07",
+     "headline": "« Nemaska Lithium, l'exemple d'un changement de cap en matière économique », déclare le premier ministre du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/nemaska-lithium-lexemple-dun-changement-de-cap-en-matiere-economique-declare-le-premier-ministre-du-quebec-72936"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "François Legault défend le programme de prêts pardonnables que vient d’abolir le Parti Québécois",
+     "url": "https://www.journaldemontreal.com/2026/11/09/francois-legault-defend-les-prets-pardonnables-que-vient-dabolir-le-parti-quebecois"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Québec ne ferme pas la porte à une participation publique pour sauver le CF Montréal",
+     "url": "https://ici.radio-canada.ca/article/info/2299701/aide-quebec-pspp-cf-montreal"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
+     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
+     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Analyse, Quelle est la vision économique du Parti québécois?",
+     "url": "https://ici.radio-canada.ca/article/info/2305221/vision-economique-parti-quebecois"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
+     "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Filière batterie québécoise – Rio Tinto se distancie de Nemaska Lithium",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
+    }
+   ]
+  },
+  {
    "source": "soraya-martinez-ferrada",
    "target": "ville-montreal",
    "weight": 14,
@@ -28201,78 +28639,6 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    }
-   ]
-  },
-  {
-   "source": "pspp",
-   "target": "stephane-paquet",
-   "weight": 13,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "La mairesse de Montréal se réjouit des sommes allouées par Québec pour l’itinérance",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294881/conseil-ministre-grand-montreal-itinerance"
-    },
-    {
-     "date": "2026-10-23",
-     "headline": "L’abolition du ministère du Tourisme au Québec inquiète l’industrie",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295001/absence-ministere-tourisme-quebec-inquiete-industrie"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
-     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
-    },
-    {
-     "date": "2026-11-07",
-     "headline": "« Nemaska Lithium, l'exemple d'un changement de cap en matière économique », déclare le premier ministre du Québec",
-     "url": "https://www.quebec.ca/nouvelles/actualites/details/nemaska-lithium-lexemple-dun-changement-de-cap-en-matiere-economique-declare-le-premier-ministre-du-quebec-72936"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "François Legault défend le programme de prêts pardonnables que vient d’abolir le Parti Québécois",
-     "url": "https://www.journaldemontreal.com/2026/11/09/francois-legault-defend-les-prets-pardonnables-que-vient-dabolir-le-parti-quebecois"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Québec ne ferme pas la porte à une participation publique pour sauver le CF Montréal",
-     "url": "https://ici.radio-canada.ca/article/info/2299701/aide-quebec-pspp-cf-montreal"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
-     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
-     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Que fera le gouvernement péquiste avec les éoliennes en terre agricole ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-01/que-fera-le-gouvernement-pequiste-avec-les-eoliennes-en-terre-agricole.php"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Analyse, Quelle est la vision économique du Parti québécois?",
-     "url": "https://ici.radio-canada.ca/article/info/2305221/vision-economique-parti-quebecois"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
-     "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Filière batterie québécoise – Rio Tinto se distancie de Nemaska Lithium",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php"
     }
    ]
   },
@@ -28726,6 +29092,63 @@
    ]
   },
   {
+   "source": "cour-appel-quebec",
+   "target": "cour-superieure",
+   "weight": 10,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
+    }
+   ]
+  },
+  {
    "source": "eric-duhaime",
    "target": "pcq",
    "weight": 10,
@@ -29153,58 +29576,6 @@
      "date": "2026-12-08",
      "headline": "St-Pierre Plamondon se montre rassurant sur l'entente de Churchill Falls",
      "url": "https://www.noovo.info/nouvelles/politique/article/st-pierre-plamondon-se-montre-rassurant-sur-lentente-de-churchill-falls/"
-    }
-   ]
-  },
-  {
-   "source": "cour-appel-quebec",
-   "target": "cour-superieure",
-   "weight": 9,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
-     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
     }
    ]
   },
@@ -31886,6 +32257,38 @@
   },
   {
    "source": "cour-appel-quebec",
+   "target": "lawrence-david",
+   "weight": 5,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
+     "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
    "target": "pspp",
    "weight": 5,
    "stories": [
@@ -32736,6 +33139,33 @@
    ]
   },
   {
+   "source": "anne-nguyen",
+   "target": "pspp",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: dossiers chauds, gros mandats et diverses missions de l'État",
+     "url": "https://www.journaldemontreal.com/2026/10/24/decouvrez-les-forces-les-parcours-et-les-defis-des-22-ministres-appeles-a-gouverner-le-quebec"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Paul St-Pierre Plamondon suspend Anne Nguyen de ses fonctions de ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
+    }
+   ]
+  },
+  {
    "source": "assemblee-nationale",
    "target": "conseil-tresor",
    "weight": 4,
@@ -33272,33 +33702,6 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    }
-   ]
-  },
-  {
-   "source": "cour-appel-quebec",
-   "target": "lawrence-david",
-   "weight": 4,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
     }
    ]
   },
@@ -34113,6 +34516,28 @@
    ]
   },
   {
+   "source": "acq-construction",
+   "target": "sebastien-dastous",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-12-12",
+     "headline": "Québec reporte l’entrée en vigueur du nouveau Code du bâtiment",
+     "url": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "«Ça va coûter de l’argent» de rendre l’État plus efficace, prévient un expert",
+     "url": "https://www.ledevoir.com/politique/quebec/1032920/va-couter-argent-rendre-etat-plus-efficace-previent-expert"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Commission D’Astous : les 12 travaux du ministre ne font que commencer",
+     "url": "https://ici.radio-canada.ca/article/info/2308482/commission-dastous-reglementation-absurde-alarmant"
+    }
+   ]
+  },
+  {
    "source": "affine-lwalalika",
    "target": "cour-du-quebec",
    "weight": 3,
@@ -34153,6 +34578,28 @@
      "date": "2026-11-27",
      "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
      "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
+    }
+   ]
+  },
+  {
+   "source": "alain-therrien",
+   "target": "anne-nguyen",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
     }
    ]
   },
@@ -37281,23 +37728,6 @@
    ]
   },
   {
-   "source": "acq-construction",
-   "target": "sebastien-dastous",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-12-12",
-     "headline": "Québec reporte l’entrée en vigueur du nouveau Code du bâtiment",
-     "url": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "«Ça va coûter de l’argent» de rendre l’État plus efficace, prévient un expert",
-     "url": "https://www.ledevoir.com/politique/quebec/1032920/va-couter-argent-rendre-etat-plus-efficace-previent-expert"
-    }
-   ]
-  },
-  {
    "source": "adriana-szalontai",
    "target": "pcq",
    "weight": 2,
@@ -37379,23 +37809,6 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    }
-   ]
-  },
-  {
-   "source": "alain-therrien",
-   "target": "anne-nguyen",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
     }
    ]
   },
@@ -37957,23 +38370,6 @@
      "date": "2026-12-11",
      "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
      "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
-    }
-   ]
-  },
-  {
-   "source": "anne-nguyen",
-   "target": "pspp",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: dossiers chauds, gros mandats et diverses missions de l'État",
-     "url": "https://www.journaldemontreal.com/2026/10/24/decouvrez-les-forces-les-parcours-et-les-defis-des-22-ministres-appeles-a-gouverner-le-quebec"
-    },
-    {
-     "date": "2026-12-18",
-     "headline": "Paul St-Pierre Plamondon suspend Anne Nguyen de ses fonctions de ministre",
-     "url": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon"
     }
    ]
   },
@@ -41106,6 +41502,23 @@
    ]
   },
   {
+   "source": "fmoq",
+   "target": "msss",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-17",
+     "headline": "Le ministère de la Santé échoue à atteindre la majorité de ses cibles",
+     "url": "https://www.ledevoir.com/politique/quebec/1033064/ministere-sante-echoue-atteindre-majorite-cibles"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Les patients inscrits collectivement n’auront plus à passer par le GAP",
+     "url": "https://www.ledevoir.com/actualites/sante/1033469/patients-inscrits-collectivement-auront-plus-passer-gap"
+    }
+   ]
+  },
+  {
    "source": "fonds-ftq",
    "target": "investissement-quebec",
    "weight": 2,
@@ -41905,6 +42318,23 @@
    ]
   },
   {
+   "source": "isabelle-millette",
+   "target": "paul-andre-david",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
+    }
+   ]
+  },
+  {
    "source": "jacinthe-eve-arel",
    "target": "pcq",
    "weight": 2,
@@ -42377,6 +42807,23 @@
      "date": "2026-12-03",
      "headline": "Rapport annuel 2025-2026 — Intégrité publique : un recours croissant aux mécanismes de divulgation",
      "url": "https://protecteurducitoyen.qc.ca/fr/nouvelles/communiques/rapport-annuel-2025-2026-integrite-publique-recours-croissant-mecanismes-divulgation"
+    }
+   ]
+  },
+  {
+   "source": "marc-bilodeau",
+   "target": "sante-quebec-outaouais",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
     }
    ]
   },
@@ -45428,6 +45875,18 @@
   },
   {
    "source": "alain-therrien",
+   "target": "elections-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
+    }
+   ]
+  },
+  {
+   "source": "alain-therrien",
    "target": "elsie-lefebvre",
    "weight": 1,
    "stories": [
@@ -45627,6 +46086,18 @@
      "date": "2026-10-24",
      "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
      "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
+    }
+   ]
+  },
+  {
+   "source": "alain-therrien",
+   "target": "marc-tanguay",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
     }
    ]
   },
@@ -47192,6 +47663,18 @@
   },
   {
    "source": "anne-nguyen",
+   "target": "ciq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
+    }
+   ]
+  },
+  {
+   "source": "anne-nguyen",
    "target": "commission-gallant",
    "weight": 1,
    "stories": [
@@ -47204,6 +47687,18 @@
   },
   {
    "source": "anne-nguyen",
+   "target": "elections-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
+    }
+   ]
+  },
+  {
+   "source": "anne-nguyen",
    "target": "france-elaine-duranceau",
    "weight": 1,
    "stories": [
@@ -47211,6 +47706,30 @@
      "date": "2026-11-02",
      "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
      "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    }
+   ]
+  },
+  {
+   "source": "anne-nguyen",
+   "target": "luc-sirois",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
+    }
+   ]
+  },
+  {
+   "source": "anne-nguyen",
+   "target": "marc-tanguay",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
     }
    ]
   },
@@ -47283,6 +47802,18 @@
      "date": "2026-11-02",
      "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
      "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    }
+   ]
+  },
+  {
+   "source": "anne-nguyen",
+   "target": "stephane-paquet",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
     }
    ]
   },
@@ -54919,6 +55450,42 @@
    ]
   },
   {
+   "source": "ciq",
+   "target": "luc-sirois",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
+    }
+   ]
+  },
+  {
+   "source": "ciq",
+   "target": "pspp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
+    }
+   ]
+  },
+  {
+   "source": "ciq",
+   "target": "stephane-paquet",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
+    }
+   ]
+  },
+  {
    "source": "claude-lemieux",
    "target": "jean-francois-boivin",
    "weight": 1,
@@ -57296,6 +57863,30 @@
   },
   {
    "source": "cour-appel-quebec",
+   "target": "droits-collectifs-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
+     "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "fiq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
    "target": "jean-francois-arsenault",
    "weight": 1,
    "stories": [
@@ -57351,6 +57942,18 @@
      "date": "2026-12-13",
      "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "peter-kalichman",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
+     "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec"
     }
    ]
   },
@@ -57423,6 +58026,18 @@
      "date": "2026-12-15",
      "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
      "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
+   "target": "tat",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
     }
    ]
   },
@@ -57603,6 +58218,18 @@
      "date": "2026-10-27",
      "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
      "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
+   "target": "fiq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
     }
    ]
   },
@@ -57879,6 +58506,18 @@
      "date": "2026-11-09",
      "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
      "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
+   "target": "tat",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
     }
    ]
   },
@@ -60296,6 +60935,18 @@
   },
   {
    "source": "droits-collectifs-quebec",
+   "target": "lawrence-david",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
+     "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec"
+    }
+   ]
+  },
+  {
+   "source": "droits-collectifs-quebec",
    "target": "marie-claude-sarrazin",
    "weight": 1,
    "stories": [
@@ -60303,6 +60954,18 @@
      "date": "2026-12-16",
      "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
      "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
+   "source": "droits-collectifs-quebec",
+   "target": "peter-kalichman",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
+     "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec"
     }
    ]
   },
@@ -60680,6 +61343,18 @@
   },
   {
    "source": "elections-quebec",
+   "target": "marc-tanguay",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
+    }
+   ]
+  },
+  {
+   "source": "elections-quebec",
    "target": "pcq",
    "weight": 1,
    "stories": [
@@ -60687,6 +61362,18 @@
      "date": "2026-10-21",
      "headline": "Quebec judge orders judicial recount in Champlain riding after PQ request",
      "url": "https://www.cbc.ca/news/canada/montreal/quebec-election-judicial-recount-champlain-9.7389085"
+    }
+   ]
+  },
+  {
+   "source": "elections-quebec",
+   "target": "pspp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
     }
    ]
   },
@@ -61623,6 +62310,18 @@
      "date": "2026-11-06",
      "headline": "Équiterre exige un moratoire sur les centres de données",
      "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    }
+   ]
+  },
+  {
+   "source": "eric-croteau",
+   "target": "volta-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Filière batterie: l’usine Volta démarrera sa production début 2027",
+     "url": "https://www.latribune.ca/actualites/le-fil-des-coops/2026/12/18/filiere-batterie-lusine-volta-demarrera-sa-production-debut-2027-VUAUACRVYVBXDFCRFCN2YGLBUM/"
     }
    ]
   },
@@ -62935,6 +63634,18 @@
    ]
   },
   {
+   "source": "fiq",
+   "target": "tat",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
+    }
+   ]
+  },
+  {
    "source": "fiq-spsca",
    "target": "hotel-dieu-levis",
    "weight": 1,
@@ -62996,13 +63707,13 @@
   },
   {
    "source": "fmoq",
-   "target": "msss",
+   "target": "vgq",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-12-17",
-     "headline": "Le ministère de la Santé échoue à atteindre la majorité de ses cibles",
-     "url": "https://www.ledevoir.com/politique/quebec/1033064/ministere-sante-echoue-atteindre-majorite-cibles"
+     "date": "2026-12-19",
+     "headline": "Les patients inscrits collectivement n’auront plus à passer par le GAP",
+     "url": "https://www.ledevoir.com/actualites/sante/1033469/patients-inscrits-collectivement-auront-plus-passer-gap"
     }
    ]
   },
@@ -67208,6 +67919,30 @@
   },
   {
    "source": "isabelle-millette",
+   "target": "jean-rene-carriere",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
+    }
+   ]
+  },
+  {
+   "source": "isabelle-millette",
+   "target": "marc-bilodeau",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
+    }
+   ]
+  },
+  {
+   "source": "isabelle-millette",
    "target": "msi",
    "weight": 1,
    "stories": [
@@ -67220,13 +67955,13 @@
   },
   {
    "source": "isabelle-millette",
-   "target": "paul-andre-david",
+   "target": "sante-quebec-outaouais",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-12-15",
-     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
-     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
     }
    ]
   },
@@ -68139,6 +68874,42 @@
      "date": "2026-11-29",
      "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
      "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
+    }
+   ]
+  },
+  {
+   "source": "jean-rene-carriere",
+   "target": "marc-bilodeau",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
+    }
+   ]
+  },
+  {
+   "source": "jean-rene-carriere",
+   "target": "paul-andre-david",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
+    }
+   ]
+  },
+  {
+   "source": "jean-rene-carriere",
+   "target": "sante-quebec-outaouais",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
     }
    ]
   },
@@ -69595,6 +70366,18 @@
    ]
   },
   {
+   "source": "lawrence-david",
+   "target": "peter-kalichman",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
+     "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec"
+    }
+   ]
+  },
+  {
    "source": "le-quebec-cest-nous-aussi",
    "target": "mifi",
    "weight": 1,
@@ -70387,6 +71170,30 @@
    ]
   },
   {
+   "source": "luc-sirois",
+   "target": "pspp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
+    }
+   ]
+  },
+  {
+   "source": "luc-sirois",
+   "target": "stephane-paquet",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
+    }
+   ]
+  },
+  {
    "source": "lucien-wabanonik",
    "target": "marinvest-energy",
    "weight": 1,
@@ -70880,13 +71687,13 @@
   },
   {
    "source": "marc-bilodeau",
-   "target": "sante-quebec-outaouais",
+   "target": "paul-andre-david",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-12-16",
-     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
-     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
     }
    ]
   },
@@ -70935,6 +71742,18 @@
      "date": "2026-12-08",
      "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
      "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
+    }
+   ]
+  },
+  {
+   "source": "marc-tanguay",
+   "target": "pspp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
     }
    ]
   },
@@ -73531,6 +74350,18 @@
    ]
   },
   {
+   "source": "msss",
+   "target": "vgq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Les patients inscrits collectivement n’auront plus à passer par le GAP",
+     "url": "https://www.ledevoir.com/actualites/sante/1033469/patients-inscrits-collectivement-auront-plus-passer-gap"
+    }
+   ]
+  },
+  {
    "source": "mtmd",
    "target": "nicolas-marceau",
    "weight": 1,
@@ -73683,6 +74514,18 @@
      "date": "2026-12-09",
      "headline": "Travaux de la côte du Cran : les élus exigent un échéancier clair du gouvernement",
      "url": "https://ici.radio-canada.ca/article/info/2306071/route-accident-mortel-ministere-transports-saint-prime-roberval"
+    }
+   ]
+  },
+  {
+   "source": "municipalite-sainte-luce",
+   "target": "yolande-hould",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Hausse de taxe de 4,96 % et 6 emplois supprimés à Sainte-Luce",
+     "url": "https://ici.radio-canada.ca/article/info/2308519/budget-sainte-luce-taxes-coupe-emplois"
     }
    ]
   },
@@ -74703,6 +75546,18 @@
      "date": "2026-10-30",
      "headline": "« Beaucoup plus que du rubber stamping », se défend la lieutenante-gouverneure",
      "url": "https://ici.radio-canada.ca/nouvelle/2296958/lieutenante-gouverneure-manon-jeannotte-monarchie-reconciliation"
+    }
+   ]
+  },
+  {
+   "source": "paul-andre-david",
+   "target": "sante-quebec-outaouais",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-19",
+     "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
+     "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
     }
    ]
   },
