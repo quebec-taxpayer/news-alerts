@@ -913,7 +913,8 @@
     "consignaction",
     "fcc",
     "alain-therrien",
-    "sqdc"
+    "sqdc",
+    "uber-eats"
    ],
    "events": [
     {
@@ -1014,12 +1015,23 @@
      "source_type": "media",
      "post": "2026-12-08",
      "background": false
+    },
+    {
+     "date": "2026-12-19",
+     "en": "A Le Devoir investigation finds Uber Eats couriers handed SAQ alcohol orders to minors aged 12 to 17 in three of five Montreal Island tests using an absent parent’s ID; two SAQ unions and the ASPQ call to end or pause the pilot extended until March 2027.",
+     "fr": "Une enquête du Devoir révèle que des livreurs d’Uber Eats ont remis des commandes d’alcool de la SAQ à des mineurs de 12 à 17 ans dans trois tests sur cinq sur l’île de Montréal avec la pièce d’identité d’un parent absent; deux syndicats de la SAQ et l’ASPQ réclament l’arrêt ou un moratoire sur le projet pilote prolongé jusqu’en mars 2027.",
+     "post": "2026-12-20",
+     "source_title": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "source_outlet": "Le Devoir",
+     "source_url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados",
+     "background": false,
+     "source_type": "media"
     }
    ],
    "tldr": {
     "what": {
-     "en": "The SAQ closed its website over a computer flaw, faced a union study on ID checks and advanced $10M to Consignaction.",
-     "fr": "La SAQ a fermé son site à cause d’une faille informatique, fait face à une étude syndicale sur la vérification de l’âge et a avancé 10 M$ à Consignaction."
+     "en": "The SAQ closed its website over a computer flaw, faced a union study on ID checks, advanced $10M to Consignaction and saw Uber Eats couriers hand its alcohol orders to minors in a Le Devoir investigation.",
+     "fr": "La SAQ a fermé son site à cause d’une faille informatique, fait face à une étude syndicale sur la vérification de l’âge, avancé 10 M$ à Consignaction et vu des livreurs d’Uber Eats remettre ses commandes d’alcool à des mineurs lors d’une enquête du Devoir."
     },
     "why": {
      "en": "The SAQ is owned by the government, so its decisions involve public money and public rules, such as not selling alcohol to minors.",
@@ -3556,7 +3568,8 @@
     "stephanie-gamache",
     "ariane-boyer",
     "camille-pellerin-forget",
-    "pauline-marois"
+    "pauline-marois",
+    "l-anonyme"
    ],
    "events": [
     {
@@ -3657,6 +3670,17 @@
      "source_type": "media",
      "post": "2026-12-02",
      "background": false
+    },
+    {
+     "date": "2026-12-19",
+     "en": "Internal City of Montreal operational logs and legal notices obtained by The Canadian Press show improvised wood-and-tarp encampment shelters are classified as formal “buildings” under the fire code, allowing firefighters to dismantle about half a dozen wooden structures along Notre-Dame Street between November 23 and 25.",
+     "fr": "Des registres opérationnels et avis juridiques de la Ville de Montréal obtenus par La Presse canadienne montrent que les abris de fortune en bois et en bâches sont considérés comme des « bâtiments » selon le code d’incendie, permettant aux pompiers de démanteler environ une demi-douzaine de structures en bois rue Notre-Dame entre le 23 et le 25 novembre.",
+     "post": "2026-12-20",
+     "source_title": "Makeshift shelters deemed to be 'buildings' by city, opening the door for dismantling operations",
+     "source_outlet": "CBC News",
+     "source_url": "https://www.cbc.ca/news/canada/montreal/makeshfit-shelters-city-buildings-9.7468940",
+     "background": false,
+     "source_type": "media"
     }
    ],
    "tldr": {
@@ -6349,7 +6373,8 @@
     "stephane-boyer",
     "sylvain-lambert",
     "ville-quebec",
-    "nicolas-girard"
+    "nicolas-girard",
+    "ville-bonaventure"
    ],
    "tldr": {
     "what": {
@@ -6466,6 +6491,17 @@
      "source_type": "media",
      "post": "2026-12-19",
      "background": false
+    },
+    {
+     "date": "2026-12-18",
+     "en": "Bonaventure adopts an $8-million 2027 budget raising municipal taxes by 6.38% (nearly $180 on an average home), alongside an $18-million three-year capital plan relying heavily on hoped-for provincial grants.",
+     "fr": "Bonaventure adopte un budget 2027 de 8 millions de dollars haussant les taxes municipales de 6,38 % (près de 180 $ pour une résidence moyenne), avec un plan triennal d’immobilisations de 18 millions de dollars fortement tributaire de subventions espérées.",
+     "post": "2026-12-20",
+     "source_title": "Hausse des taxes de 6,38 % à Bonaventure",
+     "source_outlet": "Radio-Canada",
+     "source_url": "https://ici.radio-canada.ca/article/info/2308491/hausse-taxes-bonaventure-budget-2027",
+     "background": false,
+     "source_type": "media"
     }
    ]
   },

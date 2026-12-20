@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T15:31:28Z",
+ "generated": "2026-12-20T15:33:51Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 593,
+ "story_count": 603,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -6303,6 +6303,110 @@
      ]
     }
    ]
+  },
+  "2026-12-20": {
+   "post": "/2026/12/20/digest/",
+   "stories": [
+    {
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados",
+     "entities": [
+      "aspq",
+      "danick-soucy",
+      "laurence-ruel",
+      "martin-lachance",
+      "sandrine-bourlet",
+      "saq",
+      "semb-saq",
+      "uber-eats"
+     ]
+    },
+    {
+     "headline": "Makeshift shelters deemed to be 'buildings' by city, opening the door for dismantling operations",
+     "url": "https://www.cbc.ca/news/canada/montreal/makeshfit-shelters-city-buildings-9.7468940",
+     "entities": [
+      "julien-montreuil",
+      "l-anonyme",
+      "ville-montreal"
+     ]
+    },
+    {
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais",
+     "entities": [
+      "afpc",
+      "commissariat-langues-officielles",
+      "kelly-burke",
+      "sharon-desousa",
+      "spac"
+     ]
+    },
+    {
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat",
+     "entities": [
+      "ccn",
+      "joel-lightbound",
+      "rosa-galvez",
+      "sophie-chatel",
+      "tobi-nussbaum"
+     ]
+    },
+    {
+     "headline": "Environ 70 emplois maintenus chez Parcs Canada en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2308612/parcs-canada-emplois-gaspesie",
+     "entities": [
+      "afpc",
+      "parcs-canada",
+      "steve-pronovost"
+     ]
+    },
+    {
+     "headline": "Affaire Nguyen : quelle crédibilité apportent les microprogrammes universitaires?",
+     "url": "https://ici.radio-canada.ca/article/info/2308625/anne-nguyen-ministre-cv-mensonge",
+     "entities": [
+      "anne-nguyen",
+      "uqam"
+     ]
+    },
+    {
+     "headline": "La STTR continue ses travaux d’agrandissement",
+     "url": "https://ici.radio-canada.ca/article/info/2308623/agrandissement-garage-sttr-pause-electrification",
+     "entities": [
+      "jean-francois-aubin",
+      "sttr",
+      "ville-trois-rivieres"
+     ]
+    },
+    {
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec",
+     "entities": [
+      "cn",
+      "eric-blouin",
+      "mario-alain",
+      "nicolas-girard",
+      "sainte-thecle",
+      "ville-portneuf"
+     ]
+    },
+    {
+     "headline": "Amqui suspend la déconstruction de l’ancien hôtel de ville",
+     "url": "https://ici.radio-canada.ca/article/info/2308597/amqui-deconstruction-hotel-ville-financement",
+     "entities": [
+      "sylvie-blanchette",
+      "ville-amqui"
+     ]
+    },
+    {
+     "headline": "Hausse des taxes de 6,38 % à Bonaventure",
+     "url": "https://ici.radio-canada.ca/article/info/2308491/hausse-taxes-bonaventure-budget-2027",
+     "entities": [
+      "pierre-gagnon-bonaventure",
+      "ville-bonaventure"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -8729,7 +8833,7 @@
    "aliases": [
     "City of Montreal"
    ],
-   "mentions": 27,
+   "mentions": 28,
    "stories": [
     {
      "date": "2026-10-22",
@@ -8865,6 +8969,11 @@
      "date": "2026-12-15",
      "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Makeshift shelters deemed to be 'buildings' by city, opening the door for dismantling operations",
+     "url": "https://www.cbc.ca/news/canada/montreal/makeshfit-shelters-city-buildings-9.7468940"
     }
    ]
   },
@@ -10700,7 +10809,7 @@
    "name": "Nicolas Girard",
    "type": "person",
    "aliases": [],
-   "mentions": 14,
+   "mentions": 15,
    "stories": [
     {
      "date": "2026-10-22",
@@ -10771,6 +10880,11 @@
      "date": "2026-12-05",
      "headline": "Le provincial a remboursé le RTC pour les travaux du garage Newton",
      "url": "https://ici.radio-canada.ca/article/info/2305133/garage-newton-rtc-remboursement-gouvernement"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
     }
    ]
   },
@@ -11579,6 +11693,72 @@
    ]
   },
   {
+   "id": "saq",
+   "name": "Société des alcools du Québec",
+   "type": "organization",
+   "aliases": [
+    "SAQ"
+   ],
+   "mentions": 11,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
+    },
+    {
+     "date": "2026-10-23",
+     "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
+     "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "La SAQ a avancé 10 M$ pour Consignaction",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/la-saq-a-avance-10-m-pour-consignaction"
+    },
+    {
+     "date": "2026-10-25",
+     "headline": "La SAQ annonce une vente exceptionnelle de vins américains en pleine guerre tarifaire",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/la-saq-annonce-une-vente-exceptionnelle-de-vins-americains-en-pleine-guerre-tarifaire"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "La pinte de lait, le nouveau défi de la consigne au Québec",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298756/lait-jus-contenant-consigne-quebec-environnement"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Plus de 1000 produits touchés par une hausse de prix à la SAQ",
+     "url": "https://www.journaldemontreal.com/2026/11/23/vous-payez-votre-bouteille-10-cents-de-plus-a-la-saq-a-cause-du-diesel"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Deuxième trimestre – La SAQ affiche des résultats financiers en baisse",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-03/deuxieme-trimestre/la-saq-affiche-des-resultats-financiers-en-baisse.php"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
+     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Des bonis en hausse de 11 % à la SAQ",
+     "url": "https://www.tvanouvelles.ca/2026/12/08/des-bonis-en-hausse-de-11--a-la-saq"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
    "id": "dpcp",
    "name": "Directeur des poursuites criminelles et pénales",
    "type": "organization",
@@ -12189,67 +12369,6 @@
    ]
   },
   {
-   "id": "saq",
-   "name": "Société des alcools du Québec",
-   "type": "organization",
-   "aliases": [
-    "SAQ"
-   ],
-   "mentions": 10,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
-    },
-    {
-     "date": "2026-10-23",
-     "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
-     "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "La SAQ a avancé 10 M$ pour Consignaction",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/la-saq-a-avance-10-m-pour-consignaction"
-    },
-    {
-     "date": "2026-10-25",
-     "headline": "La SAQ annonce une vente exceptionnelle de vins américains en pleine guerre tarifaire",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/la-saq-annonce-une-vente-exceptionnelle-de-vins-americains-en-pleine-guerre-tarifaire"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "La pinte de lait, le nouveau défi de la consigne au Québec",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298756/lait-jus-contenant-consigne-quebec-environnement"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Plus de 1000 produits touchés par une hausse de prix à la SAQ",
-     "url": "https://www.journaldemontreal.com/2026/11/23/vous-payez-votre-bouteille-10-cents-de-plus-a-la-saq-a-cause-du-diesel"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Deuxième trimestre – La SAQ affiche des résultats financiers en baisse",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-03/deuxieme-trimestre/la-saq-affiche-des-resultats-financiers-en-baisse.php"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
-     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Des bonis en hausse de 11 % à la SAQ",
-     "url": "https://www.tvanouvelles.ca/2026/12/08/des-bonis-en-hausse-de-11--a-la-saq"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    }
-   ]
-  },
-  {
    "id": "sqi",
    "name": "Société québécoise des infrastructures",
    "type": "organization",
@@ -12372,6 +12491,60 @@
    ]
   },
   {
+   "id": "anne-nguyen",
+   "name": "Anne Nguyen",
+   "type": "person",
+   "aliases": [],
+   "mentions": 9,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: dossiers chauds, gros mandats et diverses missions de l'État",
+     "url": "https://www.journaldemontreal.com/2026/10/24/decouvrez-les-forces-les-parcours-et-les-defis-des-22-ministres-appeles-a-gouverner-le-quebec"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
+     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
+     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Paul St-Pierre Plamondon suspend Anne Nguyen de ses fonctions de ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Affaire Nguyen : quelle crédibilité apportent les microprogrammes universitaires?",
+     "url": "https://ici.radio-canada.ca/article/info/2308625/anne-nguyen-ministre-cv-mensonge"
+    }
+   ]
+  },
+  {
    "id": "guy-lapointe-fils",
    "name": "Guy Lapointe fils",
    "type": "person",
@@ -12481,55 +12654,6 @@
      "date": "2026-12-17",
      "headline": "Le budget de l’administration Martinez Ferrada est adopté",
      "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
-    }
-   ]
-  },
-  {
-   "id": "anne-nguyen",
-   "name": "Anne Nguyen",
-   "type": "person",
-   "aliases": [],
-   "mentions": 8,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: dossiers chauds, gros mandats et diverses missions de l'État",
-     "url": "https://www.journaldemontreal.com/2026/10/24/decouvrez-les-forces-les-parcours-et-les-defis-des-22-ministres-appeles-a-gouverner-le-quebec"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
-     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
-     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
-    },
-    {
-     "date": "2026-12-18",
-     "headline": "Paul St-Pierre Plamondon suspend Anne Nguyen de ses fonctions de ministre",
-     "url": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-12-19",
-     "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
-    },
-    {
-     "date": "2026-12-19",
-     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
-     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
     }
    ]
   },
@@ -16829,6 +16953,32 @@
    ]
   },
   {
+   "id": "uqam",
+   "name": "Université du Québec à Montréal",
+   "type": "organization",
+   "aliases": [
+    "UQAM"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-11-11",
+     "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
+     "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "Des étudiants songent à une grève illimitée pendant la session d’hiver",
+     "url": "https://ici.radio-canada.ca/article/info/2302302/greve-etudiante-quebec-illimite-hiver"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Affaire Nguyen : quelle crédibilité apportent les microprogrammes universitaires?",
+     "url": "https://ici.radio-canada.ca/article/info/2308625/anne-nguyen-ministre-cv-mensonge"
+    }
+   ]
+  },
+  {
    "id": "ville-laval",
    "name": "Ville de Laval",
    "type": "organization",
@@ -16965,6 +17115,27 @@
    ]
   },
   {
+   "id": "afpc",
+   "name": "Alliance de la Fonction publique du Canada",
+   "type": "organization",
+   "aliases": [
+    "AFPC"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Environ 70 emplois maintenus chez Parcs Canada en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2308612/parcs-canada-emplois-gaspesie"
+    }
+   ]
+  },
+  {
    "id": "alstom",
    "name": "Alstom",
    "type": "organization",
@@ -17041,6 +17212,27 @@
      "date": "2026-12-12",
      "headline": "Québec reporte l’entrée en vigueur du nouveau Code du bâtiment",
      "url": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec"
+    }
+   ]
+  },
+  {
+   "id": "aspq",
+   "name": "Association pour la santé publique du Québec",
+   "type": "organization",
+   "aliases": [
+    "ASPQ"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "La proximité entre la commission D’Astous et l’industrie de l’alcool est vue d’un mauvais œil",
+     "url": "https://www.ledevoir.com/actualites/sante/1029713/proximite-entre-commission-astous-industrie-alcool-est-vue-mauvais-oeil"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
     }
    ]
   },
@@ -18077,6 +18269,25 @@
    ]
   },
   {
+   "id": "jean-francois-aubin",
+   "name": "Jean-François Aubin",
+   "type": "person",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-17",
+     "headline": "Le vérificateur général demande 60 000$ à la Ville de Trois-Rivières",
+     "url": "https://ici.radio-canada.ca/article/info/2301137/verificateur-general-60-mille-conseil-trois-rivieres"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "La STTR continue ses travaux d’agrandissement",
+     "url": "https://ici.radio-canada.ca/article/info/2308623/agrandissement-garage-sttr-pause-electrification"
+    }
+   ]
+  },
+  {
    "id": "jean-francois-bergeron-lq",
    "name": "Jean-François Bergeron",
    "type": "person",
@@ -18132,6 +18343,27 @@
      "date": "2026-12-08",
      "headline": "Churchill Falls : le nouvel accord ne servirait toujours pas les intérêts de T.-N.-L.",
      "url": "https://ici.radio-canada.ca/article/info/2305778/nouvelle-enetente-churchill-falls-rapport-experts-insatisfaits"
+    }
+   ]
+  },
+  {
+   "id": "joel-lightbound",
+   "name": "Joël Lightbound",
+   "type": "person",
+   "aliases": [
+    "Lightbound"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-15",
+     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
+     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
     }
    ]
   },
@@ -18333,6 +18565,25 @@
      "date": "2026-12-03",
      "headline": "Rapport annuel 2025-2026 — Intégrité publique : un recours croissant aux mécanismes de divulgation",
      "url": "https://protecteurducitoyen.qc.ca/fr/nouvelles/communiques/rapport-annuel-2025-2026-integrite-publique-recours-croissant-mecanismes-divulgation"
+    }
+   ]
+  },
+  {
+   "id": "martin-lachance",
+   "name": "Martin Lachance",
+   "type": "person",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
+     "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
     }
    ]
   },
@@ -18916,6 +19167,28 @@
    ]
   },
   {
+   "id": "semb-saq",
+   "name": "Syndicat des employé(e)s de magasins et de bureaux de la SAQ",
+   "type": "organization",
+   "aliases": [
+    "SEMB-SAQ",
+    "syndicat des employés de magasins et de bureaux"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
+     "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
    "id": "fiq-spsca",
    "name": "Syndicat des professionnelles en soins de Chaudière-Appalaches",
    "type": "organization",
@@ -18998,27 +19271,6 @@
    ]
   },
   {
-   "id": "uqam",
-   "name": "Université du Québec à Montréal",
-   "type": "organization",
-   "aliases": [
-    "UQAM"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-11-11",
-     "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
-     "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Des étudiants songent à une grève illimitée pendant la session d’hiver",
-     "url": "https://ici.radio-canada.ca/article/info/2302302/greve-etudiante-quebec-illimite-hiver"
-    }
-   ]
-  },
-  {
    "id": "ursula-von-der-leyen",
    "name": "Ursula von der Leyen",
    "type": "person",
@@ -19097,6 +19349,27 @@
      "date": "2026-11-23",
      "headline": "La Santé publique s’inquiète de l’augmentation de l’offre de jeu dans les casinos",
      "url": "https://www.journaldemontreal.com/2026/11/21/la-sante-publique-sinquiete-de-laugmentation-de-loffre-de-jeu-dans-les-casinos"
+    }
+   ]
+  },
+  {
+   "id": "ville-trois-rivieres",
+   "name": "Ville de Trois-Rivières",
+   "type": "organization",
+   "aliases": [
+    "Trois-Rivières"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-17",
+     "headline": "Le vérificateur général demande 60 000$ à la Ville de Trois-Rivières",
+     "url": "https://ici.radio-canada.ca/article/info/2301137/verificateur-general-60-mille-conseil-trois-rivieres"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "La STTR continue ses travaux d’agrandissement",
+     "url": "https://ici.radio-canada.ca/article/info/2308623/agrandissement-garage-sttr-pause-electrification"
     }
    ]
   },
@@ -19754,22 +20027,6 @@
    ]
   },
   {
-   "id": "aspq",
-   "name": "Association pour la santé publique du Québec",
-   "type": "organization",
-   "aliases": [
-    "ASPQ"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-03",
-     "headline": "La proximité entre la commission D’Astous et l’industrie de l’alcool est vue d’un mauvais œil",
-     "url": "https://www.ledevoir.com/actualites/sante/1029713/proximite-entre-commission-astous-industrie-alcool-est-vue-mauvais-oeil"
-    }
-   ]
-  },
-  {
    "id": "apigq",
    "name": "Association professionnelle des ingénieurs du gouvernement du Québec",
    "type": "organization",
@@ -20191,6 +20448,22 @@
    ]
   },
   {
+   "id": "cn",
+   "name": "Canadien National",
+   "type": "organization",
+   "aliases": [
+    "CN"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
    "id": "caroline-senneville",
    "name": "Caroline Senneville",
    "type": "person",
@@ -20591,6 +20864,38 @@
    ]
   },
   {
+   "id": "commissariat-langues-officielles",
+   "name": "Commissariat aux langues officielles",
+   "type": "organization",
+   "aliases": [
+    "Commissaire aux langues officielles"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
+    }
+   ]
+  },
+  {
+   "id": "ccn",
+   "name": "Commission de la capitale nationale",
+   "type": "organization",
+   "aliases": [
+    "CCN"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
+    }
+   ]
+  },
+  {
    "id": "ccq",
    "name": "Commission de la construction du Québec",
    "type": "organization",
@@ -20886,6 +21191,20 @@
      "date": "2026-12-17",
      "headline": "Bécancour ciblé pour une usine de gaz liquéfié de l’Alberta",
      "url": "https://ici.radio-canada.ca/article/info/2307994/gaz-naturel-liquefie-usine-becancour"
+    }
+   ]
+  },
+  {
+   "id": "danick-soucy",
+   "name": "Danick Soucy",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
     }
    ]
   },
@@ -22500,20 +22819,6 @@
    ]
   },
   {
-   "id": "jean-francois-aubin",
-   "name": "Jean-François Aubin",
-   "type": "person",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-17",
-     "headline": "Le vérificateur général demande 60 000$ à la Ville de Trois-Rivières",
-     "url": "https://ici.radio-canada.ca/article/info/2301137/verificateur-general-60-mille-conseil-trois-rivieres"
-    }
-   ]
-  },
-  {
    "id": "jean-francois-blanchet",
    "name": "Jean-François Blanchet",
    "type": "person",
@@ -22792,22 +23097,6 @@
    ]
   },
   {
-   "id": "joel-lightbound",
-   "name": "Joël Lightbound",
-   "type": "person",
-   "aliases": [
-    "Lightbound"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-15",
-     "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
-     "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
-    }
-   ]
-  },
-  {
    "id": "julie-gingras",
    "name": "Julie Gingras",
    "type": "person",
@@ -22846,6 +23135,20 @@
      "date": "2026-11-10",
      "headline": "After deaths of 2 brothers, Quebec coroner calls for improvements to REM station fence",
      "url": "https://www.cbc.ca/news/canada/montreal/quebec-coroner-report-death-brochu-brothers-rem-brossard-9.7415319"
+    }
+   ]
+  },
+  {
+   "id": "julien-montreuil",
+   "name": "Julien Montreuil",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Makeshift shelters deemed to be 'buildings' by city, opening the door for dismantling operations",
+     "url": "https://www.cbc.ca/news/canada/montreal/makeshfit-shelters-city-buildings-9.7468940"
     }
    ]
   },
@@ -22918,6 +23221,20 @@
      "date": "2026-12-14",
      "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
      "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
+    }
+   ]
+  },
+  {
+   "id": "kelly-burke",
+   "name": "Kelly Burke",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
     }
    ]
   },
@@ -23022,6 +23339,20 @@
      "date": "2026-11-24",
      "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
      "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
+    }
+   ]
+  },
+  {
+   "id": "laurence-ruel",
+   "name": "Laurence Ruel",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
     }
    ]
   },
@@ -23429,6 +23760,22 @@
    ]
   },
   {
+   "id": "l-anonyme",
+   "name": "L’Anonyme",
+   "type": "organization",
+   "aliases": [
+    "L'Anonyme"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Makeshift shelters deemed to be 'buildings' by city, opening the door for dismantling operations",
+     "url": "https://www.cbc.ca/news/canada/montreal/makeshfit-shelters-city-buildings-9.7468940"
+    }
+   ]
+  },
+  {
    "id": "mrc-drummond",
    "name": "MRC de Drummond",
    "type": "organization",
@@ -23722,6 +24069,20 @@
    ]
   },
   {
+   "id": "mario-alain",
+   "name": "Mario Alain",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
    "id": "mario-bastille",
    "name": "Mario Bastille",
    "type": "person",
@@ -23830,20 +24191,6 @@
      "date": "2026-12-02",
      "headline": "Documents obtenus par La Presse – Northvolt a failli aboutir au Saguenay",
      "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-01/documents-obtenus-par-la-presse/northvolt-a-failli-aboutir-au-saguenay.php"
-    }
-   ]
-  },
-  {
-   "id": "martin-lachance",
-   "name": "Martin Lachance",
-   "type": "person",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
-     "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
     }
    ]
   },
@@ -24320,6 +24667,22 @@
    ]
   },
   {
+   "id": "sainte-thecle",
+   "name": "Municipalité de Sainte-Thècle",
+   "type": "organization",
+   "aliases": [
+    "Sainte-Thècle"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
    "id": "stoneham-tewkesbury",
    "name": "Municipalité des cantons unis de Stoneham-et-Tewkesbury",
    "type": "organization",
@@ -24643,6 +25006,22 @@
    ]
   },
   {
+   "id": "parcs-canada",
+   "name": "Parcs Canada",
+   "type": "organization",
+   "aliases": [
+    "Parks Canada"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Environ 70 emplois maintenus chez Parcs Canada en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2308612/parcs-canada-emplois-gaspesie"
+    }
+   ]
+  },
+  {
    "id": "parrish-heimbecker",
    "name": "Parrish & Heimbecker",
    "type": "organization",
@@ -24832,6 +25211,20 @@
      "date": "2026-11-20",
      "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
      "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
+    }
+   ]
+  },
+  {
+   "id": "pierre-gagnon-bonaventure",
+   "name": "Pierre Gagnon",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Hausse des taxes de 6,38 % à Bonaventure",
+     "url": "https://ici.radio-canada.ca/article/info/2308491/hausse-taxes-bonaventure-budget-2027"
     }
    ]
   },
@@ -25151,6 +25544,20 @@
    ]
   },
   {
+   "id": "rosa-galvez",
+   "name": "Rosa Galvez",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
+    }
+   ]
+  },
+  {
    "id": "roynat",
    "name": "Roynat",
    "type": "organization",
@@ -25322,6 +25729,20 @@
    ]
   },
   {
+   "id": "sandrine-bourlet",
+   "name": "Sandrine Bourlet",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
    "id": "sante-quebec-bsl",
    "name": "Santé Québec Bas-Saint-Laurent",
    "type": "organization",
@@ -25454,6 +25875,36 @@
    ]
   },
   {
+   "id": "spac",
+   "name": "Services publics et Approvisionnement Canada",
+   "type": "organization",
+   "aliases": [
+    "Centre des services de paye"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
+    }
+   ]
+  },
+  {
+   "id": "sharon-desousa",
+   "name": "Sharon DeSousa",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
+    }
+   ]
+  },
+  {
    "id": "sherbrooke-refuse",
    "name": "Sherbrooke Refuse",
    "type": "organization",
@@ -25561,6 +26012,22 @@
    ]
   },
   {
+   "id": "sttr",
+   "name": "Société de transport de Trois-Rivières",
+   "type": "organization",
+   "aliases": [
+    "STTR"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "La STTR continue ses travaux d’agrandissement",
+     "url": "https://ici.radio-canada.ca/article/info/2308623/agrandissement-garage-sttr-pause-electrification"
+    }
+   ]
+  },
+  {
    "id": "sts-saguenay",
    "name": "Société de transport du Saguenay",
    "type": "organization",
@@ -25620,6 +26087,20 @@
      "date": "2026-12-19",
      "headline": "Filière batterie: l’usine Volta démarrera sa production début 2027",
      "url": "https://www.latribune.ca/actualites/le-fil-des-coops/2026/12/18/filiere-batterie-lusine-volta-demarrera-sa-production-debut-2027-VUAUACRVYVBXDFCRFCN2YGLBUM/"
+    }
+   ]
+  },
+  {
+   "id": "sophie-chatel",
+   "name": "Sophie Chatel",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
     }
    ]
   },
@@ -25690,6 +26171,20 @@
      "date": "2026-11-20",
      "headline": "Lumière d’espoir pour la scierie Outardes à Baie-Comeau",
      "url": "https://ici.radio-canada.ca/article/info/2301957/domtar-boisaco-industire-fermeture"
+    }
+   ]
+  },
+  {
+   "id": "steve-pronovost",
+   "name": "Steve Pronovost",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Environ 70 emplois maintenus chez Parcs Canada en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2308612/parcs-canada-emplois-gaspesie"
     }
    ]
   },
@@ -25882,6 +26377,20 @@
    ]
   },
   {
+   "id": "sylvie-blanchette",
+   "name": "Sylvie Blanchette",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Amqui suspend la déconstruction de l’ancien hôtel de ville",
+     "url": "https://ici.radio-canada.ca/article/info/2308597/amqui-deconstruction-hotel-ville-financement"
+    }
+   ]
+  },
+  {
    "id": "sapscq",
    "name": "Syndicat des agents de la paix en services correctionnels du Québec",
    "type": "organization",
@@ -25894,22 +26403,6 @@
      "date": "2026-10-27",
      "headline": "Établissement de détention de Montréal – Une livraison par drone mène à un soulèvement",
      "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-27/etablissement-de-detention-de-montreal/une-livraison-par-drone-mene-a-un-soulevement.php"
-    }
-   ]
-  },
-  {
-   "id": "semb-saq",
-   "name": "Syndicat des employé(e)s de magasins et de bureaux de la SAQ",
-   "type": "organization",
-   "aliases": [
-    "SEMB-SAQ"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
-     "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
     }
    ]
   },
@@ -26016,6 +26509,20 @@
    ]
   },
   {
+   "id": "tobi-nussbaum",
+   "name": "Tobi Nussbaum",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
+    }
+   ]
+  },
+  {
    "id": "travail-securitaire-nb",
    "name": "Travail sécuritaire Nouveau-Brunswick",
    "type": "organization",
@@ -26028,6 +26535,22 @@
      "date": "2026-11-01",
      "headline": "Décès au travail: cinq morts en cinq ans chez le recycleur AIM",
      "url": "https://www.journaldemontreal.com/2026/12/25/deces-au-travail-5-mort-en-5-ans-chez-le-recycleur-aim"
+    }
+   ]
+  },
+  {
+   "id": "uber-eats",
+   "name": "Uber Eats",
+   "type": "organization",
+   "aliases": [
+    "Uber"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
     }
    ]
   },
@@ -26150,6 +26673,22 @@
    ]
   },
   {
+   "id": "ville-bonaventure",
+   "name": "Ville de Bonaventure",
+   "type": "organization",
+   "aliases": [
+    "Bonaventure"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Hausse des taxes de 6,38 % à Bonaventure",
+     "url": "https://ici.radio-canada.ca/article/info/2308491/hausse-taxes-bonaventure-budget-2027"
+    }
+   ]
+  },
+  {
    "id": "ville-chandler",
    "name": "Ville de Chandler",
    "type": "organization",
@@ -26176,6 +26715,22 @@
      "date": "2026-12-02",
      "headline": "« Impuissant » face à Osisko, le maire de Murdochville démissionne",
      "url": "https://ici.radio-canada.ca/article/info/2304369/metaux-osisko-demenagement-maisons-murdochville"
+    }
+   ]
+  },
+  {
+   "id": "ville-portneuf",
+   "name": "Ville de Portneuf",
+   "type": "organization",
+   "aliases": [
+    "Portneuf"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
     }
    ]
   },
@@ -26226,22 +26781,6 @@
    ]
   },
   {
-   "id": "ville-trois-rivieres",
-   "name": "Ville de Trois-Rivières",
-   "type": "organization",
-   "aliases": [
-    "Trois-Rivières"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-17",
-     "headline": "Le vérificateur général demande 60 000$ à la Ville de Trois-Rivières",
-     "url": "https://ici.radio-canada.ca/article/info/2301137/verificateur-general-60-mille-conseil-trois-rivieres"
-    }
-   ]
-  },
-  {
    "id": "ville-amos",
    "name": "Ville d’Amos",
    "type": "organization",
@@ -26255,6 +26794,22 @@
      "date": "2026-11-13",
      "headline": "Délais d’Hydro-Québec : des locataires craignent de se retrouver sans abri",
      "url": "https://ici.radio-canada.ca/article/info/2300256/hydro-quebec-raccordement-retard-amos-logement"
+    }
+   ]
+  },
+  {
+   "id": "ville-amqui",
+   "name": "Ville d’Amqui",
+   "type": "organization",
+   "aliases": [
+    "Amqui"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Amqui suspend la déconstruction de l’ancien hôtel de ville",
+     "url": "https://ici.radio-canada.ca/article/info/2308597/amqui-deconstruction-hotel-ville-financement"
     }
    ]
   },
@@ -26546,6 +27101,20 @@
      "date": "2026-10-27",
      "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
      "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    }
+   ]
+  },
+  {
+   "id": "eric-blouin",
+   "name": "Éric Blouin",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
     }
    ]
   },
@@ -42386,6 +42955,23 @@
    ]
   },
   {
+   "source": "jean-francois-aubin",
+   "target": "ville-trois-rivieres",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-17",
+     "headline": "Le vérificateur général demande 60 000$ à la Ville de Trois-Rivières",
+     "url": "https://ici.radio-canada.ca/article/info/2301137/verificateur-general-60-mille-conseil-trois-rivieres"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "La STTR continue ses travaux d’agrandissement",
+     "url": "https://ici.radio-canada.ca/article/info/2308623/agrandissement-garage-sttr-pause-electrification"
+    }
+   ]
+  },
+  {
    "source": "jean-francois-bergeron-lq",
    "target": "loto-quebec",
    "weight": 2,
@@ -43011,6 +43597,40 @@
      "date": "2026-12-03",
      "headline": "GNL vers l’Europe – Ottawa et l’UE cherchent la meilleure route pendant que Québec reste à quai",
      "url": "https://www.lapresse.ca/affaires/economie/2026-12-03/gnl-vers-l-europe/ottawa-et-l-ue-cherchent-la-meilleure-route-pendant-que-quebec-reste-a-quai.php"
+    }
+   ]
+  },
+  {
+   "source": "martin-lachance",
+   "target": "saq",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
+     "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "martin-lachance",
+   "target": "semb-saq",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
+     "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
     }
    ]
   },
@@ -44392,6 +45012,23 @@
    ]
   },
   {
+   "source": "saq",
+   "target": "semb-saq",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
+     "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
    "source": "soraya-martinez-ferrada",
    "target": "stephane-boyer",
    "weight": 2,
@@ -45246,6 +45883,78 @@
      "date": "2026-10-24",
      "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
      "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    }
+   ]
+  },
+  {
+   "source": "afpc",
+   "target": "commissariat-langues-officielles",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
+    }
+   ]
+  },
+  {
+   "source": "afpc",
+   "target": "kelly-burke",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
+    }
+   ]
+  },
+  {
+   "source": "afpc",
+   "target": "parcs-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Environ 70 emplois maintenus chez Parcs Canada en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2308612/parcs-canada-emplois-gaspesie"
+    }
+   ]
+  },
+  {
+   "source": "afpc",
+   "target": "sharon-desousa",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
+    }
+   ]
+  },
+  {
+   "source": "afpc",
+   "target": "spac",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
+    }
+   ]
+  },
+  {
+   "source": "afpc",
+   "target": "steve-pronovost",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Environ 70 emplois maintenus chez Parcs Canada en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2308612/parcs-canada-emplois-gaspesie"
     }
    ]
   },
@@ -47831,6 +48540,18 @@
   },
   {
    "source": "anne-nguyen",
+   "target": "uqam",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Affaire Nguyen : quelle crédibilité apportent les microprogrammes universitaires?",
+     "url": "https://ici.radio-canada.ca/article/info/2308625/anne-nguyen-ministre-cv-mensonge"
+    }
+   ]
+  },
+  {
+   "source": "anne-nguyen",
    "target": "vgq",
    "weight": 1,
    "stories": [
@@ -49055,6 +49776,18 @@
   },
   {
    "source": "aspq",
+   "target": "danick-soucy",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "aspq",
    "target": "jacinthe-eve-arel",
    "weight": 1,
    "stories": [
@@ -49062,6 +49795,54 @@
      "date": "2026-12-03",
      "headline": "La proximité entre la commission D’Astous et l’industrie de l’alcool est vue d’un mauvais œil",
      "url": "https://www.ledevoir.com/actualites/sante/1029713/proximite-entre-commission-astous-industrie-alcool-est-vue-mauvais-oeil"
+    }
+   ]
+  },
+  {
+   "source": "aspq",
+   "target": "laurence-ruel",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "aspq",
+   "target": "martin-lachance",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "aspq",
+   "target": "sandrine-bourlet",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "aspq",
+   "target": "saq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
     }
    ]
   },
@@ -49079,6 +49860,18 @@
   },
   {
    "source": "aspq",
+   "target": "semb-saq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "aspq",
    "target": "societe-canadienne-cancer",
    "weight": 1,
    "stories": [
@@ -49086,6 +49879,18 @@
      "date": "2026-12-03",
      "headline": "La proximité entre la commission D’Astous et l’industrie de l’alcool est vue d’un mauvais œil",
      "url": "https://www.ledevoir.com/actualites/sante/1029713/proximite-entre-commission-astous-industrie-alcool-est-vue-mauvais-oeil"
+    }
+   ]
+  },
+  {
+   "source": "aspq",
+   "target": "uber-eats",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
     }
    ]
   },
@@ -53950,6 +54755,54 @@
    ]
   },
   {
+   "source": "ccn",
+   "target": "joel-lightbound",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
+    }
+   ]
+  },
+  {
+   "source": "ccn",
+   "target": "rosa-galvez",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
+    }
+   ]
+  },
+  {
+   "source": "ccn",
+   "target": "sophie-chatel",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
+    }
+   ]
+  },
+  {
+   "source": "ccn",
+   "target": "tobi-nussbaum",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
+    }
+   ]
+  },
+  {
    "source": "ccq",
    "target": "cnesst",
    "weight": 1,
@@ -55678,6 +56531,66 @@
    ]
   },
   {
+   "source": "cn",
+   "target": "eric-blouin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
+   "source": "cn",
+   "target": "mario-alain",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
+   "source": "cn",
+   "target": "nicolas-girard",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
+   "source": "cn",
+   "target": "sainte-thecle",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
+   "source": "cn",
+   "target": "ville-portneuf",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
    "source": "cnesst",
    "target": "fae",
    "weight": 1,
@@ -56310,6 +57223,42 @@
      "date": "2026-12-08",
      "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
      "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
+    }
+   ]
+  },
+  {
+   "source": "commissariat-langues-officielles",
+   "target": "kelly-burke",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
+    }
+   ]
+  },
+  {
+   "source": "commissariat-langues-officielles",
+   "target": "sharon-desousa",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
+    }
+   ]
+  },
+  {
+   "source": "commissariat-langues-officielles",
+   "target": "spac",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
     }
    ]
   },
@@ -59470,6 +60419,78 @@
    ]
   },
   {
+   "source": "danick-soucy",
+   "target": "laurence-ruel",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "danick-soucy",
+   "target": "martin-lachance",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "danick-soucy",
+   "target": "sandrine-bourlet",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "danick-soucy",
+   "target": "saq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "danick-soucy",
+   "target": "semb-saq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "danick-soucy",
+   "target": "uber-eats",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
    "source": "daniel-cote",
    "target": "eric-dube-scfg",
    "weight": 1,
@@ -62310,6 +63331,54 @@
      "date": "2026-11-06",
      "headline": "Équiterre exige un moratoire sur les centres de données",
      "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    }
+   ]
+  },
+  {
+   "source": "eric-blouin",
+   "target": "mario-alain",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
+   "source": "eric-blouin",
+   "target": "nicolas-girard",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
+   "source": "eric-blouin",
+   "target": "sainte-thecle",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
+   "source": "eric-blouin",
+   "target": "ville-portneuf",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
     }
    ]
   },
@@ -68471,13 +69540,13 @@
   },
   {
    "source": "jean-francois-aubin",
-   "target": "ville-trois-rivieres",
+   "target": "sttr",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-11-17",
-     "headline": "Le vérificateur général demande 60 000$ à la Ville de Trois-Rivières",
-     "url": "https://ici.radio-canada.ca/article/info/2301137/verificateur-general-60-mille-conseil-trois-rivieres"
+     "date": "2026-12-20",
+     "headline": "La STTR continue ses travaux d’agrandissement",
+     "url": "https://ici.radio-canada.ca/article/info/2308623/agrandissement-garage-sttr-pause-electrification"
     }
    ]
   },
@@ -69323,6 +70392,30 @@
   },
   {
    "source": "joel-lightbound",
+   "target": "rosa-galvez",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
+    }
+   ]
+  },
+  {
+   "source": "joel-lightbound",
+   "target": "sophie-chatel",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
+    }
+   ]
+  },
+  {
+   "source": "joel-lightbound",
    "target": "steven-mackinnon",
    "weight": 1,
    "stories": [
@@ -69330,6 +70423,18 @@
      "date": "2026-12-15",
      "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
      "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
+   "source": "joel-lightbound",
+   "target": "tobi-nussbaum",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
     }
    ]
   },
@@ -69606,6 +70711,30 @@
      "date": "2026-10-23",
      "headline": "« Le PQ semble très mêlé » : l’ajout possible d’un 2e représentant pour Québec critiqué",
      "url": "https://ici.radio-canada.ca/nouvelle/2295044/nicolas-girard-pq-quebec-region"
+    }
+   ]
+  },
+  {
+   "source": "julien-montreuil",
+   "target": "l-anonyme",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Makeshift shelters deemed to be 'buildings' by city, opening the door for dismantling operations",
+     "url": "https://www.cbc.ca/news/canada/montreal/makeshfit-shelters-city-buildings-9.7468940"
+    }
+   ]
+  },
+  {
+   "source": "julien-montreuil",
+   "target": "ville-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Makeshift shelters deemed to be 'buildings' by city, opening the door for dismantling operations",
+     "url": "https://www.cbc.ca/news/canada/montreal/makeshfit-shelters-city-buildings-9.7468940"
     }
    ]
   },
@@ -69982,6 +71111,30 @@
    ]
   },
   {
+   "source": "kelly-burke",
+   "target": "sharon-desousa",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
+    }
+   ]
+  },
+  {
+   "source": "kelly-burke",
+   "target": "spac",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
+    }
+   ]
+  },
+  {
    "source": "keolis-canada",
    "target": "sncf-voyageurs",
    "weight": 1,
@@ -70110,6 +71263,18 @@
      "date": "2026-10-22",
      "headline": "Placements sans prospectus – Le TMF impose des mesures à Kokou Nouwozan Langueh et à Magasin Bryan inc.",
      "url": "https://lautorite.qc.ca/grand-public/salle-de-presse/actualites/fiche-dactualite/placements-sans-prospectus-le-tmf-impose-des-mesures-a-kokou-nouwozan-langueh-et-a-magasin-bryan-inc"
+    }
+   ]
+  },
+  {
+   "source": "l-anonyme",
+   "target": "ville-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Makeshift shelters deemed to be 'buildings' by city, opening the door for dismantling operations",
+     "url": "https://www.cbc.ca/news/canada/montreal/makeshfit-shelters-city-buildings-9.7468940"
     }
    ]
   },
@@ -70302,6 +71467,66 @@
      "date": "2026-11-24",
      "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
      "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
+    }
+   ]
+  },
+  {
+   "source": "laurence-ruel",
+   "target": "martin-lachance",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "laurence-ruel",
+   "target": "sandrine-bourlet",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "laurence-ruel",
+   "target": "saq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "laurence-ruel",
+   "target": "semb-saq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "laurence-ruel",
+   "target": "uber-eats",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
     }
    ]
   },
@@ -72286,6 +73511,42 @@
    ]
   },
   {
+   "source": "mario-alain",
+   "target": "nicolas-girard",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
+   "source": "mario-alain",
+   "target": "sainte-thecle",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
+   "source": "mario-alain",
+   "target": "ville-portneuf",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
    "source": "mario-bastille",
    "target": "sqi",
    "weight": 1,
@@ -72767,25 +74028,13 @@
   },
   {
    "source": "martin-lachance",
-   "target": "saq",
+   "target": "sandrine-bourlet",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-10-23",
-     "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
-     "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
-    }
-   ]
-  },
-  {
-   "source": "martin-lachance",
-   "target": "semb-saq",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
-     "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
     }
    ]
   },
@@ -72798,6 +74047,18 @@
      "date": "2026-10-23",
      "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
      "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
+    }
+   ]
+  },
+  {
+   "source": "martin-lachance",
+   "target": "uber-eats",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
     }
    ]
   },
@@ -74759,6 +76020,18 @@
   },
   {
    "source": "nicolas-girard",
+   "target": "sainte-thecle",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
+   "source": "nicolas-girard",
    "target": "sante-quebec",
    "weight": 1,
    "stories": [
@@ -74874,6 +76147,18 @@
      "date": "2026-12-02",
      "headline": "Pour limiter les hausses de taxes – Québec veut donner « plus de marge » aux villes",
      "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/pour-limiter-les-hausses-de-taxes/quebec-veut-donner-plus-de-marge-aux-villes.php"
+    }
+   ]
+  },
+  {
+   "source": "nicolas-girard",
+   "target": "ville-portneuf",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
     }
    ]
   },
@@ -75318,6 +76603,18 @@
      "date": "2026-11-06",
      "headline": "Fermé depuis 2020: des fenêtres mal conçues ont retardé les travaux de l'observatoire du stade olympique",
      "url": "https://www.journaldemontreal.com/2026/11/06/ferme-depuis-2020-des-fenetres-mal-concues-ont-retarde-les-travaux-de-lobservatoire-du-stade-olympique"
+    }
+   ]
+  },
+  {
+   "source": "parcs-canada",
+   "target": "steve-pronovost",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Environ 70 emplois maintenus chez Parcs Canada en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2308612/parcs-canada-emplois-gaspesie"
     }
    ]
   },
@@ -75954,6 +77251,18 @@
      "date": "2026-11-27",
      "headline": "Une autre usine stagne au parc industriel de Bécancour",
      "url": "https://ici.radio-canada.ca/article/info/2303357/filiere-batterie-mirae-production-becancour"
+    }
+   ]
+  },
+  {
+   "source": "pierre-gagnon-bonaventure",
+   "target": "ville-bonaventure",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Hausse des taxes de 6,38 % à Bonaventure",
+     "url": "https://ici.radio-canada.ca/article/info/2308491/hausse-taxes-bonaventure-budget-2027"
     }
    ]
   },
@@ -77314,6 +78623,30 @@
    ]
   },
   {
+   "source": "rosa-galvez",
+   "target": "sophie-chatel",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
+    }
+   ]
+  },
+  {
+   "source": "rosa-galvez",
+   "target": "tobi-nussbaum",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
+    }
+   ]
+  },
+  {
    "source": "rqoh",
    "target": "shq",
    "weight": 1,
@@ -77422,6 +78755,18 @@
    ]
   },
   {
+   "source": "sainte-thecle",
+   "target": "ville-portneuf",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
    "source": "samantha-mckinley",
    "target": "stephane-paquet",
    "weight": 1,
@@ -77430,6 +78775,42 @@
      "date": "2026-10-23",
      "headline": "L’abolition du ministère du Tourisme au Québec inquiète l’industrie",
      "url": "https://ici.radio-canada.ca/nouvelle/2295001/absence-ministere-tourisme-quebec-inquiete-industrie"
+    }
+   ]
+  },
+  {
+   "source": "sandrine-bourlet",
+   "target": "saq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "sandrine-bourlet",
+   "target": "semb-saq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "sandrine-bourlet",
+   "target": "uber-eats",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
     }
    ]
   },
@@ -77579,18 +78960,6 @@
   },
   {
    "source": "saq",
-   "target": "semb-saq",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
-     "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
-    }
-   ]
-  },
-  {
-   "source": "saq",
    "target": "simon-mathieu-malenfant",
    "weight": 1,
    "stories": [
@@ -77634,6 +79003,18 @@
      "date": "2026-11-06",
      "headline": "La pinte de lait, le nouveau défi de la consigne au Québec",
      "url": "https://ici.radio-canada.ca/nouvelle/2298756/lait-jus-contenant-consigne-quebec-environnement"
+    }
+   ]
+  },
+  {
+   "source": "saq",
+   "target": "uber-eats",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
     }
    ]
   },
@@ -77818,6 +79199,18 @@
    ]
   },
   {
+   "source": "semb-saq",
+   "target": "uber-eats",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
    "source": "sfpq",
    "target": "surete-quebec",
    "weight": 1,
@@ -77826,6 +79219,18 @@
      "date": "2026-11-15",
      "headline": "Un employé civil de la SQ congédié pour son amitié avec un homme lié au crime organisé",
      "url": "https://www.tvanouvelles.ca/2026/11/30/un-employe-civil-de-la-sq-congedie-pour-son-amitie-avec-un-homme-lie-au-crime-organise"
+    }
+   ]
+  },
+  {
+   "source": "sharon-desousa",
+   "target": "spac",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
     }
    ]
   },
@@ -77898,6 +79303,18 @@
      "date": "2026-10-25",
      "headline": "Alto testerait les premiers TGV du pays à l’est d’Ottawa",
      "url": "https://ici.radio-canada.ca/nouvelle/2295314/alto-tgv-tests-trace-train"
+    }
+   ]
+  },
+  {
+   "source": "sophie-chatel",
+   "target": "tobi-nussbaum",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Protection du parc de la Gatineau : le projet sur le point d’être adopté par le Sénat",
+     "url": "https://ici.radio-canada.ca/article/info/2307746/protection-parc-gatineau-projet-loi-senat"
     }
    ]
   },
@@ -78274,6 +79691,18 @@
    ]
   },
   {
+   "source": "sttr",
+   "target": "ville-trois-rivieres",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "La STTR continue ses travaux d’agrandissement",
+     "url": "https://ici.radio-canada.ca/article/info/2308623/agrandissement-garage-sttr-pause-electrification"
+    }
+   ]
+  },
+  {
    "source": "suez",
    "target": "valerie-plante",
    "weight": 1,
@@ -78354,6 +79783,18 @@
      "date": "2026-10-31",
      "headline": "Officials say Loto-Québec reneging on conditions for gambling hall in Rimouski, Que.",
      "url": "https://www.cbc.ca/news/canada/montreal/rimouski-video-slot-machine-loto-quebec-9.7399700"
+    }
+   ]
+  },
+  {
+   "source": "sylvie-blanchette",
+   "target": "ville-amqui",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Amqui suspend la déconstruction de l’ancien hôtel de ville",
+     "url": "https://ici.radio-canada.ca/article/info/2308597/amqui-deconstruction-hotel-ville-financement"
     }
    ]
   },
