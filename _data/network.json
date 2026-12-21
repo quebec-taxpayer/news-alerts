@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20T15:33:51Z",
+ "generated": "2026-12-21T15:33:04Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 603,
+ "story_count": 611,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -6407,6 +6407,75 @@
      ]
     }
    ]
+  },
+  "2026-12-21": {
+   "post": "/2026/12/21/digest/",
+   "stories": [
+    {
+     "headline": "À défaut de s’entendre avec la SAAQ, Waterloo ferme son point de service",
+     "url": "https://www.lavoixdelest.ca/actualites/actualites-locales/2026/12/16/a-defaut-de-sentendre-avec-la-saaq-waterloo-ferme-son-point-de-service-NLG55PZNY5H2BATHQYKUAZGNAM/",
+     "entities": [
+      "pascal-russell",
+      "saaq",
+      "ville-waterloo"
+     ]
+    },
+    {
+     "headline": "Le PDG du parc portuaire de Bécancour dénonce la lourdeur administrative",
+     "url": "https://ici.radio-canada.ca/article/info/2308706/lourdeur-administratif-becancour-parc-portuaire",
+     "entities": [
+      "donald-olivier",
+      "spipb"
+     ]
+    },
+    {
+     "headline": "Le téléphérique de la chute Montmorency sera remplacé dans les prochaines années",
+     "url": "https://ici.radio-canada.ca/article/info/2308677/telepherique-chute-montmorency-remplacement-quebec",
+     "entities": [
+      "sepaq"
+     ]
+    },
+    {
+     "headline": "Réduction de la taxe sur l’essence : un cadeau aux détaillants ou aux automobilistes?",
+     "url": "https://ici.radio-canada.ca/article/info/2308736/reduction-taxe-essence-quebec-7-cents",
+     "entities": []
+    },
+    {
+     "headline": "Griffintown park project on hold due to Montreal budget cuts",
+     "url": "https://www.ctvnews.ca/montreal/article/griffintown-park-project-on-hold-due-to-montreal-budget-cuts/",
+     "entities": [
+      "soraya-martinez-ferrada",
+      "veronique-fournier",
+      "ville-montreal"
+     ]
+    },
+    {
+     "headline": "Le PQ sommé de déposer un nouveau projet de loi sur la qualité de l’air",
+     "url": "https://ici.radio-canada.ca/article/info/2307860/projet-loi-qualite-air-parti-quebecois",
+     "entities": [
+      "jean-pellerin",
+      "rncreq"
+     ]
+    },
+    {
+     "headline": "Pierre Deshaies élu avec une forte majorité à la mairie d’Amos",
+     "url": "https://ici.radio-canada.ca/article/info/2308742/election-partielle-mairie-deshaies-amos",
+     "entities": [
+      "elections-quebec",
+      "pierre-deshaies",
+      "sebastien-dastous",
+      "ville-amos"
+     ]
+    },
+    {
+     "headline": "Ottawa octroie une somme de 125 M$ à la compagnie ArcelorMittal",
+     "url": "https://ici.radio-canada.ca/article/info/2308631/arcelormittal-financement-federal-port-cartier",
+     "entities": [
+      "arcelormittal",
+      "gouv-canada"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -8667,7 +8736,7 @@
    "aliases": [
     "Martinez Ferrada"
    ],
-   "mentions": 31,
+   "mentions": 32,
    "stories": [
     {
      "date": "2026-10-22",
@@ -8823,6 +8892,11 @@
      "date": "2026-12-17",
      "headline": "Le budget de l’administration Martinez Ferrada est adopté",
      "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "Griffintown park project on hold due to Montreal budget cuts",
+     "url": "https://www.ctvnews.ca/montreal/article/griffintown-park-project-on-hold-due-to-montreal-budget-cuts/"
     }
    ]
   },
@@ -8833,7 +8907,7 @@
    "aliases": [
     "City of Montreal"
    ],
-   "mentions": 28,
+   "mentions": 29,
    "stories": [
     {
      "date": "2026-10-22",
@@ -8974,6 +9048,11 @@
      "date": "2026-12-20",
      "headline": "Makeshift shelters deemed to be 'buildings' by city, opening the door for dismantling operations",
      "url": "https://www.cbc.ca/news/canada/montreal/makeshfit-shelters-city-buildings-9.7468940"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "Griffintown park project on hold due to Montreal budget cuts",
+     "url": "https://www.ctvnews.ca/montreal/article/griffintown-park-project-on-hold-due-to-montreal-budget-cuts/"
     }
    ]
   },
@@ -10895,7 +10974,7 @@
    "aliases": [
     "Sébastien D'Astous"
    ],
-   "mentions": 14,
+   "mentions": 15,
    "stories": [
     {
      "date": "2026-10-22",
@@ -10966,6 +11045,92 @@
      "date": "2026-12-19",
      "headline": "Commission D’Astous : les 12 travaux du ministre ne font que commencer",
      "url": "https://ici.radio-canada.ca/article/info/2308482/commission-dastous-reglementation-absurde-alarmant"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "Pierre Deshaies élu avec une forte majorité à la mairie d’Amos",
+     "url": "https://ici.radio-canada.ca/article/info/2308742/election-partielle-mairie-deshaies-amos"
+    }
+   ]
+  },
+  {
+   "id": "jean-pellerin",
+   "name": "Jean Pellerin",
+   "type": "person",
+   "aliases": [
+    "Pellerin"
+   ],
+   "mentions": 14,
+   "stories": [
+    {
+     "date": "2026-11-04",
+     "headline": "L’élargissement de la consigne pourrait encore être reporté",
+     "url": "https://www.journaldequebec.com/2026/11/06/lelargissement-de-la-consigne-pourrait-encore-etre-reporte"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Contenants consignés: les Québécois jettent 100M$ par année aux poubelles",
+     "url": "https://www.journaldemontreal.com/2026/11/09/contenants-consignes-les-quebecois-jettent-100m-par-annee-aux-poubelles"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
+     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "COP31 – Le Québec entend publier une feuille de route pour se sevrer des énergies fossiles",
+     "url": "https://www.lapresse.ca/actualites/environnement/2026-11-21/cop31/le-quebec-entend-publier-une-feuille-de-route-pour-se-sevrer-des-energies-fossiles.php"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Feuille de route des énergies fossiles: PSPP affirme ne pas avoir été informé",
+     "url": "https://www.noovo.info/fils-de-presse/article/feuille-de-route-des-energies-fossiles-pspp-affirme-ne-pas-avoir-ete-informe/"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
+     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Québec reporte la consigne sur les bouteilles de vin",
+     "url": "https://ici.radio-canada.ca/article/info/2304625/quebec-report-consigne-vin-contenants-multicouches"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Les audiences du BAPE sur TES Canada prolongées de deux mois",
+     "url": "https://ici.radio-canada.ca/article/info/2305513/projet-tes-canada-audiences-calendrier"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Ratés de Consignaction : la PDG de Recyc-Québec limogée",
+     "url": "https://ici.radio-canada.ca/article/info/2306213/recyc-quebec-consignaction-martin-letourneau"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Il n’y aura pas de BAPE sur le projet de terminal de conteneurs au port de Québec",
+     "url": "https://www.ledevoir.com/politique/quebec/1031561/gouvernement-accuse-coucher-devant-federal-dossier-port-quebec"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Consignaction : le projet d’usine à Sorel-Tracy mis à l’arrêt",
+     "url": "https://ici.radio-canada.ca/article/info/2306548/consignaction-sorel-tracy-usine-projet-pause"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "Le PQ sommé de déposer un nouveau projet de loi sur la qualité de l’air",
+     "url": "https://ici.radio-canada.ca/article/info/2307860/projet-loi-qualite-air-parti-quebecois"
     }
    ]
   },
@@ -11124,82 +11289,6 @@
      "date": "2026-12-19",
      "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
      "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec"
-    }
-   ]
-  },
-  {
-   "id": "jean-pellerin",
-   "name": "Jean Pellerin",
-   "type": "person",
-   "aliases": [
-    "Pellerin"
-   ],
-   "mentions": 13,
-   "stories": [
-    {
-     "date": "2026-11-04",
-     "headline": "L’élargissement de la consigne pourrait encore être reporté",
-     "url": "https://www.journaldequebec.com/2026/11/06/lelargissement-de-la-consigne-pourrait-encore-etre-reporte"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Contenants consignés: les Québécois jettent 100M$ par année aux poubelles",
-     "url": "https://www.journaldemontreal.com/2026/11/09/contenants-consignes-les-quebecois-jettent-100m-par-annee-aux-poubelles"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Les audiences du BAPE du projet de TES Canada lancées en décembre",
-     "url": "https://ici.radio-canada.ca/article/info/2299797/tes-canada-mauricie-audiences-bape"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
-     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "COP31 – Le Québec entend publier une feuille de route pour se sevrer des énergies fossiles",
-     "url": "https://www.lapresse.ca/actualites/environnement/2026-11-21/cop31/le-quebec-entend-publier-une-feuille-de-route-pour-se-sevrer-des-energies-fossiles.php"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Feuille de route des énergies fossiles: PSPP affirme ne pas avoir été informé",
-     "url": "https://www.noovo.info/fils-de-presse/article/feuille-de-route-des-energies-fossiles-pspp-affirme-ne-pas-avoir-ete-informe/"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
-     "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Québec reporte la consigne sur les bouteilles de vin",
-     "url": "https://ici.radio-canada.ca/article/info/2304625/quebec-report-consigne-vin-contenants-multicouches"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Cinq choses à savoir sur le BAPE de TES Canada",
-     "url": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Les audiences du BAPE sur TES Canada prolongées de deux mois",
-     "url": "https://ici.radio-canada.ca/article/info/2305513/projet-tes-canada-audiences-calendrier"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Ratés de Consignaction : la PDG de Recyc-Québec limogée",
-     "url": "https://ici.radio-canada.ca/article/info/2306213/recyc-quebec-consignaction-martin-letourneau"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Il n’y aura pas de BAPE sur le projet de terminal de conteneurs au port de Québec",
-     "url": "https://www.ledevoir.com/politique/quebec/1031561/gouvernement-accuse-coucher-devant-federal-dossier-port-quebec"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Consignaction : le projet d’usine à Sorel-Tracy mis à l’arrêt",
-     "url": "https://ici.radio-canada.ca/article/info/2306548/consignaction-sorel-tracy-usine-projet-pause"
     }
    ]
   },
@@ -11689,6 +11778,72 @@
      "date": "2026-12-17",
      "headline": "Filière batterie québécoise – Rio Tinto se distancie de Nemaska Lithium",
      "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php"
+    }
+   ]
+  },
+  {
+   "id": "saaq",
+   "name": "Société de l’assurance automobile du Québec",
+   "type": "organization",
+   "aliases": [
+    "SAAQ"
+   ],
+   "mentions": 11,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
+    },
+    {
+     "date": "2026-10-25",
+     "headline": "Maintenant armés, les contrôleurs routiers reprennent progressivement les patrouilles",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295065/controleurs-routiers-arme-routes-infraction"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Une ex-employée et deux complices accusés de vol de données de la SAAQ",
+     "url": "https://www.noovo.info/nouvelles/justice/article/une-ex-employee-et-deux-complices-accuses-de-vol-de-donnees-de-la-saaq/"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
+     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Fiasco SAAQclic: la firme d’une consultante exclue des contrats publics pour cinq ans",
+     "url": "https://www.tvanouvelles.ca/2026/11/17/fiasco-saaqclic--loulou--bannie-des-contrats-publics-pour-cinq-ans"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
+     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Un ex-employé de la SAAQ accusé d’avoir exfiltré des données confidentielles",
+     "url": "https://www.noovo.info/nouvelles/patrouille/article/un-ex-employe-de-la-saaq-accuse-davoir-exfiltre-des-donnees-confidentielles"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "À défaut de s’entendre avec la SAAQ, Waterloo ferme son point de service",
+     "url": "https://www.lavoixdelest.ca/actualites/actualites-locales/2026/12/16/a-defaut-de-sentendre-avec-la-saaq-waterloo-ferme-son-point-de-service-NLG55PZNY5H2BATHQYKUAZGNAM/"
     }
    ]
   },
@@ -12304,67 +12459,6 @@
      "date": "2026-12-12",
      "headline": "Le moratoire sur les « rénovictions » de locataires prolongé de 2 ans au Québec",
      "url": "https://ici.radio-canada.ca/article/info/2306761/moratoire-evictions-prolonge-adoption-projet-loi"
-    }
-   ]
-  },
-  {
-   "id": "saaq",
-   "name": "Société de l’assurance automobile du Québec",
-   "type": "organization",
-   "aliases": [
-    "SAAQ"
-   ],
-   "mentions": 10,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
-    },
-    {
-     "date": "2026-10-25",
-     "headline": "Maintenant armés, les contrôleurs routiers reprennent progressivement les patrouilles",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295065/controleurs-routiers-arme-routes-infraction"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Une ex-employée et deux complices accusés de vol de données de la SAAQ",
-     "url": "https://www.noovo.info/nouvelles/justice/article/une-ex-employee-et-deux-complices-accuses-de-vol-de-donnees-de-la-saaq/"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
-     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Fiasco SAAQclic: la firme d’une consultante exclue des contrats publics pour cinq ans",
-     "url": "https://www.tvanouvelles.ca/2026/11/17/fiasco-saaqclic--loulou--bannie-des-contrats-publics-pour-cinq-ans"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
-     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
-     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Un ex-employé de la SAAQ accusé d’avoir exfiltré des données confidentielles",
-     "url": "https://www.noovo.info/nouvelles/patrouille/article/un-ex-employe-de-la-saaq-accuse-davoir-exfiltre-des-donnees-confidentielles"
     }
    ]
   },
@@ -14770,6 +14864,40 @@
    ]
   },
   {
+   "id": "elections-quebec",
+   "name": "Élections Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Quebec judge orders judicial recount in Champlain riding after PQ request",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-election-judicial-recount-champlain-9.7389085"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
+     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "Pierre Deshaies élu avec une forte majorité à la mairie d’Amos",
+     "url": "https://ici.radio-canada.ca/article/info/2308742/election-partielle-mairie-deshaies-amos"
+    }
+   ]
+  },
+  {
    "id": "ariane-mignolet",
    "name": "Ariane Mignolet",
    "type": "person",
@@ -15132,6 +15260,37 @@
    ]
   },
   {
+   "id": "gouv-canada",
+   "name": "Gouvernement du Canada",
+   "type": "organization",
+   "aliases": [
+    "Ottawa"
+   ],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Ottawa prête 193 millions à deux géants de l’aluminium",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-24/ottawa-prete-193-millions-a-deux-geants-de-l-aluminium.php"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "Programme d’échange étudiant – Le Québec veut être le seul maître d’œuvre du chantier Erasmus+",
+     "url": "https://www.lapresse.ca/actualites/education/2026-11-22/programme-d-echange-etudiant/le-quebec-veut-etre-le-seul-maitre-d-oeuvre-du-chantier-erasmus.php"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "Ottawa octroie une somme de 125 M$ à la compagnie ArcelorMittal",
+     "url": "https://ici.radio-canada.ca/article/info/2308631/arcelormittal-financement-federal-port-cartier"
+    }
+   ]
+  },
+  {
    "id": "greta-bedard",
    "name": "Greta Bédard",
    "type": "person",
@@ -15407,6 +15566,35 @@
    ]
   },
   {
+   "id": "spipb",
+   "name": "Société du parc industriel et portuaire de Bécancour",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-11-27",
+     "headline": "Une autre usine stagne au parc industriel de Bécancour",
+     "url": "https://ici.radio-canada.ca/article/info/2303357/filiere-batterie-mirae-production-becancour"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Filière batterie : l'effet Trump et les coûts de construction pèsent lourd",
+     "url": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Bécancour ciblé pour une usine de gaz liquéfié de l’Alberta",
+     "url": "https://ici.radio-canada.ca/article/info/2307994/gaz-naturel-liquefie-usine-becancour"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "Le PDG du parc portuaire de Bécancour dénonce la lourdeur administrative",
+     "url": "https://ici.radio-canada.ca/article/info/2308706/lourdeur-administratif-becancour-parc-portuaire"
+    }
+   ]
+  },
+  {
    "id": "sol-zanetti",
    "name": "Sol Zanetti",
    "type": "person",
@@ -15676,35 +15864,6 @@
      "date": "2026-12-16",
      "headline": "Les élus sherbrookois confirment vouloir imposer un moratoire sur les centres de données",
      "url": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke"
-    }
-   ]
-  },
-  {
-   "id": "elections-quebec",
-   "name": "Élections Québec",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Quebec judge orders judicial recount in Champlain riding after PQ request",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-election-judicial-recount-champlain-9.7389085"
-    },
-    {
-     "date": "2026-10-22",
-     "headline": "Judicial recount gives Vachon riding to Parti Québécois — by 3 votes",
-     "url": "https://www.cbc.ca/news/canada/montreal/judicial-recount-vachon-recount-parti-quebecois-9.7390843"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    },
-    {
-     "date": "2026-12-19",
-     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
-     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
     }
    ]
   },
@@ -16139,6 +16298,30 @@
    ]
   },
   {
+   "id": "donald-olivier",
+   "name": "Donald Olivier",
+   "type": "person",
+   "aliases": [],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-12-09",
+     "headline": "Filière batterie : l'effet Trump et les coûts de construction pèsent lourd",
+     "url": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Bécancour ciblé pour une usine de gaz liquéfié de l’Alberta",
+     "url": "https://ici.radio-canada.ca/article/info/2307994/gaz-naturel-liquefie-usine-becancour"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "Le PDG du parc portuaire de Bécancour dénonce la lourdeur administrative",
+     "url": "https://ici.radio-canada.ca/article/info/2308706/lourdeur-administratif-becancour-parc-portuaire"
+    }
+   ]
+  },
+  {
    "id": "doug-ford",
    "name": "Doug Ford",
    "type": "person",
@@ -16319,32 +16502,6 @@
      "date": "2026-11-30",
      "headline": "Budget 2027 – Les taxes en hausse de 6,5 % à Longueuil",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-30/budget-2027/les-taxes-en-hausse-de-6-5-a-longueuil.php"
-    }
-   ]
-  },
-  {
-   "id": "gouv-canada",
-   "name": "Gouvernement du Canada",
-   "type": "organization",
-   "aliases": [
-    "Ottawa"
-   ],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Ottawa prête 193 millions à deux géants de l’aluminium",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-24/ottawa-prete-193-millions-a-deux-geants-de-l-aluminium.php"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Programme d’échange étudiant – Le Québec veut être le seul maître d’œuvre du chantier Erasmus+",
-     "url": "https://www.lapresse.ca/actualites/education/2026-11-22/programme-d-echange-etudiant/le-quebec-veut-etre-le-seul-maitre-d-oeuvre-du-chantier-erasmus.php"
     }
    ]
   },
@@ -16849,30 +17006,6 @@
      "date": "2026-12-16",
      "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
      "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
-    }
-   ]
-  },
-  {
-   "id": "spipb",
-   "name": "Société du parc industriel et portuaire de Bécancour",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-11-27",
-     "headline": "Une autre usine stagne au parc industriel de Bécancour",
-     "url": "https://ici.radio-canada.ca/article/info/2303357/filiere-batterie-mirae-production-becancour"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Filière batterie : l'effet Trump et les coûts de construction pèsent lourd",
-     "url": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Bécancour ciblé pour une usine de gaz liquéfié de l’Alberta",
-     "url": "https://ici.radio-canada.ca/article/info/2307994/gaz-naturel-liquefie-usine-becancour"
     }
    ]
   },
@@ -17749,25 +17882,6 @@
      "date": "2026-11-19",
      "headline": "Hydro-Québec crée un poste sur mesure pour l’ancien sous-ministre de Fitzgibbon",
      "url": "https://www.journaldemontreal.com/2026/11/19/hydro-quebec-fait-une-place-a-lancien-sous-ministre-de-fitzgibbon"
-    }
-   ]
-  },
-  {
-   "id": "donald-olivier",
-   "name": "Donald Olivier",
-   "type": "person",
-   "aliases": [],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-12-09",
-     "headline": "Filière batterie : l'effet Trump et les coûts de construction pèsent lourd",
-     "url": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Bécancour ciblé pour une usine de gaz liquéfié de l’Alberta",
-     "url": "https://ici.radio-canada.ca/article/info/2307994/gaz-naturel-liquefie-usine-becancour"
     }
    ]
   },
@@ -19374,6 +19488,28 @@
    ]
   },
   {
+   "id": "ville-amos",
+   "name": "Ville d’Amos",
+   "type": "organization",
+   "aliases": [
+    "Amos",
+    "Ville d'Amos"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-13",
+     "headline": "Délais d’Hydro-Québec : des locataires craignent de se retrouver sans abri",
+     "url": "https://ici.radio-canada.ca/article/info/2300256/hydro-quebec-raccordement-retard-amos-logement"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "Pierre Deshaies élu avec une forte majorité à la mairie d’Amos",
+     "url": "https://ici.radio-canada.ca/article/info/2308742/election-partielle-mairie-deshaies-amos"
+    }
+   ]
+  },
+  {
    "id": "yves-francoeur",
    "name": "Yves Francœur",
    "type": "person",
@@ -19802,6 +19938,20 @@
      "date": "2026-10-27",
      "headline": "Stade olympique – Travaux d’urgence en raison d’infiltrations",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-26/stade-olympique/travaux-d-urgence-en-raison-d-infiltrations.php"
+    }
+   ]
+  },
+  {
+   "id": "arcelormittal",
+   "name": "ArcelorMittal",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Ottawa octroie une somme de 125 M$ à la compagnie ArcelorMittal",
+     "url": "https://ici.radio-canada.ca/article/info/2308631/arcelormittal-financement-federal-port-cartier"
     }
    ]
   },
@@ -25081,6 +25231,20 @@
    ]
   },
   {
+   "id": "pascal-russell",
+   "name": "Pascal Russell",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "À défaut de s’entendre avec la SAAQ, Waterloo ferme son point de service",
+     "url": "https://www.lavoixdelest.ca/actualites/actualites-locales/2026/12/16/a-defaut-de-sentendre-avec-la-saaq-waterloo-ferme-son-point-de-service-NLG55PZNY5H2BATHQYKUAZGNAM/"
+    }
+   ]
+  },
+  {
    "id": "patrick-audy",
    "name": "Patrick Audy",
    "type": "person",
@@ -25211,6 +25375,20 @@
      "date": "2026-11-20",
      "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
      "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
+    }
+   ]
+  },
+  {
+   "id": "pierre-deshaies",
+   "name": "Pierre Deshaies",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Pierre Deshaies élu avec une forte majorité à la mairie d’Amos",
+     "url": "https://ici.radio-canada.ca/article/info/2308742/election-partielle-mairie-deshaies-amos"
     }
    ]
   },
@@ -25616,6 +25794,22 @@
      "date": "2026-11-10",
      "headline": "After deaths of 2 brothers, Quebec coroner calls for improvements to REM station fence",
      "url": "https://www.cbc.ca/news/canada/montreal/quebec-coroner-report-death-brochu-brothers-rem-brossard-9.7415319"
+    }
+   ]
+  },
+  {
+   "id": "rncreq",
+   "name": "Réseau national des conseils régionaux en environnement du Québec",
+   "type": "organization",
+   "aliases": [
+    "RNCREQ"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Le PQ sommé de déposer un nouveau projet de loi sur la qualité de l’air",
+     "url": "https://ici.radio-canada.ca/article/info/2307860/projet-loi-qualite-air-parti-quebecois"
     }
    ]
   },
@@ -26038,6 +26232,22 @@
      "date": "2026-11-24",
      "headline": "La STS demande 2,6 millions de dollars à Québec pour boucler son budget 2027",
      "url": "https://ici.radio-canada.ca/article/info/2302626/sts-autobus-deficit-quebec-deputes"
+    }
+   ]
+  },
+  {
+   "id": "sepaq",
+   "name": "Société des établissements de plein air du Québec",
+   "type": "organization",
+   "aliases": [
+    "Sépaq"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Le téléphérique de la chute Montmorency sera remplacé dans les prochaines années",
+     "url": "https://ici.radio-canada.ca/article/info/2308677/telepherique-chute-montmorency-remplacement-quebec"
     }
    ]
   },
@@ -26781,19 +26991,18 @@
    ]
   },
   {
-   "id": "ville-amos",
-   "name": "Ville d’Amos",
+   "id": "ville-waterloo",
+   "name": "Ville de Waterloo",
    "type": "organization",
    "aliases": [
-    "Amos",
-    "Ville d'Amos"
+    "Waterloo"
    ],
    "mentions": 1,
    "stories": [
     {
-     "date": "2026-11-13",
-     "headline": "Délais d’Hydro-Québec : des locataires craignent de se retrouver sans abri",
-     "url": "https://ici.radio-canada.ca/article/info/2300256/hydro-quebec-raccordement-retard-amos-logement"
+     "date": "2026-12-21",
+     "headline": "À défaut de s’entendre avec la SAAQ, Waterloo ferme son point de service",
+     "url": "https://www.lavoixdelest.ca/actualites/actualites-locales/2026/12/16/a-defaut-de-sentendre-avec-la-saaq-waterloo-ferme-son-point-de-service-NLG55PZNY5H2BATHQYKUAZGNAM/"
     }
    ]
   },
@@ -26882,6 +27091,20 @@
      "date": "2026-12-18",
      "headline": "Airbnb et Vrbo – Selon l’IA, le tiers des logements sont non conformes à Montréal",
      "url": "https://www.lapresse.ca/affaires/2026-12-17/airbnb-et-vrbo/selon-l-ia-le-tiers-des-logements-sont-non-conformes-a-montreal.php"
+    }
+   ]
+  },
+  {
+   "id": "veronique-fournier",
+   "name": "Véronique Fournier",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Griffintown park project on hold due to Montreal budget cuts",
+     "url": "https://www.ctvnews.ca/montreal/article/griffintown-park-project-on-hold-due-to-montreal-budget-cuts/"
     }
    ]
   },
@@ -28457,6 +28680,88 @@
    ]
   },
   {
+   "source": "soraya-martinez-ferrada",
+   "target": "ville-montreal",
+   "weight": 15,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "La mairesse de Montréal se réjouit des sommes allouées par Québec pour l’itinérance",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294881/conseil-ministre-grand-montreal-itinerance"
+    },
+    {
+     "date": "2026-10-26",
+     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
+     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
+     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Montréal prévoit une hausse de 9,8 % des taxes résidentielles en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2302439/budget-2027-taxe-martinez-ferrada-hausse"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Infrastructures: Paul St-Pierre Plamondon laisse entrevoir un répit pour les villes",
+     "url": "https://www.noovo.info/nouvelles/politique/article/infrastructures-paul-st-pierre-plamondon-laisse-entrevoir-un-repit-pour-les-villes/"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Québec recrute un sous-ministre à 700 000 $ de fonds publics",
+     "url": "https://www.tvanouvelles.ca/2026/11/25/quebec-recrute-un-sous-ministre-a-700000--de-fonds-publics"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
+     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Les automobilistes vont passer au cash à Montréal",
+     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "La mairesse d’Outremont quitte le parti de Soraya Martinez Ferrada",
+     "url": "https://ici.radio-canada.ca/article/info/2303905/martinez-ferrada-braun-outrement-budget-montreal"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
+     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "Griffintown park project on hold due to Montreal budget cuts",
+     "url": "https://www.ctvnews.ca/montreal/article/griffintown-park-project-on-hold-due-to-montreal-budget-cuts/"
+    }
+   ]
+  },
+  {
    "source": "assemblee-nationale",
    "target": "pq",
    "weight": 14,
@@ -28915,83 +29220,6 @@
      "date": "2026-12-19",
      "headline": "Fin du Conseil de l’innovation du Québec – Québec coupe les vivres à l’ex-employeur de Nguyen",
      "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php"
-    }
-   ]
-  },
-  {
-   "source": "soraya-martinez-ferrada",
-   "target": "ville-montreal",
-   "weight": 14,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "La mairesse de Montréal se réjouit des sommes allouées par Québec pour l’itinérance",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294881/conseil-ministre-grand-montreal-itinerance"
-    },
-    {
-     "date": "2026-10-26",
-     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
-     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Allégations d’inconduite : le SPVM congédie 7 policiers",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297634/spvm-congediement-sept-policiers-racisme-itinerant-preuve"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
-     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Montréal prévoit une hausse de 9,8 % des taxes résidentielles en 2027",
-     "url": "https://ici.radio-canada.ca/article/info/2302439/budget-2027-taxe-martinez-ferrada-hausse"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Infrastructures: Paul St-Pierre Plamondon laisse entrevoir un répit pour les villes",
-     "url": "https://www.noovo.info/nouvelles/politique/article/infrastructures-paul-st-pierre-plamondon-laisse-entrevoir-un-repit-pour-les-villes/"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Québec recrute un sous-ministre à 700 000 $ de fonds publics",
-     "url": "https://www.tvanouvelles.ca/2026/11/25/quebec-recrute-un-sous-ministre-a-700000--de-fonds-publics"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
-     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "Les automobilistes vont passer au cash à Montréal",
-     "url": "https://www.tvanouvelles.ca/2026/11/29/les-automobilistes-vont-passer-au-cash-a-montreal"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "La mairesse d’Outremont quitte le parti de Soraya Martinez Ferrada",
-     "url": "https://ici.radio-canada.ca/article/info/2303905/martinez-ferrada-braun-outrement-budget-montreal"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
-     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
     }
    ]
   },
@@ -36559,6 +36787,28 @@
    ]
   },
   {
+   "source": "donald-olivier",
+   "target": "spipb",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-12-09",
+     "headline": "Filière batterie : l'effet Trump et les coûts de construction pèsent lourd",
+     "url": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Bécancour ciblé pour une usine de gaz liquéfié de l’Alberta",
+     "url": "https://ici.radio-canada.ca/article/info/2307994/gaz-naturel-liquefie-usine-becancour"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "Le PDG du parc portuaire de Bécancour dénonce la lourdeur administrative",
+     "url": "https://ici.radio-canada.ca/article/info/2308706/lourdeur-administratif-becancour-parc-portuaire"
+    }
+   ]
+  },
+  {
    "source": "dpcp",
    "target": "soraya-martinez-ferrada",
    "weight": 3,
@@ -41387,23 +41637,6 @@
      "date": "2026-11-23",
      "headline": "Scierie Outardes : le ministère des Ressources naturelles et des Forêts se défend",
      "url": "https://ici.radio-canada.ca/article/info/2302433/scierie-outardes-ministere-elus-domtar"
-    }
-   ]
-  },
-  {
-   "source": "donald-olivier",
-   "target": "spipb",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-12-09",
-     "headline": "Filière batterie : l'effet Trump et les coûts de construction pèsent lourd",
-     "url": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Bécancour ciblé pour une usine de gaz liquéfié de l’Alberta",
-     "url": "https://ici.radio-canada.ca/article/info/2307994/gaz-naturel-liquefie-usine-becancour"
     }
    ]
   },
@@ -49375,6 +49608,18 @@
      "date": "2026-12-01",
      "headline": "La gestion de la TPS retirée au Québec? Le Canada impose une enquête de crédit aux fonctionnaires québécois",
      "url": "https://www.tvanouvelles.ca/2026/12/01/la-gestion-de-la-tps-retiree-au-quebec-le-canada-impose-une-enquete-de-credit-aux-fonctionnaires-quebecois"
+    }
+   ]
+  },
+  {
+   "source": "arcelormittal",
+   "target": "gouv-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Ottawa octroie une somme de 125 M$ à la compagnie ArcelorMittal",
+     "url": "https://ici.radio-canada.ca/article/info/2308631/arcelormittal-financement-federal-port-cartier"
     }
    ]
   },
@@ -62388,6 +62633,18 @@
   },
   {
    "source": "elections-quebec",
+   "target": "pierre-deshaies",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Pierre Deshaies élu avec une forte majorité à la mairie d’Amos",
+     "url": "https://ici.radio-canada.ca/article/info/2308742/election-partielle-mairie-deshaies-amos"
+    }
+   ]
+  },
+  {
+   "source": "elections-quebec",
    "target": "pspp",
    "weight": 1,
    "stories": [
@@ -62419,6 +62676,30 @@
      "date": "2026-10-21",
      "headline": "Quebec judge orders judicial recount in Champlain riding after PQ request",
      "url": "https://www.cbc.ca/news/canada/montreal/quebec-election-judicial-recount-champlain-9.7389085"
+    }
+   ]
+  },
+  {
+   "source": "elections-quebec",
+   "target": "sebastien-dastous",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Pierre Deshaies élu avec une forte majorité à la mairie d’Amos",
+     "url": "https://ici.radio-canada.ca/article/info/2308742/election-partielle-mairie-deshaies-amos"
+    }
+   ]
+  },
+  {
+   "source": "elections-quebec",
+   "target": "ville-amos",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Pierre Deshaies élu avec une forte majorité à la mairie d’Amos",
+     "url": "https://ici.radio-canada.ca/article/info/2308742/election-partielle-mairie-deshaies-amos"
     }
    ]
   },
@@ -69912,6 +70193,18 @@
   },
   {
    "source": "jean-pellerin",
+   "target": "rncreq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Le PQ sommé de déposer un nouveau projet de loi sur la qualité de l’air",
+     "url": "https://ici.radio-canada.ca/article/info/2307860/projet-loi-qualite-air-parti-quebecois"
+    }
+   ]
+  },
+  {
+   "source": "jean-pellerin",
    "target": "sol-zanetti",
    "weight": 1,
    "stories": [
@@ -76727,6 +77020,30 @@
    ]
   },
   {
+   "source": "pascal-russell",
+   "target": "saaq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "À défaut de s’entendre avec la SAAQ, Waterloo ferme son point de service",
+     "url": "https://www.lavoixdelest.ca/actualites/actualites-locales/2026/12/16/a-defaut-de-sentendre-avec-la-saaq-waterloo-ferme-son-point-de-service-NLG55PZNY5H2BATHQYKUAZGNAM/"
+    }
+   ]
+  },
+  {
+   "source": "pascal-russell",
+   "target": "ville-waterloo",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "À défaut de s’entendre avec la SAAQ, Waterloo ferme son point de service",
+     "url": "https://www.lavoixdelest.ca/actualites/actualites-locales/2026/12/16/a-defaut-de-sentendre-avec-la-saaq-waterloo-ferme-son-point-de-service-NLG55PZNY5H2BATHQYKUAZGNAM/"
+    }
+   ]
+  },
+  {
    "source": "patrick-audy",
    "target": "pq",
    "weight": 1,
@@ -77179,6 +77496,30 @@
      "date": "2026-11-06",
      "headline": "La pinte de lait, le nouveau défi de la consigne au Québec",
      "url": "https://ici.radio-canada.ca/nouvelle/2298756/lait-jus-contenant-consigne-quebec-environnement"
+    }
+   ]
+  },
+  {
+   "source": "pierre-deshaies",
+   "target": "sebastien-dastous",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Pierre Deshaies élu avec une forte majorité à la mairie d’Amos",
+     "url": "https://ici.radio-canada.ca/article/info/2308742/election-partielle-mairie-deshaies-amos"
+    }
+   ]
+  },
+  {
+   "source": "pierre-deshaies",
+   "target": "ville-amos",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Pierre Deshaies élu avec une forte majorité à la mairie d’Amos",
+     "url": "https://ici.radio-canada.ca/article/info/2308742/election-partielle-mairie-deshaies-amos"
     }
    ]
   },
@@ -78755,6 +79096,18 @@
    ]
   },
   {
+   "source": "saaq",
+   "target": "ville-waterloo",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "À défaut de s’entendre avec la SAAQ, Waterloo ferme son point de service",
+     "url": "https://www.lavoixdelest.ca/actualites/actualites-locales/2026/12/16/a-defaut-de-sentendre-avec-la-saaq-waterloo-ferme-son-point-de-service-NLG55PZNY5H2BATHQYKUAZGNAM/"
+    }
+   ]
+  },
+  {
    "source": "sainte-thecle",
    "target": "ville-portneuf",
    "weight": 1,
@@ -79187,6 +79540,18 @@
    ]
   },
   {
+   "source": "sebastien-dastous",
+   "target": "ville-amos",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Pierre Deshaies élu avec une forte majorité à la mairie d’Amos",
+     "url": "https://ici.radio-canada.ca/article/info/2308742/election-partielle-mairie-deshaies-amos"
+    }
+   ]
+  },
+  {
    "source": "semb-saq",
    "target": "simon-mathieu-malenfant",
    "weight": 1,
@@ -79363,6 +79728,18 @@
      "date": "2026-11-14",
      "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
      "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+    }
+   ]
+  },
+  {
+   "source": "soraya-martinez-ferrada",
+   "target": "veronique-fournier",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Griffintown park project on hold due to Montreal budget cuts",
+     "url": "https://www.ctvnews.ca/montreal/article/griffintown-park-project-on-hold-due-to-montreal-budget-cuts/"
     }
    ]
   },
@@ -79939,6 +80316,18 @@
      "date": "2026-12-07",
      "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
+    }
+   ]
+  },
+  {
+   "source": "veronique-fournier",
+   "target": "ville-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-21",
+     "headline": "Griffintown park project on hold due to Montreal budget cuts",
+     "url": "https://www.ctvnews.ca/montreal/article/griffintown-park-project-on-hold-due-to-montreal-budget-cuts/"
     }
    ]
   },

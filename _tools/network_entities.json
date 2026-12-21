@@ -5109,6 +5109,47 @@
       "name": "Pierre Gagnon",
       "type": "person",
       "aliases": []
+    },
+    "ville-waterloo": {
+      "name": "Ville de Waterloo",
+      "type": "organization",
+      "aliases": [
+        "Waterloo"
+      ]
+    },
+    "pascal-russell": {
+      "name": "Pascal Russell",
+      "type": "person",
+      "aliases": []
+    },
+    "sepaq": {
+      "name": "Société des établissements de plein air du Québec",
+      "type": "organization",
+      "aliases": [
+        "Sépaq"
+      ]
+    },
+    "veronique-fournier": {
+      "name": "Véronique Fournier",
+      "type": "person",
+      "aliases": []
+    },
+    "rncreq": {
+      "name": "Réseau national des conseils régionaux en environnement du Québec",
+      "type": "organization",
+      "aliases": [
+        "RNCREQ"
+      ]
+    },
+    "pierre-deshaies": {
+      "name": "Pierre Deshaies",
+      "type": "person",
+      "aliases": []
+    },
+    "arcelormittal": {
+      "name": "ArcelorMittal",
+      "type": "organization",
+      "aliases": []
     }
   },
   "stories": [
@@ -12231,6 +12272,74 @@
       "dossiers": [
         "municipal-budgets-2027"
       ]
+    },
+    {
+      "match": "https://www.lavoixdelest.ca/actualites/actualites-locales/2026/12/16/a-defaut-de-sentendre-avec-la-saaq-waterloo-ferme-son-point-de-service-NLG55PZNY5H2BATHQYKUAZGNAM/",
+      "entities": [
+        "saaq",
+        "ville-waterloo",
+        "pascal-russell"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "https://ici.radio-canada.ca/article/info/2308706/lourdeur-administratif-becancour-parc-portuaire",
+      "entities": [
+        "spipb",
+        "donald-olivier"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "https://ici.radio-canada.ca/article/info/2308677/telepherique-chute-montmorency-remplacement-quebec",
+      "entities": [
+        "sepaq"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "https://ici.radio-canada.ca/article/info/2308736/reduction-taxe-essence-quebec-7-cents",
+      "entities": [],
+      "dossiers": [
+        "pq-transition"
+      ]
+    },
+    {
+      "match": "https://www.ctvnews.ca/montreal/article/griffintown-park-project-on-hold-due-to-montreal-budget-cuts/",
+      "entities": [
+        "ville-montreal",
+        "soraya-martinez-ferrada",
+        "veronique-fournier"
+      ],
+      "dossiers": [
+        "montreal-budget-2027"
+      ]
+    },
+    {
+      "match": "https://ici.radio-canada.ca/article/info/2307860/projet-loi-qualite-air-parti-quebecois",
+      "entities": [
+        "rncreq",
+        "jean-pellerin"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "https://ici.radio-canada.ca/article/info/2308742/election-partielle-mairie-deshaies-amos",
+      "entities": [
+        "pierre-deshaies",
+        "ville-amos",
+        "sebastien-dastous",
+        "elections-quebec"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "https://ici.radio-canada.ca/article/info/2308631/arcelormittal-financement-federal-port-cartier",
+      "entities": [
+        "arcelormittal",
+        "gouv-canada"
+      ],
+      "dossiers": []
     }
   ]
 }

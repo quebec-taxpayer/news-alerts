@@ -36,7 +36,8 @@ FR_MONTHS = ["janvier","février","mars","avril","mai","juin","juillet","août",
 EN_MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 
 # Per-day topic tags (only when clearly applicable): it-digital, crown-corporations, procurement
-TAGS = {"2026-12-20": ["crown-corporations"],
+TAGS = {"2026-12-21": ["crown-corporations", "procurement"],
+        "2026-12-20": ["crown-corporations"],
         "2026-12-19": ["it-digital"],
         "2026-12-18": ["it-digital", "crown-corporations"],
         "2026-12-17": ["crown-corporations"],
@@ -99,6 +100,8 @@ TAGS = {"2026-12-20": ["crown-corporations"],
         "2026-12-10": ["it-digital", "crown-corporations"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
+ "2026-12-21": ("La baisse de 7 ¢ le litre de la taxe sur l’essence entre en vigueur; Waterloo ferme son point de service de la SAAQ; le PDG du parc portuaire de Bécancour dénonce les dépassements de coûts; la Sépaq lance un appel d’offres pour remplacer le téléphérique de la chute Montmorency.",
+                "The 7-cent-a-litre gas tax cut takes effect; Waterloo closes its SAAQ service point; the Bécancour port park CEO decries cost overruns; Sépaq issues a tender to replace the Montmorency Falls cable car."),
  "2026-12-20": ("Une enquête du Devoir révèle que des livreurs d’Uber Eats ont remis de l’alcool de la SAQ à des mineurs; Montréal considère les abris de fortune comme des « bâtiments » pour les démanteler; les dossiers de paye fédéraux en français prennent en moyenne près de trois semaines de plus.",
                 "A Le Devoir investigation finds Uber Eats couriers handed SAQ alcohol to minors; Montreal classifies makeshift homeless shelters as 'buildings' to dismantle them; federal pay files submitted in French take nearly three work weeks longer on average."),
  "2026-12-19": ("Québec coupe les vivres au Conseil de l’innovation du Québec; le DGEQ ouvre une enquête sur Anne Nguyen et Alain Therrien reprend ses fonctions; la Cour d’appel confirme l’entrave de Québec lors des négociations en santé en 2021; les émissions de GES repartent en hausse en 2024.", "Quebec cuts funding to the Conseil de l’innovation du Québec; the Chief Electoral Officer opens an investigation into Anne Nguyen as Alain Therrien assumes her portfolio; the Court of Appeal upholds bad-faith bargaining findings in 2021 health talks; Quebec GHG emissions edge up in 2024."),
