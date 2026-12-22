@@ -36,7 +36,8 @@ FR_MONTHS = ["janvier","février","mars","avril","mai","juin","juillet","août",
 EN_MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 
 # Per-day topic tags (only when clearly applicable): it-digital, crown-corporations, procurement
-TAGS = {"2026-12-21": ["crown-corporations", "procurement"],
+TAGS = {"2026-12-22": ["crown-corporations", "procurement"],
+        "2026-12-21": ["crown-corporations", "procurement"],
         "2026-12-20": ["crown-corporations"],
         "2026-12-19": ["it-digital"],
         "2026-12-18": ["it-digital", "crown-corporations"],
@@ -100,6 +101,8 @@ TAGS = {"2026-12-21": ["crown-corporations", "procurement"],
         "2026-12-10": ["it-digital", "crown-corporations"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
+ "2026-12-22": ("Un ex-directeur du centre de santé de Kuujjuaq est condamné à 18 mois de détention dans la collectivité pour 215 000 $ de contrats frauduleux; l’AREQ s’oppose aux hausses tarifaires d’Hydro-Québec pour les centres de données; les contrats préparatoires du tramway de Québec affichent 3,3 % d’extras.",
+                "A former Kuujjuaq health centre director receives an 18-month conditional sentence for $215,000 in fraudulent contracts; municipal utilities oppose Hydro-Québec’s data-centre rate hikes; Quebec City tramway preparatory contracts show 3.3% in extras."),
  "2026-12-21": ("La baisse de 7 ¢ le litre de la taxe sur l’essence entre en vigueur; Waterloo ferme son point de service de la SAAQ; le PDG du parc portuaire de Bécancour dénonce les dépassements de coûts; la Sépaq lance un appel d’offres pour remplacer le téléphérique de la chute Montmorency.",
                 "The 7-cent-a-litre gas tax cut takes effect; Waterloo closes its SAAQ service point; the Bécancour port park CEO decries cost overruns; Sépaq issues a tender to replace the Montmorency Falls cable car."),
  "2026-12-20": ("Une enquête du Devoir révèle que des livreurs d’Uber Eats ont remis de l’alcool de la SAQ à des mineurs; Montréal considère les abris de fortune comme des « bâtiments » pour les démanteler; les dossiers de paye fédéraux en français prennent en moyenne près de trois semaines de plus.",

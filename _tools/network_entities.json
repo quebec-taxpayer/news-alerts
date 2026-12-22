@@ -5150,6 +5150,69 @@
       "name": "ArcelorMittal",
       "type": "organization",
       "aliases": []
+    },
+    "cstu-kuujjuaq": {
+      "name": "Centre de santé Tulattavik de l’Ungava",
+      "type": "organization",
+      "aliases": [
+        "CSTU",
+        "Centre de santé Tulattavik"
+      ]
+    },
+    "jean-daniel-frenette-simoneau": {
+      "name": "Jean-Daniel Frenette-Simoneau",
+      "type": "person",
+      "aliases": [
+        "Frenette-Simoneau"
+      ]
+    },
+    "areq-electricite": {
+      "name": "Association des redistributeurs d’électricité du Québec",
+      "type": "organization",
+      "aliases": [
+        "AREQ"
+      ]
+    },
+    "fiq-spsce": {
+      "name": "Syndicat des professionnelles en soins des Cantons-de-l’Est (FIQ-SPSCE)",
+      "type": "organization",
+      "aliases": [
+        "FIQ-SPSCE"
+      ]
+    },
+    "chum": {
+      "name": "Centre hospitalier de l’Université de Montréal",
+      "type": "organization",
+      "aliases": [
+        "CHUM"
+      ]
+    },
+    "caroline-quach-thanh": {
+      "name": "Caroline Quach-Thanh",
+      "type": "person",
+      "aliases": [
+        "Dre Caroline Quach-Thanh"
+      ]
+    },
+    "conseil-mashteuiatsh": {
+      "name": "Conseil des élus de Mashteuiatsh",
+      "type": "organization",
+      "aliases": [
+        "Katakuhimatsheta",
+        "Pekuakamiulnuatsh"
+      ]
+    },
+    "jonathan-germain": {
+      "name": "Jonathan Germain",
+      "type": "person",
+      "aliases": []
+    },
+    "ville-matane": {
+      "name": "Ville de Matane",
+      "type": "organization",
+      "aliases": [
+        "Matane"
+      ]
     }
   },
   "stories": [
@@ -12338,6 +12401,114 @@
       "entities": [
         "arcelormittal",
         "gouv-canada"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "tx_news_pi1%5Bnews%5D=730",
+      "entities": [
+        "clcc",
+        "cstu-kuujjuaq",
+        "jean-daniel-frenette-simoneau"
+      ],
+      "dossiers": [
+        "it-procurement"
+      ]
+    },
+    {
+      "match": "centres-de-donnees-les-distributeurs-municipaux-sopposent-aux-hausses-par-principe",
+      "entities": [
+        "areq-electricite",
+        "marie-claude-bibeau",
+        "regie-energie",
+        "hydro-quebec",
+        "hydro-sherbrooke"
+      ],
+      "dossiers": [
+        "hydro-quebec"
+      ]
+    },
+    {
+      "match": "peu-de-depenses-en-extra-pour-le-tramway-jusqua-present",
+      "entities": [
+        "ville-quebec",
+        "cdpq-infra",
+        "pcq",
+        "hydro-quebec"
+      ],
+      "dossiers": [
+        "tramway-quebec"
+      ]
+    },
+    {
+      "match": "pspp-plaques-immatriculation-souviens-maitres",
+      "entities": [
+        "pspp",
+        "saaq",
+        "mark-carney"
+      ],
+      "dossiers": [
+        "pq-transition"
+      ]
+    },
+    {
+      "match": "qui-paie-apres-un-bris-daqueduc-la-cour-supreme-pourrait-trancher",
+      "entities": [
+        "ville-sherbrooke",
+        "beneva",
+        "cour-appel-quebec",
+        "cour-supreme-canada",
+        "umq",
+        "marie-claude-bibeau",
+        "ville-quebec"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "deux-autres-employes-suspendus-apres-la-mort-de-roxanne-lapointe-en-psychiatrie",
+      "entities": [
+        "sante-quebec",
+        "fiq-spsce",
+        "scfp"
+      ],
+      "dossiers": [
+        "sante-quebec"
+      ]
+    },
+    {
+      "match": "sante-quebec-maladies-urgences-fetes",
+      "entities": [
+        "sante-quebec",
+        "caroline-quach-thanh",
+        "chum"
+      ],
+      "dossiers": [
+        "sante-quebec"
+      ]
+    },
+    {
+      "match": "federal-privatization-plan-canadian-airports-protests",
+      "entities": [
+        "unifor",
+        "mark-carney"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "projets-interet-national-jonathan-germain-pekuakamiulnuatsh",
+      "entities": [
+        "conseil-mashteuiatsh",
+        "jonathan-germain",
+        "apnql",
+        "francis-verreault-paul"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "erosion-submersion-cotiere-aide-financiere-matane",
+      "entities": [
+        "ville-matane",
+        "eddy-metivier"
       ],
       "dossiers": []
     }
