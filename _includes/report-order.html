@@ -13,6 +13,8 @@ and are omitted from the recent-report ticker, not assigned an invented date.
   {%- assign rp_prefix = rp.url | slice: 0, 17 -%}
   {%- if rp.url == "/special-reports/" or rp_prefix != "/special-reports/" or rp.noindex or rp.robots contains "noindex" -%}{%- continue -%}{%- endif -%}
   {%- if include.ticker and rp.ticker == false -%}{%- continue -%}{%- endif -%}
+  {%- comment -%}Series sub-reports (series_parent) are listed nested under their parent report's card, not as separate entries; only a series hub (series_hub) may appear in the ticker.{%- endcomment -%}
+  {%- if rp.series_parent -%}{%- unless include.ticker and rp.series_hub -%}{%- continue -%}{%- endunless -%}{%- endif -%}
   {%- capture rp_identity -%}|{{ rp.url }}|{%- endcapture -%}
   {%- if rp_seen contains rp_identity -%}{%- continue -%}{%- endif -%}
   {%- assign rp_date = rp.published_date | default: site.data.report_publications[rp.url] | default: rp.date -%}

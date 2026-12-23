@@ -1023,3 +1023,19 @@ html.lang-en .srt-track { animation-duration: var(--srt-en, 60s); }
   .srt-list a { min-height: 48px; }
 }
 @media print { .report-ticker { display: none !important; } }
+
+/* ===== Report series: compact navigation strip, angle cards, nested library list (Nemaska Lithium series) ===== */
+.series-nav { border: 1px solid #c9d3e0; border-left: 5px solid var(--blue); background: #f6f8fb; padding: 8px 12px; margin: 14px 0; font-size: 15px; line-height: 1.4; }
+.series-nav-label { margin: 0 0 4px; font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+.series-nav ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.series-nav li { margin: 0; }
+.series-nav a[aria-current="page"] { font-weight: 700; color: #000; text-decoration: none; }
+.series-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 12px 0 18px; }
+.series-card { border: 1px solid #c9d3e0; border-radius: 4px; padding: 10px 14px; }
+.series-card h3 { margin: 0 0 6px; font-size: 1.05em; }
+.series-card p { margin: 4px 0; }
+.series-callout ul { margin: 6px 0 2px; padding-left: 20px; }
+.library-series { margin: 8px 0 10px; font-size: .95em; }
+.library-series-label { margin: 6px 0 2px; font-weight: 700; }
+.library-series ul { margin: 2px 0; padding-left: 18px; }
+@media print { .series-nav { display: none; } }

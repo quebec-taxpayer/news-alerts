@@ -1,0 +1,246 @@
+{
+  "cards": [
+    {
+      "value_en": "$1.1B",
+      "value_fr": "1,1 G$",
+      "label_en": "Quebec equity since 2020",
+      "label_fr": "Actions du Québec depuis 2020",
+      "detail_en": "Official total since 2020.",
+      "detail_fr": "Total officiel depuis 2020.",
+      "links": [
+        {
+          "url": "https://www.quebec.ca/nouvelles/actualites/details/transformation-de-mineraux-critiques-et-strategiques-quebec-confirme-son-dernier-investissement-dans-le-projet-de-nemaska-lithium-68610",
+          "en": "Government of Quebec, Feb 18, 2026",
+          "fr": "Gouvernement du Québec, 18 févr. 2026"
+        }
+      ]
+    },
+    {
+      "value_en": "46.1%",
+      "value_fr": "46,1 %",
+      "label_en": "Quebec’s stake",
+      "label_fr": "Participation du Québec",
+      "detail_en": "Rio Tinto holds 53.9% and has managed the company since February 2026.",
+      "detail_fr": "Rio Tinto détient 53,9 % et gère l’entreprise depuis février 2026.",
+      "links": [
+        {
+          "url": "https://www.riotinto.com/en/can/news/releases/2026/rio-tinto-assumes-majority-interest-and-management-responsibilities-at-nemaska-lithium",
+          "en": "Rio Tinto, Feb 18, 2026",
+          "fr": "Rio Tinto, 18 févr. 2026"
+        }
+      ]
+    },
+    {
+      "value_en": "~$880M",
+      "value_fr": "~880 M$",
+      "label_en": "Book value, 31 March 2026",
+      "label_fr": "Valeur comptable, 31 mars 2026",
+      "detail_en": "CRNE fund segment holding the Nemaska stake.",
+      "detail_fr": "Segment du fonds CRNE où se trouve la participation.",
+      "links": [
+        {
+          "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php",
+          "en": "La Presse, Dec 12, 2026",
+          "fr": "La Presse, 12 déc. 2026"
+        }
+      ]
+    },
+    {
+      "n": 55,
+      "label_en": "employees kept on site",
+      "label_fr": "employés gardés sur le site",
+      "detail_en": "About 55, after some sixty left on December 2, 2026.",
+      "detail_fr": "Environ 55, après le départ d’une soixantaine le 2 décembre 2026.",
+      "links": [
+        {
+          "url": "https://ici.radio-canada.ca/article/info/2305101/licenciement-nemaska-lithium-becancour-construction",
+          "en": "Radio-Canada, Dec 4, 2026",
+          "fr": "Radio-Canada, 4 déc. 2026"
+        }
+      ]
+    },
+    {
+      "value_en": "Feb 2027",
+      "value_fr": "Févr. 2027",
+      "label_en": "Rio Tinto evaluation of Bécancour",
+      "label_fr": "Évaluation de Bécancour par Rio Tinto",
+      "detail_en": "With its financial results.",
+      "detail_fr": "Avec ses résultats financiers.",
+      "links": [
+        {
+          "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php",
+          "en": "La Presse, Dec 15, 2026",
+          "fr": "La Presse, 15 déc. 2026"
+        }
+      ]
+    }
+  ],
+  "money": {
+    "id": "nls-money",
+    "scale": 1300,
+    "cap_en": "Cumulative Quebec commitments to Nemaska Lithium, by year (millions of dollars). The highlighted part is that year’s addition.",
+    "cap_fr": "Engagements cumulatifs du Québec envers Nemaska Lithium, par année (millions de dollars). La partie surlignée est l’ajout de l’année.",
+    "rows": [
+      {
+        "label_en": "2016",
+        "label_fr": "2016",
+        "v": 10,
+        "show_en": "$10M",
+        "show_fr": "10 M$"
+      },
+      {
+        "label_en": "2018",
+        "label_fr": "2018",
+        "v": 140,
+        "show_en": "$140M",
+        "show_fr": "140 M$",
+        "base": 10,
+        "hl_en": "added in 2018: $130M",
+        "hl_fr": "ajouté en 2018 : 130 M$"
+      },
+      {
+        "label_en": "2020",
+        "label_fr": "2020",
+        "v": 235,
+        "show_en": "$235M",
+        "show_fr": "235 M$",
+        "base": 140,
+        "hl_en": "added in 2020: $95M",
+        "hl_fr": "ajouté en 2020 : 95 M$"
+      },
+      {
+        "label_en": "2022",
+        "label_fr": "2022",
+        "v": 315,
+        "show_en": "$315M",
+        "show_fr": "315 M$",
+        "base": 235,
+        "hl_en": "added in 2022: $80M",
+        "hl_fr": "ajouté en 2022 : 80 M$"
+      },
+      {
+        "label_en": "2023",
+        "label_fr": "2023",
+        "v": 565,
+        "show_en": "$565M",
+        "show_fr": "565 M$",
+        "base": 315,
+        "hl_en": "added in 2023: $250M",
+        "hl_fr": "ajouté en 2023 : 250 M$"
+      },
+      {
+        "label_en": "2024",
+        "label_fr": "2024",
+        "v": 815,
+        "show_en": "$815M",
+        "show_fr": "815 M$",
+        "base": 565,
+        "hl_en": "added in 2024: $250M",
+        "hl_fr": "ajouté en 2024 : 250 M$"
+      },
+      {
+        "label_en": "2025",
+        "label_fr": "2025",
+        "v": 965,
+        "show_en": "$965M",
+        "show_fr": "965 M$",
+        "base": 815,
+        "hl_en": "added in 2025: $150M",
+        "hl_fr": "ajouté en 2025 : 150 M$"
+      },
+      {
+        "label_en": "2026",
+        "label_fr": "2026",
+        "v": 1240,
+        "show_en": "$1.24B",
+        "show_fr": "1,24 G$",
+        "base": 965,
+        "hl_en": "added in 2026: $275M",
+        "hl_fr": "ajouté en 2026 : 275 M$"
+      }
+    ],
+    "note_en": "2025 and 2026 are maximums authorized. The $90 million of pre-2020 shares was wiped out in the 2020 restructuring; recovery of the $50 million in 2018 bonds is not documented. Nothing added since November 2026. A commitment is not a realized loss. Sources: as in the table below.",
+    "note_fr": "2025 et 2026 sont des maximums autorisés. Les 90 millions $ d’actions d’avant 2020 ont été effacés lors de la restructuration de 2020; le recouvrement des 50 millions $ d’obligations de 2018 n’est pas documenté. Rien d’ajouté depuis novembre 2026. Un engagement n’est pas une perte réalisée. Sources : voir le tableau ci-dessous."
+  },
+  "cost": {
+    "id": "nls-cost",
+    "scale": 4,
+    "cap_en": "Public cost of the Nemaska Lithium project (mine and plant), billions of dollars, as reported at the time.",
+    "cap_fr": "Coût public du projet Nemaska Lithium (mine et usine), en milliards de dollars, tel que rapporté à l’époque.",
+    "rows": [
+      {
+        "label_en": "2018",
+        "label_fr": "2018",
+        "v": 1.1,
+        "show_en": "$1.1B financing",
+        "show_fr": "1,1 G$ (financement)",
+        "links": [
+          {
+            "url": "https://www.globenewswire.com/news-release/2018/05/30/1514072/0/en/Nemaska-Lithium-Completes-Its-CAD-1-1-Billion-Financing-Package.html",
+            "en": "GlobeNewswire, May 30, 2018",
+            "fr": "GlobeNewswire, 30 mai 2018"
+          }
+        ]
+      },
+      {
+        "label_en": "Late 2019",
+        "label_fr": "Fin 2019",
+        "v": 1.5,
+        "show_en": "$1.4B–$1.5B",
+        "show_fr": "1,4 à 1,5 G$",
+        "links": [
+          {
+            "url": "https://www.tvanouvelles.ca/2019/12/23/nemaska-lithium-se-place-a-labri-de-ses-creanciers",
+            "en": "TVA Nouvelles, Dec 23, 2019",
+            "fr": "TVA Nouvelles, 23 déc. 2019"
+          }
+        ]
+      },
+      {
+        "label_en": "2021",
+        "label_fr": "2021",
+        "v": 1.5,
+        "show_en": "$1.5B",
+        "show_fr": "1,5 G$",
+        "links": [
+          {
+            "url": "https://www.lapresse.ca/affaires/entreprises/2023-06-14/nemaska-lithium-a-becancour/au-moins-un-demi-milliard-de-plus-que-prevu.php",
+            "en": "La Presse, Jun 14, 2023",
+            "fr": "La Presse, 14 juin 2023"
+          }
+        ]
+      },
+      {
+        "label_en": "2023",
+        "label_fr": "2023",
+        "v": 2,
+        "show_en": "at least $2B",
+        "show_fr": "au moins 2 G$",
+        "links": [
+          {
+            "url": "https://www.lapresse.ca/affaires/entreprises/2023-06-14/nemaska-lithium-a-becancour/au-moins-un-demi-milliard-de-plus-que-prevu.php",
+            "en": "La Presse, Jun 14, 2023",
+            "fr": "La Presse, 14 juin 2023"
+          }
+        ],
+        "open": true
+      },
+      {
+        "label_en": "2025",
+        "label_fr": "2025",
+        "v": 3.6,
+        "show_en": "$3.6B",
+        "show_fr": "3,6 G$",
+        "links": [
+          {
+            "url": "https://ici.radio-canada.ca/nouvelle/2189557/quebec-investit-nemaska-lithium-total-un-milliard",
+            "en": "Radio-Canada, Sep 2, 2025",
+            "fr": "Radio-Canada, 2 sept. 2025"
+          }
+        ]
+      }
+    ],
+    "note_en": "The 2018 figure is the financing package. Rio Tinto has not published a total since taking control.",
+    "note_fr": "Le chiffre de 2018 est le montage financier. Rio Tinto n’a pas publié de total depuis qu’il a pris le contrôle."
+  }
+}

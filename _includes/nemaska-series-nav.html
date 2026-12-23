@@ -1,0 +1,15 @@
+{%- comment -%}
+  Compact navigation strip for the Nemaska Lithium sub-report series (top and bottom of each page).
+  Usage: {% include nemaska-series-nav.html current=page.url position="top" %}
+{%- endcomment -%}
+<nav class="series-nav series-nav-{{ include.position | default: 'top' }}" aria-label="Série Nemaska Lithium / Nemaska Lithium series">
+<p class="series-nav-label"><span class="l-en" lang="en">Series: Quebec’s Megaprojects › Nemaska Lithium</span><span class="l-sep" aria-hidden="true"> / </span><span class="l-fr" lang="fr">Série : Les mégaprojets du Québec › Nemaska Lithium</span></p>
+<ol>
+<li><a href="{{ '/special-reports/governance-across-decades/' | relative_url }}"{% if include.current == '/special-reports/governance-across-decades/' %} aria-current="page"{% endif %}><span class="l-en" lang="en">Megaprojects (series hub)</span><span class="l-sep" aria-hidden="true"> / </span><span class="l-fr" lang="fr">Mégaprojets (série)</span></a></li>
+<li><a href="{{ '/special-reports/nemaska/' | relative_url }}"{% if include.current == '/special-reports/nemaska/' %} aria-current="page"{% endif %}><span class="l-en" lang="en">Nemaska: overview</span><span class="l-sep" aria-hidden="true"> / </span><span class="l-fr" lang="fr">Nemaska : vue d’ensemble</span></a></li>
+<li><a href="{{ '/special-reports/nemaska-money-trail/' | relative_url }}"{% if include.current == '/special-reports/nemaska-money-trail/' %} aria-current="page"{% endif %}><span class="l-en" lang="en">1. The money trail</span><span class="l-sep" aria-hidden="true"> / </span><span class="l-fr" lang="fr">1. La piste de l’argent</span></a></li>
+<li><a href="{{ '/special-reports/nemaska-governance/' | relative_url }}"{% if include.current == '/special-reports/nemaska-governance/' %} aria-current="page"{% endif %}><span class="l-en" lang="en">2. Governance and opacity</span><span class="l-sep" aria-hidden="true"> / </span><span class="l-fr" lang="fr">2. Gouvernance et opacité</span></a></li>
+<li><a href="{{ '/special-reports/nemaska-industrial-power/' | relative_url }}"{% if include.current == '/special-reports/nemaska-industrial-power/' %} aria-current="page"{% endif %}><span class="l-en" lang="en">3. Industrial policy and power</span><span class="l-sep" aria-hidden="true"> / </span><span class="l-fr" lang="fr">3. Politique industrielle et électricité</span></a></li>
+<li><a href="{{ '/special-reports/nemaska-chronology/' | relative_url }}"{% if include.current == '/special-reports/nemaska-chronology/' %} aria-current="page"{% endif %}><span class="l-en" lang="en">4. Chronology and fact sheet</span><span class="l-sep" aria-hidden="true"> / </span><span class="l-fr" lang="fr">4. Chronologie et fiche</span></a></li>
+</ol>
+</nav>

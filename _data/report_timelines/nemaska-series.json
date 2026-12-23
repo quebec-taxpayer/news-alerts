@@ -1,0 +1,785 @@
+{
+  "id": "nemaska-series",
+  "intro_en": "Nemaska Lithium from the 2014 Cree agreement to the evaluations due in 2027. Each dot is a dated step from the sources linked in it; the last two are scheduled, not yet happened. Colour and shape show who acted; the label shows what kind of step it was. Tap a step for details and its source.",
+  "intro_fr": "Nemaska Lithium, de l’entente de 2014 avec les Cris aux évaluations attendues en 2027. Chaque point est une étape datée, tirée des sources qui y sont liées; les deux dernières sont prévues, pas encore survenues. La couleur et la forme indiquent qui a agi; l’étiquette, le type d’étape. Touchez une étape pour les détails et la source.",
+  "start": 2014.5,
+  "end": 2027.4,
+  "ticks": [
+    2015,
+    2017,
+    2019,
+    2021,
+    2023,
+    2025,
+    2027
+  ],
+  "actors": {
+    "government": {
+      "en": "Quebec government and Investissement Québec",
+      "fr": "Gouvernement du Québec et Investissement Québec"
+    },
+    "assembly": {
+      "en": "National Assembly and its auditors",
+      "fr": "Assemblée nationale et ses vérificateurs"
+    },
+    "company": {
+      "en": "Company and partners",
+      "fr": "Entreprise et partenaires"
+    },
+    "external": {
+      "en": "Courts and federal government",
+      "fr": "Tribunaux et gouvernement fédéral"
+    }
+  },
+  "types": {
+    "scorecard": {
+      "en": "Public money",
+      "fr": "Argent public"
+    },
+    "launch": {
+      "en": "Milestone",
+      "fr": "Jalon"
+    },
+    "alert": {
+      "en": "Setback",
+      "fr": "Revers"
+    },
+    "court": {
+      "en": "Court",
+      "fr": "Tribunal"
+    },
+    "statement": {
+      "en": "Decision or statement",
+      "fr": "Décision ou déclaration"
+    },
+    "report": {
+      "en": "Audit",
+      "fr": "Audit"
+    }
+  },
+  "gaps": [],
+  "src_en": "Sources: the Government of Quebec, the Gazette officielle, the Auditor General and Sustainable Development Commissioner, the National Assembly, court records, company releases, Radio-Canada, La Presse, Le Journal de Québec, Le Journal de Montréal and TVA Nouvelles, as linked in each step.",
+  "src_fr": "Sources : le gouvernement du Québec, la Gazette officielle, le Vérificateur général et la commissaire au développement durable, l’Assemblée nationale, des dossiers judiciaires, des communiqués d’entreprises, Radio-Canada, La Presse, Le Journal de Québec, Le Journal de Montréal et TVA Nouvelles, tels que liés à chaque étape.",
+  "events": [
+    {
+      "id": "2014-chinuchi",
+      "pos": 2014.849,
+      "lane": 0,
+      "date_en": "7 Nov 2014",
+      "date_fr": "7 nov. 2014",
+      "actor": "company",
+      "type": "launch",
+      "who_en": "Chinuchi Agreement",
+      "who_fr": "Entente Chinuchi",
+      "en": "The company, the Cree Nation of Nemaska, the Grand Council of the Crees and the Cree Nation Government sign the Chinuchi Agreement on jobs, training, contracts, environmental follow-up and financial benefits.",
+      "fr": "L’entreprise, la Nation crie de Nemaska, le Grand Conseil des Cris et le Gouvernement de la Nation crie signent l’entente Chinuchi sur l’emploi, la formation, les contrats, le suivi environnemental et les retombées financières.",
+      "links": [
+        {
+          "url": "https://nemaskalithium.com/wp-content/uploads/2022/11/chinuchi-agreement-redacted-for-sedar-final.pdf",
+          "en": "Nemaska Lithium, Nov 7, 2014",
+          "fr": "Nemaska Lithium, 7 nov. 2014"
+        }
+      ]
+    },
+    {
+      "id": "2015-ea",
+      "pos": 2015.573,
+      "lane": 1,
+      "date_en": "29 Jul 2015",
+      "date_fr": "29 juill. 2015",
+      "actor": "external",
+      "type": "statement",
+      "who_en": "Federal approval",
+      "who_fr": "Approbation fédérale",
+      "en": "The federal Environment minister rules that the Whabouchi mine is not likely to cause significant adverse effects, with binding conditions.",
+      "fr": "La ministre fédérale de l’Environnement conclut que la mine Whabouchi n’est pas susceptible d’entraîner des effets négatifs importants, avec des conditions exécutoires.",
+      "links": [
+        {
+          "url": "https://www.newswire.ca/fr/news-releases/environmental-assessment-decision---whabouchi-mining-project-519612741.html",
+          "en": "Canadian Environmental Assessment Agency (Newswire), Jul 29, 2015",
+          "fr": "Agence canadienne d’évaluation environnementale (Newswire), 29 juill. 2015"
+        }
+      ]
+    },
+    {
+      "id": "2016-rq",
+      "pos": 2016.2,
+      "lane": 2,
+      "date_en": "14 Mar 2016",
+      "date_fr": "14 mars 2016",
+      "actor": "government",
+      "type": "scorecard",
+      "who_en": "First Quebec money",
+      "who_fr": "Premier argent québécois",
+      "en": "Ressources Québec puts $10 million in equity into the demonstration plant in Shawinigan; Ottawa had confirmed a $13 million grant.",
+      "fr": "Ressources Québec investit 10 millions $ en actions dans l’usine de démonstration de Shawinigan; Ottawa avait confirmé une subvention de 13 millions $.",
+      "links": [
+        {
+          "url": "https://www.tvanouvelles.ca/2016/03/14/quebec-investit-10-m-dans-nemaska-lithium",
+          "en": "TVA Nouvelles, Mar 14, 2016",
+          "fr": "TVA Nouvelles, 14 mars 2016"
+        }
+      ]
+    },
+    {
+      "id": "2018-financing",
+      "pos": 2018.408,
+      "lane": 0,
+      "date_en": "30 May 2018",
+      "date_fr": "30 mai 2018",
+      "actor": "government",
+      "type": "scorecard",
+      "who_en": "$1.1B financing; Quebec $130M",
+      "who_fr": "Financement de 1,1 G$; Québec 130 M$",
+      "en": "The listed company closes a $1.1 billion financing package. The Couillard government puts in $130 million: $80 million in shares and $50 million in bonds.",
+      "fr": "La société cotée boucle un financement de 1,1 milliard $. Le gouvernement Couillard y met 130 millions $ : 80 millions $ en actions et 50 millions $ en obligations.",
+      "links": [
+        {
+          "url": "https://www.globenewswire.com/news-release/2018/05/30/1514072/0/en/Nemaska-Lithium-Completes-Its-CAD-1-1-Billion-Financing-Package.html",
+          "en": "GlobeNewswire, May 30, 2018",
+          "fr": "GlobeNewswire, 30 mai 2018"
+        },
+        {
+          "url": "https://www.quebec.ca/nouvelles/actualites/details/projet-de-11-g-dans-le-secteur-du-lithium-et-creation-de-300-emplois-quebec-investit-130-m-dans-le-projet-whabouchi-de-nemaska-lithium",
+          "en": "Government of Quebec, May 30, 2018",
+          "fr": "Gouvernement du Québec, 30 mai 2018"
+        }
+      ]
+    },
+    {
+      "id": "2019-overrun",
+      "pos": 2019.118,
+      "lane": 1,
+      "date_en": "13 Feb 2019",
+      "date_fr": "13 févr. 2019",
+      "actor": "company",
+      "type": "alert",
+      "who_en": "$375M overrun",
+      "who_fr": "Dépassement de 375 M$",
+      "en": "The company raises its budget by $375 million; its shares fall 35% that day.",
+      "fr": "L’entreprise hausse son budget de 375 millions $; son action chute de 35 % ce jour-là.",
+      "links": [
+        {
+          "url": "https://www.mining.com/nemaska-lithium-adjusts-whabouchi-shawinigan-budgets-375m/",
+          "en": "MINING.COM, Feb 13, 2019",
+          "fr": "MINING.COM, 13 févr. 2019"
+        }
+      ]
+    },
+    {
+      "id": "2019-ccaa",
+      "pos": 2019.975,
+      "lane": 2,
+      "date_en": "23 Dec 2019",
+      "date_fr": "23 déc. 2019",
+      "actor": "external",
+      "type": "court",
+      "who_en": "Creditor protection",
+      "who_fr": "Protection contre les créanciers",
+      "en": "The company files for creditor protection in Superior Court; trading in its shares is suspended.",
+      "fr": "L’entreprise se place sous la protection de la Cour supérieure contre ses créanciers; ses actions sont suspendues.",
+      "links": [
+        {
+          "url": "https://www.tvanouvelles.ca/2019/12/23/nemaska-lithium-se-place-a-labri-de-ses-creanciers",
+          "en": "TVA Nouvelles, Dec 23, 2019",
+          "fr": "TVA Nouvelles, 23 déc. 2019"
+        }
+      ]
+    },
+    {
+      "id": "2020-bid",
+      "pos": 2020.647,
+      "lane": 0,
+      "date_en": "24 Aug 2020",
+      "date_fr": "24 août 2020",
+      "actor": "government",
+      "type": "statement",
+      "who_en": "Rescue bid accepted",
+      "who_fr": "Offre de sauvetage acceptée",
+      "en": "The board accepts a bid from Orion Mine Finance, Investissement Québec and The Pallinghurst Group. Quebec pledges up to $300 million; shareholders get nothing; the Chinuchi obligations are kept.",
+      "fr": "Le conseil accepte l’offre d’Orion Mine Finance, d’Investissement Québec et de The Pallinghurst Group. Québec s’engage jusqu’à 300 millions $; les actionnaires n’obtiennent rien; les obligations de Chinuchi sont maintenues.",
+      "links": [
+        {
+          "url": "https://www.globenewswire.com/news-release/2020/08/24/2082786/0/en/Nemaska-Lithium-Accepts-a-Sale-Proposal-from-Orion-Mine-Finance-Investissement-Qu%C3%A9bec-and-The-Pallinghurst-Group.html",
+          "en": "GlobeNewswire, Aug 24, 2020",
+          "fr": "GlobeNewswire, 24 août 2020"
+        }
+      ]
+    },
+    {
+      "id": "2020-rvo",
+      "pos": 2020.789,
+      "lane": 1,
+      "date_en": "15 Oct 2020",
+      "date_fr": "15 oct. 2020",
+      "actor": "external",
+      "type": "court",
+      "who_en": "Sale approved by court",
+      "who_fr": "Vente approuvée par le tribunal",
+      "en": "The Superior Court approves the sale through a reverse vesting order. The Court of Appeal refuses leave in November; the Supreme Court declines to hear the case in April 2021.",
+      "fr": "La Cour supérieure approuve la vente par ordonnance de dévolution inversée. La Cour d’appel refuse la permission d’appeler en novembre; la Cour suprême refuse d’entendre l’affaire en avril 2021.",
+      "links": [
+        {
+          "url": "https://www.globenewswire.com/news-release/2020/10/15/2109610/0/en/Nemaska-Lithium-is-Granted-Court-Approval-of-the-Sale-Proposal-from-Orion-Mine-Finance-Investissement-Qu%C3%A9bec-and-The-Pallinghurst-Group.html",
+          "en": "GlobeNewswire, Oct 15, 2020",
+          "fr": "GlobeNewswire, 15 oct. 2020"
+        },
+        {
+          "url": "https://insolvencylawacademy.com/wp-content/uploads/2022/09/Arrangement-relatif-a-Nemaska-Lithium-inc.-2020-QCCA-1488.pdf",
+          "en": "Quebec Court of Appeal, Nov 11, 2020",
+          "fr": "Cour d’appel du Québec, 11 nov. 2020"
+        },
+        {
+          "url": "https://www.dwpv.com/fr-ca/insights/2021/top-court-denies-leave-to-appeal-in-nemaska",
+          "en": "Davies Ward Phillips & Vineberg, Apr 2021",
+          "fr": "Davies Ward Phillips & Vineberg, avr. 2021"
+        }
+      ]
+    },
+    {
+      "id": "2021-becancour",
+      "pos": 2021.414,
+      "lane": 2,
+      "date_en": "1 Jun 2021",
+      "date_fr": "1er juin 2021",
+      "actor": "company",
+      "type": "launch",
+      "who_en": "Plant moves to Bécancour",
+      "who_fr": "L’usine déménage à Bécancour",
+      "en": "The conversion plant is moved from Shawinigan to the Bécancour industrial park.",
+      "fr": "L’usine de transformation passe de Shawinigan au parc industriel de Bécancour.",
+      "links": [
+        {
+          "url": "https://www.lapresse.ca/affaires/entreprises/2021-06-01/usine-de-transformation/nemaska-lithium-s-installera-a-becancour-pas-a-shawinigan.php",
+          "en": "La Presse, Jun 1, 2021",
+          "fr": "La Presse, 1er juin 2021"
+        }
+      ]
+    },
+    {
+      "id": "2022-livent",
+      "pos": 2022.332,
+      "lane": 0,
+      "date_en": "2 May 2022",
+      "date_fr": "2 mai 2022",
+      "actor": "company",
+      "type": "statement",
+      "who_en": "Livent at 50%",
+      "who_fr": "Livent à 50 %",
+      "en": "Livent buys out Pallinghurst and reaches 50%; Investissement Québec keeps 50%. First production is targeted for 2025.",
+      "fr": "Livent rachète Pallinghurst et atteint 50 %; Investissement Québec garde 50 %. La première production est visée pour 2025.",
+      "links": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/livent-announces-agreement-to-double-its-ownership-stake-in-nemaska-lithium-to-50-percent-301537692.html",
+          "en": "PR Newswire, May 2, 2022",
+          "fr": "PR Newswire, 2 mai 2022"
+        }
+      ]
+    },
+    {
+      "id": "2023-ford",
+      "pos": 2023.386,
+      "lane": 1,
+      "date_en": "22 May 2023",
+      "date_fr": "22 mai 2023",
+      "actor": "company",
+      "type": "statement",
+      "who_en": "Ford supply deal",
+      "who_fr": "Entente avec Ford",
+      "en": "Ford signs an 11-year agreement for up to 13,000 tonnes a year of lithium hydroxide from Bécancour.",
+      "fr": "Ford signe une entente de 11 ans pour jusqu’à 13 000 tonnes d’hydroxyde de lithium par année produites à Bécancour.",
+      "links": [
+        {
+          "url": "https://nemaskalithium.com/en/ford-and-nemaska-lithium-enter-long-term-lithium-hydroxide-supply-agreement/",
+          "en": "Nemaska Lithium, May 2023",
+          "fr": "Nemaska Lithium, mai 2023"
+        }
+      ]
+    },
+    {
+      "id": "2023-250",
+      "pos": 2023.392,
+      "lane": 2,
+      "date_en": "24 May 2023",
+      "date_fr": "24 mai 2023",
+      "actor": "government",
+      "type": "scorecard",
+      "who_en": "$250M despite a reversed opinion",
+      "who_fr": "250 M$ malgré un avis renversé",
+      "en": "Cabinet approves up to $250 million. The Natural Resources ministry’s draft opinion had been unfavourable; it became favourable and its conditions were removed, the commissioner later found. Cost now at least $2 billion.",
+      "fr": "Le Conseil des ministres approuve jusqu’à 250 millions $. La version préliminaire de l’avis des Ressources naturelles était défavorable; il est devenu favorable et ses conditions ont été retirées, constatera la commissaire. Coût : au moins 2 milliards $.",
+      "links": [
+        {
+          "url": "https://www.lapresse.ca/affaires/entreprises/2023-06-14/nemaska-lithium-a-becancour/au-moins-un-demi-milliard-de-plus-que-prevu.php",
+          "en": "La Presse, Jun 14, 2023",
+          "fr": "La Presse, 14 juin 2023"
+        },
+        {
+          "url": "https://www.vgq.qc.ca/Fichiers/Publications/rapport-cdd/218/CDD_mai2026_chapitre-4.pdf",
+          "en": "Auditor General of Quebec, May 2026",
+          "fr": "Vérificateur général du Québec, mai 2026"
+        }
+      ]
+    },
+    {
+      "id": "2024-delays",
+      "pos": 2024.414,
+      "lane": 0,
+      "date_en": "31 May 2024",
+      "date_fr": "31 mai 2024",
+      "actor": "company",
+      "type": "alert",
+      "who_en": "Mine a year late",
+      "who_fr": "Mine en retard d’un an",
+      "en": "La Presse reports the Whabouchi mine is a year late, with a non-compliant crusher and the wrong bolts.",
+      "fr": "La Presse rapporte que la mine Whabouchi a un an de retard, avec un concasseur non conforme et de mauvais boulons.",
+      "links": [
+        {
+          "url": "https://www.lapresse.ca/affaires/entreprises/2024-05-31/projet-phare-de-la-filiere-des-batteries/un-an-de-retard-a-la-mine-de-nemaska-lithium.php",
+          "en": "La Presse, May 31, 2024",
+          "fr": "La Presse, 31 mai 2024"
+        }
+      ]
+    },
+    {
+      "id": "2024-250",
+      "pos": 2024.849,
+      "lane": 1,
+      "date_en": "6 Nov 2024",
+      "date_fr": "6 nov. 2024",
+      "actor": "government",
+      "type": "scorecard",
+      "who_en": "Another $250M",
+      "who_fr": "Encore 250 M$",
+      "en": "Quebec announces another $250 million through Investissement Québec; Arcadium matches.",
+      "fr": "Québec annonce 250 millions $ de plus par l’entremise d’Investissement Québec; Arcadium suit.",
+      "links": [
+        {
+          "url": "https://www.investquebec.com/fr/salle-de-presse/le-gouvernement-du-quebec-investit-250-m-dans-nemaska-lithium",
+          "en": "Investissement Québec, Nov 6, 2024",
+          "fr": "Investissement Québec, 6 nov. 2024"
+        }
+      ]
+    },
+    {
+      "id": "2025-rio",
+      "pos": 2025.175,
+      "lane": 2,
+      "date_en": "6 Mar 2025",
+      "date_fr": "6 mars 2025",
+      "actor": "company",
+      "type": "statement",
+      "who_en": "Rio Tinto arrives",
+      "who_fr": "Arrivée de Rio Tinto",
+      "en": "Rio Tinto completes its acquisition of Arcadium and inherits its 50% of Nemaska Lithium.",
+      "fr": "Rio Tinto conclut l’acquisition d’Arcadium et hérite de ses 50 % de Nemaska Lithium.",
+      "links": [
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2025/rio-tinto-completes-acquisition-of-arcadium-lithium",
+          "en": "Rio Tinto, Mar 6, 2025",
+          "fr": "Rio Tinto, 6 mars 2025"
+        }
+      ]
+    },
+    {
+      "id": "2025-decree",
+      "pos": 2025.633,
+      "lane": 0,
+      "date_en": "20 Aug 2025",
+      "date_fr": "20 août 2025",
+      "actor": "government",
+      "type": "scorecard",
+      "who_en": "Up to $150M more",
+      "who_fr": "Jusqu’à 150 M$ de plus",
+      "en": "Decree 1054-2025 authorizes up to $150 million more in shares. Radio-Canada puts the project at $3.6 billion.",
+      "fr": "Le décret 1054-2025 autorise jusqu’à 150 millions $ de plus en actions. Radio-Canada évalue le projet à 3,6 milliards $.",
+      "links": [
+        {
+          "url": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86389.pdf",
+          "en": "Gazette officielle du Québec, Aug 20, 2025",
+          "fr": "Gazette officielle du Québec, 20 août 2025"
+        },
+        {
+          "url": "https://ici.radio-canada.ca/nouvelle/2189557/quebec-investit-nemaska-lithium-total-un-milliard",
+          "en": "Radio-Canada, Sep 2, 2025",
+          "fr": "Radio-Canada, 2 sept. 2025"
+        }
+      ]
+    },
+    {
+      "id": "2025-mine",
+      "pos": 2025.926,
+      "lane": 1,
+      "date_en": "5 Dec 2025",
+      "date_fr": "5 déc. 2025",
+      "actor": "company",
+      "type": "alert",
+      "who_en": "Mine work paused",
+      "who_fr": "Travaux miniers suspendus",
+      "en": "Work at Whabouchi is paused while Rio Tinto compares it with its Galaxy deposit; just under 100 employees go on forced leave.",
+      "fr": "Les travaux à Whabouchi sont suspendus pendant que Rio Tinto compare la mine à son gisement Galaxy; un peu moins de 100 employés sont mis en congé forcé.",
+      "links": [
+        {
+          "url": "https://www.lapresse.ca/affaires/2025-12-05/filiere-quebecoise-des-batteries/nemaska-lithium-met-son-volet-minier-sur-la-glace.php",
+          "en": "La Presse, Dec 5, 2025",
+          "fr": "La Presse, 5 déc. 2025"
+        }
+      ]
+    },
+    {
+      "id": "2026-last",
+      "pos": 2026.132,
+      "lane": 2,
+      "date_en": "18 Feb 2026",
+      "date_fr": "18 févr. 2026",
+      "actor": "government",
+      "type": "scorecard",
+      "who_en": "“Last” investment",
+      "who_fr": "« Dernier » investissement",
+      "en": "Quebec confirms a last investment of up to US$200 million, bringing its total since 2020 to $1.1 billion. Rio Tinto, now at 53.9%, takes over management and targets first production in 2028.",
+      "fr": "Québec confirme un dernier investissement d’au plus 200 millions $ US, ce qui porte son total depuis 2020 à 1,1 milliard $. Rio Tinto, désormais à 53,9 %, prend la gestion et vise une première production en 2028.",
+      "links": [
+        {
+          "url": "https://www.quebec.ca/nouvelles/actualites/details/transformation-de-mineraux-critiques-et-strategiques-quebec-confirme-son-dernier-investissement-dans-le-projet-de-nemaska-lithium-68610",
+          "en": "Government of Quebec, Feb 18, 2026",
+          "fr": "Gouvernement du Québec, 18 févr. 2026"
+        },
+        {
+          "url": "https://www.riotinto.com/en/can/news/releases/2026/rio-tinto-assumes-majority-interest-and-management-responsibilities-at-nemaska-lithium",
+          "en": "Rio Tinto, Feb 18, 2026",
+          "fr": "Rio Tinto, 18 févr. 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-slow",
+      "pos": 2026.195,
+      "lane": 0,
+      "date_en": "13 Mar 2026",
+      "date_fr": "13 mars 2026",
+      "actor": "company",
+      "type": "statement",
+      "who_en": "Construction slowed",
+      "who_fr": "Construction ralentie",
+      "en": "Rio Tinto slows construction at Bécancour, saying it is more than 70% complete.",
+      "fr": "Rio Tinto ralentit la construction à Bécancour, qu’il dit réalisée à plus de 70 %.",
+      "links": [
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/update-on-the-nemaska-lithium-bcancour-project",
+          "en": "Rio Tinto, Mar 13, 2026",
+          "fr": "Rio Tinto, 13 mars 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-cdd",
+      "pos": 2026.345,
+      "lane": 1,
+      "date_en": "7 May 2026",
+      "date_fr": "7 mai 2026",
+      "actor": "assembly",
+      "type": "report",
+      "who_en": "Commissioner’s report",
+      "who_fr": "Rapport de la commissaire",
+      "en": "The Sustainable Development Commissioner documents the reversed 2023 opinion and about $672 million of later approvals recommended without conditions.",
+      "fr": "La commissaire au développement durable documente l’avis renversé de 2023 et environ 672 millions $ d’approbations subséquentes recommandées sans condition.",
+      "links": [
+        {
+          "url": "https://www.vgq.qc.ca/Fichiers/Publications/rapport-cdd/218/CDD_mai2026_chapitre-4.pdf",
+          "en": "Auditor General of Quebec, May 2026",
+          "fr": "Vérificateur général du Québec, mai 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-qp",
+      "pos": 2026.359,
+      "lane": 2,
+      "date_en": "12 May 2026",
+      "date_fr": "12 mai 2026",
+      "actor": "assembly",
+      "type": "statement",
+      "who_en": "Question period",
+      "who_fr": "Période de questions",
+      "en": "The opposition questions the premier in the National Assembly; she says risks were reduced and that public injections will stop.",
+      "fr": "L’opposition interroge la première ministre à l’Assemblée nationale; elle dit que les risques ont été réduits et que les injections de fonds publics cesseront.",
+      "links": [
+        {
+          "url": "https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-3/journal-debats/20260512/434585.html",
+          "en": "National Assembly of Quebec, May 12, 2026",
+          "fr": "Assemblée nationale du Québec, 12 mai 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-vgq",
+      "pos": 2026.438,
+      "lane": 0,
+      "date_en": "10 Jun 2026",
+      "date_fr": "10 juin 2026",
+      "actor": "assembly",
+      "type": "report",
+      "who_en": "Auditor General’s audit",
+      "who_fr": "Audit du Vérificateur général",
+      "en": "The Auditor General finds battery-sector aid poorly planned, without objectives or targets.",
+      "fr": "Le Vérificateur général conclut que l’aide à la filière batterie a été peu planifiée, sans objectifs ni cibles.",
+      "links": [
+        {
+          "url": "https://www.vgq.qc.ca/Fichiers/Publications/rapport-annuel/219/VGQ_juin2026_ch2.pdf",
+          "en": "Auditor General of Quebec, June 2026",
+          "fr": "Vérificateur général du Québec, juin 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-nomoney",
+      "pos": 2026.844,
+      "lane": 1,
+      "date_en": "5 Nov 2026",
+      "date_fr": "5 nov. 2026",
+      "actor": "government",
+      "type": "statement",
+      "who_en": "No more public money",
+      "who_fr": "Plus d’argent public",
+      "en": "The new PQ government says it will not add money and lists three options, including selling Quebec’s stake. The Journal de Montréal reports contractors being demobilized.",
+      "fr": "Le nouveau gouvernement péquiste dit qu’il n’ajoutera pas d’argent et énumère trois options, dont la vente de la participation du Québec. Le Journal de Montréal rapporte la démobilisation des entrepreneurs.",
+      "links": [
+        {
+          "url": "https://www.lapresse.ca/actualites/politique/2026-11-05/nemaska-lithium-a-l-arret/quebec-ne-veut-pas-mettre-une-cenne-de-plus.php",
+          "en": "La Presse, Nov 5, 2026",
+          "fr": "La Presse, 5 nov. 2026"
+        },
+        {
+          "url": "https://www.journaldemontreal.com/2026/11/05/nemaska-lithium-le-plus-gros-projet-de-la-filiere-batterie-au-quebec-est-en-danger",
+          "en": "Le Journal de Montréal, Nov 5, 2026",
+          "fr": "Le Journal de Montréal, 5 nov. 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-nov6",
+      "pos": 2026.849,
+      "lane": 0,
+      "date_en": "6 Nov 2026",
+      "date_fr": "6 nov. 2026",
+      "actor": "government",
+      "type": "statement",
+      "who_en": "Premier: not one more cent",
+      "who_fr": "Le premier ministre : plus une cenne",
+      "en": "The premier’s office calls Nemaska an example of the government’s change of course and says Quebec will not put more public money into it.",
+      "fr": "Le cabinet du premier ministre présente Nemaska comme l’exemple d’un changement de cap et affirme que Québec n’y mettra plus d’argent public.",
+      "links": [
+        {
+          "url": "https://www.quebec.ca/nouvelles/actualites/details/nemaska-lithium-lexemple-dun-changement-de-cap-en-matiere-economique-declare-le-premier-ministre-du-quebec-72936",
+          "en": "Office of the Premier, Nov 6, 2026",
+          "fr": "Cabinet du premier ministre, 6 nov. 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-nov9",
+      "pos": 2026.855,
+      "lane": 1,
+      "date_en": "9 Nov 2026",
+      "date_fr": "9 nov. 2026",
+      "actor": "government",
+      "type": "statement",
+      "who_en": "End of new forgivable loans",
+      "who_fr": "Fin des nouveaux prêts pardonnables",
+      "en": "Quebec ends new forgivable loans to businesses, a program separate from the Nemaska equity.",
+      "fr": "Québec met fin aux nouveaux prêts pardonnables aux entreprises, un programme distinct des actions dans Nemaska.",
+      "links": [
+        {
+          "url": "https://www.journaldemontreal.com/2026/11/09/quebec-met-fin-au-bar-ouvert-des-prets-pardonnables",
+          "en": "Le Journal de Montréal, Nov 9, 2026",
+          "fr": "Le Journal de Montréal, 9 nov. 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-layoffs",
+      "pos": 2026.858,
+      "lane": 2,
+      "date_en": "10 Nov 2026",
+      "date_fr": "10 nov. 2026",
+      "actor": "company",
+      "type": "alert",
+      "who_en": "Layoffs announced",
+      "who_fr": "Mises à pied annoncées",
+      "en": "The minister’s office confirms 68 layoffs through December; Rio Tinto launches a technical and commercial review. Ottawa: no production, no support.",
+      "fr": "Le cabinet du ministre confirme 68 mises à pied jusqu’en décembre; Rio Tinto mène une évaluation technique et commerciale. Ottawa : pas de production, pas de soutien.",
+      "links": [
+        {
+          "url": "https://ici.radio-canada.ca/article/info/2299594/ralentissement-chantier-nemaska-lithium-usine",
+          "en": "Radio-Canada, Nov 10, 2026",
+          "fr": "Radio-Canada, 10 nov. 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-nov18",
+      "pos": 2026.879,
+      "lane": 2,
+      "date_en": "18 Nov 2026",
+      "date_fr": "18 nov. 2026",
+      "actor": "company",
+      "type": "alert",
+      "who_en": "Bécancour site in hibernation",
+      "who_fr": "Chantier de Bécancour en hibernation",
+      "en": "The Bécancour construction site is placed in hibernation.",
+      "fr": "Le chantier de Bécancour est mis en hibernation.",
+      "links": [
+        {
+          "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php",
+          "en": "La Presse, Dec 15, 2026",
+          "fr": "La Presse, 15 déc. 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-equipment",
+      "pos": 2026.896,
+      "lane": 0,
+      "date_en": "24 Nov 2026",
+      "date_fr": "24 nov. 2026",
+      "actor": "company",
+      "type": "statement",
+      "who_en": "Surplus equipment for sale",
+      "who_fr": "Équipement excédentaire en vente",
+      "en": "Le Journal de Québec reports equipment leaving the site; Rio Tinto says surplus equipment was offered to regional companies as routine asset preservation.",
+      "fr": "Le Journal de Québec rapporte que du matériel quitte le site; Rio Tinto dit avoir offert l’équipement excédentaire à des entreprises de la région, une pratique courante de préservation des actifs.",
+      "links": [
+        {
+          "url": "https://www.journaldequebec.com/2026/11/24/la-vente-de-feu-est-commencee-chez-nemaska-lithium",
+          "en": "Le Journal de Québec, Nov 24, 2026",
+          "fr": "Le Journal de Québec, 24 nov. 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-dec2",
+      "pos": 2026.918,
+      "lane": 1,
+      "date_en": "2 Dec 2026",
+      "date_fr": "2 déc. 2026",
+      "actor": "company",
+      "type": "alert",
+      "who_en": "About 60 employees leave",
+      "who_fr": "Une soixantaine d’employés partent",
+      "en": "Layoffs become official; about 55 specialized employees stay to protect the site and support Rio Tinto’s evaluation.",
+      "fr": "Les licenciements sont officialisés; environ 55 employés spécialisés restent pour protéger le site et soutenir l’évaluation de Rio Tinto.",
+      "links": [
+        {
+          "url": "https://ici.radio-canada.ca/article/info/2305101/licenciement-nemaska-lithium-becancour-construction",
+          "en": "Radio-Canada, Dec 4, 2026",
+          "fr": "Radio-Canada, 4 déc. 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-dec10",
+      "pos": 2026.94,
+      "lane": 2,
+      "date_en": "10 Dec 2026",
+      "date_fr": "10 déc. 2026",
+      "actor": "government",
+      "type": "statement",
+      "who_en": "Economic update: FDE to be abolished",
+      "who_fr": "Mise à jour : abolition du FDE",
+      "en": "Finance Minister Nicolas Marceau’s economic update provides for abolishing the Economic Development Fund, administered by Investissement Québec.",
+      "fr": "La mise à jour économique du ministre des Finances Nicolas Marceau prévoit l’abolition du Fonds du développement économique, administré par Investissement Québec.",
+      "links": [
+        {
+          "url": "https://www.lapresse.ca/affaires/2026-12-17/investissement-quebec/le-couperet-se-prepare-a-tomber.php",
+          "en": "La Presse, Dec 17, 2026",
+          "fr": "La Presse, 17 déc. 2026"
+        },
+        {
+          "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php",
+          "en": "La Presse, Dec 12, 2026",
+          "fr": "La Presse, 12 déc. 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-dec12",
+      "pos": 2026.945,
+      "lane": 0,
+      "date_en": "12 Dec 2026",
+      "date_fr": "12 déc. 2026",
+      "actor": "government",
+      "type": "scorecard",
+      "who_en": "Stake segment near $880M",
+      "who_fr": "Segment près de 880 M$",
+      "en": "La Presse reports the CRNE segment holding the Nemaska investment was worth nearly $880 million at 31 March 2026, below what Quebec put in; the FDE needed $1.1 billion more in 2025–2026.",
+      "fr": "La Presse rapporte que le segment du CRNE où se trouve l’investissement dans Nemaska valait près de 880 millions $ au 31 mars 2026, moins que ce que Québec y a mis; le FDE a exigé 1,1 milliard $ de plus en 2025-2026.",
+      "links": [
+        {
+          "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php",
+          "en": "La Presse, Dec 12, 2026",
+          "fr": "La Presse, 12 déc. 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-dec14",
+      "pos": 2026.951,
+      "lane": 1,
+      "date_en": "14 Dec 2026",
+      "date_fr": "14 déc. 2026",
+      "actor": "company",
+      "type": "alert",
+      "who_en": "Rio Tinto: evaluation, Galaxy first",
+      "who_fr": "Rio Tinto : évaluation, Galaxy d’abord",
+      "en": "Rio Tinto’s chief financial officer says Bécancour will be evaluated with the February results and that Galaxy is prioritized over Whabouchi.",
+      "fr": "Le chef de la direction financière de Rio Tinto annonce une évaluation de Bécancour avec les résultats de février et la priorité accordée à Galaxy plutôt qu’à Whabouchi.",
+      "links": [
+        {
+          "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php",
+          "en": "La Presse, Dec 15, 2026",
+          "fr": "La Presse, 15 déc. 2026"
+        }
+      ]
+    },
+    {
+      "id": "2027-feb",
+      "pos": 2027.12,
+      "lane": 2,
+      "date_en": "Feb 2027 (scheduled)",
+      "date_fr": "Févr. 2027 (prévu)",
+      "actor": "company",
+      "type": "launch",
+      "who_en": "Rio Tinto results",
+      "who_fr": "Résultats de Rio Tinto",
+      "en": "Scheduled: Rio Tinto presents its financial results, including its evaluation of the Bécancour plant.",
+      "fr": "Prévu : Rio Tinto présente ses résultats financiers, dont son évaluation de l’usine de Bécancour.",
+      "links": [
+        {
+          "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php",
+          "en": "La Presse, Dec 15, 2026",
+          "fr": "La Presse, 15 déc. 2026"
+        }
+      ]
+    },
+    {
+      "id": "2027-mar31",
+      "pos": 2027.244,
+      "lane": 0,
+      "date_en": "31 Mar 2027 (scheduled)",
+      "date_fr": "31 mars 2027 (prévu)",
+      "actor": "government",
+      "type": "scorecard",
+      "who_en": "Fiscal year-end revaluation",
+      "who_fr": "Réévaluation de fin d’exercice",
+      "en": "Scheduled: end of the fiscal year, after which Quebec revalues its investments.",
+      "fr": "Prévu : fin de l’exercice financier, après laquelle Québec réévalue ses placements.",
+      "links": [
+        {
+          "url": "https://www.lapresse.ca/affaires/2026-11-11/courts-circuits-chez-nemaska-lithium/plus-de-1-milliard-d-argent-public-a-risque.php",
+          "en": "La Presse, Nov 11, 2026",
+          "fr": "La Presse, 11 nov. 2026"
+        }
+      ]
+    }
+  ]
+}
