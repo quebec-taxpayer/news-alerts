@@ -3,7 +3,7 @@
  "intro_en": "Ten years of whistleblower rules in Quebec, with the EU alongside. Each dot is a dated step from the sources linked in it. Colour and shape show who acted; the label shows what kind of step it was. Tap a step for details and its source.",
  "intro_fr": "Dix ans de règles sur les lanceurs d’alerte au Québec, avec l’UE en parallèle. Chaque point est une étape datée, tirée des sources qui y sont liées. La couleur et la forme indiquent qui a agi; l’étiquette, le type d’étape. Touchez une étape pour les détails et la source.",
  "start": 2015.5,
- "end": 2027.0,
+ "end": 2027,
  "ticks": [
   2016,
   2018,
@@ -391,6 +391,35 @@
      "fr": "TVA Nouvelles"
     }
    ]
+  },
+  {
+   "id": "2026-pdc-2526",
+   "pos": 2026.92,
+   "lane": 0,
+   "date_en": "3 Dec 2026",
+   "date_fr": "3 déc. 2026",
+   "actor": "commissioner",
+   "type": "report",
+   "who_en": "2025–26 Annual Report",
+   "who_fr": "Rapport annuel 2025-2026",
+   "en": "First full year under the 2024 law: 564 disclosures, 79 reprisal complaints, 3 founded disclosures, and 7 reprisal settlements (3 via mediation, 4 via free legal representation).",
+   "fr": "Première année complète sous la loi de 2024 : 564 divulgations, 79 plaintes pour représailles, 3 divulgations fondées et 7 règlements pour représailles (3 par médiation, 4 par représentation juridique).",
+   "links": [
+    {
+     "url": "https://protecteurducitoyen.qc.ca/fr/nouvelles/communiques/rapport-annuel-2025-2026-integrite-publique-recours-croissant-mecanismes-divulgation",
+     "en": "Protecteur du citoyen, 3 Dec 2026",
+     "fr": "Protecteur du citoyen, 3 déc. 2026"
+    },
+    {
+     "url": "https://protecteurducitoyen.qc.ca/sites/default/files/2026-12/rapport-annuel-2025-2026-activites.pdf#page=136",
+     "en": "2025–26 report (PDF)",
+     "fr": "rapport 2025-2026 (PDF)"
+    }
+   ]
   }
+ ],
+ "span": [
+  2015,
+  2027
  ]
 }

@@ -64,8 +64,8 @@
  "deficit": {
   "id": "sg-deficit",
   "scale": 14,
-  "cap_en": "Quebec’s deficit under the Balanced Budget Act, in billions of dollars. 2025-26 is the actual result; later years are Finance ministry projections. Balance is required in 2029-30.",
-  "cap_fr": "Déficit du Québec au sens de la Loi sur l’équilibre budgétaire, en milliards de dollars. 2025-2026 est le résultat réel; les années suivantes sont des prévisions du ministère des Finances. L’équilibre est exigé en 2029-2030.",
+  "cap_en": "Quebec’s deficit under the Balanced Budget Act, in billions of dollars. 2025–26 is actual; 2026–27 to 2028–29 reflect the December 10, 2026 economic update (balance now targeted in 2029–30).",
+  "cap_fr": "Déficit du Québec au sens de la Loi sur l’équilibre budgétaire, en milliards de dollars. 2025-2026 est réel; 2026-2027 à 2028-2029 reflètent la mise à jour économique du 10 décembre 2026 (équilibre désormais visé en 2029-2030).",
   "rows": [
    {
     "label_en": "2025-26, forecast in the March 2025 budget",
@@ -96,16 +96,16 @@
     ]
    },
    {
-    "label_en": "2026-27, projected",
-    "label_fr": "2026-2027, prévu",
-    "v": 7.7,
-    "show_en": "$7.7B",
-    "show_fr": "7,7 G$",
+    "label_en": "2026-27, Dec. 2026 economic update (was $7.7B)",
+    "label_fr": "2026-2027, mise à jour de déc. 2026 (était 7,7 G$)",
+    "v": 8,
+    "show_en": "$8.0B",
+    "show_fr": "8,0 G$",
     "links": [
      {
-      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Rapport_preelectoral/FR/MINFR_RP_2026.pdf#page=20",
-      "en": "Pre-election report, p. 20",
-      "fr": "Rapport préélectoral, p. 20"
+      "url": "https://ici.radio-canada.ca/article/info/2306351/mise-jour-economique-pq-marceau",
+      "en": "Radio-Canada, 10 Dec 2026",
+      "fr": "Radio-Canada, 10 déc. 2026"
      }
     ]
    },
@@ -124,16 +124,16 @@
     ]
    },
    {
-    "label_en": "2028-29, projected",
-    "label_fr": "2028-2029, prévu",
-    "v": 1.5,
-    "show_en": "$1.5B",
-    "show_fr": "1,5 G$",
+    "label_en": "2028-29, Dec. 2026 economic update (balance pushed to 2029-30)",
+    "label_fr": "2028-2029, mise à jour de déc. 2026 (équilibre reporté à 2029-2030)",
+    "v": 1.1,
+    "show_en": "$1.1B",
+    "show_fr": "1,1 G$",
     "links": [
      {
-      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Rapport_preelectoral/FR/MINFR_RP_2026.pdf#page=20",
-      "en": "Pre-election report, p. 20",
-      "fr": "Rapport préélectoral, p. 20"
+      "url": "https://ici.radio-canada.ca/article/info/2306351/mise-jour-economique-pq-marceau",
+      "en": "Radio-Canada, 10 Dec 2026",
+      "fr": "Radio-Canada, 10 déc. 2026"
      }
     ]
    },
@@ -756,13 +756,13 @@
  },
  "status": {
   "id": "sg-status",
-  "cap_en": "Promises vs. results, as of November 1, 2026. “Done”: an official source confirms it. “Reported”: a news report based on unnamed sources. “Not yet”: a promise with no official step found. No party’s projected savings had been confirmed.",
-  "cap_fr": "Promesses et résultats au 1er novembre 2026. « Fait » : une source officielle le confirme. « Rapporté » : un média, sur la foi de sources non nommées. « Pas encore » : une promesse sans geste officiel trouvé. Aucune des économies projetées par les partis n’était confirmée.",
+  "cap_en": "Promises vs. results, as of December 23, 2026. “Done”: an official step confirms it. “In progress”: tabled, announced or under way without final savings confirmed. “Not yet”: no official step found.",
+  "cap_fr": "Promesses et résultats au 23 décembre 2026. « Fait » : un geste officiel le confirme. « En cours » : déposé, annoncé ou amorcé sans économies finales confirmées. « Pas encore » : aucun geste officiel trouvé.",
   "cols": [
    {
     "k": "s",
-    "en": "Status on November 1, 2026",
-    "fr": "État au 1er novembre 2026"
+    "en": "Status on December 23, 2026",
+    "fr": "État au 23 décembre 2026"
    }
   ],
   "marks": {
@@ -771,8 +771,8 @@
     "fr": "Fait"
    },
    "part": {
-    "en": "Reported",
-    "fr": "Rapporté"
+    "en": "In progress",
+    "fr": "En cours"
    },
    "no": {
     "en": "Not yet",
@@ -924,6 +924,60 @@
         "url": "https://pq.org/nouvelles/paul-st-pierre-plamondon-presente-ses-priorites-pour-les-100-premiers-jours-dun-gouvernement-du-parti-quebecois/",
         "en": "PQ, Oct. 3",
         "fr": "PQ, 3 oct."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "q_en": "Bill 1: pay freeze for MNAs and Crown-corp executives",
+    "q_fr": "Projet de loi 1 : gel salarial des députés et dirigeants de sociétés d’État",
+    "cells": {
+     "s": {
+      "m": "part",
+      "en": "Tabled Dec. 4; not passed before holiday recess",
+      "fr": "Déposé le 4 déc.; non adopté avant les Fêtes",
+      "links": [
+       {
+        "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq",
+        "en": "Radio-Canada, 4 Dec",
+        "fr": "Radio-Canada, 4 déc."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "q_en": "Early retirement for public-service managers",
+    "q_fr": "Retraite anticipée pour les cadres de la fonction publique",
+    "cells": {
+     "s": {
+      "m": "part",
+      "en": "Announced Dec. 17 for June 2027; no departure target or budget set",
+      "fr": "Annoncée le 17 déc. pour juin 2027; sans cible ni budget établi",
+      "links": [
+       {
+        "url": "https://www.lapresse.ca/actualites/politique/2026-12-17/fonction-publique-quebecoise/retraite-anticipee-pour-des-cadres-a-partir-de-juin.php",
+        "en": "La Presse, 17 Dec",
+        "fr": "La Presse, 17 déc."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "q_en": "Abolishing agencies & programs (MCN, forgivable loans, FDE, Conseil de l’innovation)",
+    "q_fr": "Abolition d’organismes et programmes (MCN, prêts pardonnables, FDE, Conseil de l’innovation)",
+    "cells": {
+     "s": {
+      "m": "yes",
+      "en": "MCN dismantling started Nov. 2; forgivable loans ended Nov. 9; FDE & Conseil de l’innovation cuts announced Dec. 17–18",
+      "fr": "Démantèlement du MCN amorcé le 2 nov.; fin des prêts pardonnables le 9 nov.; coupes au FDE et Conseil de l’innovation annoncées les 17–18 déc.",
+      "links": [
+       {
+        "url": "https://www.lapresse.ca/actualites/politique/2026-12-18/fin-du-conseil-de-l-innovation-du-quebec/quebec-coupe-les-vivres-a-l-ex-employeur-de-nguyen.php",
+        "en": "La Presse, 18 Dec",
+        "fr": "La Presse, 18 déc."
        }
       ]
      }

@@ -69,7 +69,7 @@
  "events": [
   {
    "id": "2007-justice",
-   "pos": 2007.0,
+   "pos": 2007,
    "lane": 0,
    "date_en": "2007",
    "date_fr": "2007",
@@ -86,7 +86,7 @@
   },
   {
    "id": "2008-commissioner",
-   "pos": 2008.0,
+   "pos": 2008,
    "lane": 1,
    "date_en": "2008",
    "date_fr": "2008",
@@ -103,7 +103,7 @@
   },
   {
    "id": "2012-commissioner",
-   "pos": 2012.0,
+   "pos": 2012,
    "lane": 0,
    "date_en": "2012",
    "date_fr": "2012",
@@ -119,7 +119,7 @@
   },
   {
    "id": "2013-committee",
-   "pos": 2013.0,
+   "pos": 2013,
    "lane": 1,
    "date_en": "2013",
    "date_fr": "2013",
@@ -152,7 +152,7 @@
   },
   {
    "id": "2017-commissioner",
-   "pos": 2017.0,
+   "pos": 2017,
    "lane": 1,
    "date_en": "2017",
    "date_fr": "2017",
@@ -201,7 +201,7 @@
   },
   {
    "id": "2022-oecd",
-   "pos": 2022.0,
+   "pos": 2022,
    "lane": 0,
    "date_en": "2022",
    "date_fr": "2022",
@@ -217,7 +217,7 @@
   },
   {
    "id": "2023-commissioner",
-   "pos": 2023.0,
+   "pos": 2023,
    "lane": 1,
    "date_en": "2023",
    "date_fr": "2023",
@@ -281,12 +281,57 @@
     9,
     10
    ]
+  },
+  {
+   "id": "2026-edelman",
+   "pos": 2026.65,
+   "lane": 1,
+   "date_en": "24 Aug 2026",
+   "date_fr": "24 août 2026",
+   "actor": "commissioner",
+   "type": "report",
+   "who_en": "Edelman survey",
+   "who_fr": "Sondage Edelman",
+   "en": "Public trust in lobbying transparency remains stuck at 6% (unchanged from 2023 and 2024); 64% express distrust.",
+   "fr": "La confiance envers la transparence du lobbyisme reste bloquée à 6 % (comme en 2023 et 2024); 64 % se disent méfiants.",
+   "links": [
+    {
+     "url": "https://lobbyisme.quebec/communiques-de-presse/la-confiance-envers-la-transparence-du-lobbyisme-bloquee-a-6/",
+     "en": "Lobbyisme Québec, 24 Aug 2026",
+     "fr": "Lobbyisme Québec, 24 août 2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-sap-no-bill",
+   "pos": 2026.94,
+   "lane": 0,
+   "date_en": "Dec 2026",
+   "date_fr": "Déc. 2026",
+   "actor": "commissioner",
+   "type": "report",
+   "who_en": "SAP Canada inquiry & PQ response",
+   "who_fr": "Enquête SAP Canada et réponse du PQ",
+   "en": "Inquiry confirms two undeclared 2014 lobbying activities around CASA/SAAQclic but cannot find a breach under the “significant part” threshold; Minister Camille Pellerin-Forget’s office says reform is not a short-term priority.",
+   "fr": "L’enquête confirme deux activités de lobbyisme non déclarées en 2014 autour de CASA/SAAQclic sans pouvoir conclure à une infraction vu le seuil de la « partie importante »; le cabinet de la ministre Camille Pellerin-Forget dit que la réforme n’est pas une priorité à court terme.",
+   "links": [
+    {
+     "url": "https://lobbyisme.quebec/communiques-de-presse/saaqclic-lobbyisme-quebec-conclut-son-enquete-concernant-les-activites-de-sap-canada-inc/",
+     "en": "Lobbyisme Québec, 7 Dec 2026",
+     "fr": "Lobbyisme Québec, 7 déc. 2026"
+    },
+    {
+     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi",
+     "en": "Radio-Canada, 7 Dec 2026",
+     "fr": "Radio-Canada, 7 déc. 2026"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "id": "gap-1",
-   "from": 2007.0,
+   "from": 2007,
    "to": 2015.45,
    "after": "2013-committee",
    "en": "2007 → 2015: eight years between the first milestone listed and Bill 56",
@@ -372,5 +417,9 @@
     10
    ]
   }
+ ],
+ "span": [
+  2002,
+  2027
  ]
 }
