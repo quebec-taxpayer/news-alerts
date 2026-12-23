@@ -5213,6 +5213,69 @@
       "aliases": [
         "Matane"
       ]
+    },
+    "xacte": {
+      "name": "Xacte",
+      "type": "organization",
+      "aliases": []
+    },
+    "davie": {
+      "name": "Chantiers Davie",
+      "type": "organization",
+      "aliases": [
+        "Davie"
+      ]
+    },
+    "felix-rheaume": {
+      "name": "Félix Rhéaume",
+      "type": "person",
+      "aliases": []
+    },
+    "eric-lefebvre-federal": {
+      "name": "Éric Lefebvre",
+      "type": "person",
+      "aliases": []
+    },
+    "mathieu-allard": {
+      "name": "Mathieu Allard",
+      "type": "person",
+      "aliases": []
+    },
+    "ville-daveluyville": {
+      "name": "Ville de Daveluyville",
+      "type": "organization",
+      "aliases": [
+        "Daveluyville"
+      ]
+    },
+    "ville-val-dor": {
+      "name": "Ville de Val-d’Or",
+      "type": "organization",
+      "aliases": []
+    },
+    "jonathan-cha": {
+      "name": "Jonathan Cha",
+      "type": "person",
+      "aliases": []
+    },
+    "lauren-small-pennefather": {
+      "name": "Lauren Small-Pennefather",
+      "type": "person",
+      "aliases": []
+    },
+    "ville-montreal-ouest": {
+      "name": "Montréal-Ouest",
+      "type": "organization",
+      "aliases": [
+        "Montreal West"
+      ]
+    },
+    "sag": {
+      "name": "Service aérien gouvernemental",
+      "type": "organization",
+      "aliases": [
+        "SAG"
+      ]
     }
   },
   "stories": [
@@ -12509,6 +12572,107 @@
       "entities": [
         "ville-matane",
         "eddy-metivier"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "quebec-medical-billing-website-still-shut-down-a-week-after-cyberattack",
+      "entities": [
+        "xacte",
+        "ramq"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "isle-aux-coudres-plan-releve",
+      "entities": [
+        "stq",
+        "christyan-dufour",
+        "nicolas-girard",
+        "felix-rheaume"
+      ],
+      "dossiers": [
+        "stq-isle-aux-coudres"
+      ]
+    },
+    {
+      "match": "etiez-vous-actionnaire-de-l-ancienne-davie",
+      "entities": [
+        "davie",
+        "garde-cotiere"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "pont-daveluyville-appuis",
+      "entities": [
+        "eric-lefebvre-federal",
+        "mathieu-allard",
+        "natalie-bisaillon",
+        "mtmd",
+        "ville-daveluyville"
+      ],
+      "dossiers": [
+        "mtq-infrastructure"
+      ]
+    },
+    {
+      "match": "budget-valdor-taxes-politique-municipale",
+      "entities": [
+        "ville-val-dor",
+        "serge-allard"
+      ],
+      "dossiers": [
+        "municipal-budgets-2027"
+      ]
+    },
+    {
+      "match": "bisbille-decorations-religieuses-menorah-etoile-laicite",
+      "entities": [
+        "marie-claude-sarrazin",
+        "pascal-berube",
+        "frederic-berard",
+        "jonathan-cha",
+        "lauren-small-pennefather",
+        "ville-montreal-ouest",
+        "saaq"
+      ],
+      "dossiers": [
+        "bill-21"
+      ]
+    },
+    {
+      "match": "dossier-medical-cinq-mois-chu-quebec",
+      "entities": [
+        "chu-de-quebec",
+        "sante-quebec",
+        "cai"
+      ],
+      "dossiers": [
+        "sante-quebec"
+      ]
+    },
+    {
+      "match": "paramedics-csn-concention-collective-adopte",
+      "entities": [
+        "csn",
+        "marie-karlynn-laflamme",
+        "conseil-tresor"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "avion-hopital-sante-abitibi-rouyn",
+      "entities": [
+        "sag",
+        "mtmd"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "fraude-fiscale-des-amendes-de-plus-de-144-000-pour-une-restauratrice-de-laval",
+      "entities": [
+        "revenu-quebec"
       ],
       "dossiers": []
     }

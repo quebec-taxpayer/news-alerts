@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22T15:28:03Z",
+ "generated": "2026-12-23T15:35:49Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 621,
+ "story_count": 631,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -6577,6 +6577,102 @@
      ]
     }
    ]
+  },
+  "2026-12-23": {
+   "post": "/2026/12/23/digest/",
+   "stories": [
+    {
+     "headline": "FRAUDE FISCALE - Des amendes de plus de 144 000 $ pour une restauratrice de Laval et son entreprise",
+     "url": "https://www.newswire.ca/news-releases/fraude-fiscale-des-amendes-de-plus-de-144-000-pour-une-restauratrice-de-laval-et-son-entreprise-890690078.html",
+     "entities": [
+      "revenu-quebec"
+     ]
+    },
+    {
+     "headline": "Quebec medical billing website still shut down a week after cyberattack",
+     "url": "https://montrealgazette.com/news/health/quebec-medical-billing-website-still-shut-down-a-week-after-cyberattack/",
+     "entities": [
+      "ramq",
+      "xacte"
+     ]
+    },
+    {
+     "headline": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
+     "url": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve",
+     "entities": [
+      "christyan-dufour",
+      "felix-rheaume",
+      "nicolas-girard",
+      "stq"
+     ]
+    },
+    {
+     "headline": "Étiez-vous actionnaire de l’« ancienne Davie » ?",
+     "url": "https://www.lapresse.ca/affaires/2026-12-23/etiez-vous-actionnaire-de-l-ancienne-davie.php",
+     "entities": [
+      "davie",
+      "garde-cotiere"
+     ]
+    },
+    {
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis",
+     "entities": [
+      "eric-lefebvre-federal",
+      "mathieu-allard",
+      "mtmd",
+      "natalie-bisaillon",
+      "ville-daveluyville"
+     ]
+    },
+    {
+     "headline": "Val-d’Or limite la hausse de taxes à 4,3 %",
+     "url": "https://ici.radio-canada.ca/article/info/2308785/budget-valdor-taxes-politique-municipale",
+     "entities": [
+      "serge-allard",
+      "ville-val-dor"
+     ]
+    },
+    {
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite",
+     "entities": [
+      "frederic-berard",
+      "jonathan-cha",
+      "lauren-small-pennefather",
+      "marie-claude-sarrazin",
+      "pascal-berube",
+      "saaq",
+      "ville-montreal-ouest"
+     ]
+    },
+    {
+     "headline": "Au moins cinq mois d’attente pour obtenir son dossier médical",
+     "url": "https://ici.radio-canada.ca/article/info/2308879/dossier-medical-cinq-mois-chu-quebec",
+     "entities": [
+      "cai",
+      "chu-de-quebec",
+      "sante-quebec"
+     ]
+    },
+    {
+     "headline": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
+     "url": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte",
+     "entities": [
+      "conseil-tresor",
+      "csn",
+      "marie-karlynn-laflamme"
+     ]
+    },
+    {
+     "headline": "Un avion-hôpital cloué au sol depuis le 12 décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2309173/avion-hopital-sante-abitibi-rouyn",
+     "entities": [
+      "mtmd",
+      "sag"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -8051,7 +8147,7 @@
    "name": "Santé Québec",
    "type": "organization",
    "aliases": [],
-   "mentions": 47,
+   "mentions": 48,
    "stories": [
     {
      "date": "2026-10-21",
@@ -8287,6 +8383,11 @@
      "date": "2026-12-22",
      "headline": "COVID-19 et influenza : vers un pic des hospitalisations pendant les Fêtes",
      "url": "https://ici.radio-canada.ca/article/info/2308884/sante-quebec-maladies-urgences-fetes"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Au moins cinq mois d’attente pour obtenir son dossier médical",
+     "url": "https://ici.radio-canada.ca/article/info/2308879/dossier-medical-cinq-mois-chu-quebec"
     }
    ]
   },
@@ -9626,6 +9727,142 @@
    ]
   },
   {
+   "id": "conseil-tresor",
+   "name": "Conseil du trésor",
+   "type": "organization",
+   "aliases": [
+    "Treasury Board"
+   ],
+   "mentions": 25,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Nominations du Conseil des ministres",
+     "url": "https://www.newswire.ca/fr/news-releases/nominations-du-conseil-des-ministres-883250338.html"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Stade olympique – Travaux d’urgence en raison d’infiltrations",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-26/stade-olympique/travaux-d-urgence-en-raison-d-infiltrations.php"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
+     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
+     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-11-13",
+     "headline": "Le PQ accorde une majoration de salaire à cinq hauts fonctionnaires",
+     "url": "https://www.ledevoir.com/politique/quebec/1024649/pq-accorde-cinq-hauts-fonctionnaires-salaire-plus-important-maximum-prevu"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
+     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
+     "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La consultation sur la performance de l’État lance ses travaux sur le thème de l’alcool",
+     "url": "https://www.ledevoir.com/politique/quebec/1028795/consultation-performance-etat-lance-travaux-theme-alcool"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
+     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "50 % de hausse de salaire en 8 ans pour la négociatrice en chef du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2304208/hausse-salaire-negociatrice-chef-quebec"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
+     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
+     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
+     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Fonction publique québécoise – Retraite anticipée pour des cadres à partir de juin",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-17/fonction-publique-quebecoise/retraite-anticipee-pour-des-cadres-a-partir-de-juin.php"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
+     "url": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte"
+    }
+   ]
+  },
+  {
    "id": "nicolas-marceau",
    "name": "Nicolas Marceau",
    "type": "person",
@@ -10027,137 +10264,6 @@
    ]
   },
   {
-   "id": "conseil-tresor",
-   "name": "Conseil du trésor",
-   "type": "organization",
-   "aliases": [
-    "Treasury Board"
-   ],
-   "mentions": 24,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Nominations du Conseil des ministres",
-     "url": "https://www.newswire.ca/fr/news-releases/nominations-du-conseil-des-ministres-883250338.html"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Stade olympique – Travaux d’urgence en raison d’infiltrations",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-26/stade-olympique/travaux-d-urgence-en-raison-d-infiltrations.php"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
-     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
-     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    },
-    {
-     "date": "2026-11-13",
-     "headline": "Le PQ accorde une majoration de salaire à cinq hauts fonctionnaires",
-     "url": "https://www.ledevoir.com/politique/quebec/1024649/pq-accorde-cinq-hauts-fonctionnaires-salaire-plus-important-maximum-prevu"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
-     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
-     "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La consultation sur la performance de l’État lance ses travaux sur le thème de l’alcool",
-     "url": "https://www.ledevoir.com/politique/quebec/1028795/consultation-performance-etat-lance-travaux-theme-alcool"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
-     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "50 % de hausse de salaire en 8 ans pour la négociatrice en chef du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2304208/hausse-salaire-negociatrice-chef-quebec"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
-     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
-     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
-     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
-    },
-    {
-     "date": "2026-12-16",
-     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
-     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Fonction publique québécoise – Retraite anticipée pour des cadres à partir de juin",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-17/fonction-publique-quebecoise/retraite-anticipee-pour-des-cadres-a-partir-de-juin.php"
-    }
-   ]
-  },
-  {
    "id": "cour-superieure",
    "name": "Cour supérieure du Québec",
    "type": "organization",
@@ -10425,7 +10531,7 @@
    "aliases": [
     "Laflamme"
    ],
-   "mentions": 20,
+   "mentions": 21,
    "stories": [
     {
      "date": "2026-10-21",
@@ -10526,6 +10632,11 @@
      "date": "2026-12-16",
      "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
      "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
+     "url": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte"
     }
    ]
   },
@@ -10637,6 +10748,114 @@
      "date": "2026-12-15",
      "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
+    }
+   ]
+  },
+  {
+   "id": "mtmd",
+   "name": "Ministère des Transports et de la Mobilité durable",
+   "type": "organization",
+   "aliases": [
+    "MTMD",
+    "MTQ",
+    "ministère des Transports"
+   ],
+   "mentions": 19,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Rapport accablant: PSPP devrait abandonner deux promesses de grands projets routiers pour financer le réseau qui se dégrade",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/rapport-accablant-pspp-devrait-abandonner-deux-promesses-de-grands-projets-routiers-pour-financer-le-reseau-qui-se-degrade"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Pont Mercier et pont de l’Île-d’Orléans : ce que « fin de vie utile » veut dire",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294443/duree-vie-infrastructure-pont-genie"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Des projets d’infrastructures attendront s’ils ne sont pas essentiels, prévient le premier ministre St-Pierre Plamondon",
+     "url": "https://www.journaldemontreal.com/2026/10/23/des-projets-dinfrastructures-attendront-sils-ne-sont-pas-essentiels-previent-le-premier-ministre-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "De la lumière au bout du tunnel Louis-H.-La Fontaine? Quatre voies bientôt ouvertes à la circulation",
+     "url": "https://www.tvanouvelles.ca/2026/11/08/de-la-lumiere-au-bout-du-tunnel-louis-h-la-fontaine-quatre-voies-bientot-ouvertes-a-la-circulation"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Exaspérée d’attendre l’A-20, Saint-Simon réclame une voie de contournement",
+     "url": "https://ici.radio-canada.ca/article/info/2300181/route-132-st-simon-autoroute-20-voie-contournement"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
+     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "[CARTE INTERACTIVE] Voici 63 chantiers routiers partout au Québec reportés d'un an en raison de la grève des ingénieurs de l'été dernier",
+     "url": "https://www.tvanouvelles.ca/2026/11/23/report-a-lan-prochain-de-63-chantiers-routiers-en-raison-de-la-greve-des-ingenieurs"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Tunnel Louis-Hippolyte-La Fontaine – Deux voies par direction seront ouvertes à partir du 14 décembre",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-23/tunnel-louis-hippolyte-la-fontaine/deux-voies-par-direction-seront-ouvertes-a-partir-du-14-decembre.php"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Un nouvel appel d’offres lancé pour le prolongement de l’autoroute 70 vers La Baie",
+     "url": "https://ici.radio-canada.ca/article/info/2302232/lien-routier-chemin-saguenay"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Tunnel L.-H.-La Fontaine : après 18 mois, le tube vers Montréal rouvre lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303836/tunnel-fontaine-tube-direction-montreal-rouvert-lundi"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "«On pousse fort un peu»: le coût d’un passage piéton fait réagir à Stoneham",
+     "url": "https://www.noovo.info/regions/region-de-quebec/article/on-pousse-fort-un-peu-le-cout-dun-passage-pieton-fait-reagir-a-stoneham/"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Le Fonds vert a versé 10 millions $ à des coquilles vides pour des camions électriques... qui ne roulent pas",
+     "url": "https://www.journaldequebec.com/2026/12/09/le-fonds-vert-a-verse-10-millions--a-des-coquilles-vides-pour-des-camions-electriques-immobilises"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Travaux de la côte du Cran : les élus exigent un échéancier clair du gouvernement",
+     "url": "https://ici.radio-canada.ca/article/info/2306071/route-accident-mortel-ministere-transports-saint-prime-roberval"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Une déformation sur la chaussée force l’interdiction des autobus sur le pont de Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306242/pont-quebec-chaussee-autobus"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
+     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Un avion-hôpital cloué au sol depuis le 12 décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2309173/avion-hopital-sante-abitibi-rouyn"
     }
    ]
   },
@@ -10836,104 +11055,6 @@
    ]
   },
   {
-   "id": "mtmd",
-   "name": "Ministère des Transports et de la Mobilité durable",
-   "type": "organization",
-   "aliases": [
-    "MTMD",
-    "MTQ",
-    "ministère des Transports"
-   ],
-   "mentions": 17,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Rapport accablant: PSPP devrait abandonner deux promesses de grands projets routiers pour financer le réseau qui se dégrade",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/rapport-accablant-pspp-devrait-abandonner-deux-promesses-de-grands-projets-routiers-pour-financer-le-reseau-qui-se-degrade"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Pont Mercier et pont de l’Île-d’Orléans : ce que « fin de vie utile » veut dire",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294443/duree-vie-infrastructure-pont-genie"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Des projets d’infrastructures attendront s’ils ne sont pas essentiels, prévient le premier ministre St-Pierre Plamondon",
-     "url": "https://www.journaldemontreal.com/2026/10/23/des-projets-dinfrastructures-attendront-sils-ne-sont-pas-essentiels-previent-le-premier-ministre-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "De la lumière au bout du tunnel Louis-H.-La Fontaine? Quatre voies bientôt ouvertes à la circulation",
-     "url": "https://www.tvanouvelles.ca/2026/11/08/de-la-lumiere-au-bout-du-tunnel-louis-h-la-fontaine-quatre-voies-bientot-ouvertes-a-la-circulation"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Exaspérée d’attendre l’A-20, Saint-Simon réclame une voie de contournement",
-     "url": "https://ici.radio-canada.ca/article/info/2300181/route-132-st-simon-autoroute-20-voie-contournement"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
-     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "[CARTE INTERACTIVE] Voici 63 chantiers routiers partout au Québec reportés d'un an en raison de la grève des ingénieurs de l'été dernier",
-     "url": "https://www.tvanouvelles.ca/2026/11/23/report-a-lan-prochain-de-63-chantiers-routiers-en-raison-de-la-greve-des-ingenieurs"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Tunnel Louis-Hippolyte-La Fontaine – Deux voies par direction seront ouvertes à partir du 14 décembre",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-23/tunnel-louis-hippolyte-la-fontaine/deux-voies-par-direction-seront-ouvertes-a-partir-du-14-decembre.php"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Un nouvel appel d’offres lancé pour le prolongement de l’autoroute 70 vers La Baie",
-     "url": "https://ici.radio-canada.ca/article/info/2302232/lien-routier-chemin-saguenay"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "Tunnel L.-H.-La Fontaine : après 18 mois, le tube vers Montréal rouvre lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303836/tunnel-fontaine-tube-direction-montreal-rouvert-lundi"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "«On pousse fort un peu»: le coût d’un passage piéton fait réagir à Stoneham",
-     "url": "https://www.noovo.info/regions/region-de-quebec/article/on-pousse-fort-un-peu-le-cout-dun-passage-pieton-fait-reagir-a-stoneham/"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Le Fonds vert a versé 10 millions $ à des coquilles vides pour des camions électriques... qui ne roulent pas",
-     "url": "https://www.journaldequebec.com/2026/12/09/le-fonds-vert-a-verse-10-millions--a-des-coquilles-vides-pour-des-camions-electriques-immobilises"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Travaux de la côte du Cran : les élus exigent un échéancier clair du gouvernement",
-     "url": "https://ici.radio-canada.ca/article/info/2306071/route-accident-mortel-ministere-transports-saint-prime-roberval"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Une déformation sur la chaussée force l’interdiction des autobus sur le pont de Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306242/pont-quebec-chaussee-autobus"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
-     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
-    }
-   ]
-  },
-  {
    "id": "catherine-gentilcore",
    "name": "Catherine Gentilcore",
    "type": "person",
@@ -11025,6 +11146,95 @@
    ]
   },
   {
+   "id": "nicolas-girard",
+   "name": "Nicolas Girard",
+   "type": "person",
+   "aliases": [],
+   "mentions": 16,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-23",
+     "headline": "« Le PQ semble très mêlé » : l’ajout possible d’un 2e représentant pour Québec critiqué",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295044/nicolas-girard-pq-quebec-region"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "PSPP nomme une conseillère spéciale pour épauler Nicolas Girard",
+     "url": "https://ici.radio-canada.ca/article/info/2299500/stephanie-martin-conseillere-speciale-capitale-nationale"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "L’électrification des autobus n’est plus une priorité du gouvernement du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2299596/electrification-flotte-transport-collectif"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Ratés à la STQ : « C’est un dossier prioritaire », prévient Nicolas Girard",
+     "url": "https://ici.radio-canada.ca/article/info/2299552/rates-stq-dossier-prioritaire-nicolas-girard"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
+     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le transport en commun québécois souffre de la réduction de l'aide du gouvernement",
+     "url": "https://www.journaldequebec.com/2026/11/23/le-transport-en-commun-quebecois-souffre-de-la-reduction-de-laide-du-gouvernement"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Les hausses de taxes pourraient atteindre 25% dans certaines villes",
+     "url": "https://www.journaldequebec.com/2026/11/23/hausses-de-taxes-salees-le-milieu-municipal-sattend-au-pire"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Pas question de larguer le tramway, tranche le ministre Girard",
+     "url": "https://ici.radio-canada.ca/article/info/2302831/financement-tramway-quebec-pqi-girard"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "1st span of new Île-aux-Tourtes Bridge to open Dec. 7",
+     "url": "https://www.cbc.ca/news/canada/montreal/1st-span-of-new-ile-aux-tourtes-bridge-to-open-dec-7-9.7440360"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Pour limiter les hausses de taxes – Québec veut donner « plus de marge » aux villes",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/pour-limiter-les-hausses-de-taxes/quebec-veut-donner-plus-de-marge-aux-villes.php"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "1,2 G$ dépensés pour le tramway à la fin 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2304908/depenses-tramway-milliard-2027"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Le provincial a remboursé le RTC pour les travaux du garage Newton",
+     "url": "https://ici.radio-canada.ca/article/info/2305133/garage-newton-rtc-remboursement-gouvernement"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
+     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
+     "url": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve"
+    }
+   ]
+  },
+  {
    "id": "ville-quebec",
    "name": "Ville de Québec",
    "type": "organization",
@@ -11112,90 +11322,6 @@
      "date": "2026-12-22",
      "headline": "Infrastructures municipales: qui paie après un bris d’aqueduc?",
      "url": "https://www.ledroit.com/actualites/le-fil-des-coops/2026/12/22/qui-paie-apres-un-bris-daqueduc-la-cour-supreme-pourrait-trancher-JMWB5CAYK5AA5DPY5F6EED6MI4/"
-    }
-   ]
-  },
-  {
-   "id": "nicolas-girard",
-   "name": "Nicolas Girard",
-   "type": "person",
-   "aliases": [],
-   "mentions": 15,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-23",
-     "headline": "« Le PQ semble très mêlé » : l’ajout possible d’un 2e représentant pour Québec critiqué",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295044/nicolas-girard-pq-quebec-region"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "PSPP nomme une conseillère spéciale pour épauler Nicolas Girard",
-     "url": "https://ici.radio-canada.ca/article/info/2299500/stephanie-martin-conseillere-speciale-capitale-nationale"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "L’électrification des autobus n’est plus une priorité du gouvernement du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2299596/electrification-flotte-transport-collectif"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Ratés à la STQ : « C’est un dossier prioritaire », prévient Nicolas Girard",
-     "url": "https://ici.radio-canada.ca/article/info/2299552/rates-stq-dossier-prioritaire-nicolas-girard"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
-     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Le transport en commun québécois souffre de la réduction de l'aide du gouvernement",
-     "url": "https://www.journaldequebec.com/2026/11/23/le-transport-en-commun-quebecois-souffre-de-la-reduction-de-laide-du-gouvernement"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Les hausses de taxes pourraient atteindre 25% dans certaines villes",
-     "url": "https://www.journaldequebec.com/2026/11/23/hausses-de-taxes-salees-le-milieu-municipal-sattend-au-pire"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Pas question de larguer le tramway, tranche le ministre Girard",
-     "url": "https://ici.radio-canada.ca/article/info/2302831/financement-tramway-quebec-pqi-girard"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "1st span of new Île-aux-Tourtes Bridge to open Dec. 7",
-     "url": "https://www.cbc.ca/news/canada/montreal/1st-span-of-new-ile-aux-tourtes-bridge-to-open-dec-7-9.7440360"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
-     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Pour limiter les hausses de taxes – Québec veut donner « plus de marge » aux villes",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/pour-limiter-les-hausses-de-taxes/quebec-veut-donner-plus-de-marge-aux-villes.php"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "1,2 G$ dépensés pour le tramway à la fin 2027",
-     "url": "https://ici.radio-canada.ca/article/info/2304908/depenses-tramway-milliard-2027"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Le provincial a remboursé le RTC pour les travaux du garage Newton",
-     "url": "https://ici.radio-canada.ca/article/info/2305133/garage-newton-rtc-remboursement-gouvernement"
-    },
-    {
-     "date": "2026-12-20",
-     "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
-     "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
     }
    ]
   },
@@ -11531,6 +11657,158 @@
    ]
   },
   {
+   "id": "saaq",
+   "name": "Société de l’assurance automobile du Québec",
+   "type": "organization",
+   "aliases": [
+    "SAAQ"
+   ],
+   "mentions": 13,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
+    },
+    {
+     "date": "2026-10-25",
+     "headline": "Maintenant armés, les contrôleurs routiers reprennent progressivement les patrouilles",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295065/controleurs-routiers-arme-routes-infraction"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Une ex-employée et deux complices accusés de vol de données de la SAAQ",
+     "url": "https://www.noovo.info/nouvelles/justice/article/une-ex-employee-et-deux-complices-accuses-de-vol-de-donnees-de-la-saaq/"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
+     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Fiasco SAAQclic: la firme d’une consultante exclue des contrats publics pour cinq ans",
+     "url": "https://www.tvanouvelles.ca/2026/11/17/fiasco-saaqclic--loulou--bannie-des-contrats-publics-pour-cinq-ans"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
+     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Un ex-employé de la SAAQ accusé d’avoir exfiltré des données confidentielles",
+     "url": "https://www.noovo.info/nouvelles/patrouille/article/un-ex-employe-de-la-saaq-accuse-davoir-exfiltre-des-donnees-confidentielles"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "À défaut de s’entendre avec la SAAQ, Waterloo ferme son point de service",
+     "url": "https://www.lavoixdelest.ca/actualites/actualites-locales/2026/12/16/a-defaut-de-sentendre-avec-la-saaq-waterloo-ferme-son-point-de-service-NLG55PZNY5H2BATHQYKUAZGNAM/"
+    },
+    {
+     "date": "2026-12-22",
+     "headline": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
+     "url": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "id": "stq",
+   "name": "Société des traversiers du Québec",
+   "type": "organization",
+   "aliases": [
+    "STQ"
+   ],
+   "mentions": 13,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Vulnérabilité critique de PHP - Les applications informatiques touchées à nouveau accessibles",
+     "url": "https://www.newswire.ca/fr/news-releases/vulnerabilite-critique-de-php-les-applications-informatiques-touchees-a-nouveau-accessibles-805224510.html"
+    },
+    {
+     "date": "2026-10-30",
+     "headline": "La Société des traversiers du Québec a contourné ses propres règles, constate l’AMP après une enquête",
+     "url": "https://www.journaldequebec.com/2026/10/29/la-societe-des-traversiers-du-quebec-a-contourne-ses-propres-regles-constate-lamp-apres-une-enquete"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Isle-aux-Coudres, Que., declares local state of emergency after ferry breaks down",
+     "url": "https://www.cbc.ca/news/canada/montreal/isle-aux-coudres-state-of-emergency-broken-ferry-9.7405331"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Le long fleuve (pas toujours) tranquille des traversiers de L’Isle-aux-Coudres",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299200/probleme-traversiers-isle-aux-coudres-harvey"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Les déboires en série des traversiers mettent en lumière la vulnérabilité de L’Isle-aux-Coudres",
+     "url": "https://www.ledevoir.com/actualites/societe/1023602/deboires-serie-traversiers-mettent-lumiere-vulnerabilite-isle-coudres"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Ratés à la STQ : « C’est un dossier prioritaire », prévient Nicolas Girard",
+     "url": "https://ici.radio-canada.ca/article/info/2299552/rates-stq-dossier-prioritaire-nicolas-girard"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
+     "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Remplacer trois traversiers de la STQ coûtera deux fois plus cher que prévu",
+     "url": "https://ici.radio-canada.ca/article/info/2301874/couts-remplacement-traversiers-stq"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
+     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Traversier : les élus de Rivière-du-Loup veulent un moratoire",
+     "url": "https://ici.radio-canada.ca/article/info/2305918/gouvernement-demenagement-traversier-cacouna"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "La Société des traversiers du Québec enregistre un déficit de 46 M$",
+     "url": "https://ici.radio-canada.ca/article/info/2306842/deficit-stq-rapport-gestion"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
+     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
+     "url": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve"
+    }
+   ]
+  },
+  {
    "id": "bape",
    "name": "Bureau d’audiences publiques sur l’environnement",
    "type": "organization",
@@ -11674,148 +11952,6 @@
    ]
   },
   {
-   "id": "saaq",
-   "name": "Société de l’assurance automobile du Québec",
-   "type": "organization",
-   "aliases": [
-    "SAAQ"
-   ],
-   "mentions": 12,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
-    },
-    {
-     "date": "2026-10-25",
-     "headline": "Maintenant armés, les contrôleurs routiers reprennent progressivement les patrouilles",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295065/controleurs-routiers-arme-routes-infraction"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Une ex-employée et deux complices accusés de vol de données de la SAAQ",
-     "url": "https://www.noovo.info/nouvelles/justice/article/une-ex-employee-et-deux-complices-accuses-de-vol-de-donnees-de-la-saaq/"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
-     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Fiasco SAAQclic: la firme d’une consultante exclue des contrats publics pour cinq ans",
-     "url": "https://www.tvanouvelles.ca/2026/11/17/fiasco-saaqclic--loulou--bannie-des-contrats-publics-pour-cinq-ans"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
-     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
-     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Un ex-employé de la SAAQ accusé d’avoir exfiltré des données confidentielles",
-     "url": "https://www.noovo.info/nouvelles/patrouille/article/un-ex-employe-de-la-saaq-accuse-davoir-exfiltre-des-donnees-confidentielles"
-    },
-    {
-     "date": "2026-12-21",
-     "headline": "À défaut de s’entendre avec la SAAQ, Waterloo ferme son point de service",
-     "url": "https://www.lavoixdelest.ca/actualites/actualites-locales/2026/12/16/a-defaut-de-sentendre-avec-la-saaq-waterloo-ferme-son-point-de-service-NLG55PZNY5H2BATHQYKUAZGNAM/"
-    },
-    {
-     "date": "2026-12-22",
-     "headline": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
-     "url": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres"
-    }
-   ]
-  },
-  {
-   "id": "stq",
-   "name": "Société des traversiers du Québec",
-   "type": "organization",
-   "aliases": [
-    "STQ"
-   ],
-   "mentions": 12,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Vulnérabilité critique de PHP - Les applications informatiques touchées à nouveau accessibles",
-     "url": "https://www.newswire.ca/fr/news-releases/vulnerabilite-critique-de-php-les-applications-informatiques-touchees-a-nouveau-accessibles-805224510.html"
-    },
-    {
-     "date": "2026-10-30",
-     "headline": "La Société des traversiers du Québec a contourné ses propres règles, constate l’AMP après une enquête",
-     "url": "https://www.journaldequebec.com/2026/10/29/la-societe-des-traversiers-du-quebec-a-contourne-ses-propres-regles-constate-lamp-apres-une-enquete"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Isle-aux-Coudres, Que., declares local state of emergency after ferry breaks down",
-     "url": "https://www.cbc.ca/news/canada/montreal/isle-aux-coudres-state-of-emergency-broken-ferry-9.7405331"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Le long fleuve (pas toujours) tranquille des traversiers de L’Isle-aux-Coudres",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299200/probleme-traversiers-isle-aux-coudres-harvey"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Les déboires en série des traversiers mettent en lumière la vulnérabilité de L’Isle-aux-Coudres",
-     "url": "https://www.ledevoir.com/actualites/societe/1023602/deboires-serie-traversiers-mettent-lumiere-vulnerabilite-isle-coudres"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Ratés à la STQ : « C’est un dossier prioritaire », prévient Nicolas Girard",
-     "url": "https://ici.radio-canada.ca/article/info/2299552/rates-stq-dossier-prioritaire-nicolas-girard"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
-     "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Remplacer trois traversiers de la STQ coûtera deux fois plus cher que prévu",
-     "url": "https://ici.radio-canada.ca/article/info/2301874/couts-remplacement-traversiers-stq"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
-     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Traversier : les élus de Rivière-du-Loup veulent un moratoire",
-     "url": "https://ici.radio-canada.ca/article/info/2305918/gouvernement-demenagement-traversier-cacouna"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "La Société des traversiers du Québec enregistre un déficit de 46 M$",
-     "url": "https://ici.radio-canada.ca/article/info/2306842/deficit-stq-rapport-gestion"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
-     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
-    }
-   ]
-  },
-  {
    "id": "bruno-marchand",
    "name": "Bruno Marchand",
    "type": "person",
@@ -11944,6 +12080,72 @@
      "date": "2026-12-08",
      "headline": "St-Pierre Plamondon se montre rassurant sur l'entente de Churchill Falls",
      "url": "https://www.noovo.info/nouvelles/politique/article/st-pierre-plamondon-se-montre-rassurant-sur-lentente-de-churchill-falls/"
+    }
+   ]
+  },
+  {
+   "id": "marie-claude-sarrazin",
+   "name": "Marie-Claude Sarrazin",
+   "type": "person",
+   "aliases": [
+    "Sarrazin"
+   ],
+   "mentions": 11,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Elle obtient 7 rôles au sein du Conseil des ministres : «J’aime les défis», dit Marie-Claude Sarrazin",
+     "url": "https://www.tvanouvelles.ca/2026/10/22/elle-obtient-7-roles-au-sein-du-conseil-des-ministres--jaime-les-defis-dit-marie-claude-sarrazin"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Paul St-Pierre Plamondon ne pourra pas prendre la parole au sommet Canada-UE",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296129/sommet-canada-ue-pspp-parti-quebecois"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
+     "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Québec crée une cellule de crise pour lutter contre les féminicides",
+     "url": "https://ici.radio-canada.ca/article/info/2305330/quebec-cellule-crise-feminicides"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
     }
    ]
   },
@@ -12380,67 +12582,6 @@
      "date": "2026-12-17",
      "headline": "Deuxième trimestre – Le résultat net de Loto-Québec grimpe à 398 millions",
      "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-16/deuxieme-trimestre/le-resultat-net-de-loto-quebec-grimpe-a-398-millions.php"
-    }
-   ]
-  },
-  {
-   "id": "marie-claude-sarrazin",
-   "name": "Marie-Claude Sarrazin",
-   "type": "person",
-   "aliases": [
-    "Sarrazin"
-   ],
-   "mentions": 10,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Elle obtient 7 rôles au sein du Conseil des ministres : «J’aime les défis», dit Marie-Claude Sarrazin",
-     "url": "https://www.tvanouvelles.ca/2026/10/22/elle-obtient-7-roles-au-sein-du-conseil-des-ministres--jaime-les-defis-dit-marie-claude-sarrazin"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Paul St-Pierre Plamondon ne pourra pas prendre la parole au sommet Canada-UE",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296129/sommet-canada-ue-pspp-parti-quebecois"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
-     "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Québec crée une cellule de crise pour lutter contre les féminicides",
-     "url": "https://ici.radio-canada.ca/article/info/2305330/quebec-cellule-crise-feminicides"
-    },
-    {
-     "date": "2026-12-16",
-     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
-     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
     }
    ]
   },
@@ -13721,6 +13862,50 @@
    ]
   },
   {
+   "id": "revenu-quebec",
+   "name": "Revenu Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 7,
+   "stories": [
+    {
+     "date": "2026-11-13",
+     "headline": "Près de 800 000$ en remboursements de taxes frauduleux: quatre ans de prison pour un résident de Saint-Hyacinthe",
+     "url": "https://www.tvanouvelles.ca/2026/11/13/pres-de-800-000-en-remboursements-de-taxes-frauduleux-quatre-ans-de-prison-pour-un-resident-de-saint-hyacinthe"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La gestion de la TPS retirée au Québec? Le Canada impose une enquête de crédit aux fonctionnaires québécois",
+     "url": "https://www.tvanouvelles.ca/2026/12/01/la-gestion-de-la-tps-retiree-au-quebec-le-canada-impose-une-enquete-de-credit-aux-fonctionnaires-quebecois"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Un dépanneur de Saint-Félix-de-Valois condamné pour fraude fiscale",
+     "url": "https://www.journaldemontreal.com/2026/12/01/un-depanneur-de-saint-felix-condamne-pour-fraude-fiscale"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Risque de fraude – Québec envisage d’interdire les guichets de cryptomonnaie",
+     "url": "https://www.lapresse.ca/actualites/2026-12-04/risque-de-fraude/quebec-envisage-d-interdire-les-guichets-de-cryptomonnaie.php"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Soupçonnée de fraude envers le gouvernement et engagée par Revenu Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306547/accusation-fraude-fonctionnaire-revenu-quebec"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "FRAUDE FISCALE - Des amendes de plus de 144 000 $ pour une restauratrice de Laval et son entreprise",
+     "url": "https://www.newswire.ca/news-releases/fraude-fiscale-des-amendes-de-plus-de-144-000-pour-une-restauratrice-de-laval-et-son-entreprise-890690078.html"
+    }
+   ]
+  },
+  {
    "id": "stephan-fogaing",
    "name": "Stephan Fogaing",
    "type": "person",
@@ -14396,6 +14581,45 @@
    ]
   },
   {
+   "id": "natalie-bisaillon",
+   "name": "Natalie Bisaillon",
+   "type": "person",
+   "aliases": [],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
+     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
+    },
+    {
+     "date": "2026-11-15",
+     "headline": "Fermeture de la scierie Outardes : des « divergences subsistent », justifie le ministère",
+     "url": "https://ici.radio-canada.ca/article/info/2300758/ministere-foret-domtar-fermeture-scierie-outardes"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "La scierie Outardes face à une impasse",
+     "url": "https://ici.radio-canada.ca/article/info/2301680/domtar-fermeture-pointe-outardes-industrie-forestiere"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Scierie Outardes : le ministère des Ressources naturelles et des Forêts se défend",
+     "url": "https://ici.radio-canada.ca/article/info/2302433/scierie-outardes-ministere-elus-domtar"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Le Forestier en chef diminue de 24 % les possibilités forestières du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306186/recolte-bois-foresterie-rendement"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    }
+   ]
+  },
+  {
    "id": "northvolt",
    "name": "Northvolt",
    "type": "organization",
@@ -14470,45 +14694,6 @@
      "date": "2026-11-27",
      "headline": "Une autre usine stagne au parc industriel de Bécancour",
      "url": "https://ici.radio-canada.ca/article/info/2303357/filiere-batterie-mirae-production-becancour"
-    }
-   ]
-  },
-  {
-   "id": "revenu-quebec",
-   "name": "Revenu Québec",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 6,
-   "stories": [
-    {
-     "date": "2026-11-13",
-     "headline": "Près de 800 000$ en remboursements de taxes frauduleux: quatre ans de prison pour un résident de Saint-Hyacinthe",
-     "url": "https://www.tvanouvelles.ca/2026/11/13/pres-de-800-000-en-remboursements-de-taxes-frauduleux-quatre-ans-de-prison-pour-un-resident-de-saint-hyacinthe"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La gestion de la TPS retirée au Québec? Le Canada impose une enquête de crédit aux fonctionnaires québécois",
-     "url": "https://www.tvanouvelles.ca/2026/12/01/la-gestion-de-la-tps-retiree-au-quebec-le-canada-impose-une-enquete-de-credit-aux-fonctionnaires-quebecois"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Un dépanneur de Saint-Félix-de-Valois condamné pour fraude fiscale",
-     "url": "https://www.journaldemontreal.com/2026/12/01/un-depanneur-de-saint-felix-condamne-pour-fraude-fiscale"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Risque de fraude – Québec envisage d’interdire les guichets de cryptomonnaie",
-     "url": "https://www.lapresse.ca/actualites/2026-12-04/risque-de-fraude/quebec-envisage-d-interdire-les-guichets-de-cryptomonnaie.php"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Soupçonnée de fraude envers le gouvernement et engagée par Revenu Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306547/accusation-fraude-fonctionnaire-revenu-quebec"
     }
    ]
   },
@@ -14698,6 +14883,114 @@
      "date": "2026-11-28",
      "headline": "Idées suicidaires, dépression, anxiété: la loi 2 responsable de la détérioration du bien-être des médecins au Québec, selon un sondage",
      "url": "https://www.noovo.info/nouvelles/sante/article/idees-suicidaires-depression-anxiete-la-loi-2-responsable-de-la-deterioration-du-bien-etre-des-medecins-au-quebec-selon-un-sondage/"
+    }
+   ]
+  },
+  {
+   "id": "christyan-dufour",
+   "name": "Christyan Dufour",
+   "type": "person",
+   "aliases": [
+    "Dufour"
+   ],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-11-02",
+     "headline": "Isle-aux-Coudres, Que., declares local state of emergency after ferry breaks down",
+     "url": "https://www.cbc.ca/news/canada/montreal/isle-aux-coudres-state-of-emergency-broken-ferry-9.7405331"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Le long fleuve (pas toujours) tranquille des traversiers de L’Isle-aux-Coudres",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299200/probleme-traversiers-isle-aux-coudres-harvey"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Les déboires en série des traversiers mettent en lumière la vulnérabilité de L’Isle-aux-Coudres",
+     "url": "https://www.ledevoir.com/actualites/societe/1023602/deboires-serie-traversiers-mettent-lumiere-vulnerabilite-isle-coudres"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
+     "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
+     "url": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve"
+    }
+   ]
+  },
+  {
+   "id": "cai",
+   "name": "Commission d’accès à l’information",
+   "type": "organization",
+   "aliases": [
+    "CAI"
+   ],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-11-22",
+     "headline": "Rien ne va plus: la popularité des casinos a grimpé en flèche au Québec",
+     "url": "https://www.journaldemontreal.com/2026/11/21/rien-ne-va-plus--la-popularite-des-casinos-a-grimpe-en-fleche-au-quebec"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
+     "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Documents obtenus par La Presse – Northvolt a failli aboutir au Saguenay",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-01/documents-obtenus-par-la-presse/northvolt-a-failli-aboutir-au-saguenay.php"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Un ex-employé de la SAAQ accusé d’avoir exfiltré des données confidentielles",
+     "url": "https://www.noovo.info/nouvelles/patrouille/article/un-ex-employe-de-la-saaq-accuse-davoir-exfiltre-des-donnees-confidentielles"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Au moins cinq mois d’attente pour obtenir son dossier médical",
+     "url": "https://ici.radio-canada.ca/article/info/2308879/dossier-medical-cinq-mois-chu-quebec"
+    }
+   ]
+  },
+  {
+   "id": "csn",
+   "name": "Confédération des syndicats nationaux",
+   "type": "organization",
+   "aliases": [
+    "CSN"
+   ],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-11-11",
+     "headline": "Domtar veut dissocier ses centrales hydroélectriques de l’avenir de l’usine de Kénogami",
+     "url": "https://ici.radio-canada.ca/article/info/2299729/csn-kenogami-domtar-usine-centrales"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Droit de grève limité – St-Pierre Plamondon remet en question une loi caquiste",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-17/droit-de-greve-limite/st-pierre-plamondon-remet-en-question-une-loi-caquiste.php"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Des centaines d’employés du siège social de Santé Québec tentent de se syndiquer",
+     "url": "https://ici.radio-canada.ca/article/info/2302026/syndicalisation-siege-social-sante-quebec"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Les salariés de l’administration québécoise en retard de 20 % sur ceux du municipal",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-26/les-salaries-de-l-administration-quebecoise-en-retard-de-20-sur-ceux-du-municipal.php"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
+     "url": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte"
     }
    ]
   },
@@ -14980,36 +15273,38 @@
    ]
   },
   {
-   "id": "natalie-bisaillon",
-   "name": "Natalie Bisaillon",
+   "id": "pascal-berube",
+   "name": "Pascal Bérubé",
    "type": "person",
-   "aliases": [],
+   "aliases": [
+    "Bérubé"
+   ],
    "mentions": 5,
    "stories": [
     {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
-     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
+     "date": "2026-11-05",
+     "headline": "Protection du français | Les partis de l’opposition disent non à la loi 101 au cégep",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-05/protection-du-francais/les-partis-de-l-opposition-disent-non-a-la-loi-101-au-cegep.php"
     },
     {
-     "date": "2026-11-15",
-     "headline": "Fermeture de la scierie Outardes : des « divergences subsistent », justifie le ministère",
-     "url": "https://ici.radio-canada.ca/article/info/2300758/ministere-foret-domtar-fermeture-scierie-outardes"
+     "date": "2026-11-12",
+     "headline": "PQ government to table bill restricting access to English-language CEGEPs — but will it pass?",
+     "url": "https://www.cbc.ca/news/canada/montreal/pq-quebec-language-bills-2027-berube-9.7418373"
     },
     {
-     "date": "2026-11-19",
-     "headline": "La scierie Outardes face à une impasse",
-     "url": "https://ici.radio-canada.ca/article/info/2301680/domtar-fermeture-pointe-outardes-industrie-forestiere"
+     "date": "2026-11-21",
+     "headline": "Le PQ va de l’avant avec la loi 101 au cégep, même sans appuis chez les partis d’opposition",
+     "url": "https://www.tvanouvelles.ca/2026/11/21/le-pq-va-de-lavant-avec-la-loi-101-au-cegep-meme-sans-appuis-chez-les-partis-dopposition"
     },
     {
-     "date": "2026-11-23",
-     "headline": "Scierie Outardes : le ministère des Ressources naturelles et des Forêts se défend",
-     "url": "https://ici.radio-canada.ca/article/info/2302433/scierie-outardes-ministere-elus-domtar"
+     "date": "2026-12-11",
+     "headline": "Québec propose de déroger de nouveau aux chartes pour protéger les lois sur le français",
+     "url": "https://www.ledevoir.com/politique/quebec/1031684/quebec-propose-deroger-nouveau-chartes-proteger-lois-francais"
     },
     {
-     "date": "2026-12-10",
-     "headline": "Le Forestier en chef diminue de 24 % les possibilités forestières du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306186/recolte-bois-foresterie-rendement"
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
     }
    ]
   },
@@ -15311,6 +15606,35 @@
    ]
   },
   {
+   "id": "chu-de-quebec",
+   "name": "CHU de Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-11-09",
+     "headline": "Transport public médical par hélicoptère – Des patients dans un état critique sauvés par le nouveau service",
+     "url": "https://www.lapresse.ca/actualites/sante/2026-11-09/transport-public-medical-par-helicoptere/des-patients-dans-un-etat-critique-sauves-par-le-nouveau-service.php"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Le CHU de Québec réduit de moitié ses examens d’imagerie médicale",
+     "url": "https://ici.radio-canada.ca/article/info/2301345/chu-quebec-reduction-imagerie-medicale"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Le virage numérique du système d’imagerie médicale dépasse les attentes",
+     "url": "https://ici.radio-canada.ca/article/info/2304599/virage-numerique-imagerie-medicale"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Au moins cinq mois d’attente pour obtenir son dossier médical",
+     "url": "https://ici.radio-canada.ca/article/info/2308879/dossier-medical-cinq-mois-chu-quebec"
+    }
+   ]
+  },
+  {
    "id": "caroline-braun",
    "name": "Caroline Braun",
    "type": "person",
@@ -15365,37 +15689,6 @@
      "date": "2026-12-17",
      "headline": "Le budget de l’administration Martinez Ferrada est adopté",
      "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
-    }
-   ]
-  },
-  {
-   "id": "christyan-dufour",
-   "name": "Christyan Dufour",
-   "type": "person",
-   "aliases": [
-    "Dufour"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-11-02",
-     "headline": "Isle-aux-Coudres, Que., declares local state of emergency after ferry breaks down",
-     "url": "https://www.cbc.ca/news/canada/montreal/isle-aux-coudres-state-of-emergency-broken-ferry-9.7405331"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Le long fleuve (pas toujours) tranquille des traversiers de L’Isle-aux-Coudres",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299200/probleme-traversiers-isle-aux-coudres-harvey"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Les déboires en série des traversiers mettent en lumière la vulnérabilité de L’Isle-aux-Coudres",
-     "url": "https://www.ledevoir.com/actualites/societe/1023602/deboires-serie-traversiers-mettent-lumiere-vulnerabilite-isle-coudres"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
-     "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
     }
    ]
   },
@@ -15489,68 +15782,6 @@
      "date": "2026-12-08",
      "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
      "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
-    }
-   ]
-  },
-  {
-   "id": "cai",
-   "name": "Commission d’accès à l’information",
-   "type": "organization",
-   "aliases": [
-    "CAI"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-11-22",
-     "headline": "Rien ne va plus: la popularité des casinos a grimpé en flèche au Québec",
-     "url": "https://www.journaldemontreal.com/2026/11/21/rien-ne-va-plus--la-popularite-des-casinos-a-grimpe-en-fleche-au-quebec"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
-     "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Documents obtenus par La Presse – Northvolt a failli aboutir au Saguenay",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-01/documents-obtenus-par-la-presse/northvolt-a-failli-aboutir-au-saguenay.php"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Un ex-employé de la SAAQ accusé d’avoir exfiltré des données confidentielles",
-     "url": "https://www.noovo.info/nouvelles/patrouille/article/un-ex-employe-de-la-saaq-accuse-davoir-exfiltre-des-donnees-confidentielles"
-    }
-   ]
-  },
-  {
-   "id": "csn",
-   "name": "Confédération des syndicats nationaux",
-   "type": "organization",
-   "aliases": [
-    "CSN"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-11-11",
-     "headline": "Domtar veut dissocier ses centrales hydroélectriques de l’avenir de l’usine de Kénogami",
-     "url": "https://ici.radio-canada.ca/article/info/2299729/csn-kenogami-domtar-usine-centrales"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Droit de grève limité – St-Pierre Plamondon remet en question une loi caquiste",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-17/droit-de-greve-limite/st-pierre-plamondon-remet-en-question-une-loi-caquiste.php"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Des centaines d’employés du siège social de Santé Québec tentent de se syndiquer",
-     "url": "https://ici.radio-canada.ca/article/info/2302026/syndicalisation-siege-social-sante-quebec"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Les salariés de l’administration québécoise en retard de 20 % sur ceux du municipal",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-26/les-salaries-de-l-administration-quebecoise-en-retard-de-20-sur-ceux-du-municipal.php"
     }
    ]
   },
@@ -15822,37 +16053,6 @@
      "date": "2026-11-16",
      "headline": "L'élection du secrétaire général de l'OIF reportée de 12 mois",
      "url": "https://www.lenouvelliste.ca/actualites/politique/2026/11/16/l-election-du-secretaire-general-de-l-oif-reportee-de-12-mois-KGOFD4PIMNDJNDJ5FQ3G5XZWZU/"
-    }
-   ]
-  },
-  {
-   "id": "pascal-berube",
-   "name": "Pascal Bérubé",
-   "type": "person",
-   "aliases": [
-    "Bérubé"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-11-05",
-     "headline": "Protection du français | Les partis de l’opposition disent non à la loi 101 au cégep",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-05/protection-du-francais/les-partis-de-l-opposition-disent-non-a-la-loi-101-au-cegep.php"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "PQ government to table bill restricting access to English-language CEGEPs — but will it pass?",
-     "url": "https://www.cbc.ca/news/canada/montreal/pq-quebec-language-bills-2027-berube-9.7418373"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "Le PQ va de l’avant avec la loi 101 au cégep, même sans appuis chez les partis d’opposition",
-     "url": "https://www.tvanouvelles.ca/2026/11/21/le-pq-va-de-lavant-avec-la-loi-101-au-cegep-meme-sans-appuis-chez-les-partis-dopposition"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Québec propose de déroger de nouveau aux chartes pour protéger les lois sur le français",
-     "url": "https://www.ledevoir.com/politique/quebec/1031684/quebec-propose-deroger-nouveau-chartes-proteger-lois-francais"
     }
    ]
   },
@@ -16438,30 +16638,6 @@
      "date": "2026-11-30",
      "headline": "Décès de personnes en situation d’itinérance : début des audiences publiques",
      "url": "https://ici.radio-canada.ca/article/info/2303940/deces-itinerance-audiences-publiques"
-    }
-   ]
-  },
-  {
-   "id": "chu-de-quebec",
-   "name": "CHU de Québec",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-11-09",
-     "headline": "Transport public médical par hélicoptère – Des patients dans un état critique sauvés par le nouveau service",
-     "url": "https://www.lapresse.ca/actualites/sante/2026-11-09/transport-public-medical-par-helicoptere/des-patients-dans-un-etat-critique-sauves-par-le-nouveau-service.php"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Le CHU de Québec réduit de moitié ses examens d’imagerie médicale",
-     "url": "https://ici.radio-canada.ca/article/info/2301345/chu-quebec-reduction-imagerie-medicale"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Le virage numérique du système d’imagerie médicale dépasse les attentes",
-     "url": "https://ici.radio-canada.ca/article/info/2304599/virage-numerique-imagerie-medicale"
     }
    ]
   },
@@ -17194,6 +17370,32 @@
      "date": "2026-12-15",
      "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
      "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
+    }
+   ]
+  },
+  {
+   "id": "ramq",
+   "name": "Régie de l’assurance maladie du Québec",
+   "type": "organization",
+   "aliases": [
+    "RAMQ"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-11-12",
+     "headline": "Santé Québec annule un projet pilote de chirurgies au privé",
+     "url": "https://ici.radio-canada.ca/article/info/2299993/sante-quebec-cms-prive-chirurgies-oerthopediques"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "GMF : un rendez-vous en inscription collective coûte deux fois plus cher, note la VGQ",
+     "url": "https://ici.radio-canada.ca/article/info/2304999/rapport-verificatrice-generale-quebec-gmf"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Quebec medical billing website still shut down a week after cyberattack",
+     "url": "https://montrealgazette.com/news/health/quebec-medical-billing-website-still-shut-down-a-week-after-cyberattack/"
     }
    ]
   },
@@ -18339,6 +18541,27 @@
    ]
   },
   {
+   "id": "frederic-berard",
+   "name": "Frédéric Bérard",
+   "type": "person",
+   "aliases": [
+    "Bérard"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
    "id": "fcc",
    "name": "Fédération canadienne des contribuables",
    "type": "organization",
@@ -18439,6 +18662,29 @@
      "date": "2026-12-13",
      "headline": "Montréal – Préparez-vous à voir le camion à ordures moins souvent",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/montreal/preparez-vous-a-voir-le-camion-a-ordures-moins-souvent.php"
+    }
+   ]
+  },
+  {
+   "id": "garde-cotiere",
+   "name": "Garde côtière canadienne",
+   "type": "organization",
+   "aliases": [
+    "Garde côtière du Canada",
+    "Garde côtière",
+    "Canadian Coast Guard"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
+     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Étiez-vous actionnaire de l’« ancienne Davie » ?",
+     "url": "https://www.lapresse.ca/affaires/2026-12-23/etiez-vous-actionnaire-de-l-ancienne-davie.php"
     }
    ]
   },
@@ -19295,27 +19541,6 @@
    ]
   },
   {
-   "id": "ramq",
-   "name": "Régie de l’assurance maladie du Québec",
-   "type": "organization",
-   "aliases": [
-    "RAMQ"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-11-12",
-     "headline": "Santé Québec annule un projet pilote de chirurgies au privé",
-     "url": "https://ici.radio-canada.ca/article/info/2299993/sante-quebec-cms-prive-chirurgies-oerthopediques"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "GMF : un rendez-vous en inscription collective coûte deux fois plus cher, note la VGQ",
-     "url": "https://ici.radio-canada.ca/article/info/2304999/rapport-verificatrice-generale-quebec-gmf"
-    }
-   ]
-  },
-  {
    "id": "rbq",
    "name": "Régie du bâtiment du Québec",
    "type": "organization",
@@ -19397,6 +19622,25 @@
      "date": "2026-12-19",
      "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
      "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
+    }
+   ]
+  },
+  {
+   "id": "serge-allard",
+   "name": "Serge Allard",
+   "type": "person",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-17",
+     "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
+     "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Val-d’Or limite la hausse de taxes à 4,3 %",
+     "url": "https://ici.radio-canada.ca/article/info/2308785/budget-valdor-taxes-politique-municipale"
     }
    ]
   },
@@ -21166,6 +21410,22 @@
    ]
   },
   {
+   "id": "davie",
+   "name": "Chantiers Davie",
+   "type": "organization",
+   "aliases": [
+    "Davie"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Étiez-vous actionnaire de l’« ancienne Davie » ?",
+     "url": "https://www.lapresse.ca/affaires/2026-12-23/etiez-vous-actionnaire-de-l-ancienne-davie.php"
+    }
+   ]
+  },
+  {
    "id": "charbone",
    "name": "Charbone",
    "type": "organization",
@@ -22296,22 +22556,6 @@
    ]
   },
   {
-   "id": "frederic-berard",
-   "name": "Frédéric Bérard",
-   "type": "person",
-   "aliases": [
-    "Bérard"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-14",
-     "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
-     "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
-    }
-   ]
-  },
-  {
    "id": "frederic-laplante",
    "name": "Frédéric Laplante",
    "type": "person",
@@ -22515,6 +22759,20 @@
    ]
   },
   {
+   "id": "felix-rheaume",
+   "name": "Félix Rhéaume",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
+     "url": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve"
+    }
+   ]
+  },
+  {
    "id": "ge-vernova",
    "name": "GE Vernova",
    "type": "organization",
@@ -22527,24 +22785,6 @@
      "date": "2026-12-10",
      "headline": "Ralentissement majeur des activités chez GE Vernova de Gaspé",
      "url": "https://ici.radio-canada.ca/article/info/2306087/ralentissement-fabrication-pale-eoliennes-commandes"
-    }
-   ]
-  },
-  {
-   "id": "garde-cotiere",
-   "name": "Garde côtière canadienne",
-   "type": "organization",
-   "aliases": [
-    "Garde côtière du Canada",
-    "Garde côtière",
-    "Canadian Coast Guard"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-14",
-     "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
-     "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
     }
    ]
   },
@@ -23551,6 +23791,20 @@
    ]
   },
   {
+   "id": "jonathan-cha",
+   "name": "Jonathan Cha",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
    "id": "jonathan-germain",
    "name": "Jonathan Germain",
    "type": "person",
@@ -23837,6 +24091,20 @@
      "date": "2026-11-24",
      "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
      "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
+    }
+   ]
+  },
+  {
+   "id": "lauren-small-pennefather",
+   "name": "Lauren Small-Pennefather",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
     }
    ]
   },
@@ -24753,6 +25021,20 @@
    ]
   },
   {
+   "id": "mathieu-allard",
+   "name": "Mathieu Allard",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    }
+   ]
+  },
+  {
    "id": "mathieu-lavoie",
    "name": "Mathieu Lavoie",
    "type": "person",
@@ -25081,6 +25363,22 @@
      "date": "2026-11-27",
      "headline": "Pour venir en aide aux villes – Un fonds d’infrastructure pour récompenser les « bons élèves », annonce Québec",
      "url": "https://www.lapresse.ca/actualites/politique/2026-11-26/pour-venir-en-aide-aux-villes/un-fonds-d-infrastructure-pour-recompenser-les-bons-eleves-annonce-quebec.php"
+    }
+   ]
+  },
+  {
+   "id": "ville-montreal-ouest",
+   "name": "Montréal-Ouest",
+   "type": "organization",
+   "aliases": [
+    "Montreal West"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
     }
    ]
   },
@@ -26357,20 +26655,6 @@
    ]
   },
   {
-   "id": "serge-allard",
-   "name": "Serge Allard",
-   "type": "person",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-17",
-     "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
-     "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
-    }
-   ]
-  },
-  {
    "id": "serge-joyal",
    "name": "Serge Joyal",
    "type": "person",
@@ -26381,6 +26665,22 @@
      "date": "2026-11-14",
      "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
      "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
+    }
+   ]
+  },
+  {
+   "id": "sag",
+   "name": "Service aérien gouvernemental",
+   "type": "organization",
+   "aliases": [
+    "SAG"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Un avion-hôpital cloué au sol depuis le 12 décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2309173/avion-hopital-sante-abitibi-rouyn"
     }
    ]
   },
@@ -27277,6 +27577,22 @@
    ]
   },
   {
+   "id": "ville-daveluyville",
+   "name": "Ville de Daveluyville",
+   "type": "organization",
+   "aliases": [
+    "Daveluyville"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    }
+   ]
+  },
+  {
    "id": "ville-matane",
    "name": "Ville de Matane",
    "type": "organization",
@@ -27367,6 +27683,20 @@
      "date": "2026-11-29",
      "headline": "Le terrain de la Belgo décontaminé à partir du printemps prochain",
      "url": "https://ici.radio-canada.ca/article/info/2303789/rencontre-shawinigan-belgo-vespasienne-ministre"
+    }
+   ]
+  },
+  {
+   "id": "ville-val-dor",
+   "name": "Ville de Val-d’Or",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Val-d’Or limite la hausse de taxes à 4,3 %",
+     "url": "https://ici.radio-canada.ca/article/info/2308785/budget-valdor-taxes-politique-municipale"
     }
    ]
   },
@@ -27485,6 +27815,20 @@
      "date": "2026-12-21",
      "headline": "Griffintown park project on hold due to Montreal budget cuts",
      "url": "https://www.ctvnews.ca/montreal/article/griffintown-park-project-on-hold-due-to-montreal-budget-cuts/"
+    }
+   ]
+  },
+  {
+   "id": "xacte",
+   "name": "Xacte",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Quebec medical billing website still shut down a week after cyberattack",
+     "url": "https://montrealgazette.com/news/health/quebec-medical-billing-website-still-shut-down-a-week-after-cyberattack/"
     }
    ]
   },
@@ -27732,6 +28076,20 @@
      "date": "2026-11-20",
      "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
      "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
+    }
+   ]
+  },
+  {
+   "id": "eric-lefebvre-federal",
+   "name": "Éric Lefebvre",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
     }
    ]
   },
@@ -33379,6 +33737,70 @@
    ]
   },
   {
+   "source": "christyan-dufour",
+   "target": "stq",
+   "weight": 5,
+   "stories": [
+    {
+     "date": "2026-11-02",
+     "headline": "Isle-aux-Coudres, Que., declares local state of emergency after ferry breaks down",
+     "url": "https://www.cbc.ca/news/canada/montreal/isle-aux-coudres-state-of-emergency-broken-ferry-9.7405331"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Le long fleuve (pas toujours) tranquille des traversiers de L’Isle-aux-Coudres",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299200/probleme-traversiers-isle-aux-coudres-harvey"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Les déboires en série des traversiers mettent en lumière la vulnérabilité de L’Isle-aux-Coudres",
+     "url": "https://www.ledevoir.com/actualites/societe/1023602/deboires-serie-traversiers-mettent-lumiere-vulnerabilite-isle-coudres"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
+     "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
+     "url": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve"
+    }
+   ]
+  },
+  {
+   "source": "conseil-tresor",
+   "target": "marie-karlynn-laflamme",
+   "weight": 5,
+   "stories": [
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
+     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
+     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
+     "url": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte"
+    }
+   ]
+  },
+  {
    "source": "conseil-tresor",
    "target": "mcn",
    "weight": 5,
@@ -34817,33 +35239,6 @@
    ]
   },
   {
-   "source": "christyan-dufour",
-   "target": "stq",
-   "weight": 4,
-   "stories": [
-    {
-     "date": "2026-11-02",
-     "headline": "Isle-aux-Coudres, Que., declares local state of emergency after ferry breaks down",
-     "url": "https://www.cbc.ca/news/canada/montreal/isle-aux-coudres-state-of-emergency-broken-ferry-9.7405331"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Le long fleuve (pas toujours) tranquille des traversiers de L’Isle-aux-Coudres",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299200/probleme-traversiers-isle-aux-coudres-harvey"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Les déboires en série des traversiers mettent en lumière la vulnérabilité de L’Isle-aux-Coudres",
-     "url": "https://www.ledevoir.com/actualites/societe/1023602/deboires-serie-traversiers-mettent-lumiere-vulnerabilite-isle-coudres"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
-     "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
-    }
-   ]
-  },
-  {
    "source": "claude-pinard",
    "target": "ville-montreal",
    "weight": 4,
@@ -34894,33 +35289,6 @@
      "date": "2026-11-24",
      "headline": "Une Gaspésienne accusée de fraude à l’endroit de Santé Québec Gaspésie",
      "url": "https://ici.radio-canada.ca/article/info/2302505/fabrication-document-lutte-corruption-gaspesie"
-    }
-   ]
-  },
-  {
-   "source": "conseil-tresor",
-   "target": "marie-karlynn-laflamme",
-   "weight": 4,
-   "stories": [
-    {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
-     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
-     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
-    },
-    {
-     "date": "2026-12-16",
-     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
-     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
     }
    ]
   },
@@ -38574,6 +38942,28 @@
   },
   {
    "source": "nicolas-girard",
+   "target": "stq",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-11-11",
+     "headline": "Ratés à la STQ : « C’est un dossier prioritaire », prévient Nicolas Girard",
+     "url": "https://ici.radio-canada.ca/article/info/2299552/rates-stq-dossier-prioritaire-nicolas-girard"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
+     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
+     "url": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve"
+    }
+   ]
+  },
+  {
+   "source": "nicolas-girard",
    "target": "ville-quebec",
    "weight": 3,
    "stories": [
@@ -41219,6 +41609,23 @@
      "date": "2026-11-10",
      "headline": "Les déboires en série des traversiers mettent en lumière la vulnérabilité de L’Isle-aux-Coudres",
      "url": "https://www.ledevoir.com/actualites/societe/1023602/deboires-serie-traversiers-mettent-lumiere-vulnerabilite-isle-coudres"
+    }
+   ]
+  },
+  {
+   "source": "chu-de-quebec",
+   "target": "sante-quebec",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-18",
+     "headline": "Le CHU de Québec réduit de moitié ses examens d’imagerie médicale",
+     "url": "https://ici.radio-canada.ca/article/info/2301345/chu-quebec-reduction-imagerie-medicale"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Au moins cinq mois d’attente pour obtenir son dossier médical",
+     "url": "https://ici.radio-canada.ca/article/info/2308879/dossier-medical-cinq-mois-chu-quebec"
     }
    ]
   },
@@ -44908,23 +45315,6 @@
      "date": "2026-12-02",
      "headline": "Pour limiter les hausses de taxes – Québec veut donner « plus de marge » aux villes",
      "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/pour-limiter-les-hausses-de-taxes/quebec-veut-donner-plus-de-marge-aux-villes.php"
-    }
-   ]
-  },
-  {
-   "source": "nicolas-girard",
-   "target": "stq",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-11-11",
-     "headline": "Ratés à la STQ : « C’est un dossier prioritaire », prévient Nicolas Girard",
-     "url": "https://ici.radio-canada.ca/article/info/2299552/rates-stq-dossier-prioritaire-nicolas-girard"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
-     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
     }
    ]
   },
@@ -53646,6 +54036,18 @@
   },
   {
    "source": "cai",
+   "target": "chu-de-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Au moins cinq mois d’attente pour obtenir son dossier médical",
+     "url": "https://ici.radio-canada.ca/article/info/2308879/dossier-medical-cinq-mois-chu-quebec"
+    }
+   ]
+  },
+  {
+   "source": "cai",
    "target": "clcc",
    "weight": 1,
    "stories": [
@@ -53845,6 +54247,18 @@
      "date": "2026-12-11",
      "headline": "Un ex-employé de la SAAQ accusé d’avoir exfiltré des données confidentielles",
      "url": "https://www.noovo.info/nouvelles/patrouille/article/un-ex-employe-de-la-saaq-accuse-davoir-exfiltre-des-donnees-confidentielles"
+    }
+   ]
+  },
+  {
+   "source": "cai",
+   "target": "sante-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Au moins cinq mois d’attente pour obtenir son dossier médical",
+     "url": "https://ici.radio-canada.ca/article/info/2308879/dossier-medical-cinq-mois-chu-quebec"
     }
    ]
   },
@@ -57102,6 +57516,18 @@
   },
   {
    "source": "christyan-dufour",
+   "target": "felix-rheaume",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
+     "url": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve"
+    }
+   ]
+  },
+  {
+   "source": "christyan-dufour",
    "target": "msi",
    "weight": 1,
    "stories": [
@@ -57109,6 +57535,18 @@
      "date": "2026-11-12",
      "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
      "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
+    }
+   ]
+  },
+  {
+   "source": "christyan-dufour",
+   "target": "nicolas-girard",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
+     "url": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve"
     }
    ]
   },
@@ -57193,18 +57631,6 @@
      "date": "2026-11-09",
      "headline": "Transport public médical par hélicoptère – Des patients dans un état critique sauvés par le nouveau service",
      "url": "https://www.lapresse.ca/actualites/sante/2026-11-09/transport-public-medical-par-helicoptere/des-patients-dans-un-etat-critique-sauves-par-le-nouveau-service.php"
-    }
-   ]
-  },
-  {
-   "source": "chu-de-quebec",
-   "target": "sante-quebec",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-18",
-     "headline": "Le CHU de Québec réduit de moitié ses examens d’imagerie médicale",
-     "url": "https://ici.radio-canada.ca/article/info/2301345/chu-quebec-reduction-imagerie-medicale"
     }
    ]
   },
@@ -58825,6 +59251,18 @@
      "date": "2026-11-29",
      "headline": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
      "url": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec"
+    }
+   ]
+  },
+  {
+   "source": "conseil-tresor",
+   "target": "csn",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
+     "url": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte"
     }
    ]
   },
@@ -61110,6 +61548,18 @@
   },
   {
    "source": "csn",
+   "target": "marie-karlynn-laflamme",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
+     "url": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte"
+    }
+   ]
+  },
+  {
+   "source": "csn",
    "target": "mathieu-lebrun",
    "weight": 1,
    "stories": [
@@ -62341,6 +62791,18 @@
      "date": "2026-10-24",
      "headline": "La SAQ a avancé 10 M$ pour Consignaction",
      "url": "https://www.tvanouvelles.ca/2026/10/23/la-saq-a-avance-10-m-pour-consignaction"
+    }
+   ]
+  },
+  {
+   "source": "davie",
+   "target": "garde-cotiere",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Étiez-vous actionnaire de l’« ancienne Davie » ?",
+     "url": "https://www.lapresse.ca/affaires/2026-12-23/etiez-vous-actionnaire-de-l-ancienne-davie.php"
     }
    ]
   },
@@ -64889,6 +65351,54 @@
    ]
   },
   {
+   "source": "eric-lefebvre-federal",
+   "target": "mathieu-allard",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    }
+   ]
+  },
+  {
+   "source": "eric-lefebvre-federal",
+   "target": "mtmd",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    }
+   ]
+  },
+  {
+   "source": "eric-lefebvre-federal",
+   "target": "natalie-bisaillon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    }
+   ]
+  },
+  {
+   "source": "eric-lefebvre-federal",
+   "target": "ville-daveluyville",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    }
+   ]
+  },
+  {
    "source": "eric-martel",
    "target": "pcq",
    "weight": 1,
@@ -65725,6 +66235,30 @@
      "date": "2026-10-23",
      "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
      "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
+    }
+   ]
+  },
+  {
+   "source": "felix-rheaume",
+   "target": "nicolas-girard",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
+     "url": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve"
+    }
+   ]
+  },
+  {
+   "source": "felix-rheaume",
+   "target": "stq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
+     "url": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve"
     }
    ]
   },
@@ -66990,6 +67524,54 @@
   },
   {
    "source": "frederic-berard",
+   "target": "jonathan-cha",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "frederic-berard",
+   "target": "lauren-small-pennefather",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "frederic-berard",
+   "target": "marie-claude-sarrazin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "frederic-berard",
+   "target": "pascal-berube",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "frederic-berard",
    "target": "pspp",
    "weight": 1,
    "stories": [
@@ -66997,6 +67579,30 @@
      "date": "2026-12-14",
      "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
      "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
+    }
+   ]
+  },
+  {
+   "source": "frederic-berard",
+   "target": "saaq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "frederic-berard",
+   "target": "ville-montreal-ouest",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
     }
    ]
   },
@@ -71693,6 +72299,66 @@
    ]
   },
   {
+   "source": "jonathan-cha",
+   "target": "lauren-small-pennefather",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "jonathan-cha",
+   "target": "marie-claude-sarrazin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "jonathan-cha",
+   "target": "pascal-berube",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "jonathan-cha",
+   "target": "saaq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "jonathan-cha",
+   "target": "ville-montreal-ouest",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
    "source": "jonathan-wilkinson",
    "target": "mark-carney",
    "weight": 1,
@@ -72673,6 +73339,54 @@
      "date": "2026-11-24",
      "headline": "Marie-Claude Bibeau dit n’avoir jamais demandé une voie rapide pour le centre de données",
      "url": "https://ici.radio-canada.ca/article/info/2302456/centre-donnees-reputation-bibeau-pivot-sherbrooke"
+    }
+   ]
+  },
+  {
+   "source": "lauren-small-pennefather",
+   "target": "marie-claude-sarrazin",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "lauren-small-pennefather",
+   "target": "pascal-berube",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "lauren-small-pennefather",
+   "target": "saaq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "lauren-small-pennefather",
+   "target": "ville-montreal-ouest",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
     }
    ]
   },
@@ -74382,6 +75096,18 @@
   },
   {
    "source": "marie-claude-sarrazin",
+   "target": "pascal-berube",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "marie-claude-sarrazin",
    "target": "plq",
    "weight": 1,
    "stories": [
@@ -74425,6 +75151,18 @@
      "date": "2026-11-30",
      "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
      "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    }
+   ]
+  },
+  {
+   "source": "marie-claude-sarrazin",
+   "target": "saaq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
     }
    ]
   },
@@ -74497,6 +75235,18 @@
      "date": "2026-10-27",
      "headline": "Paul St-Pierre Plamondon ne pourra pas prendre la parole au sommet Canada-UE",
      "url": "https://ici.radio-canada.ca/nouvelle/2296129/sommet-canada-ue-pspp-parti-quebecois"
+    }
+   ]
+  },
+  {
+   "source": "marie-claude-sarrazin",
+   "target": "ville-montreal-ouest",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
     }
    ]
   },
@@ -75373,6 +76123,42 @@
      "date": "2026-12-14",
      "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
      "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "source": "mathieu-allard",
+   "target": "mtmd",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    }
+   ]
+  },
+  {
+   "source": "mathieu-allard",
+   "target": "natalie-bisaillon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    }
+   ]
+  },
+  {
+   "source": "mathieu-allard",
+   "target": "ville-daveluyville",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
     }
    ]
   },
@@ -76866,6 +77652,18 @@
   },
   {
    "source": "mtmd",
+   "target": "natalie-bisaillon",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    }
+   ]
+  },
+  {
+   "source": "mtmd",
    "target": "nicolas-marceau",
    "weight": 1,
    "stories": [
@@ -76926,6 +77724,18 @@
   },
   {
    "source": "mtmd",
+   "target": "sag",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Un avion-hôpital cloué au sol depuis le 12 décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2309173/avion-hopital-sante-abitibi-rouyn"
+    }
+   ]
+  },
+  {
+   "source": "mtmd",
    "target": "scf-gaspesie",
    "weight": 1,
    "stories": [
@@ -76981,6 +77791,18 @@
      "date": "2026-12-10",
      "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
      "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    }
+   ]
+  },
+  {
+   "source": "mtmd",
+   "target": "ville-daveluyville",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
     }
    ]
   },
@@ -77113,6 +77935,18 @@
      "date": "2026-10-24",
      "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
      "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
+    }
+   ]
+  },
+  {
+   "source": "natalie-bisaillon",
+   "target": "ville-daveluyville",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
     }
    ]
   },
@@ -77934,6 +78768,18 @@
   },
   {
    "source": "pascal-berube",
+   "target": "saaq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "pascal-berube",
    "target": "sol-zanetti",
    "weight": 1,
    "stories": [
@@ -77941,6 +78787,18 @@
      "date": "2026-11-21",
      "headline": "Le PQ va de l’avant avec la loi 101 au cégep, même sans appuis chez les partis d’opposition",
      "url": "https://www.tvanouvelles.ca/2026/11/21/le-pq-va-de-lavant-avec-la-loi-101-au-cegep-meme-sans-appuis-chez-les-partis-dopposition"
+    }
+   ]
+  },
+  {
+   "source": "pascal-berube",
+   "target": "ville-montreal-ouest",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
     }
    ]
   },
@@ -79541,6 +80399,18 @@
    ]
   },
   {
+   "source": "ramq",
+   "target": "xacte",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Quebec medical billing website still shut down a week after cyberattack",
+     "url": "https://montrealgazette.com/news/health/quebec-medical-billing-website-still-shut-down-a-week-after-cyberattack/"
+    }
+   ]
+  },
+  {
    "source": "ray-khalil",
    "target": "soraya-martinez-ferrada",
    "weight": 1,
@@ -80070,6 +80940,18 @@
   },
   {
    "source": "saaq",
+   "target": "ville-montreal-ouest",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "source": "saaq",
    "target": "ville-waterloo",
    "weight": 1,
    "stories": [
@@ -80533,6 +81415,18 @@
      "date": "2026-12-20",
      "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
      "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    }
+   ]
+  },
+  {
+   "source": "serge-allard",
+   "target": "ville-val-dor",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Val-d’Or limite la hausse de taxes à 4,3 %",
+     "url": "https://ici.radio-canada.ca/article/info/2308785/budget-valdor-taxes-politique-municipale"
     }
    ]
   },
