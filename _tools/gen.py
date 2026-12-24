@@ -36,7 +36,8 @@ FR_MONTHS = ["janvier","février","mars","avril","mai","juin","juillet","août",
 EN_MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 
 # Per-day topic tags (only when clearly applicable): it-digital, crown-corporations, procurement
-TAGS = {"2026-12-23": ["it-digital", "crown-corporations", "procurement"],
+TAGS = {"2026-12-24": ["crown-corporations", "procurement"],
+        "2026-12-23": ["it-digital", "crown-corporations", "procurement"],
         "2026-12-22": ["crown-corporations", "procurement"],
         "2026-12-21": ["crown-corporations", "procurement"],
         "2026-12-20": ["crown-corporations"],
@@ -102,6 +103,7 @@ TAGS = {"2026-12-23": ["it-digital", "crown-corporations", "procurement"],
         "2026-12-10": ["it-digital", "crown-corporations"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
+ "2026-12-24": ("La mine Whabouchi de Nemaska Lithium dort sous la neige après plus d’un milliard de dollars d’argent public; la SAAQ met en garde contre de faux textos de contraventions; le MTQ lance l’appel d’offres de la prochaine phase de l’autoroute 55.", "Nemaska Lithium’s Whabouchi mine sleeps under the snow after more than a billion dollars in public money; the SAAQ warns about fake traffic-ticket texts; the Transport Ministry launches the tender for the next phase of Highway 55."),
  "2026-12-23": ("Une cyberattaque paralyse depuis le 15 décembre la plateforme Xacte de facturation des médecins; le CHU de Québec met au moins cinq mois à fournir les dossiers médicaux; Davie rachète l’« ancienne Davie » pour ses pertes fiscales.", "A cyberattack has kept the Xacte physician billing platform down since Dec. 15; Quebec City’s CHU takes at least five months to provide medical records; Davie buys the “old Davie” for its tax losses."),
  "2026-12-22": ("Un ex-directeur du centre de santé de Kuujjuaq est condamné à 18 mois de détention dans la collectivité pour 215 000 $ de contrats frauduleux; l’AREQ s’oppose aux hausses tarifaires d’Hydro-Québec pour les centres de données; les contrats préparatoires du tramway de Québec affichent 3,3 % d’extras.",
                 "A former Kuujjuaq health centre director receives an 18-month conditional sentence for $215,000 in fraudulent contracts; municipal utilities oppose Hydro-Québec’s data-centre rate hikes; Quebec City tramway preparatory contracts show 3.3% in extras."),

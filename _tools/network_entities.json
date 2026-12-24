@@ -5276,6 +5276,34 @@
       "aliases": [
         "SAG"
       ]
+    },
+    "westmount": {
+      "name": "Ville de Westmount",
+      "type": "organization",
+      "aliases": [
+        "Westmount"
+      ]
+    },
+    "arihq": {
+      "name": "Association des ressources intermédiaires d’hébergement du Québec",
+      "type": "organization",
+      "aliases": [
+        "ARIHQ"
+      ]
+    },
+    "msi-sorel-tracy": {
+      "name": "Établissement de détention de Sorel-Tracy",
+      "type": "organization",
+      "aliases": [
+        "prison de Sorel-Tracy"
+      ]
+    },
+    "macron": {
+      "name": "Emmanuel Macron",
+      "type": "person",
+      "aliases": [
+        "Macron"
+      ]
     }
   },
   "stories": [
@@ -12675,6 +12703,92 @@
         "revenu-quebec"
       ],
       "dossiers": []
+    },
+    {
+      "match": "une-fortune-en-argent-public-dort-sous-la-neige.php",
+      "entities": [
+        "nemaska-lithium",
+        "rio-tinto",
+        "investissement-quebec"
+      ],
+      "dossiers": [
+        "nemaska-lithium"
+      ]
+    },
+    {
+      "match": "la-saaq-met-en-garde-la-population-contre-de-fausses-contraventions-par-texto.php",
+      "entities": [
+        "saaq"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "des-menorahs-brillent-encore-malgre-ce-qu-en-dit-quebec.php",
+      "entities": [
+        "marie-claude-sarrazin",
+        "ville-montreal-ouest",
+        "westmount"
+      ],
+      "dossiers": [
+        "bill-21"
+      ]
+    },
+    {
+      "match": "des-agents-correctionnels-au-bout-du-rouleau.php",
+      "entities": [
+        "msi",
+        "sapscq",
+        "msi-sorel-tracy",
+        "tat"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "elargissement-de-la-55-lappel-doffres-enfin-lance",
+      "entities": [
+        "mtmd",
+        "saaq"
+      ],
+      "dossiers": [
+        "mtq-infrastructure"
+      ]
+    },
+    {
+      "match": "rail-gaspesie-gaspe-new-carlisle-eric-dube",
+      "entities": [
+        "scf-gaspesie",
+        "mtmd"
+      ],
+      "dossiers": [
+        "mtq-infrastructure"
+      ]
+    },
+    {
+      "match": "negociations-pour-le-renouvellement-des-ententes-collectives-des-ressources-intermediaires-et-de-type-familial-quebec-annonce-une-entente-de-principe-avec-larihq-qui-vise-les-ressources-intermediaires-dhebergement-73647",
+      "entities": [
+        "marie-karlynn-laflamme",
+        "alain-therrien",
+        "conseil-tresor",
+        "arihq"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "paul-st-pierre-plamondon-rencontrera-emmanuel-macron-en-janvier.php",
+      "entities": [
+        "pspp",
+        "macron"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "des-prets-a-boire-a-base-de-spiritueux-en-epicerie-des-2027",
+      "entities": [
+        "saq"
+      ],
+      "dossiers": [
+        "saq"
+      ]
     }
   ]
 }

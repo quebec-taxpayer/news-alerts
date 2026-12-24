@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T15:35:49Z",
+ "generated": "2026-12-24T15:26:13Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 631,
+ "story_count": 640,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -6673,6 +6673,87 @@
      ]
     }
    ]
+  },
+  "2026-12-24": {
+   "post": "/2026/12/24/digest/",
+   "stories": [
+    {
+     "headline": "La SAAQ met en garde la population contre de fausses contraventions par texto",
+     "url": "https://www.lapresse.ca/actualites/2026-12-23/la-saaq-met-en-garde-la-population-contre-de-fausses-contraventions-par-texto.php",
+     "entities": [
+      "saaq"
+     ]
+    },
+    {
+     "headline": "Des prêts-à-boire à base de spiritueux en épicerie dès 2027",
+     "url": "https://www.lenouvelliste.ca/consommation/2026/12/23/des-prets-a-boire-a-base-de-spiritueux-en-epicerie-des-2027-MCFTKW6XERCPHM7URLD2VHEZN4/",
+     "entities": [
+      "saq"
+     ]
+    },
+    {
+     "headline": "Élargissement de la 55: l’appel d’offres enfin lancé",
+     "url": "https://www.lenouvelliste.ca/actualites/actualites-locales/2026/12/23/elargissement-de-la-55-lappel-doffres-enfin-lance-AQTAB4F3C5AALAWHP2L266DVX4/",
+     "entities": [
+      "mtmd",
+      "saaq"
+     ]
+    },
+    {
+     "headline": "7 M$ de plus pour le maintien du rail gaspésien",
+     "url": "https://ici.radio-canada.ca/article/info/2309332/rail-gaspesie-gaspe-new-carlisle-eric-dube",
+     "entities": [
+      "mtmd",
+      "scf-gaspesie"
+     ]
+    },
+    {
+     "headline": "Hôtel de ville de Westmount | Des ménorahs brillent encore malgré ce qu’en dit Québec",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/hotel-de-ville-de-westmount/des-menorahs-brillent-encore-malgre-ce-qu-en-dit-quebec.php",
+     "entities": [
+      "marie-claude-sarrazin",
+      "ville-montreal-ouest",
+      "westmount"
+     ]
+    },
+    {
+     "headline": "Établissement de détention de Sorel-Tracy | Des agents correctionnels « au bout du rouleau »",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/etablissement-de-detention-de-sorel-tracy/des-agents-correctionnels-au-bout-du-rouleau.php",
+     "entities": [
+      "msi",
+      "msi-sorel-tracy",
+      "sapscq",
+      "tat"
+     ]
+    },
+    {
+     "headline": "Voyage en France | Paul St-Pierre Plamondon rencontrera Emmanuel Macron en janvier",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-22/voyage-en-france/paul-st-pierre-plamondon-rencontrera-emmanuel-macron-en-janvier.php",
+     "entities": [
+      "macron",
+      "pspp"
+     ]
+    },
+    {
+     "headline": "Négociations pour le renouvellement des ententes collectives des ressources intermédiaires et de type familial - Québec annonce une entente de principe avec l'ARIHQ qui vise les ressources intermédiaires d'hébergement",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/negociations-pour-le-renouvellement-des-ententes-collectives-des-ressources-intermediaires-et-de-type-familial-quebec-annonce-une-entente-de-principe-avec-larihq-qui-vise-les-ressources-intermediaires-dhebergement-73647",
+     "entities": [
+      "alain-therrien",
+      "arihq",
+      "conseil-tresor",
+      "marie-karlynn-laflamme"
+     ]
+    },
+    {
+     "headline": "Mine de Nemaska Lithium | Une fortune en argent public dort sous la neige",
+     "url": "https://www.lapresse.ca/affaires/2026-12-24/mine-de-nemaska-lithium/une-fortune-en-argent-public-dort-sous-la-neige.php",
+     "entities": [
+      "investissement-quebec",
+      "nemaska-lithium",
+      "rio-tinto"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -6684,7 +6765,7 @@
     "PSPP",
     "St-Pierre Plamondon"
    ],
-   "mentions": 132,
+   "mentions": 133,
    "stories": [
     {
      "date": "2026-10-21",
@@ -7345,6 +7426,11 @@
      "date": "2026-12-22",
      "headline": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
      "url": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Voyage en France | Paul St-Pierre Plamondon rencontrera Emmanuel Macron en janvier",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-22/voyage-en-france/paul-st-pierre-plamondon-rencontrera-emmanuel-macron-en-janvier.php"
     }
    ]
   },
@@ -9584,6 +9670,147 @@
    ]
   },
   {
+   "id": "conseil-tresor",
+   "name": "Conseil du trésor",
+   "type": "organization",
+   "aliases": [
+    "Treasury Board"
+   ],
+   "mentions": 26,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Nominations du Conseil des ministres",
+     "url": "https://www.newswire.ca/fr/news-releases/nominations-du-conseil-des-ministres-883250338.html"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Stade olympique – Travaux d’urgence en raison d’infiltrations",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-26/stade-olympique/travaux-d-urgence-en-raison-d-infiltrations.php"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
+     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
+     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-11-13",
+     "headline": "Le PQ accorde une majoration de salaire à cinq hauts fonctionnaires",
+     "url": "https://www.ledevoir.com/politique/quebec/1024649/pq-accorde-cinq-hauts-fonctionnaires-salaire-plus-important-maximum-prevu"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
+     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
+     "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La consultation sur la performance de l’État lance ses travaux sur le thème de l’alcool",
+     "url": "https://www.ledevoir.com/politique/quebec/1028795/consultation-performance-etat-lance-travaux-theme-alcool"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
+     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "50 % de hausse de salaire en 8 ans pour la négociatrice en chef du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2304208/hausse-salaire-negociatrice-chef-quebec"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
+     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
+     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
+     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Fonction publique québécoise – Retraite anticipée pour des cadres à partir de juin",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-17/fonction-publique-quebecoise/retraite-anticipee-pour-des-cadres-a-partir-de-juin.php"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
+     "url": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Négociations pour le renouvellement des ententes collectives des ressources intermédiaires et de type familial - Québec annonce une entente de principe avec l'ARIHQ qui vise les ressources intermédiaires d'hébergement",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/negociations-pour-le-renouvellement-des-ententes-collectives-des-ressources-intermediaires-et-de-type-familial-quebec-annonce-une-entente-de-principe-avec-larihq-qui-vise-les-ressources-intermediaires-dhebergement-73647"
+    }
+   ]
+  },
+  {
    "id": "plq",
    "name": "Parti libéral du Québec",
    "type": "organization",
@@ -9727,23 +9954,33 @@
    ]
   },
   {
-   "id": "conseil-tresor",
-   "name": "Conseil du trésor",
-   "type": "organization",
+   "id": "alain-therrien",
+   "name": "Alain Therrien",
+   "type": "person",
    "aliases": [
-    "Treasury Board"
+    "Therrien"
    ],
    "mentions": 25,
    "stories": [
     {
-     "date": "2026-10-22",
-     "headline": "Nominations du Conseil des ministres",
-     "url": "https://www.newswire.ca/fr/news-releases/nominations-du-conseil-des-ministres-883250338.html"
+     "date": "2026-10-21",
+     "headline": "Conseil des ministres : de l’expérience aux postes clés",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
     },
     {
-     "date": "2026-10-27",
-     "headline": "Stade olympique – Travaux d’urgence en raison d’infiltrations",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-26/stade-olympique/travaux-d-urgence-en-raison-d-infiltrations.php"
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
+     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
     },
     {
      "date": "2026-10-28",
@@ -9786,44 +10023,44 @@
      "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
     },
     {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    },
-    {
-     "date": "2026-11-13",
-     "headline": "Le PQ accorde une majoration de salaire à cinq hauts fonctionnaires",
-     "url": "https://www.ledevoir.com/politique/quebec/1024649/pq-accorde-cinq-hauts-fonctionnaires-salaire-plus-important-maximum-prevu"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "La CAQ a caché l’explosion des coûts de trois futurs traversiers",
-     "url": "https://www.journaldequebec.com/2026/11/20/la-caq-a-cache-lexplosion-des-couts-de-trois-futurs-traversiers"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Deux factures d’agrandissement d’hôpitaux augmentées discrètement pendant l’été",
-     "url": "https://ici.radio-canada.ca/article/info/2300455/depassement-couts-hotel-dieu-levis-iucpq"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La consultation sur la performance de l’État lance ses travaux sur le thème de l’alcool",
-     "url": "https://www.ledevoir.com/politique/quebec/1028795/consultation-performance-etat-lance-travaux-theme-alcool"
+     "date": "2026-11-16",
+     "headline": "Toujours plus de bureaux ouverts dans la fonction publique, en dépit des enjeux de bruit",
+     "url": "https://ici.radio-canada.ca/article/info/2300380/bureaux-aire-ouverte-edifice-marie-guyart"
     },
     {
      "date": "2026-12-04",
-     "headline": "Plus de 2 G$ à venir : le fiasco informatique SAGIR revient hanter le gouvernement",
-     "url": "https://www.tvanouvelles.ca/2026/12/04/plus-de-2-g-a-venir--le-fiasco-informatique-sagir-revient-hanter-le-gouvernement"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "50 % de hausse de salaire en 8 ans pour la négociatrice en chef du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2304208/hausse-salaire-negociatrice-chef-quebec"
+     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
+     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
     },
     {
      "date": "2026-12-05",
-     "headline": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
-     "url": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec"
+     "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
+     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
+     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Des bonis en hausse de 11 % à la SAQ",
+     "url": "https://www.tvanouvelles.ca/2026/12/08/des-bonis-en-hausse-de-11--a-la-saq"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
+     "url": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
     },
     {
      "date": "2026-12-12",
@@ -9831,24 +10068,9 @@
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
     },
     {
-     "date": "2026-12-12",
-     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
-     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
-    },
-    {
      "date": "2026-12-14",
      "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
      "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
-     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
-    },
-    {
-     "date": "2026-12-16",
-     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
-     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
     },
     {
      "date": "2026-12-17",
@@ -9856,9 +10078,14 @@
      "url": "https://www.lapresse.ca/actualites/politique/2026-12-17/fonction-publique-quebecoise/retraite-anticipee-pour-des-cadres-a-partir-de-juin.php"
     },
     {
-     "date": "2026-12-23",
-     "headline": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
-     "url": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte"
+     "date": "2026-12-19",
+     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
+     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Négociations pour le renouvellement des ententes collectives des ressources intermédiaires et de type familial - Québec annonce une entente de principe avec l'ARIHQ qui vise les ressources intermédiaires d'hébergement",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/negociations-pour-le-renouvellement-des-ententes-collectives-des-ressources-intermediaires-et-de-type-familial-quebec-annonce-une-entente-de-principe-avec-larihq-qui-vise-les-ressources-intermediaires-dhebergement-73647"
     }
    ]
   },
@@ -10133,137 +10360,6 @@
    ]
   },
   {
-   "id": "alain-therrien",
-   "name": "Alain Therrien",
-   "type": "person",
-   "aliases": [
-    "Therrien"
-   ],
-   "mentions": 24,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Conseil des ministres : de l’expérience aux postes clés",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
-    },
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
-     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
-     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
-     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Toujours plus de bureaux ouverts dans la fonction publique, en dépit des enjeux de bruit",
-     "url": "https://ici.radio-canada.ca/article/info/2300380/bureaux-aire-ouverte-edifice-marie-guyart"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
-     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Exemplarité de l’État – Il y aura une « phase II » à la loi sur le gel des salaires des élus",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/exemplarite-de-l-etat/il-y-aura-une-phase-ii-a-la-loi-sur-le-gel-des-salaires-des-elus.php"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Facture de 20 000 $: le PCQ veut que Nathalie Roy rembourse sa mission effectuée à Monaco",
-     "url": "https://www.noovo.info/fils-de-presse/article/facture-de-20-000-le-pcq-veut-que-nathalie-roy-rembourse-sa-mission-effectuee-a-monaco/"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Duhaime réclame des amendements au projet de la loi sur le salaire des élus",
-     "url": "https://www.ledevoir.com/politique/quebec/1030565/duhaime-reclame-amendements-projet-loi-salaire-elus"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Des bonis en hausse de 11 % à la SAQ",
-     "url": "https://www.tvanouvelles.ca/2026/12/08/des-bonis-en-hausse-de-11--a-la-saq"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
-     "url": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Fonction publique québécoise – Retraite anticipée pour des cadres à partir de juin",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-17/fonction-publique-quebecoise/retraite-anticipee-pour-des-cadres-a-partir-de-juin.php"
-    },
-    {
-     "date": "2026-12-19",
-     "headline": "Le DGEQ ouvre une enquête concernant Anne Nguyen",
-     "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
-    }
-   ]
-  },
-  {
    "id": "cour-superieure",
    "name": "Cour supérieure du Québec",
    "type": "organization",
@@ -10531,7 +10627,7 @@
    "aliases": [
     "Laflamme"
    ],
-   "mentions": 21,
+   "mentions": 22,
    "stories": [
     {
      "date": "2026-10-21",
@@ -10637,6 +10733,129 @@
      "date": "2026-12-23",
      "headline": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
      "url": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Négociations pour le renouvellement des ententes collectives des ressources intermédiaires et de type familial - Québec annonce une entente de principe avec l'ARIHQ qui vise les ressources intermédiaires d'hébergement",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/negociations-pour-le-renouvellement-des-ententes-collectives-des-ressources-intermediaires-et-de-type-familial-quebec-annonce-une-entente-de-principe-avec-larihq-qui-vise-les-ressources-intermediaires-dhebergement-73647"
+    }
+   ]
+  },
+  {
+   "id": "mtmd",
+   "name": "Ministère des Transports et de la Mobilité durable",
+   "type": "organization",
+   "aliases": [
+    "MTMD",
+    "MTQ",
+    "ministère des Transports"
+   ],
+   "mentions": 21,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Rapport accablant: PSPP devrait abandonner deux promesses de grands projets routiers pour financer le réseau qui se dégrade",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/rapport-accablant-pspp-devrait-abandonner-deux-promesses-de-grands-projets-routiers-pour-financer-le-reseau-qui-se-degrade"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Pont Mercier et pont de l’Île-d’Orléans : ce que « fin de vie utile » veut dire",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294443/duree-vie-infrastructure-pont-genie"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Des projets d’infrastructures attendront s’ils ne sont pas essentiels, prévient le premier ministre St-Pierre Plamondon",
+     "url": "https://www.journaldemontreal.com/2026/10/23/des-projets-dinfrastructures-attendront-sils-ne-sont-pas-essentiels-previent-le-premier-ministre-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "De la lumière au bout du tunnel Louis-H.-La Fontaine? Quatre voies bientôt ouvertes à la circulation",
+     "url": "https://www.tvanouvelles.ca/2026/11/08/de-la-lumiere-au-bout-du-tunnel-louis-h-la-fontaine-quatre-voies-bientot-ouvertes-a-la-circulation"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Exaspérée d’attendre l’A-20, Saint-Simon réclame une voie de contournement",
+     "url": "https://ici.radio-canada.ca/article/info/2300181/route-132-st-simon-autoroute-20-voie-contournement"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
+     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "[CARTE INTERACTIVE] Voici 63 chantiers routiers partout au Québec reportés d'un an en raison de la grève des ingénieurs de l'été dernier",
+     "url": "https://www.tvanouvelles.ca/2026/11/23/report-a-lan-prochain-de-63-chantiers-routiers-en-raison-de-la-greve-des-ingenieurs"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Tunnel Louis-Hippolyte-La Fontaine – Deux voies par direction seront ouvertes à partir du 14 décembre",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-23/tunnel-louis-hippolyte-la-fontaine/deux-voies-par-direction-seront-ouvertes-a-partir-du-14-decembre.php"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Un nouvel appel d’offres lancé pour le prolongement de l’autoroute 70 vers La Baie",
+     "url": "https://ici.radio-canada.ca/article/info/2302232/lien-routier-chemin-saguenay"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Tunnel L.-H.-La Fontaine : après 18 mois, le tube vers Montréal rouvre lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303836/tunnel-fontaine-tube-direction-montreal-rouvert-lundi"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "«On pousse fort un peu»: le coût d’un passage piéton fait réagir à Stoneham",
+     "url": "https://www.noovo.info/regions/region-de-quebec/article/on-pousse-fort-un-peu-le-cout-dun-passage-pieton-fait-reagir-a-stoneham/"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Le Fonds vert a versé 10 millions $ à des coquilles vides pour des camions électriques... qui ne roulent pas",
+     "url": "https://www.journaldequebec.com/2026/12/09/le-fonds-vert-a-verse-10-millions--a-des-coquilles-vides-pour-des-camions-electriques-immobilises"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Travaux de la côte du Cran : les élus exigent un échéancier clair du gouvernement",
+     "url": "https://ici.radio-canada.ca/article/info/2306071/route-accident-mortel-ministere-transports-saint-prime-roberval"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Une déformation sur la chaussée force l’interdiction des autobus sur le pont de Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306242/pont-quebec-chaussee-autobus"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
+     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Un avion-hôpital cloué au sol depuis le 12 décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2309173/avion-hopital-sante-abitibi-rouyn"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Élargissement de la 55: l’appel d’offres enfin lancé",
+     "url": "https://www.lenouvelliste.ca/actualites/actualites-locales/2026/12/23/elargissement-de-la-55-lappel-doffres-enfin-lance-AQTAB4F3C5AALAWHP2L266DVX4/"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "7 M$ de plus pour le maintien du rail gaspésien",
+     "url": "https://ici.radio-canada.ca/article/info/2309332/rail-gaspesie-gaspe-new-carlisle-eric-dube"
     }
    ]
   },
@@ -10752,114 +10971,6 @@
    ]
   },
   {
-   "id": "mtmd",
-   "name": "Ministère des Transports et de la Mobilité durable",
-   "type": "organization",
-   "aliases": [
-    "MTMD",
-    "MTQ",
-    "ministère des Transports"
-   ],
-   "mentions": 19,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Rapport accablant: PSPP devrait abandonner deux promesses de grands projets routiers pour financer le réseau qui se dégrade",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/rapport-accablant-pspp-devrait-abandonner-deux-promesses-de-grands-projets-routiers-pour-financer-le-reseau-qui-se-degrade"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Pont Mercier et pont de l’Île-d’Orléans : ce que « fin de vie utile » veut dire",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294443/duree-vie-infrastructure-pont-genie"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Des projets d’infrastructures attendront s’ils ne sont pas essentiels, prévient le premier ministre St-Pierre Plamondon",
-     "url": "https://www.journaldemontreal.com/2026/10/23/des-projets-dinfrastructures-attendront-sils-ne-sont-pas-essentiels-previent-le-premier-ministre-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "De la lumière au bout du tunnel Louis-H.-La Fontaine? Quatre voies bientôt ouvertes à la circulation",
-     "url": "https://www.tvanouvelles.ca/2026/11/08/de-la-lumiere-au-bout-du-tunnel-louis-h-la-fontaine-quatre-voies-bientot-ouvertes-a-la-circulation"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Exaspérée d’attendre l’A-20, Saint-Simon réclame une voie de contournement",
-     "url": "https://ici.radio-canada.ca/article/info/2300181/route-132-st-simon-autoroute-20-voie-contournement"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
-     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "[CARTE INTERACTIVE] Voici 63 chantiers routiers partout au Québec reportés d'un an en raison de la grève des ingénieurs de l'été dernier",
-     "url": "https://www.tvanouvelles.ca/2026/11/23/report-a-lan-prochain-de-63-chantiers-routiers-en-raison-de-la-greve-des-ingenieurs"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Tunnel Louis-Hippolyte-La Fontaine – Deux voies par direction seront ouvertes à partir du 14 décembre",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-23/tunnel-louis-hippolyte-la-fontaine/deux-voies-par-direction-seront-ouvertes-a-partir-du-14-decembre.php"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Un nouvel appel d’offres lancé pour le prolongement de l’autoroute 70 vers La Baie",
-     "url": "https://ici.radio-canada.ca/article/info/2302232/lien-routier-chemin-saguenay"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "Tunnel L.-H.-La Fontaine : après 18 mois, le tube vers Montréal rouvre lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303836/tunnel-fontaine-tube-direction-montreal-rouvert-lundi"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "«On pousse fort un peu»: le coût d’un passage piéton fait réagir à Stoneham",
-     "url": "https://www.noovo.info/regions/region-de-quebec/article/on-pousse-fort-un-peu-le-cout-dun-passage-pieton-fait-reagir-a-stoneham/"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Le Fonds vert a versé 10 millions $ à des coquilles vides pour des camions électriques... qui ne roulent pas",
-     "url": "https://www.journaldequebec.com/2026/12/09/le-fonds-vert-a-verse-10-millions--a-des-coquilles-vides-pour-des-camions-electriques-immobilises"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Travaux de la côte du Cran : les élus exigent un échéancier clair du gouvernement",
-     "url": "https://ici.radio-canada.ca/article/info/2306071/route-accident-mortel-ministere-transports-saint-prime-roberval"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Une déformation sur la chaussée force l’interdiction des autobus sur le pont de Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306242/pont-quebec-chaussee-autobus"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
-     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
-    },
-    {
-     "date": "2026-12-23",
-     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
-     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
-    },
-    {
-     "date": "2026-12-23",
-     "headline": "Un avion-hôpital cloué au sol depuis le 12 décembre",
-     "url": "https://ici.radio-canada.ca/article/info/2309173/avion-hopital-sante-abitibi-rouyn"
-    }
-   ]
-  },
-  {
    "id": "charles-milliard",
    "name": "Charles Milliard",
    "type": "person",
@@ -10965,7 +11076,7 @@
    "aliases": [
     "IQ"
    ],
-   "mentions": 17,
+   "mentions": 18,
    "stories": [
     {
      "date": "2026-10-27",
@@ -11051,6 +11162,11 @@
      "date": "2026-12-17",
      "headline": "Investissement Québec – Le couperet se prépare à tomber",
      "url": "https://www.lapresse.ca/affaires/2026-12-17/investissement-quebec/le-couperet-se-prepare-a-tomber.php"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Mine de Nemaska Lithium | Une fortune en argent public dort sous la neige",
+     "url": "https://www.lapresse.ca/affaires/2026-12-24/mine-de-nemaska-lithium/une-fortune-en-argent-public-dort-sous-la-neige.php"
     }
    ]
   },
@@ -11322,6 +11438,92 @@
      "date": "2026-12-22",
      "headline": "Infrastructures municipales: qui paie après un bris d’aqueduc?",
      "url": "https://www.ledroit.com/actualites/le-fil-des-coops/2026/12/22/qui-paie-apres-un-bris-daqueduc-la-cour-supreme-pourrait-trancher-JMWB5CAYK5AA5DPY5F6EED6MI4/"
+    }
+   ]
+  },
+  {
+   "id": "saaq",
+   "name": "Société de l’assurance automobile du Québec",
+   "type": "organization",
+   "aliases": [
+    "SAAQ"
+   ],
+   "mentions": 15,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
+    },
+    {
+     "date": "2026-10-25",
+     "headline": "Maintenant armés, les contrôleurs routiers reprennent progressivement les patrouilles",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295065/controleurs-routiers-arme-routes-infraction"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Une ex-employée et deux complices accusés de vol de données de la SAAQ",
+     "url": "https://www.noovo.info/nouvelles/justice/article/une-ex-employee-et-deux-complices-accuses-de-vol-de-donnees-de-la-saaq/"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
+     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Fiasco SAAQclic: la firme d’une consultante exclue des contrats publics pour cinq ans",
+     "url": "https://www.tvanouvelles.ca/2026/11/17/fiasco-saaqclic--loulou--bannie-des-contrats-publics-pour-cinq-ans"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
+     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Un ex-employé de la SAAQ accusé d’avoir exfiltré des données confidentielles",
+     "url": "https://www.noovo.info/nouvelles/patrouille/article/un-ex-employe-de-la-saaq-accuse-davoir-exfiltre-des-donnees-confidentielles"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "À défaut de s’entendre avec la SAAQ, Waterloo ferme son point de service",
+     "url": "https://www.lavoixdelest.ca/actualites/actualites-locales/2026/12/16/a-defaut-de-sentendre-avec-la-saaq-waterloo-ferme-son-point-de-service-NLG55PZNY5H2BATHQYKUAZGNAM/"
+    },
+    {
+     "date": "2026-12-22",
+     "headline": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
+     "url": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "La SAAQ met en garde la population contre de fausses contraventions par texto",
+     "url": "https://www.lapresse.ca/actualites/2026-12-23/la-saaq-met-en-garde-la-population-contre-de-fausses-contraventions-par-texto.php"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Élargissement de la 55: l’appel d’offres enfin lancé",
+     "url": "https://www.lenouvelliste.ca/actualites/actualites-locales/2026/12/23/elargissement-de-la-55-lappel-doffres-enfin-lance-AQTAB4F3C5AALAWHP2L266DVX4/"
     }
    ]
   },
@@ -11657,82 +11859,6 @@
    ]
   },
   {
-   "id": "saaq",
-   "name": "Société de l’assurance automobile du Québec",
-   "type": "organization",
-   "aliases": [
-    "SAAQ"
-   ],
-   "mentions": 13,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
-    },
-    {
-     "date": "2026-10-25",
-     "headline": "Maintenant armés, les contrôleurs routiers reprennent progressivement les patrouilles",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295065/controleurs-routiers-arme-routes-infraction"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Une ex-employée et deux complices accusés de vol de données de la SAAQ",
-     "url": "https://www.noovo.info/nouvelles/justice/article/une-ex-employee-et-deux-complices-accuses-de-vol-de-donnees-de-la-saaq/"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
-     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Fiasco SAAQclic: la firme d’une consultante exclue des contrats publics pour cinq ans",
-     "url": "https://www.tvanouvelles.ca/2026/11/17/fiasco-saaqclic--loulou--bannie-des-contrats-publics-pour-cinq-ans"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
-     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
-     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Un ex-employé de la SAAQ accusé d’avoir exfiltré des données confidentielles",
-     "url": "https://www.noovo.info/nouvelles/patrouille/article/un-ex-employe-de-la-saaq-accuse-davoir-exfiltre-des-donnees-confidentielles"
-    },
-    {
-     "date": "2026-12-21",
-     "headline": "À défaut de s’entendre avec la SAAQ, Waterloo ferme son point de service",
-     "url": "https://www.lavoixdelest.ca/actualites/actualites-locales/2026/12/16/a-defaut-de-sentendre-avec-la-saaq-waterloo-ferme-son-point-de-service-NLG55PZNY5H2BATHQYKUAZGNAM/"
-    },
-    {
-     "date": "2026-12-22",
-     "headline": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
-     "url": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres"
-    },
-    {
-     "date": "2026-12-23",
-     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
-     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
-    }
-   ]
-  },
-  {
    "id": "stq",
    "name": "Société des traversiers du Québec",
    "type": "organization",
@@ -11880,6 +12006,77 @@
    ]
   },
   {
+   "id": "marie-claude-sarrazin",
+   "name": "Marie-Claude Sarrazin",
+   "type": "person",
+   "aliases": [
+    "Sarrazin"
+   ],
+   "mentions": 12,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Elle obtient 7 rôles au sein du Conseil des ministres : «J’aime les défis», dit Marie-Claude Sarrazin",
+     "url": "https://www.tvanouvelles.ca/2026/10/22/elle-obtient-7-roles-au-sein-du-conseil-des-ministres--jaime-les-defis-dit-marie-claude-sarrazin"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Paul St-Pierre Plamondon ne pourra pas prendre la parole au sommet Canada-UE",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296129/sommet-canada-ue-pspp-parti-quebecois"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
+     "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
+    },
+    {
+     "date": "2026-12-06",
+     "headline": "Québec crée une cellule de crise pour lutter contre les féminicides",
+     "url": "https://ici.radio-canada.ca/article/info/2305330/quebec-cellule-crise-feminicides"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Hôtel de ville de Westmount | Des ménorahs brillent encore malgré ce qu’en dit Québec",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/hotel-de-ville-de-westmount/des-menorahs-brillent-encore-malgre-ce-qu-en-dit-quebec.php"
+    }
+   ]
+  },
+  {
    "id": "melccfp",
    "name": "Ministère de l’Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs",
    "type": "organization",
@@ -11948,6 +12145,148 @@
      "date": "2026-12-19",
      "headline": "Le bilan des GES du Québec est plombé par des véhicules plus lourds et plus nombreux",
      "url": "https://ici.radio-canada.ca/article/info/2308418/ges-quebec-emissions-vehicule"
+    }
+   ]
+  },
+  {
+   "id": "nemaska-lithium",
+   "name": "Nemaska Lithium",
+   "type": "organization",
+   "aliases": [
+    "Nemaska"
+   ],
+   "mentions": 12,
+   "stories": [
+    {
+     "date": "2026-11-05",
+     "headline": "Nemaska Lithium, le plus gros projet de la filière batterie au Québec, est en danger",
+     "url": "https://www.journaldemontreal.com/2026/11/05/nemaska-lithium-le-plus-gros-projet-de-la-filiere-batterie-au-quebec-est-en-danger"
+    },
+    {
+     "date": "2026-11-07",
+     "headline": "« Nemaska Lithium, l'exemple d'un changement de cap en matière économique », déclare le premier ministre du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/nemaska-lithium-lexemple-dun-changement-de-cap-en-matiere-economique-declare-le-premier-ministre-du-quebec-72936"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Québec met fin au bar ouvert des prêts pardonnables",
+     "url": "https://www.journaldemontreal.com/2026/11/09/quebec-met-fin-au-bar-ouvert-des-prets-pardonnables"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Près d'une centaine de mises à pied chez Nemaska Lithium",
+     "url": "https://www.tvanouvelles.ca/2026/11/10/pres-dune-centaine-de-mises-a-pied-chez-nemaska-lithium"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Québec confirme le ralentissement du chantier de Nemaska Lithium",
+     "url": "https://ici.radio-canada.ca/article/info/2299594/ralentissement-chantier-nemaska-lithium-usine"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "La vente de feu est commencée chez Nemaska Lithium",
+     "url": "https://www.journaldequebec.com/2026/11/24/la-vente-de-feu-est-commencee-chez-nemaska-lithium"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Une autre usine stagne au parc industriel de Bécancour",
+     "url": "https://ici.radio-canada.ca/article/info/2303357/filiere-batterie-mirae-production-becancour"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Le licenciement des employés de Nemaska Lithium terminé",
+     "url": "https://ici.radio-canada.ca/article/info/2305101/licenciement-nemaska-lithium-becancour-construction"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Filière batterie : l'effet Trump et les coûts de construction pèsent lourd",
+     "url": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
+     "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Filière batterie québécoise – Rio Tinto se distancie de Nemaska Lithium",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Mine de Nemaska Lithium | Une fortune en argent public dort sous la neige",
+     "url": "https://www.lapresse.ca/affaires/2026-12-24/mine-de-nemaska-lithium/une-fortune-en-argent-public-dort-sous-la-neige.php"
+    }
+   ]
+  },
+  {
+   "id": "saq",
+   "name": "Société des alcools du Québec",
+   "type": "organization",
+   "aliases": [
+    "SAQ"
+   ],
+   "mentions": 12,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
+    },
+    {
+     "date": "2026-10-23",
+     "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
+     "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "La SAQ a avancé 10 M$ pour Consignaction",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/la-saq-a-avance-10-m-pour-consignaction"
+    },
+    {
+     "date": "2026-10-25",
+     "headline": "La SAQ annonce une vente exceptionnelle de vins américains en pleine guerre tarifaire",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/la-saq-annonce-une-vente-exceptionnelle-de-vins-americains-en-pleine-guerre-tarifaire"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "La pinte de lait, le nouveau défi de la consigne au Québec",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298756/lait-jus-contenant-consigne-quebec-environnement"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Plus de 1000 produits touchés par une hausse de prix à la SAQ",
+     "url": "https://www.journaldemontreal.com/2026/11/23/vous-payez-votre-bouteille-10-cents-de-plus-a-la-saq-a-cause-du-diesel"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Deuxième trimestre – La SAQ affiche des résultats financiers en baisse",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-03/deuxieme-trimestre/la-saq-affiche-des-resultats-financiers-en-baisse.php"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
+     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Des bonis en hausse de 11 % à la SAQ",
+     "url": "https://www.tvanouvelles.ca/2026/12/08/des-bonis-en-hausse-de-11--a-la-saq"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Des prêts-à-boire à base de spiritueux en épicerie dès 2027",
+     "url": "https://www.lenouvelliste.ca/consommation/2026/12/23/des-prets-a-boire-a-base-de-spiritueux-en-epicerie-des-2027-MCFTKW6XERCPHM7URLD2VHEZN4/"
     }
    ]
   },
@@ -12084,89 +12423,21 @@
    ]
   },
   {
-   "id": "marie-claude-sarrazin",
-   "name": "Marie-Claude Sarrazin",
-   "type": "person",
-   "aliases": [
-    "Sarrazin"
-   ],
-   "mentions": 11,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Elle obtient 7 rôles au sein du Conseil des ministres : «J’aime les défis», dit Marie-Claude Sarrazin",
-     "url": "https://www.tvanouvelles.ca/2026/10/22/elle-obtient-7-roles-au-sein-du-conseil-des-ministres--jaime-les-defis-dit-marie-claude-sarrazin"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Paul St-Pierre Plamondon ne pourra pas prendre la parole au sommet Canada-UE",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296129/sommet-canada-ue-pspp-parti-quebecois"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Le PQ met au défi ses adversaires de siéger sans prêter serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2302985/serment-roi-rentree-parlementaire-quebec"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
-     "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Québec crée une cellule de crise pour lutter contre les féminicides",
-     "url": "https://ici.radio-canada.ca/article/info/2305330/quebec-cellule-crise-feminicides"
-    },
-    {
-     "date": "2026-12-16",
-     "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
-     "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
-    },
-    {
-     "date": "2026-12-23",
-     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
-     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
-    }
-   ]
-  },
-  {
-   "id": "nemaska-lithium",
-   "name": "Nemaska Lithium",
+   "id": "rio-tinto",
+   "name": "Rio Tinto",
    "type": "organization",
-   "aliases": [
-    "Nemaska"
-   ],
+   "aliases": [],
    "mentions": 11,
    "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Ottawa prête 193 millions à deux géants de l’aluminium",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-24/ottawa-prete-193-millions-a-deux-geants-de-l-aluminium.php"
+    },
     {
      "date": "2026-11-05",
      "headline": "Nemaska Lithium, le plus gros projet de la filière batterie au Québec, est en danger",
      "url": "https://www.journaldemontreal.com/2026/11/05/nemaska-lithium-le-plus-gros-projet-de-la-filiere-batterie-au-quebec-est-en-danger"
-    },
-    {
-     "date": "2026-11-07",
-     "headline": "« Nemaska Lithium, l'exemple d'un changement de cap en matière économique », déclare le premier ministre du Québec",
-     "url": "https://www.quebec.ca/nouvelles/actualites/details/nemaska-lithium-lexemple-dun-changement-de-cap-en-matiere-economique-declare-le-premier-ministre-du-quebec-72936"
     },
     {
      "date": "2026-11-09",
@@ -12189,11 +12460,6 @@
      "url": "https://www.journaldequebec.com/2026/11/24/la-vente-de-feu-est-commencee-chez-nemaska-lithium"
     },
     {
-     "date": "2026-11-27",
-     "headline": "Une autre usine stagne au parc industriel de Bécancour",
-     "url": "https://ici.radio-canada.ca/article/info/2303357/filiere-batterie-mirae-production-becancour"
-    },
-    {
      "date": "2026-12-05",
      "headline": "Le licenciement des employés de Nemaska Lithium terminé",
      "url": "https://ici.radio-canada.ca/article/info/2305101/licenciement-nemaska-lithium-becancour-construction"
@@ -12212,72 +12478,11 @@
      "date": "2026-12-17",
      "headline": "Filière batterie québécoise – Rio Tinto se distancie de Nemaska Lithium",
      "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php"
-    }
-   ]
-  },
-  {
-   "id": "saq",
-   "name": "Société des alcools du Québec",
-   "type": "organization",
-   "aliases": [
-    "SAQ"
-   ],
-   "mentions": 11,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
     },
     {
-     "date": "2026-10-23",
-     "headline": "Vente d’alcool aux mineurs: le contrôle ferait défaut dans les Zones SAQ",
-     "url": "https://www.journaldemontreal.com/2026/10/22/vente-dalcool-aux-mineurs-le-controle-fait-defaut-dans-les-zones-saq"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "La SAQ a avancé 10 M$ pour Consignaction",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/la-saq-a-avance-10-m-pour-consignaction"
-    },
-    {
-     "date": "2026-10-25",
-     "headline": "La SAQ annonce une vente exceptionnelle de vins américains en pleine guerre tarifaire",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/la-saq-annonce-une-vente-exceptionnelle-de-vins-americains-en-pleine-guerre-tarifaire"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "La pinte de lait, le nouveau défi de la consigne au Québec",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298756/lait-jus-contenant-consigne-quebec-environnement"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Plus de 1000 produits touchés par une hausse de prix à la SAQ",
-     "url": "https://www.journaldemontreal.com/2026/11/23/vous-payez-votre-bouteille-10-cents-de-plus-a-la-saq-a-cause-du-diesel"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Deuxième trimestre – La SAQ affiche des résultats financiers en baisse",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-03/deuxieme-trimestre/la-saq-affiche-des-resultats-financiers-en-baisse.php"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
-     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Des bonis en hausse de 11 % à la SAQ",
-     "url": "https://www.tvanouvelles.ca/2026/12/08/des-bonis-en-hausse-de-11--a-la-saq"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    },
-    {
-     "date": "2026-12-20",
-     "headline": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
-     "url": "https://www.ledevoir.com/economie/consommation/1033661/quand-uber-eats-livre-alcool-ados"
+     "date": "2026-12-24",
+     "headline": "Mine de Nemaska Lithium | Une fortune en argent public dort sous la neige",
+     "url": "https://www.lapresse.ca/affaires/2026-12-24/mine-de-nemaska-lithium/une-fortune-en-argent-public-dort-sous-la-neige.php"
     }
    ]
   },
@@ -12650,65 +12855,6 @@
    ]
   },
   {
-   "id": "rio-tinto",
-   "name": "Rio Tinto",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 10,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Ottawa prête 193 millions à deux géants de l’aluminium",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-24/ottawa-prete-193-millions-a-deux-geants-de-l-aluminium.php"
-    },
-    {
-     "date": "2026-11-05",
-     "headline": "Nemaska Lithium, le plus gros projet de la filière batterie au Québec, est en danger",
-     "url": "https://www.journaldemontreal.com/2026/11/05/nemaska-lithium-le-plus-gros-projet-de-la-filiere-batterie-au-quebec-est-en-danger"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Québec met fin au bar ouvert des prêts pardonnables",
-     "url": "https://www.journaldemontreal.com/2026/11/09/quebec-met-fin-au-bar-ouvert-des-prets-pardonnables"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Près d'une centaine de mises à pied chez Nemaska Lithium",
-     "url": "https://www.tvanouvelles.ca/2026/11/10/pres-dune-centaine-de-mises-a-pied-chez-nemaska-lithium"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Québec confirme le ralentissement du chantier de Nemaska Lithium",
-     "url": "https://ici.radio-canada.ca/article/info/2299594/ralentissement-chantier-nemaska-lithium-usine"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "La vente de feu est commencée chez Nemaska Lithium",
-     "url": "https://www.journaldequebec.com/2026/11/24/la-vente-de-feu-est-commencee-chez-nemaska-lithium"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Le licenciement des employés de Nemaska Lithium terminé",
-     "url": "https://ici.radio-canada.ca/article/info/2305101/licenciement-nemaska-lithium-becancour-construction"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Filière batterie : l'effet Trump et les coûts de construction pèsent lourd",
-     "url": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
-     "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Filière batterie québécoise – Rio Tinto se distancie de Nemaska Lithium",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php"
-    }
-   ]
-  },
-  {
    "id": "ruba-ghazal",
    "name": "Ruba Ghazal",
    "type": "person",
@@ -13057,6 +13203,60 @@
      "date": "2026-12-10",
      "headline": "Quebec minister rejects calls for public inquiry into Montreal police racism allegations",
      "url": "https://globalnews.ca/news/12186700/quebec-minister-rejects-public-inquiry-montreal-police-racism/"
+    }
+   ]
+  },
+  {
+   "id": "msi",
+   "name": "Ministère de la Sécurité intérieure",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 9,
+   "stories": [
+    {
+     "date": "2026-10-25",
+     "headline": "3 mois après le glissement de terrain, L’Ascension attend encore de remplir son gouffre",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295592/lascension-gouffre-trou-glissement-terrain"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
+     "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
+     "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Près de mille livraisons par drone dans les prisons en cinq ans",
+     "url": "https://ici.radio-canada.ca/article/info/2301126/incendie-prison-trois-rivieres-drone"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "Constables spéciaux comme gardes du corps – La police n’assurera plus la protection rapprochée de Paul St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/constables-speciaux-comme-gardes-du-corps/la-police-n-assurera-plus-la-protection-rapprochee-de-paul-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Québec rénovera sa principale prison pour femmes plutôt que d’en construire une nouvelle",
+     "url": "https://ici.radio-canada.ca/article/info/2304705/prison-leclerc-femmes-renovations"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Établissement de détention de Sorel-Tracy | Des agents correctionnels « au bout du rouleau »",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/etablissement-de-detention-de-sorel-tracy/des-agents-correctionnels-au-bout-du-rouleau.php"
     }
    ]
   },
@@ -13421,55 +13621,6 @@
    ]
   },
   {
-   "id": "msi",
-   "name": "Ministère de la Sécurité intérieure",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 8,
-   "stories": [
-    {
-     "date": "2026-10-25",
-     "headline": "3 mois après le glissement de terrain, L’Ascension attend encore de remplir son gouffre",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295592/lascension-gouffre-trou-glissement-terrain"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
-     "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Un traversier à louer au Canada pour L’Isle-aux-Coudres?",
-     "url": "https://ici.radio-canada.ca/article/info/2299697/probleme-traversiers-isle-aux-coudres-comtois"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Près de mille livraisons par drone dans les prisons en cinq ans",
-     "url": "https://ici.radio-canada.ca/article/info/2301126/incendie-prison-trois-rivieres-drone"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "Constables spéciaux comme gardes du corps – La police n’assurera plus la protection rapprochée de Paul St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/constables-speciaux-comme-gardes-du-corps/la-police-n-assurera-plus-la-protection-rapprochee-de-paul-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Québec rénovera sa principale prison pour femmes plutôt que d’en construire une nouvelle",
-     "url": "https://ici.radio-canada.ca/article/info/2304705/prison-leclerc-femmes-renovations"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
-     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
-    }
-   ]
-  },
-  {
    "id": "stm",
    "name": "Société de transport de Montréal",
    "type": "organization",
@@ -13620,6 +13771,55 @@
      "date": "2026-12-08",
      "headline": "St-Pierre Plamondon se montre rassurant sur l'entente de Churchill Falls",
      "url": "https://www.noovo.info/nouvelles/politique/article/st-pierre-plamondon-se-montre-rassurant-sur-lentente-de-churchill-falls/"
+    }
+   ]
+  },
+  {
+   "id": "tat",
+   "name": "Tribunal administratif du travail",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Hydro-Québec: les employés de métier en grève des heures supplémentaires",
+     "url": "https://www.latribune.ca/affaires/2026/10/22/hydro-quebec-les-employes-de-metier-en-greve-des-heures-supplementaires-6ZAFNOLDZBDHJIERLQ5OBKXFIQ/"
+    },
+    {
+     "date": "2026-10-25",
+     "headline": "Maintenant armés, les contrôleurs routiers reprennent progressivement les patrouilles",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295065/controleurs-routiers-arme-routes-infraction"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Un couple qui attend après Hydro pourrait passer l’hiver sans électricité dans leur maison neuve",
+     "url": "https://www.journaldequebec.com/2026/10/28/un-couple-qui-attend-apres-hydro-pourrait-passer-lhiver-sans-electricite-dans-leur-maison-neuve"
+    },
+    {
+     "date": "2026-10-30",
+     "headline": "Services essentiels: Hydro-Québec devra libérer des salariés désignés par le syndicat",
+     "url": "https://lactualite.com/actualites/services-essentiels-hydro-quebec-devra-liberer-des-salaries-designes-par-le-syndicat/"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Droit de grève limité – St-Pierre Plamondon remet en question une loi caquiste",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-17/droit-de-greve-limite/st-pierre-plamondon-remet-en-question-une-loi-caquiste.php"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Établissement de détention de Sorel-Tracy | Des agents correctionnels « au bout du rouleau »",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/etablissement-de-detention-de-sorel-tracy/des-agents-correctionnels-au-bout-du-rouleau.php"
     }
    ]
   },
@@ -13992,50 +14192,6 @@
      "date": "2026-12-02",
      "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
      "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
-    }
-   ]
-  },
-  {
-   "id": "tat",
-   "name": "Tribunal administratif du travail",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 7,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Hydro-Québec: les employés de métier en grève des heures supplémentaires",
-     "url": "https://www.latribune.ca/affaires/2026/10/22/hydro-quebec-les-employes-de-metier-en-greve-des-heures-supplementaires-6ZAFNOLDZBDHJIERLQ5OBKXFIQ/"
-    },
-    {
-     "date": "2026-10-25",
-     "headline": "Maintenant armés, les contrôleurs routiers reprennent progressivement les patrouilles",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295065/controleurs-routiers-arme-routes-infraction"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Un couple qui attend après Hydro pourrait passer l’hiver sans électricité dans leur maison neuve",
-     "url": "https://www.journaldequebec.com/2026/10/28/un-couple-qui-attend-apres-hydro-pourrait-passer-lhiver-sans-electricite-dans-leur-maison-neuve"
-    },
-    {
-     "date": "2026-10-30",
-     "headline": "Services essentiels: Hydro-Québec devra libérer des salariés désignés par le syndicat",
-     "url": "https://lactualite.com/actualites/services-essentiels-hydro-quebec-devra-liberer-des-salaries-designes-par-le-syndicat/"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Droit de grève limité – St-Pierre Plamondon remet en question une loi caquiste",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-17/droit-de-greve-limite/st-pierre-plamondon-remet-en-question-une-loi-caquiste.php"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
-    },
-    {
-     "date": "2026-12-19",
-     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
-     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
     }
    ]
   },
@@ -19360,6 +19516,27 @@
    ]
   },
   {
+   "id": "ville-montreal-ouest",
+   "name": "Montréal-Ouest",
+   "type": "organization",
+   "aliases": [
+    "Montreal West"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Hôtel de ville de Westmount | Des ménorahs brillent encore malgré ce qu’en dit Québec",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/hotel-de-ville-de-westmount/des-menorahs-brillent-encore-malgre-ce-qu-en-dit-quebec.php"
+    }
+   ]
+  },
+  {
    "id": "nicolas-paradis",
    "name": "Nicolas Paradis",
    "type": "person",
@@ -19688,6 +19865,27 @@
    ]
   },
   {
+   "id": "scf-gaspesie",
+   "name": "Société du chemin de fer de la Gaspésie",
+   "type": "organization",
+   "aliases": [
+    "Société de chemin de fer de la Gaspésie"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-20",
+     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
+     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "7 M$ de plus pour le maintien du rail gaspésien",
+     "url": "https://ici.radio-canada.ca/article/info/2309332/rail-gaspesie-gaspe-new-carlisle-eric-dube"
+    }
+   ]
+  },
+  {
    "id": "recyc-quebec",
    "name": "Société québécoise de récupération et de recyclage",
    "type": "organization",
@@ -19787,6 +19985,27 @@
      "date": "2026-11-03",
      "headline": "Départs hâtifs et primes de départ: coup de balai dans la haute fonction publique",
      "url": "https://www.journaldequebec.com/2026/11/03/departs-hatifs-et-primes-de-depart-coup-de-balai-dans-la-haute-fonction-publique"
+    }
+   ]
+  },
+  {
+   "id": "sapscq",
+   "name": "Syndicat des agents de la paix en services correctionnels du Québec",
+   "type": "organization",
+   "aliases": [
+    "SAPSCQ"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-10-27",
+     "headline": "Établissement de détention de Montréal – Une livraison par drone mène à un soulèvement",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-27/etablissement-de-detention-de-montreal/une-livraison-par-drone-mene-a-un-soulevement.php"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Établissement de détention de Sorel-Tracy | Des agents correctionnels « au bout du rouleau »",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/etablissement-de-detention-de-sorel-tracy/des-agents-correctionnels-au-bout-du-rouleau.php"
     }
    ]
   },
@@ -20665,6 +20884,22 @@
      "date": "2026-12-22",
      "headline": "Centres de données: les distributeurs municipaux s’opposent aux hausses «par principe»",
      "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/21/centres-de-donnees-les-distributeurs-municipaux-sopposent-aux-hausses-par-principe-5C2JVSBLIRCGZDMFLS6B5PYCPA/"
+    }
+   ]
+  },
+  {
+   "id": "arihq",
+   "name": "Association des ressources intermédiaires d’hébergement du Québec",
+   "type": "organization",
+   "aliases": [
+    "ARIHQ"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Négociations pour le renouvellement des ententes collectives des ressources intermédiaires et de type familial - Québec annonce une entente de principe avec l'ARIHQ qui vise les ressources intermédiaires d'hébergement",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/negociations-pour-le-renouvellement-des-ententes-collectives-des-ressources-intermediaires-et-de-type-familial-quebec-annonce-une-entente-de-principe-avec-larihq-qui-vise-les-ressources-intermediaires-dhebergement-73647"
     }
    ]
   },
@@ -22273,6 +22508,22 @@
      "date": "2026-10-27",
      "headline": "Tours cellulaires : Bell Canada vend une participation de 2,45 G $ à La Caisse",
      "url": "https://ici.radio-canada.ca/nouvelle/2296173/tours-cellulaires-bell-caisse-quebec"
+    }
+   ]
+  },
+  {
+   "id": "macron",
+   "name": "Emmanuel Macron",
+   "type": "person",
+   "aliases": [
+    "Macron"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Voyage en France | Paul St-Pierre Plamondon rencontrera Emmanuel Macron en janvier",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-22/voyage-en-france/paul-st-pierre-plamondon-rencontrera-emmanuel-macron-en-janvier.php"
     }
    ]
   },
@@ -25367,22 +25618,6 @@
    ]
   },
   {
-   "id": "ville-montreal-ouest",
-   "name": "Montréal-Ouest",
-   "type": "organization",
-   "aliases": [
-    "Montreal West"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-23",
-     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
-     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
-    }
-   ]
-  },
-  {
    "id": "mmfim",
    "name": "Mouvement pour mettre fin à l’itinérance à Montréal",
    "type": "organization",
@@ -26900,22 +27135,6 @@
    ]
   },
   {
-   "id": "scf-gaspesie",
-   "name": "Société du chemin de fer de la Gaspésie",
-   "type": "organization",
-   "aliases": [
-    "Société de chemin de fer de la Gaspésie"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-20",
-     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
-     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
-    }
-   ]
-  },
-  {
    "id": "shq",
    "name": "Société d’habitation du Québec",
    "type": "organization",
@@ -27245,22 +27464,6 @@
      "date": "2026-12-20",
      "headline": "Amqui suspend la déconstruction de l’ancien hôtel de ville",
      "url": "https://ici.radio-canada.ca/article/info/2308597/amqui-deconstruction-hotel-ville-financement"
-    }
-   ]
-  },
-  {
-   "id": "sapscq",
-   "name": "Syndicat des agents de la paix en services correctionnels du Québec",
-   "type": "organization",
-   "aliases": [
-    "SAPSCQ"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-10-27",
-     "headline": "Établissement de détention de Montréal – Une livraison par drone mène à un soulèvement",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-27/etablissement-de-detention-de-montreal/une-livraison-par-drone-mene-a-un-soulevement.php"
     }
    ]
   },
@@ -27717,6 +27920,22 @@
    ]
   },
   {
+   "id": "westmount",
+   "name": "Ville de Westmount",
+   "type": "organization",
+   "aliases": [
+    "Westmount"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Hôtel de ville de Westmount | Des ménorahs brillent encore malgré ce qu’en dit Québec",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/hotel-de-ville-de-westmount/des-menorahs-brillent-encore-malgre-ce-qu-en-dit-quebec.php"
+    }
+   ]
+  },
+  {
    "id": "ville-amqui",
    "name": "Ville d’Amqui",
    "type": "organization",
@@ -28154,6 +28373,22 @@
      "date": "2026-10-27",
      "headline": "Établissement de détention de Montréal – Une livraison par drone mène à un soulèvement",
      "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-27/etablissement-de-detention-de-montreal/une-livraison-par-drone-mene-a-un-soulevement.php"
+    }
+   ]
+  },
+  {
+   "id": "msi-sorel-tracy",
+   "name": "Établissement de détention de Sorel-Tracy",
+   "type": "organization",
+   "aliases": [
+    "prison de Sorel-Tracy"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Établissement de détention de Sorel-Tracy | Des agents correctionnels « au bout du rouleau »",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/etablissement-de-detention-de-sorel-tracy/des-agents-correctionnels-au-bout-du-rouleau.php"
     }
    ]
   },
@@ -30183,6 +30418,73 @@
    ]
   },
   {
+   "source": "alain-therrien",
+   "target": "conseil-tresor",
+   "weight": 12,
+   "stories": [
+    {
+     "date": "2026-10-28",
+     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
+     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
+     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
+     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
+     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
+     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
+     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Fonction publique québécoise – Retraite anticipée pour des cadres à partir de juin",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-17/fonction-publique-quebecoise/retraite-anticipee-pour-des-cadres-a-partir-de-juin.php"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Négociations pour le renouvellement des ententes collectives des ressources intermédiaires et de type familial - Québec annonce une entente de principe avec l'ARIHQ qui vise les ressources intermédiaires d'hébergement",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/negociations-pour-le-renouvellement-des-ententes-collectives-des-ressources-intermediaires-et-de-type-familial-quebec-annonce-une-entente-de-principe-avec-larihq-qui-vise-les-ressources-intermediaires-dhebergement-73647"
+    }
+   ]
+  },
+  {
    "source": "catherine-gentilcore",
    "target": "pq",
    "weight": 12,
@@ -30380,68 +30682,6 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    }
-   ]
-  },
-  {
-   "source": "alain-therrien",
-   "target": "conseil-tresor",
-   "weight": 11,
-   "stories": [
-    {
-     "date": "2026-10-28",
-     "headline": "Réduction de la taille de l’État: Retraites anticipées et indemnités de départ pour des fonctionnaires",
-     "url": "https://www.journaldequebec.com/2026/10/28/reduction-de-la-taille-de-letat-retraites-anticipees-et-indemnites-de-depart-pour-des-fonctionnaires"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "QS demande l’annulation de la nomination de Jacinthe-Eve Arel",
-     "url": "https://lactualite.com/actualites/qs-demande-lannulation-de-la-nomination-de-jacinthe-eve-arel/"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Télétravail réduit pour les fonctionnaires: le PQ continuera d’imposer 3 jours par semaine au bureau",
-     "url": "https://www.journaldemontreal.com/2026/11/02/teletravail-reduit-pour-les-fonctionnaires-le-pq-continuera-dimposer-3-jours-par-semaine-au-bureau"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Fonctionnaires au bureau 3 jours par semaine: PSPP «empire la congestion routière», dénonce QS",
-     "url": "https://www.journaldemontreal.com/2026/11/02/fonctionnaires-3-jours-semaine-au-bureau-pspp-empire-la-congestion-routiere-denonce-qs"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Ministère de la Cybersécurité et du Numérique démantelé: le PQ «bafoue des principes», dit QS",
-     "url": "https://www.noovo.info/nouvelles/politique/article/ministere-de-la-cybersecurite-et-du-numerique-demantele-le-pq-bafoue-des-principes-dit-qs/"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "As AI data centres target Quebec’s grid, calls grow for greater industry oversight",
-     "url": "https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Fonction publique québécoise – Retraite anticipée pour des cadres à partir de juin",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-17/fonction-publique-quebecoise/retraite-anticipee-pour-des-cadres-a-partir-de-juin.php"
     }
    ]
   },
@@ -30917,6 +31157,63 @@
    ]
   },
   {
+   "source": "nemaska-lithium",
+   "target": "rio-tinto",
+   "weight": 10,
+   "stories": [
+    {
+     "date": "2026-11-05",
+     "headline": "Nemaska Lithium, le plus gros projet de la filière batterie au Québec, est en danger",
+     "url": "https://www.journaldemontreal.com/2026/11/05/nemaska-lithium-le-plus-gros-projet-de-la-filiere-batterie-au-quebec-est-en-danger"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Québec met fin au bar ouvert des prêts pardonnables",
+     "url": "https://www.journaldemontreal.com/2026/11/09/quebec-met-fin-au-bar-ouvert-des-prets-pardonnables"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Près d'une centaine de mises à pied chez Nemaska Lithium",
+     "url": "https://www.tvanouvelles.ca/2026/11/10/pres-dune-centaine-de-mises-a-pied-chez-nemaska-lithium"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Québec confirme le ralentissement du chantier de Nemaska Lithium",
+     "url": "https://ici.radio-canada.ca/article/info/2299594/ralentissement-chantier-nemaska-lithium-usine"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "La vente de feu est commencée chez Nemaska Lithium",
+     "url": "https://www.journaldequebec.com/2026/11/24/la-vente-de-feu-est-commencee-chez-nemaska-lithium"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Le licenciement des employés de Nemaska Lithium terminé",
+     "url": "https://ici.radio-canada.ca/article/info/2305101/licenciement-nemaska-lithium-becancour-construction"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Filière batterie : l'effet Trump et les coûts de construction pèsent lourd",
+     "url": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
+     "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Filière batterie québécoise – Rio Tinto se distancie de Nemaska Lithium",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Mine de Nemaska Lithium | Une fortune en argent public dort sous la neige",
+     "url": "https://www.lapresse.ca/affaires/2026-12-24/mine-de-nemaska-lithium/une-fortune-en-argent-public-dort-sous-la-neige.php"
+    }
+   ]
+  },
+  {
    "source": "assemblee-nationale",
    "target": "eric-duhaime",
    "weight": 9,
@@ -31173,58 +31470,6 @@
      "date": "2026-12-08",
      "headline": "St-Pierre Plamondon se montre rassurant sur l'entente de Churchill Falls",
      "url": "https://www.noovo.info/nouvelles/politique/article/st-pierre-plamondon-se-montre-rassurant-sur-lentente-de-churchill-falls/"
-    }
-   ]
-  },
-  {
-   "source": "nemaska-lithium",
-   "target": "rio-tinto",
-   "weight": 9,
-   "stories": [
-    {
-     "date": "2026-11-05",
-     "headline": "Nemaska Lithium, le plus gros projet de la filière batterie au Québec, est en danger",
-     "url": "https://www.journaldemontreal.com/2026/11/05/nemaska-lithium-le-plus-gros-projet-de-la-filiere-batterie-au-quebec-est-en-danger"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Québec met fin au bar ouvert des prêts pardonnables",
-     "url": "https://www.journaldemontreal.com/2026/11/09/quebec-met-fin-au-bar-ouvert-des-prets-pardonnables"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Près d'une centaine de mises à pied chez Nemaska Lithium",
-     "url": "https://www.tvanouvelles.ca/2026/11/10/pres-dune-centaine-de-mises-a-pied-chez-nemaska-lithium"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Québec confirme le ralentissement du chantier de Nemaska Lithium",
-     "url": "https://ici.radio-canada.ca/article/info/2299594/ralentissement-chantier-nemaska-lithium-usine"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "La vente de feu est commencée chez Nemaska Lithium",
-     "url": "https://www.journaldequebec.com/2026/11/24/la-vente-de-feu-est-commencee-chez-nemaska-lithium"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Le licenciement des employés de Nemaska Lithium terminé",
-     "url": "https://ici.radio-canada.ca/article/info/2305101/licenciement-nemaska-lithium-becancour-construction"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Filière batterie : l'effet Trump et les coûts de construction pèsent lourd",
-     "url": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
-     "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Filière batterie québécoise – Rio Tinto se distancie de Nemaska Lithium",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php"
     }
    ]
   },
@@ -32317,6 +32562,48 @@
    ]
   },
   {
+   "source": "investissement-quebec",
+   "target": "nemaska-lithium",
+   "weight": 7,
+   "stories": [
+    {
+     "date": "2026-11-05",
+     "headline": "Nemaska Lithium, le plus gros projet de la filière batterie au Québec, est en danger",
+     "url": "https://www.journaldemontreal.com/2026/11/05/nemaska-lithium-le-plus-gros-projet-de-la-filiere-batterie-au-quebec-est-en-danger"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Québec met fin au bar ouvert des prêts pardonnables",
+     "url": "https://www.journaldemontreal.com/2026/11/09/quebec-met-fin-au-bar-ouvert-des-prets-pardonnables"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Près d'une centaine de mises à pied chez Nemaska Lithium",
+     "url": "https://www.tvanouvelles.ca/2026/11/10/pres-dune-centaine-de-mises-a-pied-chez-nemaska-lithium"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "La vente de feu est commencée chez Nemaska Lithium",
+     "url": "https://www.journaldequebec.com/2026/11/24/la-vente-de-feu-est-commencee-chez-nemaska-lithium"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Une autre usine stagne au parc industriel de Bécancour",
+     "url": "https://ici.radio-canada.ca/article/info/2303357/filiere-batterie-mirae-production-becancour"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
+     "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Mine de Nemaska Lithium | Une fortune en argent public dort sous la neige",
+     "url": "https://www.lapresse.ca/affaires/2026-12-24/mine-de-nemaska-lithium/une-fortune-en-argent-public-dort-sous-la-neige.php"
+    }
+   ]
+  },
+  {
    "source": "manon-jeannotte",
    "target": "pspp",
    "weight": 7,
@@ -32897,6 +33184,43 @@
    ]
   },
   {
+   "source": "conseil-tresor",
+   "target": "marie-karlynn-laflamme",
+   "weight": 6,
+   "stories": [
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
+     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
+     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
+     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
+     "url": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Négociations pour le renouvellement des ententes collectives des ressources intermédiaires et de type familial - Québec annonce une entente de principe avec l'ARIHQ qui vise les ressources intermédiaires d'hébergement",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/negociations-pour-le-renouvellement-des-ententes-collectives-des-ressources-intermediaires-et-de-type-familial-quebec-annonce-une-entente-de-principe-avec-larihq-qui-vise-les-ressources-intermediaires-dhebergement-73647"
+    }
+   ]
+  },
+  {
    "source": "cour-appel-quebec",
    "target": "pq",
    "weight": 6,
@@ -33009,7 +33333,7 @@
   },
   {
    "source": "investissement-quebec",
-   "target": "nemaska-lithium",
+   "target": "rio-tinto",
    "weight": 6,
    "stories": [
     {
@@ -33033,14 +33357,14 @@
      "url": "https://www.journaldequebec.com/2026/11/24/la-vente-de-feu-est-commencee-chez-nemaska-lithium"
     },
     {
-     "date": "2026-11-27",
-     "headline": "Une autre usine stagne au parc industriel de Bécancour",
-     "url": "https://ici.radio-canada.ca/article/info/2303357/filiere-batterie-mirae-production-becancour"
-    },
-    {
      "date": "2026-12-12",
      "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
      "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Mine de Nemaska Lithium | Une fortune en argent public dort sous la neige",
+     "url": "https://www.lapresse.ca/affaires/2026-12-24/mine-de-nemaska-lithium/une-fortune-en-argent-public-dort-sous-la-neige.php"
     }
    ]
   },
@@ -33770,38 +34094,6 @@
   },
   {
    "source": "conseil-tresor",
-   "target": "marie-karlynn-laflamme",
-   "weight": 5,
-   "stories": [
-    {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec relance l’appel d’offres pour la modernisation de l’urgence de Jonquière",
-     "url": "https://ici.radio-canada.ca/article/info/2306790/hopital-travaux-soumissions-budget"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Urgence de Jonquière : un délai maximal d’un an, assure la ministre de la Santé",
-     "url": "https://ici.radio-canada.ca/article/info/2307389/hopital-soumissions-chantier-conseil-tresor"
-    },
-    {
-     "date": "2026-12-16",
-     "headline": "L’urgence de Jonquière risque de coûter encore plus cher, selon Cegerco",
-     "url": "https://ici.radio-canada.ca/article/info/2307566/soumissions-construction-inflation-travaux"
-    },
-    {
-     "date": "2026-12-23",
-     "headline": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
-     "url": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte"
-    }
-   ]
-  },
-  {
-   "source": "conseil-tresor",
    "target": "mcn",
    "weight": 5,
    "stories": [
@@ -34117,38 +34409,6 @@
      "date": "2026-11-30",
      "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
      "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    }
-   ]
-  },
-  {
-   "source": "investissement-quebec",
-   "target": "rio-tinto",
-   "weight": 5,
-   "stories": [
-    {
-     "date": "2026-11-05",
-     "headline": "Nemaska Lithium, le plus gros projet de la filière batterie au Québec, est en danger",
-     "url": "https://www.journaldemontreal.com/2026/11/05/nemaska-lithium-le-plus-gros-projet-de-la-filiere-batterie-au-quebec-est-en-danger"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Québec met fin au bar ouvert des prêts pardonnables",
-     "url": "https://www.journaldemontreal.com/2026/11/09/quebec-met-fin-au-bar-ouvert-des-prets-pardonnables"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Près d'une centaine de mises à pied chez Nemaska Lithium",
-     "url": "https://www.tvanouvelles.ca/2026/11/10/pres-dune-centaine-de-mises-a-pied-chez-nemaska-lithium"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "La vente de feu est commencée chez Nemaska Lithium",
-     "url": "https://www.journaldequebec.com/2026/11/24/la-vente-de-feu-est-commencee-chez-nemaska-lithium"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
-     "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
     }
    ]
   },
@@ -34560,6 +34820,33 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    }
+   ]
+  },
+  {
+   "source": "alain-therrien",
+   "target": "marie-karlynn-laflamme",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Conseil des ministres : de l’expérience aux postes clés",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
+     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Négociations pour le renouvellement des ententes collectives des ressources intermédiaires et de type familial - Québec annonce une entente de principe avec l'ARIHQ qui vise les ressources intermédiaires d'hébergement",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/negociations-pour-le-renouvellement-des-ententes-collectives-des-ressources-intermediaires-et-de-type-familial-quebec-annonce-une-entente-de-principe-avec-larihq-qui-vise-les-ressources-intermediaires-dhebergement-73647"
     }
    ]
   },
@@ -36209,28 +36496,6 @@
      "date": "2026-11-04",
      "headline": "« Le précédent gouvernement a laissé la maison en désordre », déplore St-Pierre Plamondon",
      "url": "https://www.lapresse.ca/actualites/politique/2026-11-03/le-precedent-gouvernement-a-laisse-la-maison-en-desordre-deplore-st-pierre-plamondon.php"
-    }
-   ]
-  },
-  {
-   "source": "alain-therrien",
-   "target": "marie-karlynn-laflamme",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Conseil des ministres : de l’expérience aux postes clés",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294578/conseil-ministres-paul-plamondon-pq"
-    },
-    {
-     "date": "2026-10-22",
-     "headline": "Un défi colossal pour l'équipe réduite de Paul St-Pierre Plamondon",
-     "url": "https://www.journaldequebec.com/2026/10/22/un-defi-colossal-pour-lequipe-reduite-de-paul-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
     }
    ]
   },
@@ -44571,6 +44836,23 @@
    ]
   },
   {
+   "source": "marie-claude-sarrazin",
+   "target": "ville-montreal-ouest",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Hôtel de ville de Westmount | Des ménorahs brillent encore malgré ce qu’en dit Québec",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/hotel-de-ville-de-westmount/des-menorahs-brillent-encore-malgre-ce-qu-en-dit-quebec.php"
+    }
+   ]
+  },
+  {
    "source": "marie-karlynn-laflamme",
    "target": "msss",
    "weight": 2,
@@ -45213,6 +45495,23 @@
      "date": "2026-10-24",
      "headline": "Des projets d’infrastructures attendront s’ils ne sont pas essentiels, prévient le premier ministre St-Pierre Plamondon",
      "url": "https://www.journaldemontreal.com/2026/10/23/des-projets-dinfrastructures-attendront-sils-ne-sont-pas-essentiels-previent-le-premier-ministre-st-pierre-plamondon"
+    }
+   ]
+  },
+  {
+   "source": "mtmd",
+   "target": "scf-gaspesie",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-20",
+     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
+     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "7 M$ de plus pour le maintien du rail gaspésien",
+     "url": "https://ici.radio-canada.ca/article/info/2309332/rail-gaspesie-gaspe-new-carlisle-eric-dube"
     }
    ]
   },
@@ -47659,6 +47958,18 @@
      "date": "2026-12-12",
      "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
      "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    }
+   ]
+  },
+  {
+   "source": "alain-therrien",
+   "target": "arihq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Négociations pour le renouvellement des ententes collectives des ressources intermédiaires et de type familial - Québec annonce une entente de principe avec l'ARIHQ qui vise les ressources intermédiaires d'hébergement",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/negociations-pour-le-renouvellement-des-ententes-collectives-des-ressources-intermediaires-et-de-type-familial-quebec-annonce-une-entente-de-principe-avec-larihq-qui-vise-les-ressources-intermediaires-dhebergement-73647"
     }
    ]
   },
@@ -50827,6 +51138,30 @@
      "date": "2026-12-05",
      "headline": "Une ex-députée de la CAQ a commis un manquement à l’éthique",
      "url": "https://ici.radio-canada.ca/article/info/2305128/commissaire-ethique-rapport-enquete-stephanie-lachance"
+    }
+   ]
+  },
+  {
+   "source": "arihq",
+   "target": "conseil-tresor",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Négociations pour le renouvellement des ententes collectives des ressources intermédiaires et de type familial - Québec annonce une entente de principe avec l'ARIHQ qui vise les ressources intermédiaires d'hébergement",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/negociations-pour-le-renouvellement-des-ententes-collectives-des-ressources-intermediaires-et-de-type-familial-quebec-annonce-une-entente-de-principe-avec-larihq-qui-vise-les-ressources-intermediaires-dhebergement-73647"
+    }
+   ]
+  },
+  {
+   "source": "arihq",
+   "target": "marie-karlynn-laflamme",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Négociations pour le renouvellement des ententes collectives des ressources intermédiaires et de type familial - Québec annonce une entente de principe avec l'ARIHQ qui vise les ressources intermédiaires d'hébergement",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/negociations-pour-le-renouvellement-des-ententes-collectives-des-ressources-intermediaires-et-de-type-familial-quebec-annonce-une-entente-de-principe-avec-larihq-qui-vise-les-ressources-intermediaires-dhebergement-73647"
     }
    ]
   },
@@ -74459,6 +74794,18 @@
    ]
   },
   {
+   "source": "macron",
+   "target": "pspp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Voyage en France | Paul St-Pierre Plamondon rencontrera Emmanuel Macron en janvier",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-22/voyage-en-france/paul-st-pierre-plamondon-rencontrera-emmanuel-macron-en-janvier.php"
+    }
+   ]
+  },
+  {
    "source": "madeleine-pastinelli",
    "target": "pspp",
    "weight": 1,
@@ -75240,13 +75587,13 @@
   },
   {
    "source": "marie-claude-sarrazin",
-   "target": "ville-montreal-ouest",
+   "target": "westmount",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-12-23",
-     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
-     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+     "date": "2026-12-24",
+     "headline": "Hôtel de ville de Westmount | Des ménorahs brillent encore malgré ce qu’en dit Québec",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/hotel-de-ville-de-westmount/des-menorahs-brillent-encore-malgre-ce-qu-en-dit-quebec.php"
     }
    ]
   },
@@ -77496,6 +77843,18 @@
   },
   {
    "source": "msi",
+   "target": "msi-sorel-tracy",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Établissement de détention de Sorel-Tracy | Des agents correctionnels « au bout du rouleau »",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/etablissement-de-detention-de-sorel-tracy/des-agents-correctionnels-au-bout-du-rouleau.php"
+    }
+   ]
+  },
+  {
+   "source": "msi",
    "target": "mtmd",
    "weight": 1,
    "stories": [
@@ -77532,6 +77891,18 @@
   },
   {
    "source": "msi",
+   "target": "sapscq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Établissement de détention de Sorel-Tracy | Des agents correctionnels « au bout du rouleau »",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/etablissement-de-detention-de-sorel-tracy/des-agents-correctionnels-au-bout-du-rouleau.php"
+    }
+   ]
+  },
+  {
+   "source": "msi",
    "target": "sqi",
    "weight": 1,
    "stories": [
@@ -77556,6 +77927,18 @@
   },
   {
    "source": "msi",
+   "target": "tat",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Établissement de détention de Sorel-Tracy | Des agents correctionnels « au bout du rouleau »",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/etablissement-de-detention-de-sorel-tracy/des-agents-correctionnels-au-bout-du-rouleau.php"
+    }
+   ]
+  },
+  {
+   "source": "msi",
    "target": "uqam",
    "weight": 1,
    "stories": [
@@ -77575,6 +77958,30 @@
      "date": "2026-11-11",
      "headline": "Plus de 40 M$ en contrats publics à Amazon depuis la fermeture de ses entrepôts au Québec",
      "url": "https://www.tvanouvelles.ca/2026/11/10/plus-de-40-m-en-contrats-publics-a-amazon-depuis-ses-fermetures-dentrepots-au-quebec"
+    }
+   ]
+  },
+  {
+   "source": "msi-sorel-tracy",
+   "target": "sapscq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Établissement de détention de Sorel-Tracy | Des agents correctionnels « au bout du rouleau »",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/etablissement-de-detention-de-sorel-tracy/des-agents-correctionnels-au-bout-du-rouleau.php"
+    }
+   ]
+  },
+  {
+   "source": "msi-sorel-tracy",
+   "target": "tat",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Établissement de détention de Sorel-Tracy | Des agents correctionnels « au bout du rouleau »",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/etablissement-de-detention-de-sorel-tracy/des-agents-correctionnels-au-bout-du-rouleau.php"
     }
    ]
   },
@@ -77724,6 +78131,18 @@
   },
   {
    "source": "mtmd",
+   "target": "saaq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Élargissement de la 55: l’appel d’offres enfin lancé",
+     "url": "https://www.lenouvelliste.ca/actualites/actualites-locales/2026/12/23/elargissement-de-la-55-lappel-doffres-enfin-lance-AQTAB4F3C5AALAWHP2L266DVX4/"
+    }
+   ]
+  },
+  {
+   "source": "mtmd",
    "target": "sag",
    "weight": 1,
    "stories": [
@@ -77731,18 +78150,6 @@
      "date": "2026-12-23",
      "headline": "Un avion-hôpital cloué au sol depuis le 12 décembre",
      "url": "https://ici.radio-canada.ca/article/info/2309173/avion-hopital-sante-abitibi-rouyn"
-    }
-   ]
-  },
-  {
-   "source": "mtmd",
-   "target": "scf-gaspesie",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-20",
-     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
-     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
     }
    ]
   },
@@ -81155,6 +81562,18 @@
    ]
   },
   {
+   "source": "sapscq",
+   "target": "tat",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Établissement de détention de Sorel-Tracy | Des agents correctionnels « au bout du rouleau »",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/etablissement-de-detention-de-sorel-tracy/des-agents-correctionnels-au-bout-du-rouleau.php"
+    }
+   ]
+  },
+  {
    "source": "saq",
    "target": "simon-mathieu-malenfant",
    "weight": 1,
@@ -82231,6 +82650,18 @@
      "date": "2026-11-04",
      "headline": "La Fraternité des policiers de Montréal conteste le congédiement de 7 de ses membres",
      "url": "https://ici.radio-canada.ca/nouvelle/2297932/fraternite-policiers-conteste-congediement-administratif-spvm"
+    }
+   ]
+  },
+  {
+   "source": "ville-montreal-ouest",
+   "target": "westmount",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-24",
+     "headline": "Hôtel de ville de Westmount | Des ménorahs brillent encore malgré ce qu’en dit Québec",
+     "url": "https://www.lapresse.ca/actualites/2026-12-24/hotel-de-ville-de-westmount/des-menorahs-brillent-encore-malgre-ce-qu-en-dit-quebec.php"
     }
    ]
   },
