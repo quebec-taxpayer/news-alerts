@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24T15:26:13Z",
+ "generated": "2026-12-25T15:27:36Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 640,
+ "story_count": 650,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -6754,6 +6754,91 @@
      ]
     }
    ]
+  },
+  "2026-12-25": {
+   "post": "/2026/12/25/digest/",
+   "stories": [
+    {
+     "headline": "Camions-nacelles d’Hydro-Québec | La difficile électrification d’un symbole",
+     "url": "https://www.lapresse.ca/actualites/environnement/2026-12-22/camions-nacelles-d-hydro-quebec/la-difficile-electrification-d-un-symbole.php",
+     "entities": [
+      "hydro-quebec",
+      "lion"
+     ]
+    },
+    {
+     "headline": "Météo : près de 26 000 adresses privées de courant en ce matin de Noël",
+     "url": "https://ici.radio-canada.ca/article/info/2309550/meteo-pannes-pluie-neige-noel",
+     "entities": [
+      "hydro-quebec"
+     ]
+    },
+    {
+     "headline": "AI traffic light system in Saint-Jerome causes gridlock and holiday shopper chaos",
+     "url": "https://www.ctvnews.ca/montreal/article/ai-traffic-light-system-in-saint-jerome-causes-gridlock-and-holiday-shopper-chaos/",
+     "entities": [
+      "ville-saint-jerome"
+     ]
+    },
+    {
+     "headline": "PEQ et PTET : précisions sur le traitement des demandes et les mesures en vigueur",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/peq-ptet-precisions-traitement-demandes-mesures-en-vigueur-73645",
+     "entities": [
+      "mii"
+     ]
+    },
+    {
+     "headline": "La Nation innue rappelle à PSPP qu’il n’est « pas maître chez nous »",
+     "url": "https://ici.radio-canada.ca/article/autochtones/2309224/nation-innue-devise-quebec-plamondon",
+     "entities": [
+      "hydro-quebec",
+      "innu-nation",
+      "pspp"
+     ]
+    },
+    {
+     "headline": "L'Outaouais reçoit plus de 1,8 M$ en aide d'urgence du gouvernement du Québec afin de lutter contre l'itinérance",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/loutaouais-recoit-plus-de-18-m-en-aide-durgence-du-gouvernement-du-quebec-afin-de-lutter-contre-litinerance-73639",
+     "entities": [
+      "camille-pellerin-forget",
+      "pspp"
+     ]
+    },
+    {
+     "headline": "Le service d’urgence de Nicolet réduit à l’approche des Fêtes",
+     "url": "https://ici.radio-canada.ca/article/info/2309093/urgence-nicolet-service-reduit-fetes",
+     "entities": [
+      "genevieve-dubois",
+      "sante-quebec",
+      "sante-quebec-mcq"
+     ]
+    },
+    {
+     "headline": "Projet Montréal perd une élue dans Ahuntsic",
+     "url": "https://ici.radio-canada.ca/article/info/2309175/demission-projet-montreal-carla-beauvais",
+     "entities": [
+      "carla-beauvais",
+      "ensemble-montreal",
+      "ericka-alneus",
+      "projet-montreal"
+     ]
+    },
+    {
+     "headline": "Deux ans d’attente pour démolir un bâtiment à l’abandon à Gatineau",
+     "url": "https://ici.radio-canada.ca/article/info/2309320/batiment-kent-gatineau-demolition-attente-frustration-residents",
+     "entities": [
+      "ville-de-gatineau"
+     ]
+    },
+    {
+     "headline": "Senneterre impose une hausse de taxes de 4,1 %",
+     "url": "https://ici.radio-canada.ca/article/info/2309145/taxes-municipales-budget-senneterre-politique",
+     "entities": [
+      "nathalie-ann-pelchat",
+      "ville-senneterre"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -6765,7 +6850,7 @@
     "PSPP",
     "St-Pierre Plamondon"
    ],
-   "mentions": 133,
+   "mentions": 135,
    "stories": [
     {
      "date": "2026-10-21",
@@ -7431,6 +7516,16 @@
      "date": "2026-12-24",
      "headline": "Voyage en France | Paul St-Pierre Plamondon rencontrera Emmanuel Macron en janvier",
      "url": "https://www.lapresse.ca/actualites/politique/2026-12-22/voyage-en-france/paul-st-pierre-plamondon-rencontrera-emmanuel-macron-en-janvier.php"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "La Nation innue rappelle à PSPP qu’il n’est « pas maître chez nous »",
+     "url": "https://ici.radio-canada.ca/article/autochtones/2309224/nation-innue-devise-quebec-plamondon"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "L'Outaouais reçoit plus de 1,8 M$ en aide d'urgence du gouvernement du Québec afin de lutter contre l'itinérance",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/loutaouais-recoit-plus-de-18-m-en-aide-durgence-du-gouvernement-du-quebec-afin-de-lutter-contre-litinerance-73639"
     }
    ]
   },
@@ -7904,7 +7999,7 @@
    "aliases": [
     "HQ"
    ],
-   "mentions": 64,
+   "mentions": 67,
    "stories": [
     {
      "date": "2026-10-21",
@@ -8225,6 +8320,21 @@
      "date": "2026-12-22",
      "headline": "Peu de dépenses «en extra» pour le tramway jusqu’à présent",
      "url": "https://www.lesoleil.com/actualites/actualites-locales/la-capitale/2026/12/22/peu-de-depenses-en-extra-pour-le-tramway-jusqua-present-MN65L4B6L5FFTNR7DMMNL3DFSA/"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "Camions-nacelles d’Hydro-Québec | La difficile électrification d’un symbole",
+     "url": "https://www.lapresse.ca/actualites/environnement/2026-12-22/camions-nacelles-d-hydro-quebec/la-difficile-electrification-d-un-symbole.php"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "Météo : près de 26 000 adresses privées de courant en ce matin de Noël",
+     "url": "https://ici.radio-canada.ca/article/info/2309550/meteo-pannes-pluie-neige-noel"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "La Nation innue rappelle à PSPP qu’il n’est « pas maître chez nous »",
+     "url": "https://ici.radio-canada.ca/article/autochtones/2309224/nation-innue-devise-quebec-plamondon"
     }
    ]
   },
@@ -8233,7 +8343,7 @@
    "name": "Santé Québec",
    "type": "organization",
    "aliases": [],
-   "mentions": 48,
+   "mentions": 49,
    "stories": [
     {
      "date": "2026-10-21",
@@ -8474,6 +8584,11 @@
      "date": "2026-12-23",
      "headline": "Au moins cinq mois d’attente pour obtenir son dossier médical",
      "url": "https://ici.radio-canada.ca/article/info/2308879/dossier-medical-cinq-mois-chu-quebec"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "Le service d’urgence de Nicolet réduit à l’approche des Fêtes",
+     "url": "https://ici.radio-canada.ca/article/info/2309093/urgence-nicolet-service-reduit-fetes"
     }
    ]
   },
@@ -12855,6 +12970,65 @@
    ]
   },
   {
+   "id": "projet-montreal",
+   "name": "Projet Montréal",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 10,
+   "stories": [
+    {
+     "date": "2026-10-26",
+     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
+     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Le SPVM précise pourquoi il a fallu une journée pour démanteler une unité du poste 39",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296791/svpm-demantelement-racisme-poste-39"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
+     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
+     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
+     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
+     "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Le budget de l’administration Martinez Ferrada est adopté",
+     "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "Projet Montréal perd une élue dans Ahuntsic",
+     "url": "https://ici.radio-canada.ca/article/info/2309175/demission-projet-montreal-carla-beauvais"
+    }
+   ]
+  },
+  {
    "id": "ruba-ghazal",
    "name": "Ruba Ghazal",
    "type": "person",
@@ -13148,6 +13322,60 @@
    ]
   },
   {
+   "id": "ericka-alneus",
+   "name": "Ericka Alneus",
+   "type": "person",
+   "aliases": [],
+   "mentions": 9,
+   "stories": [
+    {
+     "date": "2026-10-29",
+     "headline": "Le SPVM précise pourquoi il a fallu une journée pour démanteler une unité du poste 39",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296791/svpm-demantelement-racisme-poste-39"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "Montreal police chief defends push to change SPVM culture, weed out bad apples",
+     "url": "https://www.cbc.ca/news/canada/montreal/montreal-police-chief-spvm-9.7403416"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
+     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
+     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
+     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Le budget de l’administration Martinez Ferrada est adopté",
+     "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "Projet Montréal perd une élue dans Ahuntsic",
+     "url": "https://ici.radio-canada.ca/article/info/2309175/demission-projet-montreal-carla-beauvais"
+    }
+   ]
+  },
+  {
    "id": "guy-lapointe-fils",
    "name": "Guy Lapointe fils",
    "type": "person",
@@ -13257,60 +13485,6 @@
      "date": "2026-12-24",
      "headline": "Établissement de détention de Sorel-Tracy | Des agents correctionnels « au bout du rouleau »",
      "url": "https://www.lapresse.ca/actualites/2026-12-24/etablissement-de-detention-de-sorel-tracy/des-agents-correctionnels-au-bout-du-rouleau.php"
-    }
-   ]
-  },
-  {
-   "id": "projet-montreal",
-   "name": "Projet Montréal",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 9,
-   "stories": [
-    {
-     "date": "2026-10-26",
-     "headline": "Montreal wants rent control, mandatory registry. What would that look like?",
-     "url": "https://www.cbc.ca/news/canada/montreal/montreal-motion-rent-control-mandatory-rent-registry-9.7390733"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Le SPVM précise pourquoi il a fallu une journée pour démanteler une unité du poste 39",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296791/svpm-demantelement-racisme-poste-39"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
-     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
-     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
-     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Le réaménagement de l’avenue McGill College reporté à 2032",
-     "url": "https://www.ledevoir.com/actualites/transports-urbanisme/1032221/reamenagement-avenue-mcgill-college-reporte-2032"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Le budget de l’administration Martinez Ferrada est adopté",
-     "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
     }
    ]
   },
@@ -13470,55 +13644,6 @@
    ]
   },
   {
-   "id": "ericka-alneus",
-   "name": "Ericka Alneus",
-   "type": "person",
-   "aliases": [],
-   "mentions": 8,
-   "stories": [
-    {
-     "date": "2026-10-29",
-     "headline": "Le SPVM précise pourquoi il a fallu une journée pour démanteler une unité du poste 39",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296791/svpm-demantelement-racisme-poste-39"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "Montreal police chief defends push to change SPVM culture, weed out bad apples",
-     "url": "https://www.cbc.ca/news/canada/montreal/montreal-police-chief-spvm-9.7403416"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
-     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
-     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
-     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Le budget de l’administration Martinez Ferrada est adopté",
-     "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
-    }
-   ]
-  },
-  {
    "id": "lawrence-david",
    "name": "Lawrence David",
    "type": "person",
@@ -13566,6 +13691,58 @@
      "date": "2026-12-19",
      "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
      "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec"
+    }
+   ]
+  },
+  {
+   "id": "lion",
+   "name": "Lion Électrique",
+   "type": "organization",
+   "aliases": [
+    "Lion Electric",
+    "Lion"
+   ],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Allégations de fraude à l’investissement | Lion Électrique dans la ligne de mire de la GRC",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-21/allegations-de-fraude-a-l-investissement/lion-electrique-dans-la-ligne-de-mire-de-la-grc.php"
+    },
+    {
+     "date": "2026-10-21",
+     "headline": "Lion Électrique: un autre gros actionnaire aurait vendu juste à temps",
+     "url": "https://www.tvanouvelles.ca/2026/10/20/lion-electrique-un-autre-gros-actionnaire-aurait-vendu-juste-a-temps"
+    },
+    {
+     "date": "2026-10-21",
+     "headline": "Délit d’initié | Une amende salée pour un ex-investisseur bien branché chez Lion Électrique",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-13/delit-d-initie/une-amende-salee-pour-un-ex-investisseur-bien-branche-chez-lion-electrique.php"
+    },
+    {
+     "date": "2026-10-22",
+     "headline": "Police raid Saint-Jérôme, Que., headquarters of EV manufacturer Lion Electric",
+     "url": "https://www.cbc.ca/news/canada/montreal/police-search-saint-jerome-que-company-lion-electric-9.7390125"
+    },
+    {
+     "date": "2026-10-23",
+     "headline": "Perquisition de la GRC – Lion Électrique toujours au neutre",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-22/perquisition-de-la-grc/lion-electrique-toujours-au-neutre.php"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Après quatre jours, la GRC a enfin terminé sa perquisition chez Lion Électrique",
+     "url": "https://www.journaldemontreal.com/2026/10/26/filiere-batterie-la-grc-a-termine-sa-perquisition-chez-lion-electrique"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
+     "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "Camions-nacelles d’Hydro-Québec | La difficile électrification d’un symbole",
+     "url": "https://www.lapresse.ca/actualites/environnement/2026-12-22/camions-nacelles-d-hydro-quebec/la-difficile-electrification-d-un-symbole.php"
     }
    ]
   },
@@ -13921,49 +14098,46 @@
    ]
   },
   {
-   "id": "lion",
-   "name": "Lion Électrique",
-   "type": "organization",
-   "aliases": [
-    "Lion Electric",
-    "Lion"
-   ],
+   "id": "camille-pellerin-forget",
+   "name": "Camille Pellerin-Forget",
+   "type": "person",
+   "aliases": [],
    "mentions": 7,
    "stories": [
     {
-     "date": "2026-10-21",
-     "headline": "Allégations de fraude à l’investissement | Lion Électrique dans la ligne de mire de la GRC",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-21/allegations-de-fraude-a-l-investissement/lion-electrique-dans-la-ligne-de-mire-de-la-grc.php"
+     "date": "2026-12-01",
+     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
     },
     {
-     "date": "2026-10-21",
-     "headline": "Lion Électrique: un autre gros actionnaire aurait vendu juste à temps",
-     "url": "https://www.tvanouvelles.ca/2026/10/20/lion-electrique-un-autre-gros-actionnaire-aurait-vendu-juste-a-temps"
+     "date": "2026-12-02",
+     "headline": "Le Sommet sur l’itinérance aura lieu les 15 et 16 avril 2027 à Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2304409/sommet-itinerance-quebec-15-16-avril"
     },
     {
-     "date": "2026-10-21",
-     "headline": "Délit d’initié | Une amende salée pour un ex-investisseur bien branché chez Lion Électrique",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-13/delit-d-initie/une-amende-salee-pour-un-ex-investisseur-bien-branche-chez-lion-electrique.php"
+     "date": "2026-12-06",
+     "headline": "Voies de fait sur un ado en ressource intermédiaire : les réactions fusent",
+     "url": "https://ici.radio-canada.ca/article/info/2305292/violence-dpj-sante-quebec-lac-saint-jean-plainte-police"
     },
     {
-     "date": "2026-10-22",
-     "headline": "Police raid Saint-Jérôme, Que., headquarters of EV manufacturer Lion Electric",
-     "url": "https://www.cbc.ca/news/canada/montreal/police-search-saint-jerome-que-company-lion-electric-9.7390125"
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
     },
     {
-     "date": "2026-10-23",
-     "headline": "Perquisition de la GRC – Lion Électrique toujours au neutre",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-22/perquisition-de-la-grc/lion-electrique-toujours-au-neutre.php"
+     "date": "2026-12-08",
+     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
+     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
     },
     {
-     "date": "2026-10-27",
-     "headline": "Après quatre jours, la GRC a enfin terminé sa perquisition chez Lion Électrique",
-     "url": "https://www.journaldemontreal.com/2026/10/26/filiere-batterie-la-grc-a-termine-sa-perquisition-chez-lion-electrique"
+     "date": "2026-12-16",
+     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
+     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
     },
     {
-     "date": "2026-12-12",
-     "headline": "Fonds du développement économique – Un autre renflouement d’un milliard aux entreprises",
-     "url": "https://www.lapresse.ca/affaires/economie/2026-12-12/fonds-du-developpement-economique/un-autre-renflouement-d-un-milliard-aux-entreprises.php"
+     "date": "2026-12-25",
+     "headline": "L'Outaouais reçoit plus de 1,8 M$ en aide d'urgence du gouvernement du Québec afin de lutter contre l'itinérance",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/loutaouais-recoit-plus-de-18-m-en-aide-durgence-du-gouvernement-du-quebec-afin-de-lutter-contre-litinerance-73639"
     }
    ]
   },
@@ -14363,45 +14537,6 @@
    ]
   },
   {
-   "id": "camille-pellerin-forget",
-   "name": "Camille Pellerin-Forget",
-   "type": "person",
-   "aliases": [],
-   "mentions": 6,
-   "stories": [
-    {
-     "date": "2026-12-01",
-     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
-     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Le Sommet sur l’itinérance aura lieu les 15 et 16 avril 2027 à Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2304409/sommet-itinerance-quebec-15-16-avril"
-    },
-    {
-     "date": "2026-12-06",
-     "headline": "Voies de fait sur un ado en ressource intermédiaire : les réactions fusent",
-     "url": "https://ici.radio-canada.ca/article/info/2305292/violence-dpj-sante-quebec-lac-saint-jean-plainte-police"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
-     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
-     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
-    },
-    {
-     "date": "2026-12-16",
-     "headline": "Ouverture reportée de deux ans pour le futur hôpital de l’Outaouais",
-     "url": "https://ici.radio-canada.ca/article/info/2307549/nouvel-hopital-outaouais-centre-asticou"
-    }
-   ]
-  },
-  {
    "id": "cptaq",
    "name": "Commission de protection du territoire agricole du Québec",
    "type": "organization",
@@ -14479,6 +14614,45 @@
      "date": "2026-12-11",
      "headline": "Le départ de la politique d’un ex-ministre de l’Économie sous la loupe de la commissaire à l’éthique",
      "url": "https://www.ledevoir.com/politique/quebec/1031783/depart-politique-fitzgibbon-sous-loupe-commissaire-ethique"
+    }
+   ]
+  },
+  {
+   "id": "ensemble-montreal",
+   "name": "Ensemble Montréal",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-10-29",
+     "headline": "Vers une importante hausse de taxes foncières l’an prochain à Montréal?",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296625/montreal-hausse-taxes-foncieres"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "« Hausse importante de taxes » dénoncée – Une mairesse d’arrondissement quitte le caucus de Soraya Martinez Ferrada",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-20/hausse-importante-de-taxes-denoncee/une-mairesse-d-arrondissement-quitte-le-caucus-de-soraya-martinez-ferrada.php"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "La mairesse d’Outremont quitte le parti de Soraya Martinez Ferrada",
+     "url": "https://ici.radio-canada.ca/article/info/2303905/martinez-ferrada-braun-outrement-budget-montreal"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
+     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Le budget de l’administration Martinez Ferrada est adopté",
+     "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "Projet Montréal perd une élue dans Ahuntsic",
+     "url": "https://ici.radio-canada.ca/article/info/2309175/demission-projet-montreal-carla-beauvais"
     }
    ]
   },
@@ -15181,40 +15355,6 @@
      "date": "2026-12-18",
      "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
      "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
-    }
-   ]
-  },
-  {
-   "id": "ensemble-montreal",
-   "name": "Ensemble Montréal",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 5,
-   "stories": [
-    {
-     "date": "2026-10-29",
-     "headline": "Vers une importante hausse de taxes foncières l’an prochain à Montréal?",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296625/montreal-hausse-taxes-foncieres"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "« Hausse importante de taxes » dénoncée – Une mairesse d’arrondissement quitte le caucus de Soraya Martinez Ferrada",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-20/hausse-importante-de-taxes-denoncee/une-mairesse-d-arrondissement-quitte-le-caucus-de-soraya-martinez-ferrada.php"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "La mairesse d’Outremont quitte le parti de Soraya Martinez Ferrada",
-     "url": "https://ici.radio-canada.ca/article/info/2303905/martinez-ferrada-braun-outrement-budget-montreal"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
-     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Le budget de l’administration Martinez Ferrada est adopté",
-     "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
     }
    ]
   },
@@ -16116,6 +16256,40 @@
      "date": "2026-12-13",
      "headline": "Éolien: les opposants durcissent le ton",
      "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/12/eolien-les-opposants-durcissent-le-ton-G2HWJ347RZFNJKOUJ54WWAPQEQ/"
+    }
+   ]
+  },
+  {
+   "id": "mii",
+   "name": "Ministère de l’Immigration et de l’Intégration",
+   "type": "organization",
+   "aliases": [
+    "MII",
+    "MIFI",
+    "ministère de l’Immigration",
+    "Immigration et Intégration"
+   ],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-11-05",
+     "headline": "Immigration | Une ex-fonctionnaire accusée d’avoir livré plus d’une centaine de faux certificats de sélection",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-04/immigration/une-ex-fonctionnaire-accusee-d-avoir-livre-plus-d-une-centaine-de-faux-certificats-de-selection.php"
+    },
+    {
+     "date": "2026-11-08",
+     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "PEQ et PTET : précisions sur le traitement des demandes et les mesures en vigueur",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/peq-ptet-precisions-traitement-demandes-mesures-en-vigueur-73645"
     }
    ]
   },
@@ -17274,34 +17448,6 @@
    ]
   },
   {
-   "id": "mii",
-   "name": "Ministère de l’Immigration et de l’Intégration",
-   "type": "organization",
-   "aliases": [
-    "MII",
-    "MIFI",
-    "ministère de l’Immigration"
-   ],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-11-05",
-     "headline": "Immigration | Une ex-fonctionnaire accusée d’avoir livré plus d’une centaine de faux certificats de sélection",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-04/immigration/une-ex-fonctionnaire-accusee-d-avoir-livre-plus-d-une-centaine-de-faux-certificats-de-selection.php"
-    },
-    {
-     "date": "2026-11-08",
-     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
-     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
-    }
-   ]
-  },
-  {
    "id": "ministere-finances-quebec",
    "name": "Ministère des Finances du Québec",
    "type": "organization",
@@ -17733,6 +17879,32 @@
      "date": "2026-12-20",
      "headline": "Affaire Nguyen : quelle crédibilité apportent les microprogrammes universitaires?",
      "url": "https://ici.radio-canada.ca/article/info/2308625/anne-nguyen-ministre-cv-mensonge"
+    }
+   ]
+  },
+  {
+   "id": "ville-de-gatineau",
+   "name": "Ville de Gatineau",
+   "type": "organization",
+   "aliases": [
+    "City of Gatineau"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-11-18",
+     "headline": "Tramway de Gatineau : la publication du rapport de MIQ pourrait attendre",
+     "url": "https://ici.radio-canada.ca/article/info/2301416/tramway-gatineau-rapport-infra-mobilite-quebec"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "Deux ans d’attente pour démolir un bâtiment à l’abandon à Gatineau",
+     "url": "https://ici.radio-canada.ca/article/info/2309320/batiment-kent-gatineau-demolition-attente-frustration-residents"
     }
    ]
   },
@@ -18990,6 +19162,27 @@
    ]
   },
   {
+   "id": "innu-nation",
+   "name": "Innu Nation",
+   "type": "organization",
+   "aliases": [
+    "Nation innue"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-10-31",
+     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
+     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "La Nation innue rappelle à PSPP qu’il n’est « pas maître chez nous »",
+     "url": "https://ici.radio-canada.ca/article/autochtones/2309224/nation-innue-devise-quebec-plamondon"
+    }
+   ]
+  },
+  {
    "id": "iris",
    "name": "Institut de recherche et d’informations socioéconomiques",
    "type": "organization",
@@ -20150,27 +20343,6 @@
      "date": "2026-12-07",
      "headline": "Saint-Laurent – Une poursuite dévoile des fissures critiques dans un centre de compostage",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php"
-    }
-   ]
-  },
-  {
-   "id": "ville-de-gatineau",
-   "name": "Ville de Gatineau",
-   "type": "organization",
-   "aliases": [
-    "City of Gatineau"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-11-18",
-     "headline": "Tramway de Gatineau : la publication du rapport de MIQ pourrait attendre",
-     "url": "https://ici.radio-canada.ca/article/info/2301416/tramway-gatineau-rapport-infra-mobilite-quebec"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
-     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
     }
    ]
   },
@@ -21357,6 +21529,20 @@
      "date": "2026-12-20",
      "headline": "Le partage des coûts ferroviaires entre le CN et les villes contesté",
      "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+    }
+   ]
+  },
+  {
+   "id": "carla-beauvais",
+   "name": "Carla Beauvais",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-25",
+     "headline": "Projet Montréal perd une élue dans Ahuntsic",
+     "url": "https://ici.radio-canada.ca/article/info/2309175/demission-projet-montreal-carla-beauvais"
     }
    ]
   },
@@ -23112,6 +23298,20 @@
    ]
   },
   {
+   "id": "genevieve-dubois",
+   "name": "Geneviève Dubois",
+   "type": "person",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-25",
+     "headline": "Le service d’urgence de Nicolet réduit à l’approche des Fêtes",
+     "url": "https://ici.radio-canada.ca/article/info/2309093/urgence-nicolet-service-reduit-fetes"
+    }
+   ]
+  },
+  {
    "id": "genevieve-frenette",
    "name": "Geneviève Frenette",
    "type": "person",
@@ -23465,22 +23665,6 @@
      "date": "2026-11-08",
      "headline": "Des assureurs québécois réintègrent le marché de l’assurance de biens patrimoniaux",
      "url": "https://ici.radio-canada.ca/nouvelle/2298851/assurance-maison-patrimoniale-quebec"
-    }
-   ]
-  },
-  {
-   "id": "innu-nation",
-   "name": "Innu Nation",
-   "type": "organization",
-   "aliases": [
-    "Nation innue"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-10-31",
-     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
-     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
     }
    ]
   },
@@ -25823,6 +26007,22 @@
    ]
   },
   {
+   "id": "nathalie-ann-pelchat",
+   "name": "Nathalie-Ann Pelchat",
+   "type": "person",
+   "aliases": [
+    "Pelchat"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-25",
+     "headline": "Senneterre impose une hausse de taxes de 4,1 %",
+     "url": "https://ici.radio-canada.ca/article/info/2309145/taxes-municipales-budget-senneterre-politique"
+    }
+   ]
+  },
+  {
    "id": "nation-huronne-wendat",
    "name": "Nation huronne-wendat",
    "type": "organization",
@@ -26828,6 +27028,22 @@
      "date": "2026-11-28",
      "headline": "La reprise du service d’obstétrique à Notre-Dame-du-Lac encore retardée",
      "url": "https://ici.radio-canada.ca/article/info/2303565/sante-quebec-service-obstetrique-notre-dame-du-lac"
+    }
+   ]
+  },
+  {
+   "id": "sante-quebec-mcq",
+   "name": "Santé Québec Mauricie-et-Centre-du-Québec",
+   "type": "organization",
+   "aliases": [
+    "Mauricie-Centre-du-Québec"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-25",
+     "headline": "Le service d’urgence de Nicolet réduit à l’approche des Fêtes",
+     "url": "https://ici.radio-canada.ca/article/info/2309093/urgence-nicolet-service-reduit-fetes"
     }
    ]
   },
@@ -27860,6 +28076,23 @@
    ]
   },
   {
+   "id": "ville-saint-jerome",
+   "name": "Ville de Saint-Jérôme",
+   "type": "organization",
+   "aliases": [
+    "City of Saint-Jerome",
+    "Saint-Jerome"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-25",
+     "headline": "AI traffic light system in Saint-Jerome causes gridlock and holiday shopper chaos",
+     "url": "https://www.ctvnews.ca/montreal/article/ai-traffic-light-system-in-saint-jerome-causes-gridlock-and-holiday-shopper-chaos/"
+    }
+   ]
+  },
+  {
    "id": "ville-saint-pie",
    "name": "Ville de Saint-Pie",
    "type": "organization",
@@ -27872,6 +28105,22 @@
      "date": "2026-12-18",
      "headline": "This Quebec town is raising property taxes by 18%",
      "url": "https://www.ctvnews.ca/montreal/article/this-quebec-town-is-raising-property-taxes-by-18/"
+    }
+   ]
+  },
+  {
+   "id": "ville-senneterre",
+   "name": "Ville de Senneterre",
+   "type": "organization",
+   "aliases": [
+    "Senneterre"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-25",
+     "headline": "Senneterre impose une hausse de taxes de 4,1 %",
+     "url": "https://ici.radio-canada.ca/article/info/2309145/taxes-municipales-budget-senneterre-politique"
     }
    ]
   },
@@ -30748,6 +30997,68 @@
    ]
   },
   {
+   "source": "hydro-quebec",
+   "target": "pspp",
+   "weight": 11,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
+     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
+     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Équiterre exige un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
+     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
+     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Un tracé d'Hydro-Québec fait monter la tension dans Brome-Missisquoi",
+     "url": "https://www.tvanouvelles.ca/2026/12/01/un-trace-dhydro-quebec-fait-monter-la-tension-dans-brome-missisquoi"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
+     "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Churchill Falls : le nouvel accord ne servirait toujours pas les intérêts de T.-N.-L.",
+     "url": "https://ici.radio-canada.ca/article/info/2305778/nouvelle-enetente-churchill-falls-rapport-experts-insatisfaits"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "La Nation innue rappelle à PSPP qu’il n’est « pas maître chez nous »",
+     "url": "https://ici.radio-canada.ca/article/autochtones/2309224/nation-innue-devise-quebec-plamondon"
+    }
+   ]
+  },
+  {
    "source": "pcq",
    "target": "plq",
    "weight": 11,
@@ -31039,63 +31350,6 @@
      "date": "2026-12-06",
      "headline": "Crise au SPVM : Québec dit avoir confiance en l’observatrice spéciale",
      "url": "https://ici.radio-canada.ca/article/info/2305207/crise-spvm-quebec-confiance-observatrice-speciale"
-    }
-   ]
-  },
-  {
-   "source": "hydro-quebec",
-   "target": "pspp",
-   "weight": 10,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
-     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
-     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Équiterre exige un moratoire sur les centres de données",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
-     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
-     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
-     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Un tracé d'Hydro-Québec fait monter la tension dans Brome-Missisquoi",
-     "url": "https://www.tvanouvelles.ca/2026/12/01/un-trace-dhydro-quebec-fait-monter-la-tension-dans-brome-missisquoi"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
-     "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Churchill Falls : le nouvel accord ne servirait toujours pas les intérêts de T.-N.-L.",
-     "url": "https://ici.radio-canada.ca/article/info/2305778/nouvelle-enetente-churchill-falls-rapport-experts-insatisfaits"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
     }
    ]
   },
@@ -31912,6 +32166,53 @@
    ]
   },
   {
+   "source": "ericka-alneus",
+   "target": "projet-montreal",
+   "weight": 8,
+   "stories": [
+    {
+     "date": "2026-10-29",
+     "headline": "Le SPVM précise pourquoi il a fallu une journée pour démanteler une unité du poste 39",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296791/svpm-demantelement-racisme-poste-39"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
+     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
+     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
+     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
+    },
+    {
+     "date": "2026-12-05",
+     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Le budget de l’administration Martinez Ferrada est adopté",
+     "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "Projet Montréal perd une élue dans Ahuntsic",
+     "url": "https://ici.radio-canada.ca/article/info/2309175/demission-projet-montreal-carla-beauvais"
+    }
+   ]
+  },
+  {
    "source": "pcq",
    "target": "pspp",
    "weight": 8,
@@ -32390,48 +32691,6 @@
      "date": "2026-11-26",
      "headline": "Pas de poursuite contre des policiers qui ont blessé deux civils lors d’une fusillade",
      "url": "https://ici.radio-canada.ca/article/info/2303099/poursuite-dpcp-analyse-policiers-spvm-famile-abdallah"
-    }
-   ]
-  },
-  {
-   "source": "ericka-alneus",
-   "target": "projet-montreal",
-   "weight": 7,
-   "stories": [
-    {
-     "date": "2026-10-29",
-     "headline": "Le SPVM précise pourquoi il a fallu une journée pour démanteler une unité du poste 39",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296791/svpm-demantelement-racisme-poste-39"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Projet Montréal calls for taxes below inflation, boost to rent aid in new city budget",
-     "url": "https://www.cbc.ca/news/canada/montreal/ericka-alenus-soraya-martinez-ferrada-budget-wishes-9.7420667"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Projet Montréal veut un responsable chargé de la lutte contre le racisme",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-16/projet-montreal-veut-un-responsable-charge-de-la-lutte-contre-le-racisme.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Budget de la Ville de Montréal : la plus forte hausse de taxes depuis 2010",
-     "url": "https://ici.radio-canada.ca/article/info/2302576/budget-montreal-forte-hausse-taxes-2010"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
-     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
-    },
-    {
-     "date": "2026-12-05",
-     "headline": "Montréal – Le conseil municipal refuse de bloquer la hausse de taxes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-04/montreal/le-conseil-municipal-refuse-de-bloquer-la-hausse-de-taxes.php"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Le budget de l’administration Martinez Ferrada est adopté",
-     "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
     }
    ]
   },
@@ -37006,6 +37265,28 @@
    ]
   },
   {
+   "source": "camille-pellerin-forget",
+   "target": "pspp",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-12-01",
+     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Le Sommet sur l’itinérance aura lieu les 15 et 16 avril 2027 à Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2304409/sommet-itinerance-quebec-15-16-avril"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "L'Outaouais reçoit plus de 1,8 M$ en aide d'urgence du gouvernement du Québec afin de lutter contre l'itinérance",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/loutaouais-recoit-plus-de-18-m-en-aide-durgence-du-gouvernement-du-quebec-afin-de-lutter-contre-litinerance-73639"
+    }
+   ]
+  },
+  {
    "source": "caq",
    "target": "charles-milliard",
    "weight": 3,
@@ -37970,6 +38251,50 @@
      "date": "2026-12-10",
      "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
      "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    }
+   ]
+  },
+  {
+   "source": "ensemble-montreal",
+   "target": "ericka-alneus",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-12-01",
+     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
+     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Le budget de l’administration Martinez Ferrada est adopté",
+     "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "Projet Montréal perd une élue dans Ahuntsic",
+     "url": "https://ici.radio-canada.ca/article/info/2309175/demission-projet-montreal-carla-beauvais"
+    }
+   ]
+  },
+  {
+   "source": "ensemble-montreal",
+   "target": "projet-montreal",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-12-01",
+     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
+     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Le budget de l’administration Martinez Ferrada est adopté",
+     "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "Projet Montréal perd une élue dans Ahuntsic",
+     "url": "https://ici.radio-canada.ca/article/info/2309175/demission-projet-montreal-carla-beauvais"
     }
    ]
   },
@@ -40944,23 +41269,6 @@
   },
   {
    "source": "camille-pellerin-forget",
-   "target": "pspp",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-12-01",
-     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
-     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Le Sommet sur l’itinérance aura lieu les 15 et 16 avril 2027 à Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2304409/sommet-itinerance-quebec-15-16-avril"
-    }
-   ]
-  },
-  {
-   "source": "camille-pellerin-forget",
    "target": "saaq",
    "weight": 2,
    "stories": [
@@ -42916,40 +43224,6 @@
   },
   {
    "source": "ensemble-montreal",
-   "target": "ericka-alneus",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-12-01",
-     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
-     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Le budget de l’administration Martinez Ferrada est adopté",
-     "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
-    }
-   ]
-  },
-  {
-   "source": "ensemble-montreal",
-   "target": "projet-montreal",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-12-01",
-     "headline": "La mairesse de Montréal recule sur la hausse des taxes municipales",
-     "url": "https://ici.radio-canada.ca/article/info/2304139/mairesse-montreal-recule-hausse-taxes-municipales"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Le budget de l’administration Martinez Ferrada est adopté",
-     "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
-    }
-   ]
-  },
-  {
-   "source": "ensemble-montreal",
    "target": "ville-montreal",
    "weight": 2,
    "stories": [
@@ -43817,6 +44091,23 @@
   },
   {
    "source": "hydro-quebec",
+   "target": "innu-nation",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-10-31",
+     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
+     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "La Nation innue rappelle à PSPP qu’il n’est « pas maître chez nous »",
+     "url": "https://ici.radio-canada.ca/article/autochtones/2309224/nation-innue-devise-quebec-plamondon"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
    "target": "john-hogan",
    "weight": 2,
    "stories": [
@@ -44118,6 +44409,23 @@
      "date": "2026-12-13",
      "headline": "Éolien: les opposants durcissent le ton",
      "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/12/eolien-les-opposants-durcissent-le-ton-G2HWJ347RZFNJKOUJ54WWAPQEQ/"
+    }
+   ]
+  },
+  {
+   "source": "innu-nation",
+   "target": "pspp",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-10-31",
+     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
+     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "La Nation innue rappelle à PSPP qu’il n’est « pas maître chez nous »",
+     "url": "https://ici.radio-canada.ca/article/autochtones/2309224/nation-innue-devise-quebec-plamondon"
     }
    ]
   },
@@ -55770,6 +56078,42 @@
      "date": "2026-10-28",
      "headline": "L'argent public ne devrait pas financer le militantisme politique",
      "url": "https://www.cardus.ca/news/news-releases/argent-public-ne-devrait-pas-financer-le-militantisme-politique/"
+    }
+   ]
+  },
+  {
+   "source": "carla-beauvais",
+   "target": "ensemble-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-25",
+     "headline": "Projet Montréal perd une élue dans Ahuntsic",
+     "url": "https://ici.radio-canada.ca/article/info/2309175/demission-projet-montreal-carla-beauvais"
+    }
+   ]
+  },
+  {
+   "source": "carla-beauvais",
+   "target": "ericka-alneus",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-25",
+     "headline": "Projet Montréal perd une élue dans Ahuntsic",
+     "url": "https://ici.radio-canada.ca/article/info/2309175/demission-projet-montreal-carla-beauvais"
+    }
+   ]
+  },
+  {
+   "source": "carla-beauvais",
+   "target": "projet-montreal",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-25",
+     "headline": "Projet Montréal perd une élue dans Ahuntsic",
+     "url": "https://ici.radio-canada.ca/article/info/2309175/demission-projet-montreal-carla-beauvais"
     }
    ]
   },
@@ -68542,6 +68886,30 @@
    ]
   },
   {
+   "source": "genevieve-dubois",
+   "target": "sante-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-25",
+     "headline": "Le service d’urgence de Nicolet réduit à l’approche des Fêtes",
+     "url": "https://ici.radio-canada.ca/article/info/2309093/urgence-nicolet-service-reduit-fetes"
+    }
+   ]
+  },
+  {
+   "source": "genevieve-dubois",
+   "target": "sante-quebec-mcq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-25",
+     "headline": "Le service d’urgence de Nicolet réduit à l’approche des Fêtes",
+     "url": "https://ici.radio-canada.ca/article/info/2309093/urgence-nicolet-service-reduit-fetes"
+    }
+   ]
+  },
+  {
    "source": "genevieve-frenette",
    "target": "sante-quebec",
    "weight": 1,
@@ -69803,18 +70171,6 @@
   },
   {
    "source": "hydro-quebec",
-   "target": "innu-nation",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-10-31",
-     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
-     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
-    }
-   ]
-  },
-  {
-   "source": "hydro-quebec",
    "target": "invenergy",
    "weight": 1,
    "stories": [
@@ -69882,6 +70238,18 @@
      "date": "2026-12-04",
      "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
      "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
+   "target": "lion",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-25",
+     "headline": "Camions-nacelles d’Hydro-Québec | La difficile électrification d’un symbole",
+     "url": "https://www.lapresse.ca/actualites/environnement/2026-12-22/camions-nacelles-d-hydro-quebec/la-difficile-electrification-d-un-symbole.php"
     }
    ]
   },
@@ -70644,18 +71012,6 @@
   {
    "source": "innu-nation",
    "target": "pq",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-10-31",
-     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
-     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
-    }
-   ]
-  },
-  {
-   "source": "innu-nation",
-   "target": "pspp",
    "weight": 1,
    "stories": [
     {
@@ -78358,6 +78714,18 @@
    ]
   },
   {
+   "source": "nathalie-ann-pelchat",
+   "target": "ville-senneterre",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-25",
+     "headline": "Senneterre impose une hausse de taxes de 4,1 %",
+     "url": "https://ici.radio-canada.ca/article/info/2309145/taxes-municipales-budget-senneterre-politique"
+    }
+   ]
+  },
+  {
    "source": "nathalie-roy",
    "target": "plq",
    "weight": 1,
@@ -81438,6 +81806,18 @@
      "date": "2026-11-26",
      "headline": "Octroi de contrats : l’AMP réprimande Santé Québec Gaspésie",
      "url": "https://ici.radio-canada.ca/article/info/2302959/octroi-contrats-gre-a-gre-appel-offres-lacunes"
+    }
+   ]
+  },
+  {
+   "source": "sante-quebec",
+   "target": "sante-quebec-mcq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-25",
+     "headline": "Le service d’urgence de Nicolet réduit à l’approche des Fêtes",
+     "url": "https://ici.radio-canada.ca/article/info/2309093/urgence-nicolet-service-reduit-fetes"
     }
    ]
   },

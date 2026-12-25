@@ -2210,7 +2210,8 @@
       "aliases": [
         "MII",
         "MIFI",
-        "ministère de l’Immigration"
+        "ministère de l’Immigration",
+        "Immigration et Intégration"
       ]
     },
     "yves-francois-blanchet": {
@@ -5304,6 +5305,45 @@
       "aliases": [
         "Macron"
       ]
+    },
+    "ville-saint-jerome": {
+      "name": "Ville de Saint-Jérôme",
+      "type": "organization",
+      "aliases": [
+        "City of Saint-Jerome",
+        "Saint-Jerome"
+      ]
+    },
+    "ville-senneterre": {
+      "name": "Ville de Senneterre",
+      "type": "organization",
+      "aliases": [
+        "Senneterre"
+      ]
+    },
+    "nathalie-ann-pelchat": {
+      "name": "Nathalie-Ann Pelchat",
+      "type": "person",
+      "aliases": [
+        "Pelchat"
+      ]
+    },
+    "carla-beauvais": {
+      "name": "Carla Beauvais",
+      "type": "person",
+      "aliases": []
+    },
+    "sante-quebec-mcq": {
+      "name": "Santé Québec Mauricie-et-Centre-du-Québec",
+      "type": "organization",
+      "aliases": [
+        "Mauricie-Centre-du-Québec"
+      ]
+    },
+    "genevieve-dubois": {
+      "name": "Geneviève Dubois",
+      "type": "person",
+      "aliases": []
     }
   },
   "stories": [
@@ -12788,6 +12828,101 @@
       ],
       "dossiers": [
         "saq"
+      ]
+    },
+    {
+      "match": "la-difficile-electrification-d-un-symbole.php",
+      "entities": [
+        "hydro-quebec",
+        "lion"
+      ],
+      "dossiers": [
+        "hydro-quebec",
+        "lion"
+      ]
+    },
+    {
+      "match": "2309550/meteo-pannes-pluie-neige-noel",
+      "entities": [
+        "hydro-quebec"
+      ],
+      "dossiers": [
+        "hydro-quebec"
+      ]
+    },
+    {
+      "match": "ai-traffic-light-system-in-saint-jerome-causes-gridlock",
+      "entities": [
+        "ville-saint-jerome"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "peq-ptet-precisions-traitement-demandes-mesures-en-vigueur-73645",
+      "entities": [
+        "mii"
+      ],
+      "dossiers": [
+        "pq-transition"
+      ]
+    },
+    {
+      "match": "2309224/nation-innue-devise-quebec-plamondon",
+      "entities": [
+        "innu-nation",
+        "pspp",
+        "hydro-quebec"
+      ],
+      "dossiers": [
+        "pq-transition"
+      ]
+    },
+    {
+      "match": "loutaouais-recoit-plus-de-18-m-en-aide-durgence",
+      "entities": [
+        "pspp",
+        "camille-pellerin-forget"
+      ],
+      "dossiers": [
+        "homelessness"
+      ]
+    },
+    {
+      "match": "2309093/urgence-nicolet-service-reduit-fetes",
+      "entities": [
+        "sante-quebec",
+        "sante-quebec-mcq",
+        "genevieve-dubois"
+      ],
+      "dossiers": [
+        "sante-quebec"
+      ]
+    },
+    {
+      "match": "2309175/demission-projet-montreal-carla-beauvais",
+      "entities": [
+        "projet-montreal",
+        "carla-beauvais",
+        "ericka-alneus",
+        "ensemble-montreal"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "2309320/batiment-kent-gatineau-demolition-attente",
+      "entities": [
+        "ville-de-gatineau"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "2309145/taxes-municipales-budget-senneterre-politique",
+      "entities": [
+        "ville-senneterre",
+        "nathalie-ann-pelchat"
+      ],
+      "dossiers": [
+        "municipal-budgets-2027"
       ]
     }
   ]
