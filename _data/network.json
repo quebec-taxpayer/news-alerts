@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25T15:27:36Z",
+ "generated": "2026-12-26T15:32:20Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 650,
+ "story_count": 659,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -6839,6 +6839,86 @@
      ]
     }
    ]
+  },
+  "2026-12-26": {
+   "post": "/2026/12/26/digest/",
+   "stories": [
+    {
+     "headline": "Montreal landlord sues Airbnb for $22M over fire that killed seven",
+     "url": "https://globalnews.ca/news/12206423/montreal-landlord-sues-airbnb-over-fatal-fire/",
+     "entities": [
+      "airbnb",
+      "cour-superieure"
+     ]
+    },
+    {
+     "headline": "Solde de l’Après-Noël : accueil mitigé pour les heures d’ouverture prolongées",
+     "url": "https://ici.radio-canada.ca/article/info/2309618/boxing-day-ouverture-strategies-commerces-projet-pilote",
+     "entities": [
+      "cqcd"
+     ]
+    },
+    {
+     "headline": "Une première victoire pour l’AFPC dans sa bataille pour le télétravail",
+     "url": "https://ici.radio-canada.ca/article/info/2309466/teletravail-fonctionnaire-afpc-conseil-tresor",
+     "entities": [
+      "afpc",
+      "conseil-tresor-canada",
+      "crtespf"
+     ]
+    },
+    {
+     "headline": "Travail, famille et Assemblée nationale : le casse-tête des nouveaux élus",
+     "url": "https://ici.radio-canada.ca/article/info/2308361/conciliation-travail-famille-politique-deputes",
+     "entities": [
+      "assemblee-nationale",
+      "odette-lavigne"
+     ]
+    },
+    {
+     "headline": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026",
+     "entities": [
+      "gouv-canada",
+      "mark-carney",
+      "statistique-canada",
+      "transports-canada"
+     ]
+    },
+    {
+     "headline": "Le Code d’épicerie fonctionne-t-il? Les avis sont partagés après un an",
+     "url": "https://ici.radio-canada.ca/article/info/2306091/canada-code-epiciers-premiere-annee",
+     "entities": [
+      "ctaq"
+     ]
+    },
+    {
+     "headline": "Évacuation pour Noël à Sainte-Brigitte-de-Laval face au risque d’inondations",
+     "url": "https://ici.radio-canada.ca/article/info/2309581/inondations-sinistres-pluie-evacuations-noel",
+     "entities": [
+      "mathieu-thomassin",
+      "ville-lac-beauport",
+      "ville-sainte-brigitte-de-laval"
+     ]
+    },
+    {
+     "headline": "Les travaux pour réparer le bris d’aqueduc sont terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2309613/travaux-bris-aqueduc-alexandre-tache",
+     "entities": [
+      "ville-de-gatineau"
+     ]
+    },
+    {
+     "headline": "Saint-Roch n’est pas le problème, mais « le symptôme d’une crise de société »",
+     "url": "https://ici.radio-canada.ca/article/info/2305843/itinerance-saint-roch-elainie-lepage",
+     "entities": [
+      "bruno-marchand",
+      "elainie-lepage",
+      "msss",
+      "ville-quebec"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -8988,7 +9068,7 @@
     "Assemblée nationale",
     "National Assembly"
    ],
-   "mentions": 33,
+   "mentions": 34,
    "stories": [
     {
      "date": "2026-10-27",
@@ -9154,6 +9234,11 @@
      "date": "2026-12-13",
      "headline": "La Société des traversiers du Québec enregistre un déficit de 46 M$",
      "url": "https://ici.radio-canada.ca/article/info/2306842/deficit-stq-rapport-gestion"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Travail, famille et Assemblée nationale : le casse-tête des nouveaux élus",
+     "url": "https://ici.radio-canada.ca/article/info/2308361/conciliation-travail-famille-politique-deputes"
     }
    ]
   },
@@ -9329,6 +9414,162 @@
    ]
   },
   {
+   "id": "mark-carney",
+   "name": "Mark Carney",
+   "type": "person",
+   "aliases": [
+    "Carney"
+   ],
+   "mentions": 29,
+   "stories": [
+    {
+     "date": "2026-10-26",
+     "headline": "La Réunion des Premières Nations et des premiers ministres a lieu lundi à Ottawa",
+     "url": "https://ici.radio-canada.ca/espaces-autochtones/2295767/reunion-premieres-nations-premiers-ministres-ottawa"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Paul St-Pierre Plamondon ne pourra pas prendre la parole au sommet Canada-UE",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296129/sommet-canada-ue-pspp-parti-quebecois"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Sommet Canada-Union européenne – Carney réplique à St-Pierre Plamondon : « C’est sa décision de laisser une chaise vide encore »",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-27/sommet-canada-union-europeenne/carney-replique-a-st-pierre-plamondon-c-est-sa-decision-de-laisser-une-chaise-vide-encore.php"
+    },
+    {
+     "date": "2026-10-28",
+     "headline": "Crise de l’itinérance – Une feuille de route pour Paul St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/crise-de-l-itinerance/une-feuille-de-route-pour-paul-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Mise à jour économique – Une mégadéduction fédérale donne des « maux de tête » aux péquistes",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/mise-a-jour-economique/une-megadeduction-federale-donne-des-maux-de-tete-aux-pequistes.php"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Sommet Canada-Union européenne – St-Pierre Plamondon menace d’ignorer une entente Canada-UE",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/sommet-canada-union-europeenne/st-pierre-plamondon-menace-d-ignorer-une-entente-canada-ue.php"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
+     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "Sommet Canada-Union européenne – Le Canada et l’Union européenne concluent une nouvelle alliance",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-30/sommet-canada-union-europeenne/le-canada-et-l-union-europeenne-concluent-une-nouvelle-alliance.php"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "Rencontre Carney-St-Pierre-Plamondon – « C’est dans l’intérêt des Québécois »",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-31/entrevue-exclusive-avec-mark-carney/nous-pouvons-travailler-ensemble.php"
+    },
+    {
+     "date": "2026-11-01",
+     "headline": "Des élections partielles déclenchées dans six circonscriptions fédérales",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297401/elections-partielles-federal-canada-carney"
+    },
+    {
+     "date": "2026-11-01",
+     "headline": "Bas-Saint-Laurent – Une base navale dans la ligne de mire",
+     "url": "https://www.lapresse.ca/actualites/regional/2026-11-01/bas-saint-laurent/une-base-navale-dans-la-ligne-de-mire.php"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Rencontre Québec-Ottawa | Paul St-Pierre Plamondon accepte l’invitation de Mark Carney",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-01/rencontre-quebec-ottawa/paul-st-pierre-plamondon-accepte-l-invitation-de-mark-carney.php"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Mark Carney auprès du roi Charles III sur fond de fronde antimonarchiste à Québec",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297462/mark-carney-sommet-commonwealth-pspp-monarchie"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Rencontre avec PSPP : pas possible à Québec avant décembre, répond Carney",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297572/pspp-carney-premiere-rencontre-quebec"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Mark Carney et PSPP prennent rendez-vous à Phnom Penh",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298553/premiere-rencontre-mark-carney-pspp"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "PSPP ne veut pas de conditions du fédéral en itinérance",
+     "url": "https://ici.radio-canada.ca/article/info/2299710/itinerance-pspp-marchand-quebec-ottawa"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
+    },
+    {
+     "date": "2026-11-15",
+     "headline": "Rencontre Carney-PSPP au Cambodge : « Ça s’est bien passé, c’était sympathique »",
+     "url": "https://ici.radio-canada.ca/article/info/2300781/rencontre-quebec-ottawa-cambodge-carney-pspp"
+    },
+    {
+     "date": "2026-11-15",
+     "headline": "Secrétariat général de la Francophonie : Québec prêt à voter indépendamment d’Ottawa",
+     "url": "https://ici.radio-canada.ca/article/info/2300697/oif-secretariat-general-francophonie-quebec-vote-pspp"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "L'élection du secrétaire général de l'OIF reportée de 12 mois",
+     "url": "https://www.lenouvelliste.ca/actualites/politique/2026/11/16/l-election-du-secretaire-general-de-l-oif-reportee-de-12-mois-KGOFD4PIMNDJNDJ5FQ3G5XZWZU/"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Tramway de Gatineau : la publication du rapport de MIQ pourrait attendre",
+     "url": "https://ici.radio-canada.ca/article/info/2301416/tramway-gatineau-rapport-infra-mobilite-quebec"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
+     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La gestion de la TPS retirée au Québec? Le Canada impose une enquête de crédit aux fonctionnaires québécois",
+     "url": "https://www.tvanouvelles.ca/2026/12/01/la-gestion-de-la-tps-retiree-au-quebec-le-canada-impose-une-enquete-de-credit-aux-fonctionnaires-quebecois"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Le Sommet sur l’itinérance aura lieu les 15 et 16 avril 2027 à Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2304409/sommet-itinerance-quebec-15-16-avril"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "GNL vers l’Europe – Ottawa et l’UE cherchent la meilleure route pendant que Québec reste à quai",
+     "url": "https://www.lapresse.ca/affaires/economie/2026-12-03/gnl-vers-l-europe/ottawa-et-l-ue-cherchent-la-meilleure-route-pendant-que-quebec-reste-a-quai.php"
+    },
+    {
+     "date": "2026-12-22",
+     "headline": "Workers at 4 major Canadian airports protest privatization plans",
+     "url": "https://www.cbc.ca/news/canada/montreal/federal-privatization-plan-canadian-airports-protests-9.7470593"
+    },
+    {
+     "date": "2026-12-22",
+     "headline": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
+     "url": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026"
+    }
+   ]
+  },
+  {
    "id": "ville-montreal",
    "name": "Ville de Montréal",
    "type": "organization",
@@ -9481,157 +9722,6 @@
      "date": "2026-12-21",
      "headline": "Griffintown park project on hold due to Montreal budget cuts",
      "url": "https://www.ctvnews.ca/montreal/article/griffintown-park-project-on-hold-due-to-montreal-budget-cuts/"
-    }
-   ]
-  },
-  {
-   "id": "mark-carney",
-   "name": "Mark Carney",
-   "type": "person",
-   "aliases": [
-    "Carney"
-   ],
-   "mentions": 28,
-   "stories": [
-    {
-     "date": "2026-10-26",
-     "headline": "La Réunion des Premières Nations et des premiers ministres a lieu lundi à Ottawa",
-     "url": "https://ici.radio-canada.ca/espaces-autochtones/2295767/reunion-premieres-nations-premiers-ministres-ottawa"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Paul St-Pierre Plamondon ne pourra pas prendre la parole au sommet Canada-UE",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296129/sommet-canada-ue-pspp-parti-quebecois"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Sommet Canada-Union européenne – Carney réplique à St-Pierre Plamondon : « C’est sa décision de laisser une chaise vide encore »",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-27/sommet-canada-union-europeenne/carney-replique-a-st-pierre-plamondon-c-est-sa-decision-de-laisser-une-chaise-vide-encore.php"
-    },
-    {
-     "date": "2026-10-28",
-     "headline": "Crise de l’itinérance – Une feuille de route pour Paul St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/crise-de-l-itinerance/une-feuille-de-route-pour-paul-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Mise à jour économique – Une mégadéduction fédérale donne des « maux de tête » aux péquistes",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/mise-a-jour-economique/une-megadeduction-federale-donne-des-maux-de-tete-aux-pequistes.php"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Sommet Canada-Union européenne – St-Pierre Plamondon menace d’ignorer une entente Canada-UE",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/sommet-canada-union-europeenne/st-pierre-plamondon-menace-d-ignorer-une-entente-canada-ue.php"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
-     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "Sommet Canada-Union européenne – Le Canada et l’Union européenne concluent une nouvelle alliance",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-30/sommet-canada-union-europeenne/le-canada-et-l-union-europeenne-concluent-une-nouvelle-alliance.php"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "Rencontre Carney-St-Pierre-Plamondon – « C’est dans l’intérêt des Québécois »",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-31/entrevue-exclusive-avec-mark-carney/nous-pouvons-travailler-ensemble.php"
-    },
-    {
-     "date": "2026-11-01",
-     "headline": "Des élections partielles déclenchées dans six circonscriptions fédérales",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297401/elections-partielles-federal-canada-carney"
-    },
-    {
-     "date": "2026-11-01",
-     "headline": "Bas-Saint-Laurent – Une base navale dans la ligne de mire",
-     "url": "https://www.lapresse.ca/actualites/regional/2026-11-01/bas-saint-laurent/une-base-navale-dans-la-ligne-de-mire.php"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Rencontre Québec-Ottawa | Paul St-Pierre Plamondon accepte l’invitation de Mark Carney",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-01/rencontre-quebec-ottawa/paul-st-pierre-plamondon-accepte-l-invitation-de-mark-carney.php"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Mark Carney auprès du roi Charles III sur fond de fronde antimonarchiste à Québec",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297462/mark-carney-sommet-commonwealth-pspp-monarchie"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Rencontre avec PSPP : pas possible à Québec avant décembre, répond Carney",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297572/pspp-carney-premiere-rencontre-quebec"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Mark Carney et PSPP prennent rendez-vous à Phnom Penh",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298553/premiere-rencontre-mark-carney-pspp"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "PSPP ne veut pas de conditions du fédéral en itinérance",
-     "url": "https://ici.radio-canada.ca/article/info/2299710/itinerance-pspp-marchand-quebec-ottawa"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
-    },
-    {
-     "date": "2026-11-15",
-     "headline": "Rencontre Carney-PSPP au Cambodge : « Ça s’est bien passé, c’était sympathique »",
-     "url": "https://ici.radio-canada.ca/article/info/2300781/rencontre-quebec-ottawa-cambodge-carney-pspp"
-    },
-    {
-     "date": "2026-11-15",
-     "headline": "Secrétariat général de la Francophonie : Québec prêt à voter indépendamment d’Ottawa",
-     "url": "https://ici.radio-canada.ca/article/info/2300697/oif-secretariat-general-francophonie-quebec-vote-pspp"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "L'élection du secrétaire général de l'OIF reportée de 12 mois",
-     "url": "https://www.lenouvelliste.ca/actualites/politique/2026/11/16/l-election-du-secretaire-general-de-l-oif-reportee-de-12-mois-KGOFD4PIMNDJNDJ5FQ3G5XZWZU/"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Tramway de Gatineau : la publication du rapport de MIQ pourrait attendre",
-     "url": "https://ici.radio-canada.ca/article/info/2301416/tramway-gatineau-rapport-infra-mobilite-quebec"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Loi 21 : une victoire en demi-teinte autant pour Québec que pour les opposants",
-     "url": "https://ici.radio-canada.ca/article/info/2303697/loi-21-laicite-cour-supreme-reaction-pspp-opposants"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La gestion de la TPS retirée au Québec? Le Canada impose une enquête de crédit aux fonctionnaires québécois",
-     "url": "https://www.tvanouvelles.ca/2026/12/01/la-gestion-de-la-tps-retiree-au-quebec-le-canada-impose-une-enquete-de-credit-aux-fonctionnaires-quebecois"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Le Sommet sur l’itinérance aura lieu les 15 et 16 avril 2027 à Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2304409/sommet-itinerance-quebec-15-16-avril"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "GNL vers l’Europe – Ottawa et l’UE cherchent la meilleure route pendant que Québec reste à quai",
-     "url": "https://www.lapresse.ca/affaires/economie/2026-12-03/gnl-vers-l-europe/ottawa-et-l-ue-cherchent-la-meilleure-route-pendant-que-quebec-reste-a-quai.php"
-    },
-    {
-     "date": "2026-12-22",
-     "headline": "Workers at 4 major Canadian airports protest privatization plans",
-     "url": "https://www.cbc.ca/news/canada/montreal/federal-privatization-plan-canadian-airports-protests-9.7470593"
-    },
-    {
-     "date": "2026-12-22",
-     "headline": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
-     "url": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres"
     }
    ]
   },
@@ -10205,6 +10295,143 @@
    ]
   },
   {
+   "id": "cour-superieure",
+   "name": "Cour supérieure du Québec",
+   "type": "organization",
+   "aliases": [
+    "Cour supérieure",
+    "Superior Court"
+   ],
+   "mentions": 25,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
+     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
+     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
+     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
+     "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Un juge de la Cour supérieure demande sa réintégration",
+     "url": "https://ici.radio-canada.ca/article/info/2299668/juge-claude-villeneuve-fonctions-reintegration"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
+     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
+     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Montreal landlord sues Airbnb for $22M over fire that killed seven",
+     "url": "https://globalnews.ca/news/12206423/montreal-landlord-sues-airbnb-over-fatal-fire/"
+    }
+   ]
+  },
+  {
    "id": "nicolas-marceau",
    "name": "Nicolas Marceau",
    "type": "person",
@@ -10471,138 +10698,6 @@
      "date": "2026-12-13",
      "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
      "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
-    }
-   ]
-  },
-  {
-   "id": "cour-superieure",
-   "name": "Cour supérieure du Québec",
-   "type": "organization",
-   "aliases": [
-    "Cour supérieure",
-    "Superior Court"
-   ],
-   "mentions": 24,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
-     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
-     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
-     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
-     "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Un juge de la Cour supérieure demande sa réintégration",
-     "url": "https://ici.radio-canada.ca/article/info/2299668/juge-claude-villeneuve-fonctions-reintegration"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
-     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
-     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
-     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
-    },
-    {
-     "date": "2026-12-19",
-     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
-     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
     }
    ]
   },
@@ -11286,6 +11381,102 @@
    ]
   },
   {
+   "id": "ville-quebec",
+   "name": "Ville de Québec",
+   "type": "organization",
+   "aliases": [
+    "Quebec City"
+   ],
+   "mentions": 17,
+   "stories": [
+    {
+     "date": "2026-10-30",
+     "headline": "Travaux préparatoires du tramway: «Dans les temps et dans les budgets», assure la Ville de Québec",
+     "url": "https://www.journaldequebec.com/2026/10/29/travaux-preparatoires-du-tramway-dans-les-temps-et-dans-les-budgets-assure-la-ville-de-quebec"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "La Ville de Québec retranche 100 logements d’un projet immobilier",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298563/projet-immobilier-haute-saint-charles-cimes"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Achat de maison : un projet pilote de la Ville de Québec ne lève pas",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298625/programme-acheteur-maison-acces-famille"
+    },
+    {
+     "date": "2026-11-07",
+     "headline": "La Ville recule sur sa promesse de convertir le garage municipal de la Canardière",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298933/recul-promesse-conversion-garage-canardiere-quebec"
+    },
+    {
+     "date": "2026-11-07",
+     "headline": "La Ville de Québec lance les démarches pour la déconstruction du Colisée",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298665/deconstruction-colisee-quebec-appel-qualification"
+    },
+    {
+     "date": "2026-11-07",
+     "headline": "Une hausse salariale de 23,5 % sur 5 ans pour les policiers du SPVQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298972/svpq-conflit-convention-collective"
+    },
+    {
+     "date": "2026-11-08",
+     "headline": "Des assureurs québécois réintègrent le marché de l’assurance de biens patrimoniaux",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298851/assurance-maison-patrimoniale-quebec"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Garage de la Canardière : une promesse à 152 M$",
+     "url": "https://ici.radio-canada.ca/article/info/2299824/requalification-garage-canardiere-couts-152-millions"
+    },
+    {
+     "date": "2026-11-13",
+     "headline": "Un autre bâtiment commercial du centre-ville réquisitionné pour le tramway",
+     "url": "https://ici.radio-canada.ca/article/info/2300196/expropriation-batiment-tramway-rue-saint-jean-quebec"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Les hausses de taxes pourraient atteindre 25% dans certaines villes",
+     "url": "https://www.journaldequebec.com/2026/11/23/hausses-de-taxes-salees-le-milieu-municipal-sattend-au-pire"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Pas question de larguer le tramway, tranche le ministre Girard",
+     "url": "https://ici.radio-canada.ca/article/info/2302831/financement-tramway-quebec-pqi-girard"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Hausse des taxes limitée à 3,2 % à Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2304089/hausse-taxes-municipales-quebec-inflation"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "1,2 G$ dépensés pour le tramway à la fin 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2304908/depenses-tramway-milliard-2027"
+    },
+    {
+     "date": "2026-12-22",
+     "headline": "Peu de dépenses «en extra» pour le tramway jusqu’à présent",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/la-capitale/2026/12/22/peu-de-depenses-en-extra-pour-le-tramway-jusqua-present-MN65L4B6L5FFTNR7DMMNL3DFSA/"
+    },
+    {
+     "date": "2026-12-22",
+     "headline": "Infrastructures municipales: qui paie après un bris d’aqueduc?",
+     "url": "https://www.ledroit.com/actualites/le-fil-des-coops/2026/12/22/qui-paie-apres-un-bris-daqueduc-la-cour-supreme-pourrait-trancher-JMWB5CAYK5AA5DPY5F6EED6MI4/"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Saint-Roch n’est pas le problème, mais « le symptôme d’une crise de société »",
+     "url": "https://ici.radio-canada.ca/article/info/2305843/itinerance-saint-roch-elainie-lepage"
+    }
+   ]
+  },
+  {
    "id": "catherine-gentilcore",
    "name": "Catherine Gentilcore",
    "type": "person",
@@ -11462,97 +11653,6 @@
      "date": "2026-12-23",
      "headline": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
      "url": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve"
-    }
-   ]
-  },
-  {
-   "id": "ville-quebec",
-   "name": "Ville de Québec",
-   "type": "organization",
-   "aliases": [
-    "Quebec City"
-   ],
-   "mentions": 16,
-   "stories": [
-    {
-     "date": "2026-10-30",
-     "headline": "Travaux préparatoires du tramway: «Dans les temps et dans les budgets», assure la Ville de Québec",
-     "url": "https://www.journaldequebec.com/2026/10/29/travaux-preparatoires-du-tramway-dans-les-temps-et-dans-les-budgets-assure-la-ville-de-quebec"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "La Ville de Québec retranche 100 logements d’un projet immobilier",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298563/projet-immobilier-haute-saint-charles-cimes"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Achat de maison : un projet pilote de la Ville de Québec ne lève pas",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298625/programme-acheteur-maison-acces-famille"
-    },
-    {
-     "date": "2026-11-07",
-     "headline": "La Ville recule sur sa promesse de convertir le garage municipal de la Canardière",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298933/recul-promesse-conversion-garage-canardiere-quebec"
-    },
-    {
-     "date": "2026-11-07",
-     "headline": "La Ville de Québec lance les démarches pour la déconstruction du Colisée",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298665/deconstruction-colisee-quebec-appel-qualification"
-    },
-    {
-     "date": "2026-11-07",
-     "headline": "Une hausse salariale de 23,5 % sur 5 ans pour les policiers du SPVQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298972/svpq-conflit-convention-collective"
-    },
-    {
-     "date": "2026-11-08",
-     "headline": "Des assureurs québécois réintègrent le marché de l’assurance de biens patrimoniaux",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298851/assurance-maison-patrimoniale-quebec"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Garage de la Canardière : une promesse à 152 M$",
-     "url": "https://ici.radio-canada.ca/article/info/2299824/requalification-garage-canardiere-couts-152-millions"
-    },
-    {
-     "date": "2026-11-13",
-     "headline": "Un autre bâtiment commercial du centre-ville réquisitionné pour le tramway",
-     "url": "https://ici.radio-canada.ca/article/info/2300196/expropriation-batiment-tramway-rue-saint-jean-quebec"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Les hausses de taxes pourraient atteindre 25% dans certaines villes",
-     "url": "https://www.journaldequebec.com/2026/11/23/hausses-de-taxes-salees-le-milieu-municipal-sattend-au-pire"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Pas question de larguer le tramway, tranche le ministre Girard",
-     "url": "https://ici.radio-canada.ca/article/info/2302831/financement-tramway-quebec-pqi-girard"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Hausse des taxes limitée à 3,2 % à Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2304089/hausse-taxes-municipales-quebec-inflation"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "1,2 G$ dépensés pour le tramway à la fin 2027",
-     "url": "https://ici.radio-canada.ca/article/info/2304908/depenses-tramway-milliard-2027"
-    },
-    {
-     "date": "2026-12-22",
-     "headline": "Peu de dépenses «en extra» pour le tramway jusqu’à présent",
-     "url": "https://www.lesoleil.com/actualites/actualites-locales/la-capitale/2026/12/22/peu-de-depenses-en-extra-pour-le-tramway-jusqua-present-MN65L4B6L5FFTNR7DMMNL3DFSA/"
-    },
-    {
-     "date": "2026-12-22",
-     "headline": "Infrastructures municipales: qui paie après un bris d’aqueduc?",
-     "url": "https://www.ledroit.com/actualites/le-fil-des-coops/2026/12/22/qui-paie-apres-un-bris-daqueduc-la-cour-supreme-pourrait-trancher-JMWB5CAYK5AA5DPY5F6EED6MI4/"
     }
    ]
   },
@@ -12050,6 +12150,77 @@
    ]
   },
   {
+   "id": "bruno-marchand",
+   "name": "Bruno Marchand",
+   "type": "person",
+   "aliases": [
+    "Marchand"
+   ],
+   "mentions": 12,
+   "stories": [
+    {
+     "date": "2026-11-03",
+     "headline": "Rencontre avec PSPP : pas possible à Québec avant décembre, répond Carney",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297572/pspp-carney-premiere-rencontre-quebec"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Achat de maison : un projet pilote de la Ville de Québec ne lève pas",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298625/programme-acheteur-maison-acces-famille"
+    },
+    {
+     "date": "2026-11-07",
+     "headline": "La Ville recule sur sa promesse de convertir le garage municipal de la Canardière",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298933/recul-promesse-conversion-garage-canardiere-quebec"
+    },
+    {
+     "date": "2026-11-07",
+     "headline": "La Ville de Québec lance les démarches pour la déconstruction du Colisée",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298665/deconstruction-colisee-quebec-appel-qualification"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "PSPP ne veut pas de conditions du fédéral en itinérance",
+     "url": "https://ici.radio-canada.ca/article/info/2299710/itinerance-pspp-marchand-quebec-ottawa"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Garage de la Canardière : une promesse à 152 M$",
+     "url": "https://ici.radio-canada.ca/article/info/2299824/requalification-garage-canardiere-couts-152-millions"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Les hausses de taxes pourraient atteindre 25% dans certaines villes",
+     "url": "https://www.journaldequebec.com/2026/11/23/hausses-de-taxes-salees-le-milieu-municipal-sattend-au-pire"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Pas question de larguer le tramway, tranche le ministre Girard",
+     "url": "https://ici.radio-canada.ca/article/info/2302831/financement-tramway-quebec-pqi-girard"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Budget 2027 – Le maire de Québec promet une hausse des taxes sous l’inflation",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-25/budget-2027/le-maire-de-quebec-promet-une-hausse-des-taxes-sous-l-inflation.php"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Hausse des taxes limitée à 3,2 % à Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2304089/hausse-taxes-municipales-quebec-inflation"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Saint-Roch n’est pas le problème, mais « le symptôme d’une crise de société »",
+     "url": "https://ici.radio-canada.ca/article/info/2305843/itinerance-saint-roch-elainie-lepage"
+    }
+   ]
+  },
+  {
    "id": "bape",
    "name": "Bureau d’audiences publiques sur l’environnement",
    "type": "organization",
@@ -12402,72 +12573,6 @@
      "date": "2026-12-24",
      "headline": "Des prêts-à-boire à base de spiritueux en épicerie dès 2027",
      "url": "https://www.lenouvelliste.ca/consommation/2026/12/23/des-prets-a-boire-a-base-de-spiritueux-en-epicerie-des-2027-MCFTKW6XERCPHM7URLD2VHEZN4/"
-    }
-   ]
-  },
-  {
-   "id": "bruno-marchand",
-   "name": "Bruno Marchand",
-   "type": "person",
-   "aliases": [
-    "Marchand"
-   ],
-   "mentions": 11,
-   "stories": [
-    {
-     "date": "2026-11-03",
-     "headline": "Rencontre avec PSPP : pas possible à Québec avant décembre, répond Carney",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297572/pspp-carney-premiere-rencontre-quebec"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Achat de maison : un projet pilote de la Ville de Québec ne lève pas",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298625/programme-acheteur-maison-acces-famille"
-    },
-    {
-     "date": "2026-11-07",
-     "headline": "La Ville recule sur sa promesse de convertir le garage municipal de la Canardière",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298933/recul-promesse-conversion-garage-canardiere-quebec"
-    },
-    {
-     "date": "2026-11-07",
-     "headline": "La Ville de Québec lance les démarches pour la déconstruction du Colisée",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298665/deconstruction-colisee-quebec-appel-qualification"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "PSPP ne veut pas de conditions du fédéral en itinérance",
-     "url": "https://ici.radio-canada.ca/article/info/2299710/itinerance-pspp-marchand-quebec-ottawa"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Garage de la Canardière : une promesse à 152 M$",
-     "url": "https://ici.radio-canada.ca/article/info/2299824/requalification-garage-canardiere-couts-152-millions"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Les hausses de taxes pourraient atteindre 25% dans certaines villes",
-     "url": "https://www.journaldequebec.com/2026/11/23/hausses-de-taxes-salees-le-milieu-municipal-sattend-au-pire"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Pas question de larguer le tramway, tranche le ministre Girard",
-     "url": "https://ici.radio-canada.ca/article/info/2302831/financement-tramway-quebec-pqi-girard"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Budget 2027 – Le maire de Québec promet une hausse des taxes sous l’inflation",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-25/budget-2027/le-maire-de-quebec-promet-une-hausse-des-taxes-sous-l-inflation.php"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Hausse des taxes limitée à 3,2 % à Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2304089/hausse-taxes-municipales-quebec-inflation"
     }
    ]
   },
@@ -13798,6 +13903,59 @@
    ]
   },
   {
+   "id": "msss",
+   "name": "Ministère de la Santé et des Services sociaux",
+   "type": "organization",
+   "aliases": [
+    "ministère de la Santé",
+    "MSSS",
+    "Quebec's Health Ministry"
+   ],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Québec prépare l’abolition de Santé Québec",
+     "url": "https://www.journaldequebec.com/2026/10/14/quebec-prepare-labolition-de-sante-quebec"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "La fin d’une prime versée depuis la pandémie inquiète les propriétaires de RPA",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297604/residences-privees-aines-primes-salariales-gouvernement"
+    },
+    {
+     "date": "2026-11-08",
+     "headline": "As flu cases rise, Quebec only province without free flu shots for all",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-flu-shots-9.7412417"
+    },
+    {
+     "date": "2026-11-10",
+     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
+     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Le ministère de la Santé échoue à atteindre la majorité de ses cibles",
+     "url": "https://www.ledevoir.com/politique/quebec/1033064/ministere-sante-echoue-atteindre-majorite-cibles"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Les patients inscrits collectivement n’auront plus à passer par le GAP",
+     "url": "https://www.ledevoir.com/actualites/sante/1033469/patients-inscrits-collectivement-auront-plus-passer-gap"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Saint-Roch n’est pas le problème, mais « le symptôme d’une crise de société »",
+     "url": "https://ici.radio-canada.ca/article/info/2305843/itinerance-saint-roch-elainie-lepage"
+    }
+   ]
+  },
+  {
    "id": "stm",
    "name": "Société de transport de Montréal",
    "type": "organization",
@@ -14184,54 +14342,6 @@
      "date": "2026-11-08",
      "headline": "Monarchie : plutôt que l’abolition, la « démonarchisation » progressive?",
      "url": "https://ici.radio-canada.ca/nouvelle/2299108/demonarchisation-quebec-monarchie-canada"
-    }
-   ]
-  },
-  {
-   "id": "msss",
-   "name": "Ministère de la Santé et des Services sociaux",
-   "type": "organization",
-   "aliases": [
-    "ministère de la Santé",
-    "MSSS",
-    "Quebec's Health Ministry"
-   ],
-   "mentions": 7,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Québec prépare l’abolition de Santé Québec",
-     "url": "https://www.journaldequebec.com/2026/10/14/quebec-prepare-labolition-de-sante-quebec"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Gouvernement St-Pierre Plamondon – Les chefs de cabinet commencent à être nommés",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-24/gouvernement-st-pierre-plamondon/les-chefs-de-cabinet-commencent-a-etre-nommes.php"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "La fin d’une prime versée depuis la pandémie inquiète les propriétaires de RPA",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297604/residences-privees-aines-primes-salariales-gouvernement"
-    },
-    {
-     "date": "2026-11-08",
-     "headline": "As flu cases rise, Quebec only province without free flu shots for all",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-flu-shots-9.7412417"
-    },
-    {
-     "date": "2026-11-10",
-     "headline": "Retard des travaux à l’hôpital de Jonquière en raison de soumissions trop élevées",
-     "url": "https://ici.radio-canada.ca/article/info/2299455/hopital-jonquiere-travaux-conseil-tresor"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Le ministère de la Santé échoue à atteindre la majorité de ses cibles",
-     "url": "https://www.ledevoir.com/politique/quebec/1033064/ministere-sante-echoue-atteindre-majorite-cibles"
-    },
-    {
-     "date": "2026-12-19",
-     "headline": "Les patients inscrits collectivement n’auront plus à passer par le GAP",
-     "url": "https://www.ledevoir.com/actualites/sante/1033469/patients-inscrits-collectivement-auront-plus-passer-gap"
     }
    ]
   },
@@ -15393,6 +15503,42 @@
    ]
   },
   {
+   "id": "gouv-canada",
+   "name": "Gouvernement du Canada",
+   "type": "organization",
+   "aliases": [
+    "Ottawa"
+   ],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Ottawa prête 193 millions à deux géants de l’aluminium",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-24/ottawa-prete-193-millions-a-deux-geants-de-l-aluminium.php"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "Programme d’échange étudiant – Le Québec veut être le seul maître d’œuvre du chantier Erasmus+",
+     "url": "https://www.lapresse.ca/actualites/education/2026-11-22/programme-d-echange-etudiant/le-quebec-veut-etre-le-seul-maitre-d-oeuvre-du-chantier-erasmus.php"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "Ottawa octroie une somme de 125 M$ à la compagnie ArcelorMittal",
+     "url": "https://ici.radio-canada.ca/article/info/2308631/arcelormittal-financement-federal-port-cartier"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026"
+    }
+   ]
+  },
+  {
    "id": "ian-demers",
    "name": "Ian Demers",
    "type": "person",
@@ -16171,37 +16317,6 @@
    ]
   },
   {
-   "id": "gouv-canada",
-   "name": "Gouvernement du Canada",
-   "type": "organization",
-   "aliases": [
-    "Ottawa"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Ottawa prête 193 millions à deux géants de l’aluminium",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-24/ottawa-prete-193-millions-a-deux-geants-de-l-aluminium.php"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Programme d’échange étudiant – Le Québec veut être le seul maître d’œuvre du chantier Erasmus+",
-     "url": "https://www.lapresse.ca/actualites/education/2026-11-22/programme-d-echange-etudiant/le-quebec-veut-etre-le-seul-maitre-d-oeuvre-du-chantier-erasmus.php"
-    },
-    {
-     "date": "2026-12-21",
-     "headline": "Ottawa octroie une somme de 125 M$ à la compagnie ArcelorMittal",
-     "url": "https://ici.radio-canada.ca/article/info/2308631/arcelormittal-financement-federal-port-cartier"
-    }
-   ]
-  },
-  {
    "id": "greta-bedard",
    "name": "Greta Bédard",
    "type": "person",
@@ -16629,6 +16744,37 @@
    ]
   },
   {
+   "id": "ville-de-gatineau",
+   "name": "Ville de Gatineau",
+   "type": "organization",
+   "aliases": [
+    "City of Gatineau"
+   ],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-11-18",
+     "headline": "Tramway de Gatineau : la publication du rapport de MIQ pourrait attendre",
+     "url": "https://ici.radio-canada.ca/article/info/2301416/tramway-gatineau-rapport-infra-mobilite-quebec"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "Deux ans d’attente pour démolir un bâtiment à l’abandon à Gatineau",
+     "url": "https://ici.radio-canada.ca/article/info/2309320/batiment-kent-gatineau-demolition-attente-frustration-residents"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Les travaux pour réparer le bris d’aqueduc sont terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2309613/travaux-bris-aqueduc-alexandre-tache"
+    }
+   ]
+  },
+  {
    "id": "ville-levis",
    "name": "Ville de Lévis",
    "type": "organization",
@@ -16716,6 +16862,32 @@
      "date": "2026-12-18",
      "headline": "Entente sur la biénergie entre Hydro-Québec et Énergir – Des résultats médiocres et un coût élevé",
      "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-17/entente-sur-la-bienergie-entre-hydro-quebec-et-energir/des-resultats-mediocres-et-un-cout-eleve.php"
+    }
+   ]
+  },
+  {
+   "id": "afpc",
+   "name": "Alliance de la Fonction publique du Canada",
+   "type": "organization",
+   "aliases": [
+    "AFPC"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-12-20",
+     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
+     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "Environ 70 emplois maintenus chez Parcs Canada en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2308612/parcs-canada-emplois-gaspesie"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Une première victoire pour l’AFPC dans sa bataille pour le télétravail",
+     "url": "https://ici.radio-canada.ca/article/info/2309466/teletravail-fonctionnaire-afpc-conseil-tresor"
     }
    ]
   },
@@ -17754,6 +17926,32 @@
    ]
   },
   {
+   "id": "statistique-canada",
+   "name": "Statistics Canada",
+   "type": "organization",
+   "aliases": [
+    "Statistique Canada"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-11-06",
+     "headline": "Labour Force Survey, October 2026",
+     "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Investissement Québec a déployé 4 G$ pour aider les PME à être plus productives",
+     "url": "https://www.noovo.info/nouvelles/economie/article/investissement-quebec-a-deploye-4-g-pour-aider-les-pme-a-etre-plus-productives/"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026"
+    }
+   ]
+  },
+  {
    "id": "steven-mackinnon",
    "name": "Steven MacKinnon",
    "type": "person",
@@ -17883,32 +18081,6 @@
    ]
   },
   {
-   "id": "ville-de-gatineau",
-   "name": "Ville de Gatineau",
-   "type": "organization",
-   "aliases": [
-    "City of Gatineau"
-   ],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-11-18",
-     "headline": "Tramway de Gatineau : la publication du rapport de MIQ pourrait attendre",
-     "url": "https://ici.radio-canada.ca/article/info/2301416/tramway-gatineau-rapport-infra-mobilite-quebec"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
-     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
-    },
-    {
-     "date": "2026-12-25",
-     "headline": "Deux ans d’attente pour démolir un bâtiment à l’abandon à Gatineau",
-     "url": "https://ici.radio-canada.ca/article/info/2309320/batiment-kent-gatineau-demolition-attente-frustration-residents"
-    }
-   ]
-  },
-  {
    "id": "ville-laval",
    "name": "Ville de Laval",
    "type": "organization",
@@ -18026,6 +18198,25 @@
    ]
   },
   {
+   "id": "airbnb",
+   "name": "Airbnb",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-18",
+     "headline": "Airbnb et Vrbo – Selon l’IA, le tiers des logements sont non conformes à Montréal",
+     "url": "https://www.lapresse.ca/affaires/2026-12-17/airbnb-et-vrbo/selon-l-ia-le-tiers-des-logements-sont-non-conformes-a-montreal.php"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Montreal landlord sues Airbnb for $22M over fire that killed seven",
+     "url": "https://globalnews.ca/news/12206423/montreal-landlord-sues-airbnb-over-fatal-fire/"
+    }
+   ]
+  },
+  {
    "id": "alex-perreault",
    "name": "Alex Perreault",
    "type": "person",
@@ -18041,27 +18232,6 @@
      "date": "2026-11-05",
      "headline": "Nominations du Conseil des ministres",
      "url": "https://www.emplois-superieurs.gouv.qc.ca/Nominations/Communique/2026-11-04"
-    }
-   ]
-  },
-  {
-   "id": "afpc",
-   "name": "Alliance de la Fonction publique du Canada",
-   "type": "organization",
-   "aliases": [
-    "AFPC"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-12-20",
-     "headline": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
-     "url": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais"
-    },
-    {
-     "date": "2026-12-20",
-     "headline": "Environ 70 emplois maintenus chez Parcs Canada en Gaspésie",
-     "url": "https://ici.radio-canada.ca/article/info/2308612/parcs-canada-emplois-gaspesie"
     }
    ]
   },
@@ -20121,27 +20291,6 @@
    ]
   },
   {
-   "id": "statistique-canada",
-   "name": "Statistics Canada",
-   "type": "organization",
-   "aliases": [
-    "Statistique Canada"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-11-06",
-     "headline": "Labour Force Survey, October 2026",
-     "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Investissement Québec a déployé 4 G$ pour aider les PME à être plus productives",
-     "url": "https://www.noovo.info/nouvelles/economie/article/investissement-quebec-a-deploye-4-g-pour-aider-les-pme-a-etre-plus-productives/"
-    }
-   ]
-  },
-  {
    "id": "stephane-lachance",
    "name": "Stéphane Lachance",
    "type": "person",
@@ -20642,20 +20791,6 @@
      "date": "2026-10-25",
      "headline": "Alto testerait les premiers TGV du pays à l’est d’Ottawa",
      "url": "https://ici.radio-canada.ca/nouvelle/2295314/alto-tgv-tests-trace-train"
-    }
-   ]
-  },
-  {
-   "id": "airbnb",
-   "name": "Airbnb",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-18",
-     "headline": "Airbnb et Vrbo – Selon l’IA, le tiers des logements sont non conformes à Montréal",
-     "url": "https://www.lapresse.ca/affaires/2026-12-17/airbnb-et-vrbo/selon-l-ia-le-tiers-des-logements-sont-non-conformes-a-montreal.php"
     }
    ]
   },
@@ -22094,6 +22229,20 @@
    ]
   },
   {
+   "id": "crtespf",
+   "name": "Commission des relations de travail et de l’emploi dans le secteur public fédéral",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Une première victoire pour l’AFPC dans sa bataille pour le télétravail",
+     "url": "https://ici.radio-canada.ca/article/info/2309466/teletravail-fonctionnaire-afpc-conseil-tresor"
+    }
+   ]
+  },
+  {
    "id": "commission-charbonneau",
    "name": "Commission d’enquête sur l’octroi et la gestion des contrats publics dans l’industrie de la construction",
    "type": "organization",
@@ -22144,6 +22293,22 @@
    ]
   },
   {
+   "id": "ctaq",
+   "name": "Conseil de la transformation alimentaire du Québec",
+   "type": "organization",
+   "aliases": [
+    "CTAQ"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Le Code d’épicerie fonctionne-t-il? Les avis sont partagés après un an",
+     "url": "https://ici.radio-canada.ca/article/info/2306091/canada-code-epiciers-premiere-annee"
+    }
+   ]
+  },
+  {
    "id": "ciq",
    "name": "Conseil de l’innovation du Québec",
    "type": "organization",
@@ -22189,6 +22354,38 @@
      "date": "2026-12-22",
      "headline": "Les élus de Mashteuiatsh se dressent contre la loi C-39",
      "url": "https://ici.radio-canada.ca/article/info/2308954/projets-interet-national-jonathan-germain-pekuakamiulnuatsh"
+    }
+   ]
+  },
+  {
+   "id": "conseil-tresor-canada",
+   "name": "Conseil du Trésor du Canada",
+   "type": "organization",
+   "aliases": [
+    "Conseil du Trésor"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Une première victoire pour l’AFPC dans sa bataille pour le télétravail",
+     "url": "https://ici.radio-canada.ca/article/info/2309466/teletravail-fonctionnaire-afpc-conseil-tresor"
+    }
+   ]
+  },
+  {
+   "id": "cqcd",
+   "name": "Conseil québécois du commerce de détail",
+   "type": "organization",
+   "aliases": [
+    "CQCD"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Solde de l’Après-Noël : accueil mitigé pour les heures d’ouverture prolongées",
+     "url": "https://ici.radio-canada.ca/article/info/2309618/boxing-day-ouverture-strategies-commerces-projet-pilote"
     }
    ]
   },
@@ -22646,6 +22843,22 @@
      "date": "2026-12-16",
      "headline": "La SQI épinglée pour avoir favorisé une entreprise en technologies de l’information",
      "url": "https://ici.radio-canada.ca/article/info/2307555/amp-favoritisme-sqi-edgenda"
+    }
+   ]
+  },
+  {
+   "id": "elainie-lepage",
+   "name": "Elainie Lepage",
+   "type": "person",
+   "aliases": [
+    "Lepage"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Saint-Roch n’est pas le problème, mais « le symptôme d’une crise de société »",
+     "url": "https://ici.radio-canada.ca/article/info/2305843/itinerance-saint-roch-elainie-lepage"
     }
    ]
   },
@@ -25498,6 +25711,22 @@
    ]
   },
   {
+   "id": "mathieu-thomassin",
+   "name": "Mathieu Thomassin",
+   "type": "person",
+   "aliases": [
+    "Thomassin"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Évacuation pour Noël à Sainte-Brigitte-de-Laval face au risque d’inondations",
+     "url": "https://ici.radio-canada.ca/article/info/2309581/inondations-sinistres-pluie-evacuations-noel"
+    }
+   ]
+  },
+  {
    "id": "mirae",
    "name": "Matériaux avancés Mirae",
    "type": "organization",
@@ -25818,6 +26047,22 @@
    ]
   },
   {
+   "id": "ville-lac-beauport",
+   "name": "Municipalité de Lac-Beauport",
+   "type": "organization",
+   "aliases": [
+    "Lac-Beauport"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Évacuation pour Noël à Sainte-Brigitte-de-Laval face au risque d’inondations",
+     "url": "https://ici.radio-canada.ca/article/info/2309581/inondations-sinistres-pluie-evacuations-noel"
+    }
+   ]
+  },
+  {
    "id": "notre-dame-des-sept-douleurs",
    "name": "Municipalité de Notre-Dame-des-Sept-Douleurs",
    "type": "organization",
@@ -26092,6 +26337,22 @@
      "date": "2026-11-22",
      "headline": "30 ans plus tard, quel est le bilan de la Loi sur l’équité salariale?",
      "url": "https://ici.radio-canada.ca/article/info/2302297/equite-salariale-30-ans-quebec-lois"
+    }
+   ]
+  },
+  {
+   "id": "odette-lavigne",
+   "name": "Odette Lavigne",
+   "type": "person",
+   "aliases": [
+    "Lavigne"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Travail, famille et Assemblée nationale : le casse-tête des nouveaux élus",
+     "url": "https://ici.radio-canada.ca/article/info/2308361/conciliation-travail-famille-politique-deputes"
     }
    ]
   },
@@ -27816,6 +28077,22 @@
    ]
   },
   {
+   "id": "transports-canada",
+   "name": "Transports Canada",
+   "type": "organization",
+   "aliases": [
+    "Transport Canada"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026"
+    }
+   ]
+  },
+  {
    "id": "travail-securitaire-nb",
    "name": "Travail sécuritaire Nouveau-Brunswick",
    "type": "organization",
@@ -28105,6 +28382,22 @@
      "date": "2026-12-18",
      "headline": "This Quebec town is raising property taxes by 18%",
      "url": "https://www.ctvnews.ca/montreal/article/this-quebec-town-is-raising-property-taxes-by-18/"
+    }
+   ]
+  },
+  {
+   "id": "ville-sainte-brigitte-de-laval",
+   "name": "Ville de Sainte-Brigitte-de-Laval",
+   "type": "organization",
+   "aliases": [
+    "Sainte-Brigitte-de-Laval"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Évacuation pour Noël à Sainte-Brigitte-de-Laval face au risque d’inondations",
+     "url": "https://ici.radio-canada.ca/article/info/2309581/inondations-sinistres-pluie-evacuations-noel"
     }
    ]
   },
@@ -31572,6 +31865,58 @@
    ]
   },
   {
+   "source": "bruno-marchand",
+   "target": "ville-quebec",
+   "weight": 9,
+   "stories": [
+    {
+     "date": "2026-11-06",
+     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Achat de maison : un projet pilote de la Ville de Québec ne lève pas",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298625/programme-acheteur-maison-acces-famille"
+    },
+    {
+     "date": "2026-11-07",
+     "headline": "La Ville recule sur sa promesse de convertir le garage municipal de la Canardière",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298933/recul-promesse-conversion-garage-canardiere-quebec"
+    },
+    {
+     "date": "2026-11-07",
+     "headline": "La Ville de Québec lance les démarches pour la déconstruction du Colisée",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298665/deconstruction-colisee-quebec-appel-qualification"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Garage de la Canardière : une promesse à 152 M$",
+     "url": "https://ici.radio-canada.ca/article/info/2299824/requalification-garage-canardiere-couts-152-millions"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Les hausses de taxes pourraient atteindre 25% dans certaines villes",
+     "url": "https://www.journaldequebec.com/2026/11/23/hausses-de-taxes-salees-le-milieu-municipal-sattend-au-pire"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Pas question de larguer le tramway, tranche le ministre Girard",
+     "url": "https://ici.radio-canada.ca/article/info/2302831/financement-tramway-quebec-pqi-girard"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Hausse des taxes limitée à 3,2 % à Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2304089/hausse-taxes-municipales-quebec-inflation"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Saint-Roch n’est pas le problème, mais « le symptôme d’une crise de société »",
+     "url": "https://ici.radio-canada.ca/article/info/2305843/itinerance-saint-roch-elainie-lepage"
+    }
+   ]
+  },
+  {
    "source": "catherine-gentilcore",
    "target": "qs",
    "weight": 9,
@@ -31880,53 +32225,6 @@
      "date": "2026-12-15",
      "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
-    }
-   ]
-  },
-  {
-   "source": "bruno-marchand",
-   "target": "ville-quebec",
-   "weight": 8,
-   "stories": [
-    {
-     "date": "2026-11-06",
-     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Achat de maison : un projet pilote de la Ville de Québec ne lève pas",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298625/programme-acheteur-maison-acces-famille"
-    },
-    {
-     "date": "2026-11-07",
-     "headline": "La Ville recule sur sa promesse de convertir le garage municipal de la Canardière",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298933/recul-promesse-conversion-garage-canardiere-quebec"
-    },
-    {
-     "date": "2026-11-07",
-     "headline": "La Ville de Québec lance les démarches pour la déconstruction du Colisée",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298665/deconstruction-colisee-quebec-appel-qualification"
-    },
-    {
-     "date": "2026-11-12",
-     "headline": "Garage de la Canardière : une promesse à 152 M$",
-     "url": "https://ici.radio-canada.ca/article/info/2299824/requalification-garage-canardiere-couts-152-millions"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Les hausses de taxes pourraient atteindre 25% dans certaines villes",
-     "url": "https://www.journaldequebec.com/2026/11/23/hausses-de-taxes-salees-le-milieu-municipal-sattend-au-pire"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Pas question de larguer le tramway, tranche le ministre Girard",
-     "url": "https://ici.radio-canada.ca/article/info/2302831/financement-tramway-quebec-pqi-girard"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Hausse des taxes limitée à 3,2 % à Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2304089/hausse-taxes-municipales-quebec-inflation"
     }
    ]
   },
@@ -43988,6 +44286,23 @@
    ]
   },
   {
+   "source": "gouv-canada",
+   "target": "mark-carney",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-06",
+     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026"
+    }
+   ]
+  },
+  {
    "source": "greta-bedard",
    "target": "nicolas-girard",
    "weight": 2,
@@ -47647,6 +47962,30 @@
   },
   {
    "source": "afpc",
+   "target": "conseil-tresor-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Une première victoire pour l’AFPC dans sa bataille pour le télétravail",
+     "url": "https://ici.radio-canada.ca/article/info/2309466/teletravail-fonctionnaire-afpc-conseil-tresor"
+    }
+   ]
+  },
+  {
+   "source": "afpc",
+   "target": "crtespf",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Une première victoire pour l’AFPC dans sa bataille pour le télétravail",
+     "url": "https://ici.radio-canada.ca/article/info/2309466/teletravail-fonctionnaire-afpc-conseil-tresor"
+    }
+   ]
+  },
+  {
+   "source": "afpc",
    "target": "kelly-burke",
    "weight": 1,
    "stories": [
@@ -47954,6 +48293,18 @@
      "date": "2026-12-18",
      "headline": "Airbnb et Vrbo – Selon l’IA, le tiers des logements sont non conformes à Montréal",
      "url": "https://www.lapresse.ca/affaires/2026-12-17/airbnb-et-vrbo/selon-l-ia-le-tiers-des-logements-sont-non-conformes-a-montreal.php"
+    }
+   ]
+  },
+  {
+   "source": "airbnb",
+   "target": "cour-superieure",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Montreal landlord sues Airbnb for $22M over fire that killed seven",
+     "url": "https://globalnews.ca/news/12206423/montreal-landlord-sues-airbnb-over-fatal-fire/"
     }
    ]
   },
@@ -52183,6 +52534,18 @@
   },
   {
    "source": "assemblee-nationale",
+   "target": "odette-lavigne",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Travail, famille et Assemblée nationale : le casse-tête des nouveaux élus",
+     "url": "https://ici.radio-canada.ca/article/info/2308361/conciliation-travail-famille-politique-deputes"
+    }
+   ]
+  },
+  {
+   "source": "assemblee-nationale",
    "target": "pauline-marois",
    "weight": 1,
    "stories": [
@@ -54127,6 +54490,18 @@
   },
   {
    "source": "bruno-marchand",
+   "target": "elainie-lepage",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Saint-Roch n’est pas le problème, mais « le symptôme d’une crise de société »",
+     "url": "https://ici.radio-canada.ca/article/info/2305843/itinerance-saint-roch-elainie-lepage"
+    }
+   ]
+  },
+  {
+   "source": "bruno-marchand",
    "target": "fqm",
    "weight": 1,
    "stories": [
@@ -54206,6 +54581,18 @@
      "date": "2026-12-01",
      "headline": "Hausse des taxes limitée à 3,2 % à Québec",
      "url": "https://ici.radio-canada.ca/article/info/2304089/hausse-taxes-municipales-quebec-inflation"
+    }
+   ]
+  },
+  {
+   "source": "bruno-marchand",
+   "target": "msss",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Saint-Roch n’est pas le problème, mais « le symptôme d’une crise de société »",
+     "url": "https://ici.radio-canada.ca/article/info/2305843/itinerance-saint-roch-elainie-lepage"
     }
    ]
   },
@@ -60474,6 +60861,18 @@
    ]
   },
   {
+   "source": "conseil-tresor-canada",
+   "target": "crtespf",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Une première victoire pour l’AFPC dans sa bataille pour le télétravail",
+     "url": "https://ici.radio-canada.ca/article/info/2309466/teletravail-fonctionnaire-afpc-conseil-tresor"
+    }
+   ]
+  },
+  {
    "source": "consignaction",
    "target": "david-rousseau",
    "weight": 1,
@@ -64586,6 +64985,30 @@
      "date": "2026-11-04",
      "headline": "L’élargissement de la consigne pourrait encore être reporté",
      "url": "https://www.journaldequebec.com/2026/11/06/lelargissement-de-la-consigne-pourrait-encore-etre-reporte"
+    }
+   ]
+  },
+  {
+   "source": "elainie-lepage",
+   "target": "msss",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Saint-Roch n’est pas le problème, mais « le symptôme d’une crise de société »",
+     "url": "https://ici.radio-canada.ca/article/info/2305843/itinerance-saint-roch-elainie-lepage"
+    }
+   ]
+  },
+  {
+   "source": "elainie-lepage",
+   "target": "ville-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Saint-Roch n’est pas le problème, mais « le symptôme d’une crise de société »",
+     "url": "https://ici.radio-canada.ca/article/info/2305843/itinerance-saint-roch-elainie-lepage"
     }
    ]
   },
@@ -69151,18 +69574,6 @@
   },
   {
    "source": "gouv-canada",
-   "target": "mark-carney",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-06",
-     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
-    }
-   ]
-  },
-  {
-   "source": "gouv-canada",
    "target": "melanie-joly",
    "weight": 1,
    "stories": [
@@ -69242,6 +69653,30 @@
      "date": "2026-11-06",
      "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
      "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
+    }
+   ]
+  },
+  {
+   "source": "gouv-canada",
+   "target": "statistique-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026"
+    }
+   ]
+  },
+  {
+   "source": "gouv-canada",
+   "target": "transports-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026"
     }
    ]
   },
@@ -76471,6 +76906,18 @@
   },
   {
    "source": "mark-carney",
+   "target": "statistique-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026"
+    }
+   ]
+  },
+  {
+   "source": "mark-carney",
    "target": "steven-guilbeault",
    "weight": 1,
    "stories": [
@@ -76490,6 +76937,18 @@
      "date": "2026-10-31",
      "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
      "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    }
+   ]
+  },
+  {
+   "source": "mark-carney",
+   "target": "transports-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026"
     }
    ]
   },
@@ -76982,6 +77441,30 @@
      "date": "2026-11-17",
      "headline": "La CAQ appuie la demande de reconnaissance de QS comme groupe parlementaire",
      "url": "https://ici.radio-canada.ca/article/info/2301179/caq-appuie-reconnaissance-qs-groupe-parlementaire-politique"
+    }
+   ]
+  },
+  {
+   "source": "mathieu-thomassin",
+   "target": "ville-lac-beauport",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Évacuation pour Noël à Sainte-Brigitte-de-Laval face au risque d’inondations",
+     "url": "https://ici.radio-canada.ca/article/info/2309581/inondations-sinistres-pluie-evacuations-noel"
+    }
+   ]
+  },
+  {
+   "source": "mathieu-thomassin",
+   "target": "ville-sainte-brigitte-de-laval",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Évacuation pour Noël à Sainte-Brigitte-de-Laval face au risque d’inondations",
+     "url": "https://ici.radio-canada.ca/article/info/2309581/inondations-sinistres-pluie-evacuations-noel"
     }
    ]
   },
@@ -78410,6 +78893,18 @@
      "date": "2026-12-19",
      "headline": "Les patients inscrits collectivement n’auront plus à passer par le GAP",
      "url": "https://www.ledevoir.com/actualites/sante/1033469/patients-inscrits-collectivement-auront-plus-passer-gap"
+    }
+   ]
+  },
+  {
+   "source": "msss",
+   "target": "ville-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Saint-Roch n’est pas le problème, mais « le symptôme d’une crise de société »",
+     "url": "https://ici.radio-canada.ca/article/info/2305843/itinerance-saint-roch-elainie-lepage"
     }
    ]
   },
@@ -82590,6 +83085,18 @@
    ]
   },
   {
+   "source": "statistique-canada",
+   "target": "transports-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026"
+    }
+   ]
+  },
+  {
    "source": "steeve-poulin",
    "target": "tmf",
    "weight": 1,
@@ -82994,6 +83501,18 @@
      "date": "2026-11-19",
      "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
+    }
+   ]
+  },
+  {
+   "source": "ville-lac-beauport",
+   "target": "ville-sainte-brigitte-de-laval",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-26",
+     "headline": "Évacuation pour Noël à Sainte-Brigitte-de-Laval face au risque d’inondations",
+     "url": "https://ici.radio-canada.ca/article/info/2309581/inondations-sinistres-pluie-evacuations-noel"
     }
    ]
   },

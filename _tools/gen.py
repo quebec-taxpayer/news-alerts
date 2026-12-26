@@ -36,7 +36,8 @@ FR_MONTHS = ["janvier","février","mars","avril","mai","juin","juillet","août",
 EN_MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 
 # Per-day topic tags (only when clearly applicable): it-digital, crown-corporations, procurement
-TAGS = {"2026-12-25": ["crown-corporations", "it-digital"],
+TAGS = {"2026-12-26": [],
+        "2026-12-25": ["crown-corporations", "it-digital"],
         "2026-12-24": ["crown-corporations", "procurement"],
         "2026-12-23": ["it-digital", "crown-corporations", "procurement"],
         "2026-12-22": ["crown-corporations", "procurement"],
@@ -104,6 +105,7 @@ TAGS = {"2026-12-25": ["crown-corporations", "it-digital"],
         "2026-12-10": ["it-digital", "crown-corporations"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
+ "2026-12-26": ("Un propriétaire du Vieux-Montréal poursuit Airbnb pour plus de 22 M$ après l’incendie de 2023; le projet pilote d’heures d’ouverture prolongées divise au Solde de l’Après-Noël; Ottawa a versé 460 M$ en primes pour véhicules électriques malgré des ventes à 11 %.", "An Old Montreal landlord sues Airbnb for over $22M after the 2023 fire; Quebec’s extended retail hours pilot draws mixed Boxing Day uptake; Ottawa has paid $460M in EV rebates even as sales sit at 11%."),
  "2026-12-25": ("Hydro-Québec freine l’électrification de ses camions-nacelles après l’arrêt chez Lion; deux arrêtés précisent le PEQ et prolongent le gel des EIMT jusqu’à fin 2027; près de 26 000 adresses sont privées de courant à Noël malgré 170 M$ en maîtrise de la végétation.", "Hydro-Québec stalls electric bucket-truck expansion after Lion’s halt; two orders update PEQ priority and extend the LMIA freeze through 2027; nearly 26,000 addresses lose power on Christmas despite $170M in vegetation spending."),
  "2026-12-24": ("La mine Whabouchi de Nemaska Lithium dort sous la neige après plus d’un milliard de dollars d’argent public; la SAAQ met en garde contre de faux textos de contraventions; le MTQ lance l’appel d’offres de la prochaine phase de l’autoroute 55.", "Nemaska Lithium’s Whabouchi mine sleeps under the snow after more than a billion dollars in public money; the SAAQ warns about fake traffic-ticket texts; the Transport Ministry launches the tender for the next phase of Highway 55."),
  "2026-12-23": ("Une cyberattaque paralyse depuis le 15 décembre la plateforme Xacte de facturation des médecins; le CHU de Québec met au moins cinq mois à fournir les dossiers médicaux; Davie rachète l’« ancienne Davie » pour ses pertes fiscales.", "A cyberattack has kept the Xacte physician billing platform down since Dec. 15; Quebec City’s CHU takes at least five months to provide medical records; Davie buys the “old Davie” for its tax losses."),
