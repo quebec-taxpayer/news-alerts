@@ -5412,6 +5412,32 @@
       "aliases": [
         "Lavigne"
       ]
+    },
+    "ville-de-becancour": {
+      "name": "Ville de Bécancour",
+      "type": "organization",
+      "aliases": [
+        "Bécancour"
+      ]
+    },
+    "municipalite-montebello": {
+      "name": "Municipalité de Montebello",
+      "type": "organization",
+      "aliases": [
+        "Montebello"
+      ]
+    },
+    "martin-deschenes": {
+      "name": "Martin Deschênes",
+      "type": "person",
+      "aliases": [
+        "Deschênes"
+      ]
+    },
+    "first-mining-gold": {
+      "name": "First Mining Gold",
+      "type": "organization",
+      "aliases": []
     }
   },
   "stories": [
@@ -13068,6 +13094,76 @@
         "assemblee-nationale",
         "odette-lavigne"
       ],
+      "dossiers": []
+    },
+    {
+      "match": "2309440/autoroute-55-doublement-travaux-becancour",
+      "entities": [
+        "mtmd",
+        "ville-de-becancour"
+      ],
+      "dossiers": [
+        "mtq-infrastructure"
+      ]
+    },
+    {
+      "match": "lavis-de-faire-bouillir-leau-a-gatineau-est-leve-QB3EZ4ATXZHBDMHOYLUTEMP5WY",
+      "entities": [
+        "ville-de-gatineau"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "montebello-reporte-son-budget-a-2027-LEUV7BJCJRHEJDGWPXLYVRYY2I",
+      "entities": [
+        "municipalite-montebello",
+        "martin-deschenes"
+      ],
+      "dossiers": [
+        "municipal-budgets-2027"
+      ]
+    },
+    {
+      "match": "moins-de-meurtres-mais-un-sommet-de-feminicides-depuis-2021.php",
+      "entities": [
+        "spvm"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "2309533/homme-abattu-intervention-sq-bei-enquete",
+      "entities": [
+        "bei",
+        "surete-quebec"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "2308815/peq-immigrants-quittent-quebec-france",
+      "entities": [
+        "mii"
+      ],
+      "dossiers": [
+        "pq-transition"
+      ]
+    },
+    {
+      "match": "2309362/loi-residence-kahnawake-evictions",
+      "entities": [
+        "mohawk-council-kahnawake"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "2309666/duparquet-mine-beattie-residus-environnement",
+      "entities": [
+        "first-mining-gold"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "nouvelle-approche-en-centre-jeunesse-une-deuxieme-famille-7LNK32LISNBKLILOOQPASSRNMQ",
+      "entities": [],
       "dossiers": []
     }
   ]

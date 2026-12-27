@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-26T15:32:20Z",
+ "generated": "2026-12-27T15:33:03Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 659,
+ "story_count": 668,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -6919,6 +6919,75 @@
      ]
     }
    ]
+  },
+  "2026-12-27": {
+   "post": "/2026/12/27/digest/",
+   "stories": [
+    {
+     "headline": "Nouvelle phase du doublement de l’autoroute 55 en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309440/autoroute-55-doublement-travaux-becancour",
+     "entities": [
+      "mtmd",
+      "ville-de-becancour"
+     ]
+    },
+    {
+     "headline": "L’avis de faire bouillir l’eau à Gatineau est levé",
+     "url": "https://www.ledroit.ca/actualites/actualites-locales/gatineau/2026/12/26/lavis-de-faire-bouillir-leau-a-gatineau-est-leve-QB3EZ4ATXZHBDMHOYLUTEMP5WY/",
+     "entities": [
+      "ville-de-gatineau"
+     ]
+    },
+    {
+     "headline": "Montebello reporte son budget à 2027",
+     "url": "https://www.ledroit.ca/actualites/actualites-locales/petite-nation/2026/12/25/montebello-reporte-son-budget-a-2027-LEUV7BJCJRHEJDGWPXLYVRYY2I/",
+     "entities": [
+      "martin-deschenes",
+      "municipalite-montebello"
+     ]
+    },
+    {
+     "headline": "Bilan 2026 du SPVM | Moins de meurtres, mais un sommet de féminicides depuis 2021",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-26/bilan-2026-du-spvm/moins-de-meurtres-mais-un-sommet-de-feminicides-depuis-2021.php",
+     "entities": [
+      "spvm"
+     ]
+    },
+    {
+     "headline": "Une personne abattue lors d’une intervention de la SQ, le BEI enquête",
+     "url": "https://ici.radio-canada.ca/article/info/2309533/homme-abattu-intervention-sq-bei-enquete",
+     "entities": [
+      "bei",
+      "surete-quebec"
+     ]
+    },
+    {
+     "headline": "Un dernier Noël québécois après un rêve d’immigration brisé",
+     "url": "https://ici.radio-canada.ca/article/info/2308815/peq-immigrants-quittent-quebec-france",
+     "entities": [
+      "mii"
+     ]
+    },
+    {
+     "headline": "Des résidents de Kahnawà:ke menacés d’éviction de la communauté à la veille de Noël",
+     "url": "https://ici.radio-canada.ca/article/autochtones/2309362/loi-residence-kahnawake-evictions",
+     "entities": [
+      "mohawk-council-kahnawake"
+     ]
+    },
+    {
+     "headline": "Les résidus de la mine Beattie ont tous été relocalisés à Duparquet",
+     "url": "https://ici.radio-canada.ca/article/info/2309666/duparquet-mine-beattie-residus-environnement",
+     "entities": [
+      "first-mining-gold"
+     ]
+    },
+    {
+     "headline": "Nouvelle approche en centre jeunesse: «une deuxième famille»",
+     "url": "https://www.lenouvelliste.ca/actualites/justice-et-faits-divers/2026/12/25/nouvelle-approche-en-centre-jeunesse-une-deuxieme-famille-7LNK32LISNBKLILOOQPASSRNMQ/",
+     "entities": []
+    }
+   ]
   }
  },
  "nodes": [
@@ -10960,7 +11029,7 @@
     "MTQ",
     "ministère des Transports"
    ],
-   "mentions": 21,
+   "mentions": 22,
    "stories": [
     {
      "date": "2026-10-24",
@@ -11066,6 +11135,11 @@
      "date": "2026-12-24",
      "headline": "7 M$ de plus pour le maintien du rail gaspésien",
      "url": "https://ici.radio-canada.ca/article/info/2309332/rail-gaspesie-gaspe-new-carlisle-eric-dube"
+    },
+    {
+     "date": "2026-12-27",
+     "headline": "Nouvelle phase du doublement de l’autoroute 55 en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309440/autoroute-55-doublement-travaux-becancour"
     }
    ]
   },
@@ -11076,7 +11150,7 @@
    "aliases": [
     "SPVM"
    ],
-   "mentions": 20,
+   "mentions": 21,
    "stories": [
     {
      "date": "2026-10-25",
@@ -11177,6 +11251,11 @@
      "date": "2026-12-15",
      "headline": "Hausse de taxes de 6,5 % – Montréal doit « mieux contrôler les dépenses », tranche une commission",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/hausse-de-taxes-de-6-5/montreal-doit-mieux-controler-les-depenses-tranche-une-commission.php"
+    },
+    {
+     "date": "2026-12-27",
+     "headline": "Bilan 2026 du SPVM | Moins de meurtres, mais un sommet de féminicides depuis 2021",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-26/bilan-2026-du-spvm/moins-de-meurtres-mais-un-sommet-de-feminicides-depuis-2021.php"
     }
    ]
   },
@@ -13594,6 +13673,63 @@
    ]
   },
   {
+   "id": "surete-quebec",
+   "name": "Sûreté du Québec",
+   "type": "organization",
+   "aliases": [
+    "SQ",
+    "Quebec provincial police"
+   ],
+   "mentions": 9,
+   "stories": [
+    {
+     "date": "2026-10-27",
+     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Série d’incendies criminels : le ministre de la Sécurité intérieure dépêché à Ormstown",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299328/incendies-criminels-ormstown-ministre-securite-interieure-lapointe"
+    },
+    {
+     "date": "2026-11-15",
+     "headline": "Un employé civil de la SQ congédié pour son amitié avec un homme lié au crime organisé",
+     "url": "https://www.tvanouvelles.ca/2026/11/30/un-employe-civil-de-la-sq-congedie-pour-son-amitie-avec-un-homme-lie-au-crime-organise"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Court OKs class action alleging SQ discrimination against Indigenous people in Val-d’Or, Que.",
+     "url": "https://www.cbc.ca/news/canada/montreal/class-action-sq-discrimination-indigenous-val-dor-9.7420935"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "Constables spéciaux comme gardes du corps – La police n’assurera plus la protection rapprochée de Paul St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/constables-speciaux-comme-gardes-du-corps/la-police-n-assurera-plus-la-protection-rapprochee-de-paul-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
+     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
+    },
+    {
+     "date": "2026-12-27",
+     "headline": "Une personne abattue lors d’une intervention de la SQ, le BEI enquête",
+     "url": "https://ici.radio-canada.ca/article/info/2309533/homme-abattu-intervention-sq-bei-enquete"
+    }
+   ]
+  },
+  {
    "id": "cnesst",
    "name": "Commission des normes, de l’équité, de la santé et de la sécurité du travail",
    "type": "organization",
@@ -14003,58 +14139,6 @@
      "date": "2026-12-15",
      "headline": "Liste noire des contrats publics – Une firme d’immobilier sera bannie de Montréal pour trois ans",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/liste-noire-des-contrats-publics/une-firme-d-immobilier-sera-bannie-de-montreal-pour-trois-ans.php"
-    }
-   ]
-  },
-  {
-   "id": "surete-quebec",
-   "name": "Sûreté du Québec",
-   "type": "organization",
-   "aliases": [
-    "SQ",
-    "Quebec provincial police"
-   ],
-   "mentions": 8,
-   "stories": [
-    {
-     "date": "2026-10-27",
-     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Série d’incendies criminels : le ministre de la Sécurité intérieure dépêché à Ormstown",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299328/incendies-criminels-ormstown-ministre-securite-interieure-lapointe"
-    },
-    {
-     "date": "2026-11-15",
-     "headline": "Un employé civil de la SQ congédié pour son amitié avec un homme lié au crime organisé",
-     "url": "https://www.tvanouvelles.ca/2026/11/30/un-employe-civil-de-la-sq-congedie-pour-son-amitie-avec-un-homme-lie-au-crime-organise"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Court OKs class action alleging SQ discrimination against Indigenous people in Val-d’Or, Que.",
-     "url": "https://www.cbc.ca/news/canada/montreal/class-action-sq-discrimination-indigenous-val-dor-9.7420935"
-    },
-    {
-     "date": "2026-11-21",
-     "headline": "Constables spéciaux comme gardes du corps – La police n’assurera plus la protection rapprochée de Paul St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/constables-speciaux-comme-gardes-du-corps/la-police-n-assurera-plus-la-protection-rapprochee-de-paul-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Des élus de l’Outaouais dénoncent la désuétude de postes de la SQ",
-     "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki"
     }
    ]
   },
@@ -15256,6 +15340,42 @@
    ]
   },
   {
+   "id": "bei",
+   "name": "Bureau des enquêtes indépendantes",
+   "type": "organization",
+   "aliases": [
+    "BEI"
+   ],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-10-26",
+     "headline": "Le Commissaire à la déontologie et le BEI enquêtent sur un policier du SPVM",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295729/commissaire-deontologie-bei-enquete-policier-spvm"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Intervention mortelle à Salluit : aucune accusation contre les policiers impliqués",
+     "url": "https://ici.radio-canada.ca/article/autochtones/2301385/intervention-mortelle-salluit-aucune-accusation-police-nunavik"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Quebec minister rejects calls for public inquiry into Montreal police racism allegations",
+     "url": "https://globalnews.ca/news/12186700/quebec-minister-rejects-public-inquiry-montreal-police-racism/"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec police watchdog staff turn to pressure tactics amid labour dispute",
+     "url": "https://www.cbc.ca/news/canada/montreal/police-watchdog-quebec-9.7461762"
+    },
+    {
+     "date": "2026-12-27",
+     "headline": "Une personne abattue lors d’une intervention de la SQ, le BEI enquête",
+     "url": "https://ici.radio-canada.ca/article/info/2309533/homme-abattu-intervention-sq-bei-enquete"
+    }
+   ]
+  },
+  {
    "id": "charles-iii",
    "name": "Charles III",
    "type": "person",
@@ -15643,6 +15763,45 @@
    ]
   },
   {
+   "id": "mii",
+   "name": "Ministère de l’Immigration et de l’Intégration",
+   "type": "organization",
+   "aliases": [
+    "MII",
+    "MIFI",
+    "ministère de l’Immigration",
+    "Immigration et Intégration"
+   ],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-11-05",
+     "headline": "Immigration | Une ex-fonctionnaire accusée d’avoir livré plus d’une centaine de faux certificats de sélection",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-04/immigration/une-ex-fonctionnaire-accusee-d-avoir-livre-plus-d-une-centaine-de-faux-certificats-de-selection.php"
+    },
+    {
+     "date": "2026-11-08",
+     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "PEQ et PTET : précisions sur le traitement des demandes et les mesures en vigueur",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/peq-ptet-precisions-traitement-demandes-mesures-en-vigueur-73645"
+    },
+    {
+     "date": "2026-12-27",
+     "headline": "Un dernier Noël québécois après un rêve d’immigration brisé",
+     "url": "https://ici.radio-canada.ca/article/info/2308815/peq-immigrants-quittent-quebec-france"
+    }
+   ]
+  },
+  {
    "id": "mobilite-infra-quebec",
    "name": "Mobilité Infra Québec",
    "type": "organization",
@@ -15857,6 +16016,42 @@
    ]
   },
   {
+   "id": "ville-de-gatineau",
+   "name": "Ville de Gatineau",
+   "type": "organization",
+   "aliases": [
+    "City of Gatineau"
+   ],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-11-18",
+     "headline": "Tramway de Gatineau : la publication du rapport de MIQ pourrait attendre",
+     "url": "https://ici.radio-canada.ca/article/info/2301416/tramway-gatineau-rapport-infra-mobilite-quebec"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
+     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "Deux ans d’attente pour démolir un bâtiment à l’abandon à Gatineau",
+     "url": "https://ici.radio-canada.ca/article/info/2309320/batiment-kent-gatineau-demolition-attente-frustration-residents"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Les travaux pour réparer le bris d’aqueduc sont terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2309613/travaux-bris-aqueduc-alexandre-tache"
+    },
+    {
+     "date": "2026-12-27",
+     "headline": "L’avis de faire bouillir l’eau à Gatineau est levé",
+     "url": "https://www.ledroit.ca/actualites/actualites-locales/gatineau/2026/12/26/lavis-de-faire-bouillir-leau-a-gatineau-est-leve-QB3EZ4ATXZHBDMHOYLUTEMP5WY/"
+    }
+   ]
+  },
+  {
    "id": "ville-sherbrooke",
    "name": "Ville de Sherbrooke",
    "type": "organization",
@@ -15984,37 +16179,6 @@
      "date": "2026-12-22",
      "headline": "Les élus de Mashteuiatsh se dressent contre la loi C-39",
      "url": "https://ici.radio-canada.ca/article/info/2308954/projets-interet-national-jonathan-germain-pekuakamiulnuatsh"
-    }
-   ]
-  },
-  {
-   "id": "bei",
-   "name": "Bureau des enquêtes indépendantes",
-   "type": "organization",
-   "aliases": [
-    "BEI"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-10-26",
-     "headline": "Le Commissaire à la déontologie et le BEI enquêtent sur un policier du SPVM",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295729/commissaire-deontologie-bei-enquete-policier-spvm"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Intervention mortelle à Salluit : aucune accusation contre les policiers impliqués",
-     "url": "https://ici.radio-canada.ca/article/autochtones/2301385/intervention-mortelle-salluit-aucune-accusation-police-nunavik"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Quebec minister rejects calls for public inquiry into Montreal police racism allegations",
-     "url": "https://globalnews.ca/news/12186700/quebec-minister-rejects-public-inquiry-montreal-police-racism/"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Quebec police watchdog staff turn to pressure tactics amid labour dispute",
-     "url": "https://www.cbc.ca/news/canada/montreal/police-watchdog-quebec-9.7461762"
     }
    ]
   },
@@ -16375,40 +16539,6 @@
    ]
   },
   {
-   "id": "mii",
-   "name": "Ministère de l’Immigration et de l’Intégration",
-   "type": "organization",
-   "aliases": [
-    "MII",
-    "MIFI",
-    "ministère de l’Immigration",
-    "Immigration et Intégration"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-11-05",
-     "headline": "Immigration | Une ex-fonctionnaire accusée d’avoir livré plus d’une centaine de faux certificats de sélection",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-04/immigration/une-ex-fonctionnaire-accusee-d-avoir-livre-plus-d-une-centaine-de-faux-certificats-de-selection.php"
-    },
-    {
-     "date": "2026-11-08",
-     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
-     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
-    },
-    {
-     "date": "2026-12-25",
-     "headline": "PEQ et PTET : précisions sur le traitement des demandes et les mesures en vigueur",
-     "url": "https://www.quebec.ca/nouvelles/actualites/details/peq-ptet-precisions-traitement-demandes-mesures-en-vigueur-73645"
-    }
-   ]
-  },
-  {
    "id": "meie",
    "name": "Ministère de l’Économie, de l’Innovation et de l’Énergie",
    "type": "organization",
@@ -16740,37 +16870,6 @@
      "date": "2026-12-09",
      "headline": "Filière batterie : l'effet Trump et les coûts de construction pèsent lourd",
      "url": "https://www.journaldemontreal.com/2026/12/08/filiere-batterie--leffet-trump-et-les-couts-de-construction-pesent-lourd"
-    }
-   ]
-  },
-  {
-   "id": "ville-de-gatineau",
-   "name": "Ville de Gatineau",
-   "type": "organization",
-   "aliases": [
-    "City of Gatineau"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-11-18",
-     "headline": "Tramway de Gatineau : la publication du rapport de MIQ pourrait attendre",
-     "url": "https://ici.radio-canada.ca/article/info/2301416/tramway-gatineau-rapport-infra-mobilite-quebec"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Tramway de Gatineau : le rapport de MIQ entre les mains du ministre",
-     "url": "https://ici.radio-canada.ca/article/info/2303963/tramway-gatineau-ministre-nicolas-girard"
-    },
-    {
-     "date": "2026-12-25",
-     "headline": "Deux ans d’attente pour démolir un bâtiment à l’abandon à Gatineau",
-     "url": "https://ici.radio-canada.ca/article/info/2309320/batiment-kent-gatineau-demolition-attente-frustration-residents"
-    },
-    {
-     "date": "2026-12-26",
-     "headline": "Les travaux pour réparer le bris d’aqueduc sont terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2309613/travaux-bris-aqueduc-alexandre-tache"
     }
    ]
   },
@@ -17668,6 +17767,34 @@
      "date": "2026-12-04",
      "headline": "50 % de hausse de salaire en 8 ans pour la négociatrice en chef du Québec",
      "url": "https://ici.radio-canada.ca/article/info/2304208/hausse-salaire-negociatrice-chef-quebec"
+    }
+   ]
+  },
+  {
+   "id": "mohawk-council-kahnawake",
+   "name": "Mohawk Council of Kahnawà:ke",
+   "type": "organization",
+   "aliases": [
+    "Conseil mohawk de Kahnawà:ke",
+    "Kahnawà:ke",
+    "Kahnawake"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-11-05",
+     "headline": "Hydro-Québec to sell part of New York power line to Kahnawà:ke",
+     "url": "https://www.cbc.ca/news/canada/montreal/hydro-quebec-to-sell-part-of-new-york-power-line-to-kahnawa-ke-9.7410211"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
+    },
+    {
+     "date": "2026-12-27",
+     "headline": "Des résidents de Kahnawà:ke menacés d’éviction de la communauté à la veille de Noël",
+     "url": "https://ici.radio-canada.ca/article/autochtones/2309362/loi-residence-kahnawake-evictions"
     }
    ]
   },
@@ -19852,29 +19979,6 @@
      "date": "2026-12-14",
      "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
      "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
-    }
-   ]
-  },
-  {
-   "id": "mohawk-council-kahnawake",
-   "name": "Mohawk Council of Kahnawà:ke",
-   "type": "organization",
-   "aliases": [
-    "Conseil mohawk de Kahnawà:ke",
-    "Kahnawà:ke",
-    "Kahnawake"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-11-05",
-     "headline": "Hydro-Québec to sell part of New York power line to Kahnawà:ke",
-     "url": "https://www.cbc.ca/news/canada/montreal/hydro-quebec-to-sell-part-of-new-york-power-line-to-kahnawa-ke-9.7410211"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
     }
    ]
   },
@@ -23041,6 +23145,20 @@
    ]
   },
   {
+   "id": "first-mining-gold",
+   "name": "First Mining Gold",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-27",
+     "headline": "Les résidus de la mine Beattie ont tous été relocalisés à Duparquet",
+     "url": "https://ici.radio-canada.ca/article/info/2309666/duparquet-mine-beattie-residus-environnement"
+    }
+   ]
+  },
+  {
    "id": "flo",
    "name": "Flo",
    "type": "organization",
@@ -25581,6 +25699,22 @@
    ]
   },
   {
+   "id": "martin-deschenes",
+   "name": "Martin Deschênes",
+   "type": "person",
+   "aliases": [
+    "Deschênes"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-27",
+     "headline": "Montebello reporte son budget à 2027",
+     "url": "https://www.ledroit.ca/actualites/actualites-locales/petite-nation/2026/12/25/montebello-reporte-son-budget-a-2027-LEUV7BJCJRHEJDGWPXLYVRYY2I/"
+    }
+   ]
+  },
+  {
    "id": "martin-ferron",
    "name": "Martin Ferron",
    "type": "person",
@@ -26059,6 +26193,22 @@
      "date": "2026-12-26",
      "headline": "Évacuation pour Noël à Sainte-Brigitte-de-Laval face au risque d’inondations",
      "url": "https://ici.radio-canada.ca/article/info/2309581/inondations-sinistres-pluie-evacuations-noel"
+    }
+   ]
+  },
+  {
+   "id": "municipalite-montebello",
+   "name": "Municipalité de Montebello",
+   "type": "organization",
+   "aliases": [
+    "Montebello"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-27",
+     "headline": "Montebello reporte son budget à 2027",
+     "url": "https://www.ledroit.ca/actualites/actualites-locales/petite-nation/2026/12/25/montebello-reporte-son-budget-a-2027-LEUV7BJCJRHEJDGWPXLYVRYY2I/"
     }
    ]
   },
@@ -28255,6 +28405,22 @@
      "date": "2026-12-20",
      "headline": "Hausse des taxes de 6,38 % à Bonaventure",
      "url": "https://ici.radio-canada.ca/article/info/2308491/hausse-taxes-bonaventure-budget-2027"
+    }
+   ]
+  },
+  {
+   "id": "ville-de-becancour",
+   "name": "Ville de Bécancour",
+   "type": "organization",
+   "aliases": [
+    "Bécancour"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-27",
+     "headline": "Nouvelle phase du doublement de l’autoroute 55 en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309440/autoroute-55-doublement-travaux-becancour"
     }
    ]
   },
@@ -53601,6 +53767,18 @@
    ]
   },
   {
+   "source": "bei",
+   "target": "surete-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-27",
+     "headline": "Une personne abattue lors d’une intervention de la SQ, le BEI enquête",
+     "url": "https://ici.radio-canada.ca/article/info/2309533/homme-abattu-intervention-sq-bei-enquete"
+    }
+   ]
+  },
+  {
    "source": "bell-canada",
    "target": "emmanuel-jaclot",
    "weight": 1,
@@ -77097,6 +77275,18 @@
    ]
   },
   {
+   "source": "martin-deschenes",
+   "target": "municipalite-montebello",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-27",
+     "headline": "Montebello reporte son budget à 2027",
+     "url": "https://www.ledroit.ca/actualites/actualites-locales/petite-nation/2026/12/25/montebello-reporte-son-budget-a-2027-LEUV7BJCJRHEJDGWPXLYVRYY2I/"
+    }
+   ]
+  },
+  {
    "source": "martin-ferron",
    "target": "metaux-osisko",
    "weight": 1,
@@ -79061,6 +79251,18 @@
      "date": "2026-12-23",
      "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
      "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    }
+   ]
+  },
+  {
+   "source": "mtmd",
+   "target": "ville-de-becancour",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-27",
+     "headline": "Nouvelle phase du doublement de l’autoroute 55 en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309440/autoroute-55-doublement-travaux-becancour"
     }
    ]
   },
