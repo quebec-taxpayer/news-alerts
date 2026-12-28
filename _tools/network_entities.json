@@ -5438,6 +5438,11 @@
       "name": "First Mining Gold",
       "type": "organization",
       "aliases": []
+    },
+    "daniel-bernard": {
+      "name": "Daniel Bernard",
+      "type": "person",
+      "aliases": []
     }
   },
   "stories": [
@@ -13164,6 +13169,70 @@
     {
       "match": "nouvelle-approche-en-centre-jeunesse-une-deuxieme-famille-7LNK32LISNBKLILOOQPASSRNMQ",
       "entities": [],
+      "dossiers": []
+    },
+    {
+      "match": "2307836/justice-nouveau-palais-construction",
+      "entities": [
+        "sqi",
+        "sct",
+        "daniel-bernard"
+      ],
+      "dossiers": [
+        "it-procurement"
+      ]
+    },
+    {
+      "match": "fausses-contraventions-par-texto-la-saaq-met-en-garde-contre-une-nouvelle-vague-de-tentative-de-fraude-73648",
+      "entities": [
+        "saaq"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "une-annee-record-pour-la-surete-du-quebec.php",
+      "entities": [
+        "surete-quebec"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "le-premier-ministre-du-quebec-a-paris-pour-une-visite-officielle-73641",
+      "entities": [
+        "pspp",
+        "macron"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "programme-de-promotion-des-deplacements-actifs-sains-et-securitaires-proactifs-lancement-dun-nouveau-programme-daide-et-dun-appel-de-projets-afin-de-promouvoir-la-mobilite-durable-73646",
+      "entities": [
+        "nicolas-girard",
+        "marie-karlynn-laflamme",
+        "mtmd"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "festivals-et-evenements-de-la-saison-hiver-printemps-2026-2027-le-gouvernement-du-appuie-le-festival-kaleidoscopes-73651",
+      "entities": [
+        "nicolas-girard",
+        "stephane-paquet"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "vent-de-fronde-chez-les-fondeurs.php",
+      "entities": [
+        "ville-montreal"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "2309711/tourisme-quebec-fete-hotels",
+      "entities": [
+        "destination-quebec"
+      ],
       "dossiers": []
     }
   ]
