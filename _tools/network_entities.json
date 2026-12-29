@@ -381,7 +381,8 @@
       "aliases": [
         "PLQ",
         "Quebec Liberal Party",
-        "libéraux"
+        "libéraux",
+        "Quebec Liberals"
       ]
     },
     "pcq": {
@@ -658,7 +659,8 @@
       "aliases": [
         "MTMD",
         "MTQ",
-        "ministère des Transports"
+        "ministère des Transports",
+        "ministre des Transports et de la Mobilité durable"
       ]
     },
     "consignaction": {
@@ -5443,6 +5445,20 @@
       "name": "Daniel Bernard",
       "type": "person",
       "aliases": []
+    },
+    "societe-transport-outaouais": {
+      "name": "Société de transport de l’Outaouais",
+      "type": "organization",
+      "aliases": [
+        "STO"
+      ]
+    },
+    "alexandre-devaux-guizani": {
+      "name": "Alexandre Devaux-Guizani",
+      "type": "person",
+      "aliases": [
+        "Devaux-Guizani"
+      ]
     }
   },
   "stories": [
@@ -13232,6 +13248,111 @@
       "match": "2309711/tourisme-quebec-fete-hotels",
       "entities": [
         "destination-quebec"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "suivi-d-2025-119-hiver2025-2026-optionsgdp-engagement-et-latitude.pdf",
+      "entities": [
+        "hydro-quebec",
+        "regie-energie"
+      ],
+      "dossiers": [
+        "hydro-quebec"
+      ]
+    },
+    {
+      "match": "le-vol-de-cables-de-bornes-de-recharge-un-phenomene-qui-prend-de-lampleur",
+      "entities": [
+        "hydro-quebec"
+      ],
+      "dossiers": [
+        "hydro-quebec"
+      ]
+    },
+    {
+      "match": "2310031/tempete-neige-hivernale-pannes-courant-electricite",
+      "entities": [
+        "hydro-quebec"
+      ],
+      "dossiers": [
+        "hydro-quebec"
+      ]
+    },
+    {
+      "match": "2309864/accouchement-bebe-enceinte-hopital",
+      "entities": [
+        "sante-quebec"
+      ],
+      "dossiers": [
+        "sante-quebec"
+      ]
+    },
+    {
+      "match": "2309834/bas-saint-laurent-urgence-rimouski-occupation",
+      "entities": [
+        "sante-quebec-bsl"
+      ],
+      "dossiers": [
+        "sante-quebec"
+      ]
+    },
+    {
+      "match": "2308551/bilan-financement-quebec-ville-gatineau",
+      "entities": [
+        "ville-de-gatineau",
+        "maude-marquis-bissonnette",
+        "pq",
+        "mobilite-infra-quebec",
+        "societe-transport-outaouais",
+        "gatineau-ensemble",
+        "mtmd"
+      ],
+      "dossiers": [
+        "municipal-budgets-2027",
+        "gatineau-tramway"
+      ]
+    },
+    {
+      "match": "montreal-se-prepare-a-sa-premiere-operation-de-deneigement-de-l-hiver.php",
+      "entities": [
+        "ville-montreal",
+        "alexandre-devaux-guizani"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "quebec-minority-government-delicate-balancing-act-2027-9.7475811",
+      "entities": [
+        "pq",
+        "pspp",
+        "plq",
+        "qs",
+        "pcq"
+      ],
+      "dossiers": [
+        "pq-transition"
+      ]
+    },
+    {
+      "match": "carney-demeure-le-politicien-le-plus-populaire-au-quebec-mais-duhaime-fait-un-bond-spectaculaire",
+      "entities": [
+        "mark-carney",
+        "pspp",
+        "eric-duhaime",
+        "soraya-martinez-ferrada",
+        "catherine-fournier"
+      ],
+      "dossiers": [
+        "montreal-budget-2027"
+      ]
+    },
+    {
+      "match": "le-bei-enquetera-sur-une-intervention-de-la-sq-a-roxton-pond-25JGO62ECZHBPMQTDKL6JRVLZY",
+      "entities": [
+        "bei",
+        "surete-quebec",
+        "spvm"
       ],
       "dossiers": []
     }

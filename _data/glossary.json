@@ -747,6 +747,22 @@
     "contrat à exécution sur demande",
     "contrats à exécution sur demande"
    ]
+  },
+  {
+   "id": "gdp-engagement",
+   "term_en": "GDP Engagement (peak demand management)",
+   "term_fr": "GDP Engagement (gestion de la demande de puissance)",
+   "def_en": "A Hydro-Québec rate option for customers who commit to reducing their power use by a set amount during peak periods, in exchange for credits. Customers who do not follow its rules face penalties.",
+   "def_fr": "Option tarifaire d’Hydro-Québec pour les clients qui s’engagent à réduire leur puissance d’un montant défini pendant les périodes de pointe, en échange de crédits. Les clients qui ne respectent pas les règles s’exposent à des pénalités.",
+   "source_label": "Hydro-Québec – Suivi administratif de la décision D-2025-119 (Régie de l’énergie)",
+   "source_en": null,
+   "source_fr": "https://www.regie-energie.qc.ca/storage/app/media/Suivis/Suivi%20D-2025-119/suivi-d-2025-119-hiver2025-2026-optionsgdp-engagement-et-latitude.pdf",
+   "match_en": [
+    "GDP Engagement"
+   ],
+   "match_fr": [
+    "GDP Engagement"
+   ]
   }
  ]
 }
