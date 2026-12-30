@@ -763,6 +763,24 @@
    "match_fr": [
     "GDP Engagement"
    ]
+  },
+  {
+   "id": "closed-work-permit",
+   "term_en": "employer-specific (closed) work permit",
+   "term_fr": "permis de travail fermé",
+   "def_en": "A work permit that ties the holder to a specific employer.",
+   "def_fr": "Un permis de travail qui lie son titulaire à un employeur donné.",
+   "source_label": "Gouvernement du Québec – Prolongation de la Politique d’intérêt public temporaire s’appliquant au Programme de sélection des travailleurs qualifiés",
+   "source_en": null,
+   "source_fr": "https://www.quebec.ca/nouvelles/actualites/details/prolongation-politique-interet-public-temporaire-programme-selection-travailleurs-qualifies-73654",
+   "match_en": [
+    "employer-specific work permit",
+    "closed work permit"
+   ],
+   "match_fr": [
+    "permis de travail fermé",
+    "permis fermé"
+   ]
   }
  ]
 }

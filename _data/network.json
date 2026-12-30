@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-29T15:34:02Z",
+ "generated": "2026-12-30T15:34:34Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 686,
+ "story_count": 696,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -7148,6 +7148,96 @@
      ]
     }
    ]
+  },
+  "2026-12-30": {
+   "post": "/2026/12/30/digest/",
+   "stories": [
+    {
+     "headline": "La Haute-Gatineau choisit Enviro Connexions pour valoriser les débris de construction",
+     "url": "https://www.chga.fm/la-haute-gatineau-choisit-enviro-connexions-pour-valoriser-les-debris-de-construction/",
+     "entities": [
+      "amp",
+      "enviro-connexions",
+      "mrc-vallee-gatineau",
+      "wrp-canada"
+     ]
+    },
+    {
+     "headline": "Foyers privés d’électricité | Hydro-Québec espère rétablir le service dans la majorité des secteurs d’ici 17 h",
+     "url": "https://www.lapresse.ca/actualites/2026-12-30/foyers-prives-d-electricite/hydro-quebec-espere-retablir-le-service-dans-la-majorite-des-secteurs-d-ici-17-h.php",
+     "entities": [
+      "hydro-quebec",
+      "rem",
+      "ville-trois-rivieres"
+     ]
+    },
+    {
+     "headline": "La réhabilitation du chemin de fer Québec Central franchit de nouvelles étapes",
+     "url": "https://www.courrierfrontenac.qc.ca/actualites/la-rehabilitation-du-chemin-de-fer-quebec-central-franchit-de-nouvelles-etapes/",
+     "entities": [
+      "ksm",
+      "mtmd"
+     ]
+    },
+    {
+     "headline": "De l’équipement de camping pour faire face à l’itinérance rurale",
+     "url": "https://ici.radio-canada.ca/article/info/2309325/itinerance-lotbiniere-trousses-urgence-secours",
+     "entities": [
+      "oasis-lotbiniere"
+     ]
+    },
+    {
+     "headline": "Bris de service ambulancier : Santé Québec ne dévoile pas les secteurs touchés",
+     "url": "https://ici.radio-canada.ca/article/info/2310411/abitibi-temiscamingue-services-sante-ambulance",
+     "entities": [
+      "csn",
+      "dessercom",
+      "sante-quebec"
+     ]
+    },
+    {
+     "headline": "Moins, mais toujours des découvertures d’obstétrique en 2026",
+     "url": "https://ici.radio-canada.ca/article/info/2307620/accouchement-rupture-sante-quebec-gaspesie-sadm",
+     "entities": [
+      "sante-quebec-bsl",
+      "sante-quebec-gaspesie"
+     ]
+    },
+    {
+     "headline": "Les urgences du Québec devraient connaître leur pic d’achalandage dans les prochains jours",
+     "url": "https://ici.radio-canada.ca/article/info/2310340/urgences-quebec-achalandage-civiere-congestion-hopitaux",
+     "entities": [
+      "amuq",
+      "sante-quebec"
+     ]
+    },
+    {
+     "headline": "Un retour achalandé sur les routes pour les fonctionnaires",
+     "url": "https://ici.radio-canada.ca/article/info/2307597/congestion-retour-bureau-fonctionnaire-transport",
+     "entities": [
+      "oc-transpo",
+      "societe-transport-outaouais",
+      "ville-ottawa"
+     ]
+    },
+    {
+     "headline": "Prolongation de la Politique d’intérêt public temporaire s’appliquant au Programme de sélection des travailleurs qualifiés",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/prolongation-politique-interet-public-temporaire-programme-selection-travailleurs-qualifies-73654",
+     "entities": [
+      "mii"
+     ]
+    },
+    {
+     "headline": "Candidats à la fonction de juge de la Cour du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/candidats-a-la-fonction-de-juge-de-la-cour-du-quebec",
+     "entities": [
+      "barreau-quebec",
+      "chambre-notaires-quebec",
+      "cour-du-quebec",
+      "mjq"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -8333,7 +8423,7 @@
    "aliases": [
     "HQ"
    ],
-   "mentions": 70,
+   "mentions": 71,
    "stories": [
     {
      "date": "2026-10-21",
@@ -8684,6 +8774,11 @@
      "date": "2026-12-29",
      "headline": "Une tempête balaie le Québec et cause de nombreuses pannes de courant",
      "url": "https://ici.radio-canada.ca/article/info/2310031/tempete-neige-hivernale-pannes-courant-electricite"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Foyers privés d’électricité | Hydro-Québec espère rétablir le service dans la majorité des secteurs d’ici 17 h",
+     "url": "https://www.lapresse.ca/actualites/2026-12-30/foyers-prives-d-electricite/hydro-quebec-espere-retablir-le-service-dans-la-majorite-des-secteurs-d-ici-17-h.php"
     }
    ]
   },
@@ -8692,7 +8787,7 @@
    "name": "Santé Québec",
    "type": "organization",
    "aliases": [],
-   "mentions": 50,
+   "mentions": 52,
    "stories": [
     {
      "date": "2026-10-21",
@@ -8943,6 +9038,16 @@
      "date": "2026-12-29",
      "headline": "Suspension temporaire des services d’obstétrique de Roberval et Dolbeau-Mistassini",
      "url": "https://ici.radio-canada.ca/article/info/2309864/accouchement-bebe-enceinte-hopital"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Bris de service ambulancier : Santé Québec ne dévoile pas les secteurs touchés",
+     "url": "https://ici.radio-canada.ca/article/info/2310411/abitibi-temiscamingue-services-sante-ambulance"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Les urgences du Québec devraient connaître leur pic d’achalandage dans les prochains jours",
+     "url": "https://ici.radio-canada.ca/article/info/2310340/urgences-quebec-achalandage-civiere-congestion-hopitaux"
     }
    ]
   },
@@ -10881,6 +10986,145 @@
    ]
   },
   {
+   "id": "mtmd",
+   "name": "Ministère des Transports et de la Mobilité durable",
+   "type": "organization",
+   "aliases": [
+    "MTMD",
+    "MTQ",
+    "ministère des Transports",
+    "ministre des Transports et de la Mobilité durable"
+   ],
+   "mentions": 25,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Rapport accablant: PSPP devrait abandonner deux promesses de grands projets routiers pour financer le réseau qui se dégrade",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/rapport-accablant-pspp-devrait-abandonner-deux-promesses-de-grands-projets-routiers-pour-financer-le-reseau-qui-se-degrade"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Pont Mercier et pont de l’Île-d’Orléans : ce que « fin de vie utile » veut dire",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294443/duree-vie-infrastructure-pont-genie"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Des projets d’infrastructures attendront s’ils ne sont pas essentiels, prévient le premier ministre St-Pierre Plamondon",
+     "url": "https://www.journaldemontreal.com/2026/10/23/des-projets-dinfrastructures-attendront-sils-ne-sont-pas-essentiels-previent-le-premier-ministre-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "De la lumière au bout du tunnel Louis-H.-La Fontaine? Quatre voies bientôt ouvertes à la circulation",
+     "url": "https://www.tvanouvelles.ca/2026/11/08/de-la-lumiere-au-bout-du-tunnel-louis-h-la-fontaine-quatre-voies-bientot-ouvertes-a-la-circulation"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Exaspérée d’attendre l’A-20, Saint-Simon réclame une voie de contournement",
+     "url": "https://ici.radio-canada.ca/article/info/2300181/route-132-st-simon-autoroute-20-voie-contournement"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
+     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "[CARTE INTERACTIVE] Voici 63 chantiers routiers partout au Québec reportés d'un an en raison de la grève des ingénieurs de l'été dernier",
+     "url": "https://www.tvanouvelles.ca/2026/11/23/report-a-lan-prochain-de-63-chantiers-routiers-en-raison-de-la-greve-des-ingenieurs"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Tunnel Louis-Hippolyte-La Fontaine – Deux voies par direction seront ouvertes à partir du 14 décembre",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-23/tunnel-louis-hippolyte-la-fontaine/deux-voies-par-direction-seront-ouvertes-a-partir-du-14-decembre.php"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Un nouvel appel d’offres lancé pour le prolongement de l’autoroute 70 vers La Baie",
+     "url": "https://ici.radio-canada.ca/article/info/2302232/lien-routier-chemin-saguenay"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Tunnel L.-H.-La Fontaine : après 18 mois, le tube vers Montréal rouvre lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303836/tunnel-fontaine-tube-direction-montreal-rouvert-lundi"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "«On pousse fort un peu»: le coût d’un passage piéton fait réagir à Stoneham",
+     "url": "https://www.noovo.info/regions/region-de-quebec/article/on-pousse-fort-un-peu-le-cout-dun-passage-pieton-fait-reagir-a-stoneham/"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Le Fonds vert a versé 10 millions $ à des coquilles vides pour des camions électriques... qui ne roulent pas",
+     "url": "https://www.journaldequebec.com/2026/12/09/le-fonds-vert-a-verse-10-millions--a-des-coquilles-vides-pour-des-camions-electriques-immobilises"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Travaux de la côte du Cran : les élus exigent un échéancier clair du gouvernement",
+     "url": "https://ici.radio-canada.ca/article/info/2306071/route-accident-mortel-ministere-transports-saint-prime-roberval"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Une déformation sur la chaussée force l’interdiction des autobus sur le pont de Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306242/pont-quebec-chaussee-autobus"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
+     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Un avion-hôpital cloué au sol depuis le 12 décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2309173/avion-hopital-sante-abitibi-rouyn"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Élargissement de la 55: l’appel d’offres enfin lancé",
+     "url": "https://www.lenouvelliste.ca/actualites/actualites-locales/2026/12/23/elargissement-de-la-55-lappel-doffres-enfin-lance-AQTAB4F3C5AALAWHP2L266DVX4/"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "7 M$ de plus pour le maintien du rail gaspésien",
+     "url": "https://ici.radio-canada.ca/article/info/2309332/rail-gaspesie-gaspe-new-carlisle-eric-dube"
+    },
+    {
+     "date": "2026-12-27",
+     "headline": "Nouvelle phase du doublement de l’autoroute 55 en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309440/autoroute-55-doublement-travaux-becancour"
+    },
+    {
+     "date": "2026-12-28",
+     "headline": "Programme de promotion des déplacements actifs, sains et sécuritaires (ProActifs) - Lancement d'un nouveau programme d'aide et d'un appel de projets afin de promouvoir la mobilité durable",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/programme-de-promotion-des-deplacements-actifs-sains-et-securitaires-proactifs-lancement-dun-nouveau-programme-daide-et-dun-appel-de-projets-afin-de-promouvoir-la-mobilite-durable-73646"
+    },
+    {
+     "date": "2026-12-29",
+     "headline": "Quand l’avenir de Gatineau dépend de Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2308551/bilan-financement-quebec-ville-gatineau"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "La réhabilitation du chemin de fer Québec Central franchit de nouvelles étapes",
+     "url": "https://www.courrierfrontenac.qc.ca/actualites/la-rehabilitation-du-chemin-de-fer-quebec-central-franchit-de-nouvelles-etapes/"
+    }
+   ]
+  },
+  {
    "id": "nicolas-marceau",
    "name": "Nicolas Marceau",
    "type": "person",
@@ -11147,140 +11391,6 @@
      "date": "2026-12-28",
      "headline": "Festivals et événements de la saison hiver-printemps 2026-2027 - Le gouvernement du Québec appuie le festival Kaléidoscopes",
      "url": "https://www.quebec.ca/nouvelles/actualites/details/festivals-et-evenements-de-la-saison-hiver-printemps-2026-2027-le-gouvernement-du-appuie-le-festival-kaleidoscopes-73651"
-    }
-   ]
-  },
-  {
-   "id": "mtmd",
-   "name": "Ministère des Transports et de la Mobilité durable",
-   "type": "organization",
-   "aliases": [
-    "MTMD",
-    "MTQ",
-    "ministère des Transports",
-    "ministre des Transports et de la Mobilité durable"
-   ],
-   "mentions": 24,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Rapport accablant: PSPP devrait abandonner deux promesses de grands projets routiers pour financer le réseau qui se dégrade",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/rapport-accablant-pspp-devrait-abandonner-deux-promesses-de-grands-projets-routiers-pour-financer-le-reseau-qui-se-degrade"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Pont Mercier et pont de l’Île-d’Orléans : ce que « fin de vie utile » veut dire",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294443/duree-vie-infrastructure-pont-genie"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Des projets d’infrastructures attendront s’ils ne sont pas essentiels, prévient le premier ministre St-Pierre Plamondon",
-     "url": "https://www.journaldemontreal.com/2026/10/23/des-projets-dinfrastructures-attendront-sils-ne-sont-pas-essentiels-previent-le-premier-ministre-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "De la lumière au bout du tunnel Louis-H.-La Fontaine? Quatre voies bientôt ouvertes à la circulation",
-     "url": "https://www.tvanouvelles.ca/2026/11/08/de-la-lumiere-au-bout-du-tunnel-louis-h-la-fontaine-quatre-voies-bientot-ouvertes-a-la-circulation"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Exaspérée d’attendre l’A-20, Saint-Simon réclame une voie de contournement",
-     "url": "https://ici.radio-canada.ca/article/info/2300181/route-132-st-simon-autoroute-20-voie-contournement"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
-     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "[CARTE INTERACTIVE] Voici 63 chantiers routiers partout au Québec reportés d'un an en raison de la grève des ingénieurs de l'été dernier",
-     "url": "https://www.tvanouvelles.ca/2026/11/23/report-a-lan-prochain-de-63-chantiers-routiers-en-raison-de-la-greve-des-ingenieurs"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Tunnel Louis-Hippolyte-La Fontaine – Deux voies par direction seront ouvertes à partir du 14 décembre",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-23/tunnel-louis-hippolyte-la-fontaine/deux-voies-par-direction-seront-ouvertes-a-partir-du-14-decembre.php"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Un nouvel appel d’offres lancé pour le prolongement de l’autoroute 70 vers La Baie",
-     "url": "https://ici.radio-canada.ca/article/info/2302232/lien-routier-chemin-saguenay"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "Tunnel L.-H.-La Fontaine : après 18 mois, le tube vers Montréal rouvre lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303836/tunnel-fontaine-tube-direction-montreal-rouvert-lundi"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "«On pousse fort un peu»: le coût d’un passage piéton fait réagir à Stoneham",
-     "url": "https://www.noovo.info/regions/region-de-quebec/article/on-pousse-fort-un-peu-le-cout-dun-passage-pieton-fait-reagir-a-stoneham/"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Le Fonds vert a versé 10 millions $ à des coquilles vides pour des camions électriques... qui ne roulent pas",
-     "url": "https://www.journaldequebec.com/2026/12/09/le-fonds-vert-a-verse-10-millions--a-des-coquilles-vides-pour-des-camions-electriques-immobilises"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Travaux de la côte du Cran : les élus exigent un échéancier clair du gouvernement",
-     "url": "https://ici.radio-canada.ca/article/info/2306071/route-accident-mortel-ministere-transports-saint-prime-roberval"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Une déformation sur la chaussée force l’interdiction des autobus sur le pont de Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306242/pont-quebec-chaussee-autobus"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
-     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
-    },
-    {
-     "date": "2026-12-23",
-     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
-     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
-    },
-    {
-     "date": "2026-12-23",
-     "headline": "Un avion-hôpital cloué au sol depuis le 12 décembre",
-     "url": "https://ici.radio-canada.ca/article/info/2309173/avion-hopital-sante-abitibi-rouyn"
-    },
-    {
-     "date": "2026-12-24",
-     "headline": "Élargissement de la 55: l’appel d’offres enfin lancé",
-     "url": "https://www.lenouvelliste.ca/actualites/actualites-locales/2026/12/23/elargissement-de-la-55-lappel-doffres-enfin-lance-AQTAB4F3C5AALAWHP2L266DVX4/"
-    },
-    {
-     "date": "2026-12-24",
-     "headline": "7 M$ de plus pour le maintien du rail gaspésien",
-     "url": "https://ici.radio-canada.ca/article/info/2309332/rail-gaspesie-gaspe-new-carlisle-eric-dube"
-    },
-    {
-     "date": "2026-12-27",
-     "headline": "Nouvelle phase du doublement de l’autoroute 55 en 2027",
-     "url": "https://ici.radio-canada.ca/article/info/2309440/autoroute-55-doublement-travaux-becancour"
-    },
-    {
-     "date": "2026-12-28",
-     "headline": "Programme de promotion des déplacements actifs, sains et sécuritaires (ProActifs) - Lancement d'un nouveau programme d'aide et d'un appel de projets afin de promouvoir la mobilité durable",
-     "url": "https://www.quebec.ca/nouvelles/actualites/details/programme-de-promotion-des-deplacements-actifs-sains-et-securitaires-proactifs-lancement-dun-nouveau-programme-daide-et-dun-appel-de-projets-afin-de-promouvoir-la-mobilite-durable-73646"
-    },
-    {
-     "date": "2026-12-29",
-     "headline": "Quand l’avenir de Gatineau dépend de Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2308551/bilan-financement-quebec-ville-gatineau"
     }
    ]
   },
@@ -15038,6 +15148,47 @@
    ]
   },
   {
+   "id": "amp",
+   "name": "Autorité des marchés publics",
+   "type": "organization",
+   "aliases": [
+    "AMP"
+   ],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-10-30",
+     "headline": "La Société des traversiers du Québec a contourné ses propres règles, constate l’AMP après une enquête",
+     "url": "https://www.journaldequebec.com/2026/10/29/la-societe-des-traversiers-du-quebec-a-contourne-ses-propres-regles-constate-lamp-apres-une-enquete"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Fiasco SAAQclic: la firme d’une consultante exclue des contrats publics pour cinq ans",
+     "url": "https://www.tvanouvelles.ca/2026/11/17/fiasco-saaqclic--loulou--bannie-des-contrats-publics-pour-cinq-ans"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Octroi de contrats : l’AMP réprimande Santé Québec Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2302959/octroi-contrats-gre-a-gre-appel-offres-lacunes"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
+     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "La SQI épinglée pour avoir favorisé une entreprise en technologies de l’information",
+     "url": "https://ici.radio-canada.ca/article/info/2307555/amp-favoritisme-sqi-edgenda"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "La Haute-Gatineau choisit Enviro Connexions pour valoriser les débris de construction",
+     "url": "https://www.chga.fm/la-haute-gatineau-choisit-enviro-connexions-pour-valoriser-les-debris-de-construction/"
+    }
+   ]
+  },
+  {
    "id": "bei",
    "name": "Bureau des enquêtes indépendantes",
    "type": "organization",
@@ -15117,6 +15268,86 @@
      "date": "2026-12-18",
      "headline": "Chaudière-Appalaches – Un autre projet éolien en terres agricoles compromis",
      "url": "https://www.lapresse.ca/affaires/2026-12-17/chaudiere-appalaches/un-autre-projet-eolien-en-terres-agricoles-compromis.php"
+    }
+   ]
+  },
+  {
+   "id": "csn",
+   "name": "Confédération des syndicats nationaux",
+   "type": "organization",
+   "aliases": [
+    "CSN"
+   ],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-11-11",
+     "headline": "Domtar veut dissocier ses centrales hydroélectriques de l’avenir de l’usine de Kénogami",
+     "url": "https://ici.radio-canada.ca/article/info/2299729/csn-kenogami-domtar-usine-centrales"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Droit de grève limité – St-Pierre Plamondon remet en question une loi caquiste",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-17/droit-de-greve-limite/st-pierre-plamondon-remet-en-question-une-loi-caquiste.php"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Des centaines d’employés du siège social de Santé Québec tentent de se syndiquer",
+     "url": "https://ici.radio-canada.ca/article/info/2302026/syndicalisation-siege-social-sante-quebec"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Les salariés de l’administration québécoise en retard de 20 % sur ceux du municipal",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-26/les-salaries-de-l-administration-quebecoise-en-retard-de-20-sur-ceux-du-municipal.php"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
+     "url": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Bris de service ambulancier : Santé Québec ne dévoile pas les secteurs touchés",
+     "url": "https://ici.radio-canada.ca/article/info/2310411/abitibi-temiscamingue-services-sante-ambulance"
+    }
+   ]
+  },
+  {
+   "id": "cour-du-quebec",
+   "name": "Cour du Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-10-23",
+     "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Un ex-chercheur d’Hydro-Québec acquitté d’espionnage économique",
+     "url": "https://www.ledevoir.com/actualites/justice/1030685/ex-chercheur-hydro-quebec-acquitte-espionnage-economique"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Candidats à la fonction de juge de la Cour du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/candidats-a-la-fonction-de-juge-de-la-cour-du-quebec"
     }
    ]
   },
@@ -15406,6 +15637,50 @@
      "date": "2026-12-04",
      "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
      "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
+    }
+   ]
+  },
+  {
+   "id": "mii",
+   "name": "Ministère de l’Immigration et de l’Intégration",
+   "type": "organization",
+   "aliases": [
+    "MII",
+    "MIFI",
+    "ministère de l’Immigration",
+    "Immigration et Intégration"
+   ],
+   "mentions": 6,
+   "stories": [
+    {
+     "date": "2026-11-05",
+     "headline": "Immigration | Une ex-fonctionnaire accusée d’avoir livré plus d’une centaine de faux certificats de sélection",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-04/immigration/une-ex-fonctionnaire-accusee-d-avoir-livre-plus-d-une-centaine-de-faux-certificats-de-selection.php"
+    },
+    {
+     "date": "2026-11-08",
+     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "PEQ et PTET : précisions sur le traitement des demandes et les mesures en vigueur",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/peq-ptet-precisions-traitement-demandes-mesures-en-vigueur-73645"
+    },
+    {
+     "date": "2026-12-27",
+     "headline": "Un dernier Noël québécois après un rêve d’immigration brisé",
+     "url": "https://ici.radio-canada.ca/article/info/2308815/peq-immigrants-quittent-quebec-france"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Prolongation de la Politique d’intérêt public temporaire s’appliquant au Programme de sélection des travailleurs qualifiés",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/prolongation-politique-interet-public-temporaire-programme-selection-travailleurs-qualifies-73654"
     }
    ]
   },
@@ -15734,42 +16009,6 @@
    ]
   },
   {
-   "id": "amp",
-   "name": "Autorité des marchés publics",
-   "type": "organization",
-   "aliases": [
-    "AMP"
-   ],
-   "mentions": 5,
-   "stories": [
-    {
-     "date": "2026-10-30",
-     "headline": "La Société des traversiers du Québec a contourné ses propres règles, constate l’AMP après une enquête",
-     "url": "https://www.journaldequebec.com/2026/10/29/la-societe-des-traversiers-du-quebec-a-contourne-ses-propres-regles-constate-lamp-apres-une-enquete"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Fiasco SAAQclic: la firme d’une consultante exclue des contrats publics pour cinq ans",
-     "url": "https://www.tvanouvelles.ca/2026/11/17/fiasco-saaqclic--loulou--bannie-des-contrats-publics-pour-cinq-ans"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Octroi de contrats : l’AMP réprimande Santé Québec Gaspésie",
-     "url": "https://ici.radio-canada.ca/article/info/2302959/octroi-contrats-gre-a-gre-appel-offres-lacunes"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
-     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
-    },
-    {
-     "date": "2026-12-16",
-     "headline": "La SQI épinglée pour avoir favorisé une entreprise en technologies de l’information",
-     "url": "https://ici.radio-canada.ca/article/info/2307555/amp-favoritisme-sqi-edgenda"
-    }
-   ]
-  },
-  {
    "id": "charles-iii",
    "name": "Charles III",
    "type": "person",
@@ -15909,76 +16148,6 @@
      "date": "2026-12-23",
      "headline": "Au moins cinq mois d’attente pour obtenir son dossier médical",
      "url": "https://ici.radio-canada.ca/article/info/2308879/dossier-medical-cinq-mois-chu-quebec"
-    }
-   ]
-  },
-  {
-   "id": "csn",
-   "name": "Confédération des syndicats nationaux",
-   "type": "organization",
-   "aliases": [
-    "CSN"
-   ],
-   "mentions": 5,
-   "stories": [
-    {
-     "date": "2026-11-11",
-     "headline": "Domtar veut dissocier ses centrales hydroélectriques de l’avenir de l’usine de Kénogami",
-     "url": "https://ici.radio-canada.ca/article/info/2299729/csn-kenogami-domtar-usine-centrales"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Droit de grève limité – St-Pierre Plamondon remet en question une loi caquiste",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-17/droit-de-greve-limite/st-pierre-plamondon-remet-en-question-une-loi-caquiste.php"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Des centaines d’employés du siège social de Santé Québec tentent de se syndiquer",
-     "url": "https://ici.radio-canada.ca/article/info/2302026/syndicalisation-siege-social-sante-quebec"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Les salariés de l’administration québécoise en retard de 20 % sur ceux du municipal",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-26/les-salaries-de-l-administration-quebecoise-en-retard-de-20-sur-ceux-du-municipal.php"
-    },
-    {
-     "date": "2026-12-23",
-     "headline": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
-     "url": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte"
-    }
-   ]
-  },
-  {
-   "id": "cour-du-quebec",
-   "name": "Cour du Québec",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 5,
-   "stories": [
-    {
-     "date": "2026-10-23",
-     "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Résultat dans la circonscription de Vachon – Les libéraux contestent l’invalidité de certains bulletins de vote",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-22/resultat-dans-la-circonscription-de-vachon/les-liberaux-contestent-l-invalidite-de-certains-bulletins-de-vote.php"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Recomptage dans Vachon : un avocat radié du Barreau a agi comme conseiller du PQ",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295941/avocat-radie-barreau-pq-recomptage-vachon-election"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Un ex-chercheur d’Hydro-Québec acquitté d’espionnage économique",
-     "url": "https://www.ledevoir.com/actualites/justice/1030685/ex-chercheur-hydro-quebec-acquitte-espionnage-economique"
-    },
-    {
-     "date": "2026-12-18",
-     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
-     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
     }
    ]
   },
@@ -16153,45 +16322,6 @@
      "date": "2026-12-13",
      "headline": "Trois semaines de vacances: aucune mesure d’atténuation prévue",
      "url": "https://www.lesoleil.com/actualites/politique/2026/12/11/trois-semaines-de-vacances-aucune-mesure-dattenuation-prevue-EX3RRCGDDZHODEGKXHV4BKITGY/"
-    }
-   ]
-  },
-  {
-   "id": "mii",
-   "name": "Ministère de l’Immigration et de l’Intégration",
-   "type": "organization",
-   "aliases": [
-    "MII",
-    "MIFI",
-    "ministère de l’Immigration",
-    "Immigration et Intégration"
-   ],
-   "mentions": 5,
-   "stories": [
-    {
-     "date": "2026-11-05",
-     "headline": "Immigration | Une ex-fonctionnaire accusée d’avoir livré plus d’une centaine de faux certificats de sélection",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-04/immigration/une-ex-fonctionnaire-accusee-d-avoir-livre-plus-d-une-centaine-de-faux-certificats-de-selection.php"
-    },
-    {
-     "date": "2026-11-08",
-     "headline": "Une ex-fonctionnaire à l’immigration accusée de fraude, la ministre Gentilcore « choquée »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
-     "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
-    },
-    {
-     "date": "2026-12-25",
-     "headline": "PEQ et PTET : précisions sur le traitement des demandes et les mesures en vigueur",
-     "url": "https://www.quebec.ca/nouvelles/actualites/details/peq-ptet-precisions-traitement-demandes-mesures-en-vigueur-73645"
-    },
-    {
-     "date": "2026-12-27",
-     "headline": "Un dernier Noël québécois après un rêve d’immigration brisé",
-     "url": "https://ici.radio-canada.ca/article/info/2308815/peq-immigrants-quittent-quebec-france"
     }
    ]
   },
@@ -16537,6 +16667,37 @@
      "date": "2026-12-22",
      "headline": "Les élus de Mashteuiatsh se dressent contre la loi C-39",
      "url": "https://ici.radio-canada.ca/article/info/2308954/projets-interet-national-jonathan-germain-pekuakamiulnuatsh"
+    }
+   ]
+  },
+  {
+   "id": "barreau-quebec",
+   "name": "Barreau du Québec",
+   "type": "organization",
+   "aliases": [
+    "Barreau"
+   ],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-11-27",
+     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
+     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Ex-Quebec prosecutor pleads guilty after relationship with defence lawyer tanks case",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-prosecutor-pleads-guilty-to-violating-code-of-conduct-9.7458086"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Candidats à la fonction de juge de la Cour du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/candidats-a-la-fonction-de-juge-de-la-cour-du-quebec"
     }
    ]
   },
@@ -17052,6 +17213,37 @@
    ]
   },
   {
+   "id": "sante-quebec-gaspesie",
+   "name": "Santé Québec Gaspésie",
+   "type": "organization",
+   "aliases": [
+    "CISSS de la Gaspésie"
+   ],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-11-18",
+     "headline": "Tout le revêtement de l’hôpital de Chandler sera changé",
+     "url": "https://ici.radio-canada.ca/article/info/2301257/hopital-chandler-sante-quebec-procedures-judiciaires"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Une Gaspésienne accusée de fraude à l’endroit de Santé Québec Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2302505/fabrication-document-lutte-corruption-gaspesie"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Octroi de contrats : l’AMP réprimande Santé Québec Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2302959/octroi-contrats-gre-a-gre-appel-offres-lacunes"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Moins, mais toujours des découvertures d’obstétrique en 2026",
+     "url": "https://ici.radio-canada.ca/article/info/2307620/accouchement-rupture-sante-quebec-gaspesie-sadm"
+    }
+   ]
+  },
+  {
    "id": "spipb",
    "name": "Société du parc industriel et portuaire de Bécancour",
    "type": "organization",
@@ -17439,32 +17631,6 @@
      "date": "2026-12-19",
      "headline": "Commission D’Astous : les 12 travaux du ministre ne font que commencer",
      "url": "https://ici.radio-canada.ca/article/info/2308482/commission-dastous-reglementation-absurde-alarmant"
-    }
-   ]
-  },
-  {
-   "id": "barreau-quebec",
-   "name": "Barreau du Québec",
-   "type": "organization",
-   "aliases": [
-    "Barreau"
-   ],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-11-27",
-     "headline": "Recomptage dans Vachon : une plainte au Barreau contre le conseiller spécial du PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2303355/recomptage-vachon-plainte-barreau-conseiller-special-pq"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
-     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Ex-Quebec prosecutor pleads guilty after relationship with defence lawyer tanks case",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-prosecutor-pleads-guilty-to-violating-code-of-conduct-9.7458086"
     }
    ]
   },
@@ -18094,6 +18260,33 @@
    ]
   },
   {
+   "id": "mjq",
+   "name": "Ministère de la Justice du Québec",
+   "type": "organization",
+   "aliases": [
+    "ministère de la Justice",
+    "Justice Department"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-12-09",
+     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
+     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Candidats à la fonction de juge de la Cour du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/candidats-a-la-fonction-de-juge-de-la-cour-du-quebec"
+    }
+   ]
+  },
+  {
    "id": "ministere-finances-quebec",
    "name": "Ministère des Finances du Québec",
    "type": "organization",
@@ -18376,28 +18569,26 @@
    ]
   },
   {
-   "id": "sante-quebec-gaspesie",
-   "name": "Santé Québec Gaspésie",
+   "id": "sante-quebec-bsl",
+   "name": "Santé Québec Bas-Saint-Laurent",
    "type": "organization",
-   "aliases": [
-    "CISSS de la Gaspésie"
-   ],
+   "aliases": [],
    "mentions": 3,
    "stories": [
     {
-     "date": "2026-11-18",
-     "headline": "Tout le revêtement de l’hôpital de Chandler sera changé",
-     "url": "https://ici.radio-canada.ca/article/info/2301257/hopital-chandler-sante-quebec-procedures-judiciaires"
+     "date": "2026-11-28",
+     "headline": "La reprise du service d’obstétrique à Notre-Dame-du-Lac encore retardée",
+     "url": "https://ici.radio-canada.ca/article/info/2303565/sante-quebec-service-obstetrique-notre-dame-du-lac"
     },
     {
-     "date": "2026-11-24",
-     "headline": "Une Gaspésienne accusée de fraude à l’endroit de Santé Québec Gaspésie",
-     "url": "https://ici.radio-canada.ca/article/info/2302505/fabrication-document-lutte-corruption-gaspesie"
+     "date": "2026-12-29",
+     "headline": "Des urgences pleines dans la région en cette période des fêtes",
+     "url": "https://ici.radio-canada.ca/article/info/2309834/bas-saint-laurent-urgence-rimouski-occupation"
     },
     {
-     "date": "2026-11-26",
-     "headline": "Octroi de contrats : l’AMP réprimande Santé Québec Gaspésie",
-     "url": "https://ici.radio-canada.ca/article/info/2302959/octroi-contrats-gre-a-gre-appel-offres-lacunes"
+     "date": "2026-12-30",
+     "headline": "Moins, mais toujours des découvertures d’obstétrique en 2026",
+     "url": "https://ici.radio-canada.ca/article/info/2307620/accouchement-rupture-sante-quebec-gaspesie-sadm"
     }
    ]
   },
@@ -18635,6 +18826,32 @@
    ]
   },
   {
+   "id": "ville-trois-rivieres",
+   "name": "Ville de Trois-Rivières",
+   "type": "organization",
+   "aliases": [
+    "Trois-Rivières"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-11-17",
+     "headline": "Le vérificateur général demande 60 000$ à la Ville de Trois-Rivières",
+     "url": "https://ici.radio-canada.ca/article/info/2301137/verificateur-general-60-mille-conseil-trois-rivieres"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "La STTR continue ses travaux d’agrandissement",
+     "url": "https://ici.radio-canada.ca/article/info/2308623/agrandissement-garage-sttr-pause-electrification"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Foyers privés d’électricité | Hydro-Québec espère rétablir le service dans la majorité des secteurs d’ici 17 h",
+     "url": "https://www.lapresse.ca/actualites/2026-12-30/foyers-prives-d-electricite/hydro-quebec-espere-retablir-le-service-dans-la-majorite-des-secteurs-d-ici-17-h.php"
+    }
+   ]
+  },
+  {
    "id": "apq",
    "name": "Administration portuaire de Québec",
    "type": "organization",
@@ -18793,6 +19010,27 @@
      "date": "2026-12-06",
      "headline": "L’interdiction de vendre des boissons énergisantes est appréhendée par les détaillants",
      "url": "https://ici.radio-canada.ca/article/info/2305316/boisson-energisante-quebec-commerces"
+    }
+   ]
+  },
+  {
+   "id": "amuq",
+   "name": "Association des médecins d’urgence du Québec",
+   "type": "organization",
+   "aliases": [
+    "AMUQ"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-17",
+     "headline": "Une dizaine de patients libérés trop vite par l’hôpital sont décédés",
+     "url": "https://www.tvanouvelles.ca/2026/11/17/une-dizaine-de-patients-liberes-trop-vites-par-lhopital-sont-decedes"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Les urgences du Québec devraient connaître leur pic d’achalandage dans les prochains jours",
+     "url": "https://ici.radio-canada.ca/article/info/2310340/urgences-quebec-achalandage-civiere-congestion-hopitaux"
     }
    ]
   },
@@ -20357,28 +20595,6 @@
    ]
   },
   {
-   "id": "mjq",
-   "name": "Ministère de la Justice du Québec",
-   "type": "organization",
-   "aliases": [
-    "ministère de la Justice",
-    "Justice Department"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-12-09",
-     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
-     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Voici les 12 projets informatiques qui préoccupent le plus Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
-    }
-   ]
-  },
-  {
    "id": "ville-montreal-ouest",
    "name": "Montréal-Ouest",
    "type": "organization",
@@ -20602,6 +20818,27 @@
    ]
   },
   {
+   "id": "rem",
+   "name": "Réseau express métropolitain",
+   "type": "organization",
+   "aliases": [
+    "REM"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-11-10",
+     "headline": "After deaths of 2 brothers, Quebec coroner calls for improvements to REM station fence",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-coroner-report-death-brochu-brothers-rem-brossard-9.7415319"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Foyers privés d’électricité | Hydro-Québec espère rétablir le service dans la majorité des secteurs d’ici 17 h",
+     "url": "https://www.lapresse.ca/actualites/2026-12-30/foyers-prives-d-electricite/hydro-quebec-espere-retablir-le-service-dans-la-majorite-des-secteurs-d-ici-17-h.php"
+    }
+   ]
+  },
+  {
    "id": "sap-canada",
    "name": "SAP Canada",
    "type": "organization",
@@ -20641,25 +20878,6 @@
      "date": "2026-12-14",
      "headline": "La SNAP Québec craint les impacts du réaménagement du port de Baie-Comeau",
      "url": "https://ici.radio-canada.ca/article/info/2307169/terminal-port-baie-comeau-bape"
-    }
-   ]
-  },
-  {
-   "id": "sante-quebec-bsl",
-   "name": "Santé Québec Bas-Saint-Laurent",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-11-28",
-     "headline": "La reprise du service d’obstétrique à Notre-Dame-du-Lac encore retardée",
-     "url": "https://ici.radio-canada.ca/article/info/2303565/sante-quebec-service-obstetrique-notre-dame-du-lac"
-    },
-    {
-     "date": "2026-12-29",
-     "headline": "Des urgences pleines dans la région en cette période des fêtes",
-     "url": "https://ici.radio-canada.ca/article/info/2309834/bas-saint-laurent-urgence-rimouski-occupation"
     }
    ]
   },
@@ -20743,6 +20961,27 @@
      "date": "2026-12-12",
      "headline": "Le moratoire sur les « rénovictions » de locataires prolongé de 2 ans au Québec",
      "url": "https://ici.radio-canada.ca/article/info/2306761/moratoire-evictions-prolonge-adoption-projet-loi"
+    }
+   ]
+  },
+  {
+   "id": "societe-transport-outaouais",
+   "name": "Société de transport de l’Outaouais",
+   "type": "organization",
+   "aliases": [
+    "STO"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-29",
+     "headline": "Quand l’avenir de Gatineau dépend de Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2308551/bilan-financement-quebec-ville-gatineau"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Un retour achalandé sur les routes pour les fonctionnaires",
+     "url": "https://ici.radio-canada.ca/article/info/2307597/congestion-retour-bureau-fonctionnaire-transport"
     }
    ]
   },
@@ -21032,27 +21271,6 @@
      "date": "2026-11-23",
      "headline": "La Santé publique s’inquiète de l’augmentation de l’offre de jeu dans les casinos",
      "url": "https://www.journaldemontreal.com/2026/11/21/la-sante-publique-sinquiete-de-laugmentation-de-loffre-de-jeu-dans-les-casinos"
-    }
-   ]
-  },
-  {
-   "id": "ville-trois-rivieres",
-   "name": "Ville de Trois-Rivières",
-   "type": "organization",
-   "aliases": [
-    "Trois-Rivières"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-11-17",
-     "headline": "Le vérificateur général demande 60 000$ à la Ville de Trois-Rivières",
-     "url": "https://ici.radio-canada.ca/article/info/2301137/verificateur-general-60-mille-conseil-trois-rivieres"
-    },
-    {
-     "date": "2026-12-20",
-     "headline": "La STTR continue ses travaux d’agrandissement",
-     "url": "https://ici.radio-canada.ca/article/info/2308623/agrandissement-garage-sttr-pause-electrification"
     }
    ]
   },
@@ -21664,22 +21882,6 @@
      "date": "2026-12-01",
      "headline": "La consultation sur la performance de l’État lance ses travaux sur le thème de l’alcool",
      "url": "https://www.ledevoir.com/politique/quebec/1028795/consultation-performance-etat-lance-travaux-theme-alcool"
-    }
-   ]
-  },
-  {
-   "id": "amuq",
-   "name": "Association des médecins d’urgence du Québec",
-   "type": "organization",
-   "aliases": [
-    "AMUQ"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-17",
-     "headline": "Une dizaine de patients libérés trop vite par l’hôpital sont décédés",
-     "url": "https://www.tvanouvelles.ca/2026/11/17/une-dizaine-de-patients-liberes-trop-vites-par-lhopital-sont-decedes"
     }
    ]
   },
@@ -22467,6 +22669,20 @@
      "date": "2026-12-13",
      "headline": "Fin précipitée du PEQ: « une tempête » pour des immigrants plongés dans l’incertitude",
      "url": "https://ici.radio-canada.ca/article/info/2306941/fin-peq-familles"
+    }
+   ]
+  },
+  {
+   "id": "chambre-notaires-quebec",
+   "name": "Chambre des notaires du Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Candidats à la fonction de juge de la Cour du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/candidats-a-la-fonction-de-juge-de-la-cour-du-quebec"
     }
    ]
   },
@@ -23282,6 +23498,20 @@
    ]
   },
   {
+   "id": "dessercom",
+   "name": "Dessercom",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Bris de service ambulancier : Santé Québec ne dévoile pas les secteurs touchés",
+     "url": "https://ici.radio-canada.ca/article/info/2310411/abitibi-temiscamingue-services-sante-ambulance"
+    }
+   ]
+  },
+  {
    "id": "dieudonne-ella-oyono",
    "name": "Dieudonné Ella Oyono",
    "type": "person",
@@ -23458,6 +23688,22 @@
      "date": "2026-12-10",
      "headline": "Ratés de Consignaction : la PDG de Recyc-Québec limogée",
      "url": "https://ici.radio-canada.ca/article/info/2306213/recyc-quebec-consignaction-martin-letourneau"
+    }
+   ]
+  },
+  {
+   "id": "enviro-connexions",
+   "name": "Enviro Connexions",
+   "type": "organization",
+   "aliases": [
+    "Enviro Connexion"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "La Haute-Gatineau choisit Enviro Connexions pour valoriser les débris de construction",
+     "url": "https://www.chga.fm/la-haute-gatineau-choisit-enviro-connexions-pour-valoriser-les-debris-de-construction/"
     }
    ]
   },
@@ -25100,6 +25346,20 @@
    ]
   },
   {
+   "id": "ksm",
+   "name": "KSM",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "La réhabilitation du chemin de fer Québec Central franchit de nouvelles étapes",
+     "url": "https://www.courrierfrontenac.qc.ca/actualites/la-rehabilitation-du-chemin-de-fer-quebec-central-franchit-de-nouvelles-etapes/"
+    }
+   ]
+  },
+  {
    "id": "karim-al-dahdah",
    "name": "Karim Al-Dahdah",
    "type": "person",
@@ -25733,6 +25993,22 @@
      "date": "2026-11-13",
      "headline": "Sainte-Flavie – Une autorisation qui se fait attendre depuis 447 jours",
      "url": "https://www.lapresse.ca/actualites/politique/2026-11-13/sainte-flavie/une-autorisation-qui-se-fait-attendre-depuis-447-jours.php"
+    }
+   ]
+  },
+  {
+   "id": "mrc-vallee-gatineau",
+   "name": "MRC de La Vallée-de-la-Gatineau",
+   "type": "organization",
+   "aliases": [
+    "MRCVG"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "La Haute-Gatineau choisit Enviro Connexions pour valoriser les débris de construction",
+     "url": "https://www.chga.fm/la-haute-gatineau-choisit-enviro-connexions-pour-valoriser-les-debris-de-construction/"
     }
    ]
   },
@@ -26878,6 +27154,34 @@
    ]
   },
   {
+   "id": "oc-transpo",
+   "name": "OC Transpo",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Un retour achalandé sur les routes pour les fonctionnaires",
+     "url": "https://ici.radio-canada.ca/article/info/2307597/congestion-retour-bureau-fonctionnaire-transport"
+    }
+   ]
+  },
+  {
+   "id": "oasis-lotbiniere",
+   "name": "Oasis de Lotbinière",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "De l’équipement de camping pour faire face à l’itinérance rurale",
+     "url": "https://ici.radio-canada.ca/article/info/2309325/itinerance-lotbiniere-trousses-urgence-secours"
+    }
+   ]
+  },
+  {
    "id": "observatoire-quebecois-inegalites",
    "name": "Observatoire québécois des inégalités",
    "type": "organization",
@@ -27675,22 +27979,6 @@
    ]
   },
   {
-   "id": "rem",
-   "name": "Réseau express métropolitain",
-   "type": "organization",
-   "aliases": [
-    "REM"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-11-10",
-     "headline": "After deaths of 2 brothers, Quebec coroner calls for improvements to REM station fence",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-coroner-report-death-brochu-brothers-rem-brossard-9.7415319"
-    }
-   ]
-  },
-  {
    "id": "rncreq",
    "name": "Réseau national des conseils régionaux en environnement du Québec",
    "type": "organization",
@@ -28115,22 +28403,6 @@
      "date": "2026-12-20",
      "headline": "La STTR continue ses travaux d’agrandissement",
      "url": "https://ici.radio-canada.ca/article/info/2308623/agrandissement-garage-sttr-pause-electrification"
-    }
-   ]
-  },
-  {
-   "id": "societe-transport-outaouais",
-   "name": "Société de transport de l’Outaouais",
-   "type": "organization",
-   "aliases": [
-    "STO"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-29",
-     "headline": "Quand l’avenir de Gatineau dépend de Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2308551/bilan-financement-quebec-ville-gatineau"
     }
    ]
   },
@@ -29063,6 +29335,20 @@
    ]
   },
   {
+   "id": "ville-ottawa",
+   "name": "Ville d’Ottawa",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Un retour achalandé sur les routes pour les fonctionnaires",
+     "url": "https://ici.radio-canada.ca/article/info/2307597/congestion-retour-bureau-fonctionnaire-transport"
+    }
+   ]
+  },
+  {
    "id": "vincent-bourassa",
    "name": "Vincent Bourassa",
    "type": "person",
@@ -29145,6 +29431,20 @@
      "date": "2026-12-21",
      "headline": "Griffintown park project on hold due to Montreal budget cuts",
      "url": "https://www.ctvnews.ca/montreal/article/griffintown-park-project-on-hold-due-to-montreal-budget-cuts/"
+    }
+   ]
+  },
+  {
+   "id": "wrp-canada",
+   "name": "WRP Canada inc.",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "La Haute-Gatineau choisit Enviro Connexions pour valoriser les débris de construction",
+     "url": "https://www.chga.fm/la-haute-gatineau-choisit-enviro-connexions-pour-valoriser-les-debris-de-construction/"
     }
    ]
   },
@@ -42082,6 +42382,23 @@
    ]
   },
   {
+   "source": "barreau-quebec",
+   "target": "mjq",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-09",
+     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
+     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Candidats à la fonction de juge de la Cour du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/candidats-a-la-fonction-de-juge-de-la-cour-du-quebec"
+    }
+   ]
+  },
+  {
    "source": "bei",
    "target": "guy-lapointe-fils",
    "weight": 2,
@@ -44084,6 +44401,23 @@
      "date": "2026-12-14",
      "headline": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
      "url": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
+    }
+   ]
+  },
+  {
+   "source": "csn",
+   "target": "sante-quebec",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-20",
+     "headline": "Des centaines d’employés du siège social de Santé Québec tentent de se syndiquer",
+     "url": "https://ici.radio-canada.ca/article/info/2302026/syndicalisation-siege-social-sante-quebec"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Bris de service ambulancier : Santé Québec ne dévoile pas les secteurs touchés",
+     "url": "https://ici.radio-canada.ca/article/info/2310411/abitibi-temiscamingue-services-sante-ambulance"
     }
    ]
   },
@@ -50908,6 +51242,18 @@
   },
   {
    "source": "amp",
+   "target": "enviro-connexions",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "La Haute-Gatineau choisit Enviro Connexions pour valoriser les débris de construction",
+     "url": "https://www.chga.fm/la-haute-gatineau-choisit-enviro-connexions-pour-valoriser-les-debris-de-construction/"
+    }
+   ]
+  },
+  {
+   "source": "amp",
    "target": "france-elaine-duranceau",
    "weight": 1,
    "stories": [
@@ -50963,6 +51309,18 @@
      "date": "2026-12-09",
      "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
      "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
+    }
+   ]
+  },
+  {
+   "source": "amp",
+   "target": "mrc-vallee-gatineau",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "La Haute-Gatineau choisit Enviro Connexions pour valoriser les débris de construction",
+     "url": "https://www.chga.fm/la-haute-gatineau-choisit-enviro-connexions-pour-valoriser-les-debris-de-construction/"
     }
    ]
   },
@@ -51051,6 +51409,18 @@
    ]
   },
   {
+   "source": "amp",
+   "target": "wrp-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "La Haute-Gatineau choisit Enviro Connexions pour valoriser les débris de construction",
+     "url": "https://www.chga.fm/la-haute-gatineau-choisit-enviro-connexions-pour-valoriser-les-debris-de-construction/"
+    }
+   ]
+  },
+  {
    "source": "amuq",
    "target": "marie-maud-couture",
    "weight": 1,
@@ -51059,6 +51429,18 @@
      "date": "2026-11-17",
      "headline": "Une dizaine de patients libérés trop vite par l’hôpital sont décédés",
      "url": "https://www.tvanouvelles.ca/2026/11/17/une-dizaine-de-patients-liberes-trop-vites-par-lhopital-sont-decedes"
+    }
+   ]
+  },
+  {
+   "source": "amuq",
+   "target": "sante-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Les urgences du Québec devraient connaître leur pic d’achalandage dans les prochains jours",
+     "url": "https://ici.radio-canada.ca/article/info/2310340/urgences-quebec-achalandage-civiere-congestion-hopitaux"
     }
    ]
   },
@@ -54184,6 +54566,30 @@
   },
   {
    "source": "barreau-quebec",
+   "target": "chambre-notaires-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Candidats à la fonction de juge de la Cour du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/candidats-a-la-fonction-de-juge-de-la-cour-du-quebec"
+    }
+   ]
+  },
+  {
+   "source": "barreau-quebec",
+   "target": "cour-du-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Candidats à la fonction de juge de la Cour du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/candidats-a-la-fonction-de-juge-de-la-cour-du-quebec"
+    }
+   ]
+  },
+  {
+   "source": "barreau-quebec",
    "target": "dpcp",
    "weight": 1,
    "stories": [
@@ -54221,18 +54627,6 @@
   {
    "source": "barreau-quebec",
    "target": "mcn",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-09",
-     "headline": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
-     "url": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec"
-    }
-   ]
-  },
-  {
-   "source": "barreau-quebec",
-   "target": "mjq",
    "weight": 1,
    "stories": [
     {
@@ -58611,6 +59005,30 @@
    ]
   },
   {
+   "source": "chambre-notaires-quebec",
+   "target": "cour-du-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Candidats à la fonction de juge de la Cour du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/candidats-a-la-fonction-de-juge-de-la-cour-du-quebec"
+    }
+   ]
+  },
+  {
+   "source": "chambre-notaires-quebec",
+   "target": "mjq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Candidats à la fonction de juge de la Cour du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/candidats-a-la-fonction-de-juge-de-la-cour-du-quebec"
+    }
+   ]
+  },
+  {
    "source": "champion-iron",
    "target": "david-cataford",
    "weight": 1,
@@ -62464,6 +62882,18 @@
   },
   {
    "source": "cour-du-quebec",
+   "target": "mjq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Candidats à la fonction de juge de la Cour du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/candidats-a-la-fonction-de-juge-de-la-cour-du-quebec"
+    }
+   ]
+  },
+  {
+   "source": "cour-du-quebec",
    "target": "pcq",
    "weight": 1,
    "stories": [
@@ -63424,6 +63854,18 @@
   },
   {
    "source": "csn",
+   "target": "dessercom",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Bris de service ambulancier : Santé Québec ne dévoile pas les secteurs touchés",
+     "url": "https://ici.radio-canada.ca/article/info/2310411/abitibi-temiscamingue-services-sante-ambulance"
+    }
+   ]
+  },
+  {
+   "source": "csn",
    "target": "domtar",
    "weight": 1,
    "stories": [
@@ -63527,18 +63969,6 @@
      "date": "2026-11-17",
      "headline": "Droit de grève limité – St-Pierre Plamondon remet en question une loi caquiste",
      "url": "https://www.lapresse.ca/actualites/politique/2026-11-17/droit-de-greve-limite/st-pierre-plamondon-remet-en-question-une-loi-caquiste.php"
-    }
-   ]
-  },
-  {
-   "source": "csn",
-   "target": "sante-quebec",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-20",
-     "headline": "Des centaines d’employés du siège social de Santé Québec tentent de se syndiquer",
-     "url": "https://ici.radio-canada.ca/article/info/2302026/syndicalisation-siege-social-sante-quebec"
     }
    ]
   },
@@ -64979,6 +65409,18 @@
      "date": "2026-11-08",
      "headline": "Des assureurs québécois réintègrent le marché de l’assurance de biens patrimoniaux",
      "url": "https://ici.radio-canada.ca/nouvelle/2298851/assurance-maison-patrimoniale-quebec"
+    }
+   ]
+  },
+  {
+   "source": "dessercom",
+   "target": "sante-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Bris de service ambulancier : Santé Québec ne dévoile pas les secteurs touchés",
+     "url": "https://ici.radio-canada.ca/article/info/2310411/abitibi-temiscamingue-services-sante-ambulance"
     }
    ]
   },
@@ -66731,6 +67173,30 @@
      "date": "2026-12-17",
      "headline": "Le budget de l’administration Martinez Ferrada est adopté",
      "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
+    }
+   ]
+  },
+  {
+   "source": "enviro-connexions",
+   "target": "mrc-vallee-gatineau",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "La Haute-Gatineau choisit Enviro Connexions pour valoriser les débris de construction",
+     "url": "https://www.chga.fm/la-haute-gatineau-choisit-enviro-connexions-pour-valoriser-les-debris-de-construction/"
+    }
+   ]
+  },
+  {
+   "source": "enviro-connexions",
+   "target": "wrp-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "La Haute-Gatineau choisit Enviro Connexions pour valoriser les débris de construction",
+     "url": "https://www.chga.fm/la-haute-gatineau-choisit-enviro-connexions-pour-valoriser-les-debris-de-construction/"
     }
    ]
   },
@@ -71812,6 +72278,18 @@
   },
   {
    "source": "hydro-quebec",
+   "target": "rem",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Foyers privés d’électricité | Hydro-Québec espère rétablir le service dans la majorité des secteurs d’ici 17 h",
+     "url": "https://www.lapresse.ca/actualites/2026-12-30/foyers-prives-d-electricite/hydro-quebec-espere-retablir-le-service-dans-la-majorite-des-secteurs-d-ici-17-h.php"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
    "target": "reseau-allege-quebec",
    "weight": 1,
    "stories": [
@@ -71927,6 +72405,18 @@
      "date": "2026-11-06",
      "headline": "Équiterre exige un moratoire sur les centres de données",
      "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
+   "target": "ville-trois-rivieres",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Foyers privés d’électricité | Hydro-Québec espère rétablir le service dans la majorité des secteurs d’ici 17 h",
+     "url": "https://www.lapresse.ca/actualites/2026-12-30/foyers-prives-d-electricite/hydro-quebec-espere-retablir-le-service-dans-la-majorite-des-secteurs-d-ici-17-h.php"
     }
    ]
   },
@@ -75155,6 +75645,18 @@
      "date": "2026-10-22",
      "headline": "Placements sans prospectus – Le TMF impose des mesures à Kokou Nouwozan Langueh et à Magasin Bryan inc.",
      "url": "https://lautorite.qc.ca/grand-public/salle-de-presse/actualites/fiche-dactualite/placements-sans-prospectus-le-tmf-impose-des-mesures-a-kokou-nouwozan-langueh-et-a-magasin-bryan-inc"
+    }
+   ]
+  },
+  {
+   "source": "ksm",
+   "target": "mtmd",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "La réhabilitation du chemin de fer Québec Central franchit de nouvelles étapes",
+     "url": "https://www.courrierfrontenac.qc.ca/actualites/la-rehabilitation-du-chemin-de-fer-quebec-central-franchit-de-nouvelles-etapes/"
     }
    ]
   },
@@ -79587,6 +80089,18 @@
    ]
   },
   {
+   "source": "mrc-vallee-gatineau",
+   "target": "wrp-canada",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "La Haute-Gatineau choisit Enviro Connexions pour valoriser les débris de construction",
+     "url": "https://www.chga.fm/la-haute-gatineau-choisit-enviro-connexions-pour-valoriser-les-debris-de-construction/"
+    }
+   ]
+  },
+  {
    "source": "mrnf",
    "target": "msi",
    "weight": 1,
@@ -80795,6 +81309,30 @@
      "date": "2026-12-14",
      "headline": "Traversées vers l’île Verte : une saison plus longue réclamée",
      "url": "https://ici.radio-canada.ca/article/info/2306514/traversier-helicoptere-ile-verte-stq"
+    }
+   ]
+  },
+  {
+   "source": "oc-transpo",
+   "target": "societe-transport-outaouais",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Un retour achalandé sur les routes pour les fonctionnaires",
+     "url": "https://ici.radio-canada.ca/article/info/2307597/congestion-retour-bureau-fonctionnaire-transport"
+    }
+   ]
+  },
+  {
+   "source": "oc-transpo",
+   "target": "ville-ottawa",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Un retour achalandé sur les routes pour les fonctionnaires",
+     "url": "https://ici.radio-canada.ca/article/info/2307597/congestion-retour-bureau-fonctionnaire-transport"
     }
    ]
   },
@@ -82815,6 +83353,18 @@
    ]
   },
   {
+   "source": "rem",
+   "target": "ville-trois-rivieres",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Foyers privés d’électricité | Hydro-Québec espère rétablir le service dans la majorité des secteurs d’ici 17 h",
+     "url": "https://www.lapresse.ca/actualites/2026-12-30/foyers-prives-d-electricite/hydro-quebec-espere-retablir-le-service-dans-la-majorite-des-secteurs-d-ici-17-h.php"
+    }
+   ]
+  },
+  {
    "source": "renaud-labrecque",
    "target": "sante-quebec",
    "weight": 1,
@@ -83415,6 +83965,18 @@
    ]
   },
   {
+   "source": "sante-quebec-bsl",
+   "target": "sante-quebec-gaspesie",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Moins, mais toujours des découvertures d’obstétrique en 2026",
+     "url": "https://ici.radio-canada.ca/article/info/2307620/accouchement-rupture-sante-quebec-gaspesie-sadm"
+    }
+   ]
+  },
+  {
    "source": "sante-quebec-gaspesie",
    "target": "upac",
    "weight": 1,
@@ -83855,6 +84417,18 @@
      "date": "2026-12-29",
      "headline": "Quand l’avenir de Gatineau dépend de Québec",
      "url": "https://ici.radio-canada.ca/article/info/2308551/bilan-financement-quebec-ville-gatineau"
+    }
+   ]
+  },
+  {
+   "source": "societe-transport-outaouais",
+   "target": "ville-ottawa",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Un retour achalandé sur les routes pour les fonctionnaires",
+     "url": "https://ici.radio-canada.ca/article/info/2307597/congestion-retour-bureau-fonctionnaire-transport"
     }
    ]
   },

@@ -5459,6 +5459,55 @@
       "aliases": [
         "Devaux-Guizani"
       ]
+    },
+    "mrc-vallee-gatineau": {
+      "name": "MRC de La Vallée-de-la-Gatineau",
+      "type": "organization",
+      "aliases": [
+        "MRCVG"
+      ]
+    },
+    "enviro-connexions": {
+      "name": "Enviro Connexions",
+      "type": "organization",
+      "aliases": [
+        "Enviro Connexion"
+      ]
+    },
+    "wrp-canada": {
+      "name": "WRP Canada inc.",
+      "type": "organization",
+      "aliases": []
+    },
+    "ksm": {
+      "name": "KSM",
+      "type": "organization",
+      "aliases": []
+    },
+    "oasis-lotbiniere": {
+      "name": "Oasis de Lotbinière",
+      "type": "organization",
+      "aliases": []
+    },
+    "dessercom": {
+      "name": "Dessercom",
+      "type": "organization",
+      "aliases": []
+    },
+    "ville-ottawa": {
+      "name": "Ville d’Ottawa",
+      "type": "organization",
+      "aliases": []
+    },
+    "oc-transpo": {
+      "name": "OC Transpo",
+      "type": "organization",
+      "aliases": []
+    },
+    "chambre-notaires-quebec": {
+      "name": "Chambre des notaires du Québec",
+      "type": "organization",
+      "aliases": []
     }
   },
   "stories": [
@@ -13353,6 +13402,105 @@
         "bei",
         "surete-quebec",
         "spvm"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "la-haute-gatineau-choisit-enviro-connexions-pour-valoriser-les-debris-de-construction",
+      "entities": [
+        "mrc-vallee-gatineau",
+        "enviro-connexions",
+        "wrp-canada",
+        "amp"
+      ],
+      "dossiers": [
+        "it-procurement"
+      ]
+    },
+    {
+      "match": "hydro-quebec-espere-retablir-le-service-dans-la-majorite-des-secteurs-d-ici-17-h.php",
+      "entities": [
+        "hydro-quebec",
+        "ville-trois-rivieres",
+        "rem"
+      ],
+      "dossiers": [
+        "hydro-quebec"
+      ]
+    },
+    {
+      "match": "la-rehabilitation-du-chemin-de-fer-quebec-central-franchit-de-nouvelles-etapes",
+      "entities": [
+        "mtmd",
+        "ksm"
+      ],
+      "dossiers": [
+        "mtq-infrastructure"
+      ]
+    },
+    {
+      "match": "2309325/itinerance-lotbiniere-trousses-urgence-secours",
+      "entities": [
+        "oasis-lotbiniere"
+      ],
+      "dossiers": [
+        "homelessness"
+      ]
+    },
+    {
+      "match": "2310411/abitibi-temiscamingue-services-sante-ambulance",
+      "entities": [
+        "sante-quebec",
+        "csn",
+        "dessercom"
+      ],
+      "dossiers": [
+        "sante-quebec"
+      ]
+    },
+    {
+      "match": "2307620/accouchement-rupture-sante-quebec-gaspesie-sadm",
+      "entities": [
+        "sante-quebec-gaspesie",
+        "sante-quebec-bsl"
+      ],
+      "dossiers": [
+        "sante-quebec"
+      ]
+    },
+    {
+      "match": "2310340/urgences-quebec-achalandage-civiere-congestion-hopitaux",
+      "entities": [
+        "sante-quebec",
+        "amuq"
+      ],
+      "dossiers": [
+        "sante-quebec"
+      ]
+    },
+    {
+      "match": "2307597/congestion-retour-bureau-fonctionnaire-transport",
+      "entities": [
+        "societe-transport-outaouais",
+        "ville-ottawa",
+        "oc-transpo"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "prolongation-politique-interet-public-temporaire-programme-selection-travailleurs-qualifies-73654",
+      "entities": [
+        "mii"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "candidats-a-la-fonction-de-juge-de-la-cour-du-quebec",
+      "entities": [
+        "mjq",
+        "cour-du-quebec",
+        "barreau-quebec",
+        "chambre-notaires-quebec"
       ],
       "dossiers": []
     }
