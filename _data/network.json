@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-30T15:34:34Z",
+ "generated": "2026-12-31T15:35:13Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 696,
+ "story_count": 706,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -7238,6 +7238,100 @@
      ]
     }
    ]
+  },
+  "2026-12-31": {
+   "post": "/2026/12/31/digest/",
+   "stories": [
+    {
+     "headline": "Incident de cybersécurité : le site web de la SQDC est en panne depuis 3 jours",
+     "url": "https://ici.radio-canada.ca/article/info/2310510/sqdc-cybersecurite-panne-web",
+     "entities": [
+      "mediagrif",
+      "orckestra",
+      "sqdc"
+     ]
+    },
+    {
+     "headline": "L’électricité de retour en Mauricie et au Centre-du-Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2310566/retour-electricite-mauricie-centre-du-quebec",
+     "entities": [
+      "hydro-quebec",
+      "ville-trois-rivieres"
+     ]
+    },
+    {
+     "headline": "Voici 10 changements au Québec en 2027",
+     "url": "https://www.noovo.info/nouvelles/societe/article/voici-10-changements-au-quebec-en-2027/",
+     "entities": [
+      "mtmd",
+      "pq",
+      "retraite-quebec",
+      "revenu-quebec"
+     ]
+    },
+    {
+     "headline": "La construction d’un nouveau pavillon de 30 M$ à l’UQAT va bon train",
+     "url": "https://ici.radio-canada.ca/article/info/2307873/universite-uqat-construction-pavillon-sante",
+     "entities": [
+      "universite-quebec",
+      "uqat"
+     ]
+    },
+    {
+     "headline": "Des drones marins conçus à Rimouski pour prévenir la détérioration des infrastructures",
+     "url": "https://ici.radio-canada.ca/article/info/2299917/maritime-uqar-drone-marin-rimouski",
+     "entities": [
+      "cidco",
+      "uqar"
+     ]
+    },
+    {
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/",
+     "entities": [
+      "cour-superieure",
+      "gaspe-energies",
+      "meie",
+      "procureur-general-quebec",
+      "questerre",
+      "ressources-utica"
+     ]
+    },
+    {
+     "headline": "Cinq choses à surveiller en environnement en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2307606/environnement-protection-saumon-caribou-gaspesie-murdochville-2027",
+     "entities": [
+      "creg",
+      "metaux-osisko"
+     ]
+    },
+    {
+     "headline": "Fermeture temporaire du bloc opératoire à Sainte-Anne-des-Monts",
+     "url": "https://ici.radio-canada.ca/article/info/2310503/bloc-operatoire-hopital-sainteannedesmonts-fermeture",
+     "entities": [
+      "sante-quebec-gaspesie"
+     ]
+    },
+    {
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php",
+     "entities": [
+      "assemblee-nationale",
+      "association-etudes-canadiennes",
+      "cour-appel-quebec",
+      "ekos-research",
+      "pq"
+     ]
+    },
+    {
+     "headline": "Féminicide présumé en Estrie | « On ne peut pas utiliser le bracelet antirapprochement pour remettre n’importe qui en liberté »",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-30/feminicide-presume-en-estrie/on-ne-peut-pas-utiliser-le-bracelet-antirapprochement-pour-remettre-n-importe-qui-en-liberte.php",
+     "entities": [
+      "cavac",
+      "ivac"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -7952,7 +8046,7 @@
     "Parti québécois",
     "péquiste"
    ],
-   "mentions": 92,
+   "mentions": 94,
    "stories": [
     {
      "date": "2026-10-21",
@@ -8413,6 +8507,16 @@
      "date": "2026-12-29",
      "headline": "Quebec's minority government faces a delicate balancing act in 2027",
      "url": "https://www.cbc.ca/news/canada/montreal/quebec-minority-government-delicate-balancing-act-2027-9.7475811"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Voici 10 changements au Québec en 2027",
+     "url": "https://www.noovo.info/nouvelles/societe/article/voici-10-changements-au-quebec-en-2027/"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
     }
    ]
   },
@@ -8423,7 +8527,7 @@
    "aliases": [
     "HQ"
    ],
-   "mentions": 71,
+   "mentions": 72,
    "stories": [
     {
      "date": "2026-10-21",
@@ -8779,6 +8883,11 @@
      "date": "2026-12-30",
      "headline": "Foyers privés d’électricité | Hydro-Québec espère rétablir le service dans la majorité des secteurs d’ici 17 h",
      "url": "https://www.lapresse.ca/actualites/2026-12-30/foyers-prives-d-electricite/hydro-quebec-espere-retablir-le-service-dans-la-majorite-des-secteurs-d-ici-17-h.php"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "L’électricité de retour en Mauricie et au Centre-du-Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2310566/retour-electricite-mauricie-centre-du-quebec"
     }
    ]
   },
@@ -9452,7 +9561,7 @@
     "Assemblée nationale",
     "National Assembly"
    ],
-   "mentions": 34,
+   "mentions": 35,
    "stories": [
     {
      "date": "2026-10-27",
@@ -9623,6 +9732,11 @@
      "date": "2026-12-26",
      "headline": "Travail, famille et Assemblée nationale : le casse-tête des nouveaux élus",
      "url": "https://ici.radio-canada.ca/article/info/2308361/conciliation-travail-famille-politique-deputes"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
     }
    ]
   },
@@ -10574,6 +10688,292 @@
    ]
   },
   {
+   "id": "cour-superieure",
+   "name": "Cour supérieure du Québec",
+   "type": "organization",
+   "aliases": [
+    "Cour supérieure",
+    "Superior Court"
+   ],
+   "mentions": 26,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
+     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
+     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
+     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
+    },
+    {
+     "date": "2026-11-04",
+     "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
+     "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    },
+    {
+     "date": "2026-11-11",
+     "headline": "Un juge de la Cour supérieure demande sa réintégration",
+     "url": "https://ici.radio-canada.ca/article/info/2299668/juge-claude-villeneuve-fonctions-reintegration"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
+     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
+     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Montreal landlord sues Airbnb for $22M over fire that killed seven",
+     "url": "https://globalnews.ca/news/12206423/montreal-landlord-sues-airbnb-over-fatal-fire/"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
+   "id": "mtmd",
+   "name": "Ministère des Transports et de la Mobilité durable",
+   "type": "organization",
+   "aliases": [
+    "MTMD",
+    "MTQ",
+    "ministère des Transports",
+    "ministre des Transports et de la Mobilité durable"
+   ],
+   "mentions": 26,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Rapport accablant: PSPP devrait abandonner deux promesses de grands projets routiers pour financer le réseau qui se dégrade",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/rapport-accablant-pspp-devrait-abandonner-deux-promesses-de-grands-projets-routiers-pour-financer-le-reseau-qui-se-degrade"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Pont Mercier et pont de l’Île-d’Orléans : ce que « fin de vie utile » veut dire",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294443/duree-vie-infrastructure-pont-genie"
+    },
+    {
+     "date": "2026-10-24",
+     "headline": "Des projets d’infrastructures attendront s’ils ne sont pas essentiels, prévient le premier ministre St-Pierre Plamondon",
+     "url": "https://www.journaldemontreal.com/2026/10/23/des-projets-dinfrastructures-attendront-sils-ne-sont-pas-essentiels-previent-le-premier-ministre-st-pierre-plamondon"
+    },
+    {
+     "date": "2026-10-29",
+     "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
+     "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
+    },
+    {
+     "date": "2026-11-09",
+     "headline": "De la lumière au bout du tunnel Louis-H.-La Fontaine? Quatre voies bientôt ouvertes à la circulation",
+     "url": "https://www.tvanouvelles.ca/2026/11/08/de-la-lumiere-au-bout-du-tunnel-louis-h-la-fontaine-quatre-voies-bientot-ouvertes-a-la-circulation"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Exaspérée d’attendre l’A-20, Saint-Simon réclame une voie de contournement",
+     "url": "https://ici.radio-canada.ca/article/info/2300181/route-132-st-simon-autoroute-20-voie-contournement"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
+     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "[CARTE INTERACTIVE] Voici 63 chantiers routiers partout au Québec reportés d'un an en raison de la grève des ingénieurs de l'été dernier",
+     "url": "https://www.tvanouvelles.ca/2026/11/23/report-a-lan-prochain-de-63-chantiers-routiers-en-raison-de-la-greve-des-ingenieurs"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Tunnel Louis-Hippolyte-La Fontaine – Deux voies par direction seront ouvertes à partir du 14 décembre",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-23/tunnel-louis-hippolyte-la-fontaine/deux-voies-par-direction-seront-ouvertes-a-partir-du-14-decembre.php"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Un nouvel appel d’offres lancé pour le prolongement de l’autoroute 70 vers La Baie",
+     "url": "https://ici.radio-canada.ca/article/info/2302232/lien-routier-chemin-saguenay"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "Tunnel L.-H.-La Fontaine : après 18 mois, le tube vers Montréal rouvre lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303836/tunnel-fontaine-tube-direction-montreal-rouvert-lundi"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "«On pousse fort un peu»: le coût d’un passage piéton fait réagir à Stoneham",
+     "url": "https://www.noovo.info/regions/region-de-quebec/article/on-pousse-fort-un-peu-le-cout-dun-passage-pieton-fait-reagir-a-stoneham/"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Le Fonds vert a versé 10 millions $ à des coquilles vides pour des camions électriques... qui ne roulent pas",
+     "url": "https://www.journaldequebec.com/2026/12/09/le-fonds-vert-a-verse-10-millions--a-des-coquilles-vides-pour-des-camions-electriques-immobilises"
+    },
+    {
+     "date": "2026-12-09",
+     "headline": "Travaux de la côte du Cran : les élus exigent un échéancier clair du gouvernement",
+     "url": "https://ici.radio-canada.ca/article/info/2306071/route-accident-mortel-ministere-transports-saint-prime-roberval"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Une déformation sur la chaussée force l’interdiction des autobus sur le pont de Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306242/pont-quebec-chaussee-autobus"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
+     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Un avion-hôpital cloué au sol depuis le 12 décembre",
+     "url": "https://ici.radio-canada.ca/article/info/2309173/avion-hopital-sante-abitibi-rouyn"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Élargissement de la 55: l’appel d’offres enfin lancé",
+     "url": "https://www.lenouvelliste.ca/actualites/actualites-locales/2026/12/23/elargissement-de-la-55-lappel-doffres-enfin-lance-AQTAB4F3C5AALAWHP2L266DVX4/"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "7 M$ de plus pour le maintien du rail gaspésien",
+     "url": "https://ici.radio-canada.ca/article/info/2309332/rail-gaspesie-gaspe-new-carlisle-eric-dube"
+    },
+    {
+     "date": "2026-12-27",
+     "headline": "Nouvelle phase du doublement de l’autoroute 55 en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309440/autoroute-55-doublement-travaux-becancour"
+    },
+    {
+     "date": "2026-12-28",
+     "headline": "Programme de promotion des déplacements actifs, sains et sécuritaires (ProActifs) - Lancement d'un nouveau programme d'aide et d'un appel de projets afin de promouvoir la mobilité durable",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/programme-de-promotion-des-deplacements-actifs-sains-et-securitaires-proactifs-lancement-dun-nouveau-programme-daide-et-dun-appel-de-projets-afin-de-promouvoir-la-mobilite-durable-73646"
+    },
+    {
+     "date": "2026-12-29",
+     "headline": "Quand l’avenir de Gatineau dépend de Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2308551/bilan-financement-quebec-ville-gatineau"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "La réhabilitation du chemin de fer Québec Central franchit de nouvelles étapes",
+     "url": "https://www.courrierfrontenac.qc.ca/actualites/la-rehabilitation-du-chemin-de-fer-quebec-central-franchit-de-nouvelles-etapes/"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Voici 10 changements au Québec en 2027",
+     "url": "https://www.noovo.info/nouvelles/societe/article/voici-10-changements-au-quebec-en-2027/"
+    }
+   ]
+  },
+  {
    "id": "eric-duhaime",
    "name": "Éric Duhaime",
    "type": "person",
@@ -10845,282 +11245,6 @@
      "date": "2026-12-24",
      "headline": "Négociations pour le renouvellement des ententes collectives des ressources intermédiaires et de type familial - Québec annonce une entente de principe avec l'ARIHQ qui vise les ressources intermédiaires d'hébergement",
      "url": "https://www.quebec.ca/nouvelles/actualites/details/negociations-pour-le-renouvellement-des-ententes-collectives-des-ressources-intermediaires-et-de-type-familial-quebec-annonce-une-entente-de-principe-avec-larihq-qui-vise-les-ressources-intermediaires-dhebergement-73647"
-    }
-   ]
-  },
-  {
-   "id": "cour-superieure",
-   "name": "Cour supérieure du Québec",
-   "type": "organization",
-   "aliases": [
-    "Cour supérieure",
-    "Superior Court"
-   ],
-   "mentions": 25,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Rétablissement du serment au roi | La cause d’un avocat entendue à la Cour supérieure du Québec",
-     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-10-20/retablissement-du-serment-du-roi/la-cause-d-un-avocat-entendue-a-la-cour-superieure-du-quebec.php"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Serment au roi: un avocat veut bloquer le début des travaux parlementaires",
-     "url": "https://www.noovo.info/nouvelles/justice/article/serment-au-roi-un-avocat-veut-bloquer-le-debut-des-travaux-parlementaires/"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
-     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "Québec demande à la cour d’annuler la vente au privé de 94 logements sociaux",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295280/vente-repentigny-logements-osbl-justice"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Judge denies request to suspend Montreal bylaw banning insults to police",
-     "url": "https://www.cbc.ca/news/canada/montreal/judge-denies-request-to-suspend-montreal-bylaw-banning-insults-9.7405942"
-    },
-    {
-     "date": "2026-11-04",
-     "headline": "Sols contaminés: Investissement Québec incapable de se faire rembourser 5 M$ à Contrecoeur",
-     "url": "https://www.journaldemontreal.com/2026/11/03/sols-contamines-investissement-quebec-incapable-de-se-faire-rembourser-5-m-a-contrecoeur"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
-     "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
-    },
-    {
-     "date": "2026-11-11",
-     "headline": "Un juge de la Cour supérieure demande sa réintégration",
-     "url": "https://ici.radio-canada.ca/article/info/2299668/juge-claude-villeneuve-fonctions-reintegration"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Ancien terrain de Northvolt – Un plan de compensation différent pour Hydro",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-13/ancien-terrain-de-northvolt/un-plan-de-compensation-different-pour-hydro.php"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Québec et Ottawa ne veulent pas devoir traduire la Constitution",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-14/quebec-et-ottawa-ne-veulent-pas-devoir-traduire-la-constitution.php"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Des citoyens contestent le recul de la cible climatique de Québec devant les tribunaux",
-     "url": "https://ici.radio-canada.ca/article/info/2301481/poursuite-quebec-cqde-droit-environnement"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Le serment au roi est obligatoire, statue la Cour supérieure du Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302476/jugement-serment-roi-lawrence-david"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
-     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
-     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
-    },
-    {
-     "date": "2026-12-19",
-     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
-     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
-    },
-    {
-     "date": "2026-12-26",
-     "headline": "Montreal landlord sues Airbnb for $22M over fire that killed seven",
-     "url": "https://globalnews.ca/news/12206423/montreal-landlord-sues-airbnb-over-fatal-fire/"
-    }
-   ]
-  },
-  {
-   "id": "mtmd",
-   "name": "Ministère des Transports et de la Mobilité durable",
-   "type": "organization",
-   "aliases": [
-    "MTMD",
-    "MTQ",
-    "ministère des Transports",
-    "ministre des Transports et de la Mobilité durable"
-   ],
-   "mentions": 25,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Rapport accablant: PSPP devrait abandonner deux promesses de grands projets routiers pour financer le réseau qui se dégrade",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/rapport-accablant-pspp-devrait-abandonner-deux-promesses-de-grands-projets-routiers-pour-financer-le-reseau-qui-se-degrade"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Pont Mercier et pont de l’Île-d’Orléans : ce que « fin de vie utile » veut dire",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294443/duree-vie-infrastructure-pont-genie"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Des projets d’infrastructures attendront s’ils ne sont pas essentiels, prévient le premier ministre St-Pierre Plamondon",
-     "url": "https://www.journaldemontreal.com/2026/10/23/des-projets-dinfrastructures-attendront-sils-ne-sont-pas-essentiels-previent-le-premier-ministre-st-pierre-plamondon"
-    },
-    {
-     "date": "2026-10-29",
-     "headline": "L’Ascension peut finalement commencer les travaux pour remplir le trou",
-     "url": "https://ici.radio-canada.ca/nouvelle/2296505/lascension-autorisation-gouffre-trou-glissement"
-    },
-    {
-     "date": "2026-11-09",
-     "headline": "De la lumière au bout du tunnel Louis-H.-La Fontaine? Quatre voies bientôt ouvertes à la circulation",
-     "url": "https://www.tvanouvelles.ca/2026/11/08/de-la-lumiere-au-bout-du-tunnel-louis-h-la-fontaine-quatre-voies-bientot-ouvertes-a-la-circulation"
-    },
-    {
-     "date": "2026-11-16",
-     "headline": "Exaspérée d’attendre l’A-20, Saint-Simon réclame une voie de contournement",
-     "url": "https://ici.radio-canada.ca/article/info/2300181/route-132-st-simon-autoroute-20-voie-contournement"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Réfection d’un pont de l’autoroute 520 – Québec réclame sept millions à Dorval",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-19/refection-d-un-pont-de-l-autoroute-520/quebec-reclame-sept-millions-a-dorval.php"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Le PQ priorisera-t-il la réfection du rail gaspésien?",
-     "url": "https://ici.radio-canada.ca/article/info/2301881/pqi-refection-chemin-fer-rail-gaspesie-priorite-pq"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "[CARTE INTERACTIVE] Voici 63 chantiers routiers partout au Québec reportés d'un an en raison de la grève des ingénieurs de l'été dernier",
-     "url": "https://www.tvanouvelles.ca/2026/11/23/report-a-lan-prochain-de-63-chantiers-routiers-en-raison-de-la-greve-des-ingenieurs"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Tunnel Louis-Hippolyte-La Fontaine – Deux voies par direction seront ouvertes à partir du 14 décembre",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-23/tunnel-louis-hippolyte-la-fontaine/deux-voies-par-direction-seront-ouvertes-a-partir-du-14-decembre.php"
-    },
-    {
-     "date": "2026-11-23",
-     "headline": "Un nouvel appel d’offres lancé pour le prolongement de l’autoroute 70 vers La Baie",
-     "url": "https://ici.radio-canada.ca/article/info/2302232/lien-routier-chemin-saguenay"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "Tunnel L.-H.-La Fontaine : après 18 mois, le tube vers Montréal rouvre lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303836/tunnel-fontaine-tube-direction-montreal-rouvert-lundi"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "«On pousse fort un peu»: le coût d’un passage piéton fait réagir à Stoneham",
-     "url": "https://www.noovo.info/regions/region-de-quebec/article/on-pousse-fort-un-peu-le-cout-dun-passage-pieton-fait-reagir-a-stoneham/"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Le Fonds vert a versé 10 millions $ à des coquilles vides pour des camions électriques... qui ne roulent pas",
-     "url": "https://www.journaldequebec.com/2026/12/09/le-fonds-vert-a-verse-10-millions--a-des-coquilles-vides-pour-des-camions-electriques-immobilises"
-    },
-    {
-     "date": "2026-12-09",
-     "headline": "Travaux de la côte du Cran : les élus exigent un échéancier clair du gouvernement",
-     "url": "https://ici.radio-canada.ca/article/info/2306071/route-accident-mortel-ministere-transports-saint-prime-roberval"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "Une déformation sur la chaussée force l’interdiction des autobus sur le pont de Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306242/pont-quebec-chaussee-autobus"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
-     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
-    },
-    {
-     "date": "2026-12-23",
-     "headline": "Le député fédéral demande au MTQ de repousser son appel d’offre",
-     "url": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis"
-    },
-    {
-     "date": "2026-12-23",
-     "headline": "Un avion-hôpital cloué au sol depuis le 12 décembre",
-     "url": "https://ici.radio-canada.ca/article/info/2309173/avion-hopital-sante-abitibi-rouyn"
-    },
-    {
-     "date": "2026-12-24",
-     "headline": "Élargissement de la 55: l’appel d’offres enfin lancé",
-     "url": "https://www.lenouvelliste.ca/actualites/actualites-locales/2026/12/23/elargissement-de-la-55-lappel-doffres-enfin-lance-AQTAB4F3C5AALAWHP2L266DVX4/"
-    },
-    {
-     "date": "2026-12-24",
-     "headline": "7 M$ de plus pour le maintien du rail gaspésien",
-     "url": "https://ici.radio-canada.ca/article/info/2309332/rail-gaspesie-gaspe-new-carlisle-eric-dube"
-    },
-    {
-     "date": "2026-12-27",
-     "headline": "Nouvelle phase du doublement de l’autoroute 55 en 2027",
-     "url": "https://ici.radio-canada.ca/article/info/2309440/autoroute-55-doublement-travaux-becancour"
-    },
-    {
-     "date": "2026-12-28",
-     "headline": "Programme de promotion des déplacements actifs, sains et sécuritaires (ProActifs) - Lancement d'un nouveau programme d'aide et d'un appel de projets afin de promouvoir la mobilité durable",
-     "url": "https://www.quebec.ca/nouvelles/actualites/details/programme-de-promotion-des-deplacements-actifs-sains-et-securitaires-proactifs-lancement-dun-nouveau-programme-daide-et-dun-appel-de-projets-afin-de-promouvoir-la-mobilite-durable-73646"
-    },
-    {
-     "date": "2026-12-29",
-     "headline": "Quand l’avenir de Gatineau dépend de Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2308551/bilan-financement-quebec-ville-gatineau"
-    },
-    {
-     "date": "2026-12-30",
-     "headline": "La réhabilitation du chemin de fer Québec Central franchit de nouvelles étapes",
-     "url": "https://www.courrierfrontenac.qc.ca/actualites/la-rehabilitation-du-chemin-de-fer-quebec-central-franchit-de-nouvelles-etapes/"
     }
    ]
   },
@@ -12219,6 +12343,93 @@
    ]
   },
   {
+   "id": "cour-appel-quebec",
+   "name": "Cour d’appel du Québec",
+   "type": "organization",
+   "aliases": [
+    "Cour d’appel",
+    "Court of Appeal"
+   ],
+   "mentions": 15,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
+     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
+     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
+     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
+    },
+    {
+     "date": "2026-12-19",
+     "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
+     "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec"
+    },
+    {
+     "date": "2026-12-22",
+     "headline": "Infrastructures municipales: qui paie après un bris d’aqueduc?",
+     "url": "https://www.ledroit.com/actualites/le-fil-des-coops/2026/12/22/qui-paie-apres-un-bris-daqueduc-la-cour-supreme-pourrait-trancher-JMWB5CAYK5AA5DPY5F6EED6MI4/"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
+    }
+   ]
+  },
+  {
    "id": "regie-energie",
    "name": "Régie de l’énergie",
    "type": "organization",
@@ -12388,88 +12599,6 @@
      "date": "2026-12-21",
      "headline": "Pierre Deshaies élu avec une forte majorité à la mairie d’Amos",
      "url": "https://ici.radio-canada.ca/article/info/2308742/election-partielle-mairie-deshaies-amos"
-    }
-   ]
-  },
-  {
-   "id": "cour-appel-quebec",
-   "name": "Cour d’appel du Québec",
-   "type": "organization",
-   "aliases": [
-    "Cour d’appel",
-    "Court of Appeal"
-   ],
-   "mentions": 14,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-     "url": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
-     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
-     "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Rosemont–La Petite-Patrie – Le retrait complet des panneaux publicitaires viole la liberté d’expression",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/rosemont-la-petite-patrie/le-retrait-complet-des-panneaux-publicitaires-viole-la-liberte-d-expression.php"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
-    },
-    {
-     "date": "2026-12-18",
-     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
-     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
-    },
-    {
-     "date": "2026-12-19",
-     "headline": "Négociations en santé – Entrave de Québec : le Tribunal administratif du travail n’a pas erré, juge la Cour d’appel",
-     "url": "https://www.lapresse.ca/affaires/2026-12-18/negociations-en-sante/entrave-de-quebec-le-tribunal-administratif-du-travail-n-a-pas-erre-juge-la-cour-d-appel.php"
-    },
-    {
-     "date": "2026-12-19",
-     "headline": "Serment au roi : la Cour d’appel ferme la porte à Droits collectifs Québec",
-     "url": "https://droit-inc.com/conseils-carriere/nouvelles/serment-au-roi-la-cour-dappel-ferme-la-porte-a-droits-collectifs-quebec"
-    },
-    {
-     "date": "2026-12-22",
-     "headline": "Infrastructures municipales: qui paie après un bris d’aqueduc?",
-     "url": "https://www.ledroit.com/actualites/le-fil-des-coops/2026/12/22/qui-paie-apres-un-bris-daqueduc-la-cour-supreme-pourrait-trancher-JMWB5CAYK5AA5DPY5F6EED6MI4/"
     }
    ]
   },
@@ -14509,6 +14638,55 @@
    ]
   },
   {
+   "id": "revenu-quebec",
+   "name": "Revenu Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 8,
+   "stories": [
+    {
+     "date": "2026-11-13",
+     "headline": "Près de 800 000$ en remboursements de taxes frauduleux: quatre ans de prison pour un résident de Saint-Hyacinthe",
+     "url": "https://www.tvanouvelles.ca/2026/11/13/pres-de-800-000-en-remboursements-de-taxes-frauduleux-quatre-ans-de-prison-pour-un-resident-de-saint-hyacinthe"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La gestion de la TPS retirée au Québec? Le Canada impose une enquête de crédit aux fonctionnaires québécois",
+     "url": "https://www.tvanouvelles.ca/2026/12/01/la-gestion-de-la-tps-retiree-au-quebec-le-canada-impose-une-enquete-de-credit-aux-fonctionnaires-quebecois"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Un dépanneur de Saint-Félix-de-Valois condamné pour fraude fiscale",
+     "url": "https://www.journaldemontreal.com/2026/12/01/un-depanneur-de-saint-felix-condamne-pour-fraude-fiscale"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Risque de fraude – Québec envisage d’interdire les guichets de cryptomonnaie",
+     "url": "https://www.lapresse.ca/actualites/2026-12-04/risque-de-fraude/quebec-envisage-d-interdire-les-guichets-de-cryptomonnaie.php"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Soupçonnée de fraude envers le gouvernement et engagée par Revenu Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306547/accusation-fraude-fonctionnaire-revenu-quebec"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "FRAUDE FISCALE - Des amendes de plus de 144 000 $ pour une restauratrice de Laval et son entreprise",
+     "url": "https://www.newswire.ca/news-releases/fraude-fiscale-des-amendes-de-plus-de-144-000-pour-une-restauratrice-de-laval-et-son-entreprise-890690078.html"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Voici 10 changements au Québec en 2027",
+     "url": "https://www.noovo.info/nouvelles/societe/article/voici-10-changements-au-quebec-en-2027/"
+    }
+   ]
+  },
+  {
    "id": "stm",
    "name": "Société de transport de Montréal",
    "type": "organization",
@@ -14843,50 +15021,6 @@
      "date": "2026-11-08",
      "headline": "Monarchie : plutôt que l’abolition, la « démonarchisation » progressive?",
      "url": "https://ici.radio-canada.ca/nouvelle/2299108/demonarchisation-quebec-monarchie-canada"
-    }
-   ]
-  },
-  {
-   "id": "revenu-quebec",
-   "name": "Revenu Québec",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 7,
-   "stories": [
-    {
-     "date": "2026-11-13",
-     "headline": "Près de 800 000$ en remboursements de taxes frauduleux: quatre ans de prison pour un résident de Saint-Hyacinthe",
-     "url": "https://www.tvanouvelles.ca/2026/11/13/pres-de-800-000-en-remboursements-de-taxes-frauduleux-quatre-ans-de-prison-pour-un-resident-de-saint-hyacinthe"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La gestion de la TPS retirée au Québec? Le Canada impose une enquête de crédit aux fonctionnaires québécois",
-     "url": "https://www.tvanouvelles.ca/2026/12/01/la-gestion-de-la-tps-retiree-au-quebec-le-canada-impose-une-enquete-de-credit-aux-fonctionnaires-quebecois"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Un dépanneur de Saint-Félix-de-Valois condamné pour fraude fiscale",
-     "url": "https://www.journaldemontreal.com/2026/12/01/un-depanneur-de-saint-felix-condamne-pour-fraude-fiscale"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Risque de fraude – Québec envisage d’interdire les guichets de cryptomonnaie",
-     "url": "https://www.lapresse.ca/actualites/2026-12-04/risque-de-fraude/quebec-envisage-d-interdire-les-guichets-de-cryptomonnaie.php"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Soupçonnée de fraude envers le gouvernement et engagée par Revenu Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306547/accusation-fraude-fonctionnaire-revenu-quebec"
-    },
-    {
-     "date": "2026-12-23",
-     "headline": "FRAUDE FISCALE - Des amendes de plus de 144 000 $ pour une restauratrice de Laval et son entreprise",
-     "url": "https://www.newswire.ca/news-releases/fraude-fiscale-des-amendes-de-plus-de-144-000-pour-une-restauratrice-de-laval-et-son-entreprise-890690078.html"
     }
    ]
   },
@@ -16326,6 +16460,43 @@
    ]
   },
   {
+   "id": "meie",
+   "name": "Ministère de l’Économie, de l’Innovation et de l’Énergie",
+   "type": "organization",
+   "aliases": [
+    "MEIE",
+    "ministère du Développement économique"
+   ],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-11-23",
+     "headline": "Un autre projet de la filière batterie en difficulté au Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2302413/filiere-batterie-reseau-allege-quebec"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Québec pourrait perdre 13 M$ à cause des difficultés d’un recycleur de plastique",
+     "url": "https://www.tvanouvelles.ca/2026/11/27/quebec-pourrait-perdre-13-m-a-cause-des-difficultes-dun-recycleur-de-plastique"
+    },
+    {
+     "date": "2026-11-27",
+     "headline": "Une autre usine stagne au parc industriel de Bécancour",
+     "url": "https://ici.radio-canada.ca/article/info/2303357/filiere-batterie-mirae-production-becancour"
+    },
+    {
+     "date": "2026-12-02",
+     "headline": "Documents obtenus par La Presse – Northvolt a failli aboutir au Saguenay",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-01/documents-obtenus-par-la-presse/northvolt-a-failli-aboutir-au-saguenay.php"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
    "id": "meganne-perry-melancon",
    "name": "Méganne Perry Mélançon",
    "type": "person",
@@ -16394,6 +16565,42 @@
      "date": "2026-12-23",
      "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
      "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    }
+   ]
+  },
+  {
+   "id": "sante-quebec-gaspesie",
+   "name": "Santé Québec Gaspésie",
+   "type": "organization",
+   "aliases": [
+    "CISSS de la Gaspésie"
+   ],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-11-18",
+     "headline": "Tout le revêtement de l’hôpital de Chandler sera changé",
+     "url": "https://ici.radio-canada.ca/article/info/2301257/hopital-chandler-sante-quebec-procedures-judiciaires"
+    },
+    {
+     "date": "2026-11-24",
+     "headline": "Une Gaspésienne accusée de fraude à l’endroit de Santé Québec Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2302505/fabrication-document-lutte-corruption-gaspesie"
+    },
+    {
+     "date": "2026-11-26",
+     "headline": "Octroi de contrats : l’AMP réprimande Santé Québec Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2302959/octroi-contrats-gre-a-gre-appel-offres-lacunes"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Moins, mais toujours des découvertures d’obstétrique en 2026",
+     "url": "https://ici.radio-canada.ca/article/info/2307620/accouchement-rupture-sante-quebec-gaspesie-sadm"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Fermeture temporaire du bloc opératoire à Sainte-Anne-des-Monts",
+     "url": "https://ici.radio-canada.ca/article/info/2310503/bloc-operatoire-hopital-sainteannedesmonts-fermeture"
     }
    ]
   },
@@ -17058,38 +17265,6 @@
    ]
   },
   {
-   "id": "meie",
-   "name": "Ministère de l’Économie, de l’Innovation et de l’Énergie",
-   "type": "organization",
-   "aliases": [
-    "MEIE",
-    "ministère du Développement économique"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-11-23",
-     "headline": "Un autre projet de la filière batterie en difficulté au Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2302413/filiere-batterie-reseau-allege-quebec"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Québec pourrait perdre 13 M$ à cause des difficultés d’un recycleur de plastique",
-     "url": "https://www.tvanouvelles.ca/2026/11/27/quebec-pourrait-perdre-13-m-a-cause-des-difficultes-dun-recycleur-de-plastique"
-    },
-    {
-     "date": "2026-11-27",
-     "headline": "Une autre usine stagne au parc industriel de Bécancour",
-     "url": "https://ici.radio-canada.ca/article/info/2303357/filiere-batterie-mirae-production-becancour"
-    },
-    {
-     "date": "2026-12-02",
-     "headline": "Documents obtenus par La Presse – Northvolt a failli aboutir au Saguenay",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-01/documents-obtenus-par-la-presse/northvolt-a-failli-aboutir-au-saguenay.php"
-    }
-   ]
-  },
-  {
    "id": "nathalie-roy",
    "name": "Nathalie Roy",
    "type": "person",
@@ -17209,37 +17384,6 @@
      "date": "2026-12-06",
      "headline": "Un manque à gagner de 8,1 M$ dans le budget du RTC",
      "url": "https://ici.radio-canada.ca/article/info/2305015/rtc-budget-financement"
-    }
-   ]
-  },
-  {
-   "id": "sante-quebec-gaspesie",
-   "name": "Santé Québec Gaspésie",
-   "type": "organization",
-   "aliases": [
-    "CISSS de la Gaspésie"
-   ],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-11-18",
-     "headline": "Tout le revêtement de l’hôpital de Chandler sera changé",
-     "url": "https://ici.radio-canada.ca/article/info/2301257/hopital-chandler-sante-quebec-procedures-judiciaires"
-    },
-    {
-     "date": "2026-11-24",
-     "headline": "Une Gaspésienne accusée de fraude à l’endroit de Santé Québec Gaspésie",
-     "url": "https://ici.radio-canada.ca/article/info/2302505/fabrication-document-lutte-corruption-gaspesie"
-    },
-    {
-     "date": "2026-11-26",
-     "headline": "Octroi de contrats : l’AMP réprimande Santé Québec Gaspésie",
-     "url": "https://ici.radio-canada.ca/article/info/2302959/octroi-contrats-gre-a-gre-appel-offres-lacunes"
-    },
-    {
-     "date": "2026-12-30",
-     "headline": "Moins, mais toujours des découvertures d’obstétrique en 2026",
-     "url": "https://ici.radio-canada.ca/article/info/2307620/accouchement-rupture-sante-quebec-gaspesie-sadm"
     }
    ]
   },
@@ -17451,6 +17595,37 @@
      "date": "2026-12-04",
      "headline": "Les élus du Saguenay–Lac-Saint-Jean jettent les bases d’une société énergétique",
      "url": "https://ici.radio-canada.ca/article/info/2304598/eolien-hydro-projets-megawatts-renouvelable"
+    }
+   ]
+  },
+  {
+   "id": "ville-trois-rivieres",
+   "name": "Ville de Trois-Rivières",
+   "type": "organization",
+   "aliases": [
+    "Trois-Rivières"
+   ],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-11-17",
+     "headline": "Le vérificateur général demande 60 000$ à la Ville de Trois-Rivières",
+     "url": "https://ici.radio-canada.ca/article/info/2301137/verificateur-general-60-mille-conseil-trois-rivieres"
+    },
+    {
+     "date": "2026-12-20",
+     "headline": "La STTR continue ses travaux d’agrandissement",
+     "url": "https://ici.radio-canada.ca/article/info/2308623/agrandissement-garage-sttr-pause-electrification"
+    },
+    {
+     "date": "2026-12-30",
+     "headline": "Foyers privés d’électricité | Hydro-Québec espère rétablir le service dans la majorité des secteurs d’ici 17 h",
+     "url": "https://www.lapresse.ca/actualites/2026-12-30/foyers-prives-d-electricite/hydro-quebec-espere-retablir-le-service-dans-la-majorite-des-secteurs-d-ici-17-h.php"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "L’électricité de retour en Mauricie et au Centre-du-Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2310566/retour-electricite-mauricie-centre-du-quebec"
     }
    ]
   },
@@ -18493,6 +18668,33 @@
    ]
   },
   {
+   "id": "procureur-general-quebec",
+   "name": "Procureur général du Québec",
+   "type": "organization",
+   "aliases": [
+    "attorney general",
+    "procureure générale du Québec"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
    "id": "mpo",
    "name": "Pêches et Océans Canada",
    "type": "organization",
@@ -18615,6 +18817,32 @@
      "date": "2026-12-16",
      "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
      "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
+    }
+   ]
+  },
+  {
+   "id": "sqdc",
+   "name": "Société québécoise du cannabis",
+   "type": "organization",
+   "aliases": [
+    "SQDC"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-12-08",
+     "headline": "Des bonis en hausse de 11 % à la SAQ",
+     "url": "https://www.tvanouvelles.ca/2026/12/08/des-bonis-en-hausse-de-11--a-la-saq"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Soupçonnée de fraude envers le gouvernement et engagée par Revenu Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306547/accusation-fraude-fonctionnaire-revenu-quebec"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Incident de cybersécurité : le site web de la SQDC est en panne depuis 3 jours",
+     "url": "https://ici.radio-canada.ca/article/info/2310510/sqdc-cybersecurite-panne-web"
     }
    ]
   },
@@ -18822,32 +19050,6 @@
      "date": "2026-12-02",
      "headline": "Pour limiter les hausses de taxes – Québec veut donner « plus de marge » aux villes",
      "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/pour-limiter-les-hausses-de-taxes/quebec-veut-donner-plus-de-marge-aux-villes.php"
-    }
-   ]
-  },
-  {
-   "id": "ville-trois-rivieres",
-   "name": "Ville de Trois-Rivières",
-   "type": "organization",
-   "aliases": [
-    "Trois-Rivières"
-   ],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-11-17",
-     "headline": "Le vérificateur général demande 60 000$ à la Ville de Trois-Rivières",
-     "url": "https://ici.radio-canada.ca/article/info/2301137/verificateur-general-60-mille-conseil-trois-rivieres"
-    },
-    {
-     "date": "2026-12-20",
-     "headline": "La STTR continue ses travaux d’agrandissement",
-     "url": "https://ici.radio-canada.ca/article/info/2308623/agrandissement-garage-sttr-pause-electrification"
-    },
-    {
-     "date": "2026-12-30",
-     "headline": "Foyers privés d’électricité | Hydro-Québec espère rétablir le service dans la majorité des secteurs d’ici 17 h",
-     "url": "https://www.lapresse.ca/actualites/2026-12-30/foyers-prives-d-electricite/hydro-quebec-espere-retablir-le-service-dans-la-majorite-des-secteurs-d-ici-17-h.php"
     }
    ]
   },
@@ -20616,6 +20818,27 @@
    ]
   },
   {
+   "id": "metaux-osisko",
+   "name": "Métaux Osisko",
+   "type": "organization",
+   "aliases": [
+    "Osisko Metals"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-02",
+     "headline": "« Impuissant » face à Osisko, le maire de Murdochville démissionne",
+     "url": "https://ici.radio-canada.ca/article/info/2304369/metaux-osisko-demenagement-maisons-murdochville"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Cinq choses à surveiller en environnement en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2307606/environnement-protection-saumon-caribou-gaspesie-murdochville-2027"
+    }
+   ]
+  },
+  {
    "id": "nicolas-paradis",
    "name": "Nicolas Paradis",
    "type": "person",
@@ -20709,27 +20932,6 @@
      "date": "2026-12-19",
      "headline": "Une fermeture d’urgence « temporaire » inquiète dans la Petite-Nation",
      "url": "https://ici.radio-canada.ca/article/info/2308319/fermeture-temporaire-urgences-clsc-petite-nation"
-    }
-   ]
-  },
-  {
-   "id": "procureur-general-quebec",
-   "name": "Procureur général du Québec",
-   "type": "organization",
-   "aliases": [
-    "attorney general"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
     }
    ]
   },
@@ -21024,27 +21226,6 @@
      "date": "2026-12-11",
      "headline": "Consignaction : le projet d’usine à Sorel-Tracy mis à l’arrêt",
      "url": "https://ici.radio-canada.ca/article/info/2306548/consignaction-sorel-tracy-usine-projet-pause"
-    }
-   ]
-  },
-  {
-   "id": "sqdc",
-   "name": "Société québécoise du cannabis",
-   "type": "organization",
-   "aliases": [
-    "SQDC"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-12-08",
-     "headline": "Des bonis en hausse de 11 % à la SAQ",
-     "url": "https://www.tvanouvelles.ca/2026/12/08/des-bonis-en-hausse-de-11--a-la-saq"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Soupçonnée de fraude envers le gouvernement et engagée par Revenu Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306547/accusation-fraude-fonctionnaire-revenu-quebec"
     }
    ]
   },
@@ -21964,6 +22145,22 @@
    ]
   },
   {
+   "id": "association-etudes-canadiennes",
+   "name": "Association d’études canadiennes",
+   "type": "organization",
+   "aliases": [
+    "AEC"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
+    }
+   ]
+  },
+  {
    "id": "amc",
    "name": "Association médicale canadienne",
    "type": "organization",
@@ -22594,6 +22791,22 @@
    ]
   },
   {
+   "id": "cidco",
+   "name": "Centre interdisciplinaire de développement en cartographie des océans",
+   "type": "organization",
+   "aliases": [
+    "CIDCO"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Des drones marins conçus à Rimouski pour prévenir la détérioration des infrastructures",
+     "url": "https://ici.radio-canada.ca/article/info/2299917/maritime-uqar-drone-marin-rimouski"
+    }
+   ]
+  },
+  {
    "id": "cnete",
    "name": "Centre national en électrochimie et en technologies environnementales",
    "type": "organization",
@@ -22638,6 +22851,22 @@
      "date": "2026-10-29",
      "headline": "Enfants morts sous la protection de la DPJ anglophone : deux enquêtes sont lancées",
      "url": "https://ici.radio-canada.ca/nouvelle/2296527/enfants-morts-fillette-autochtone-dpj-anglophone-batshaw--enquetes"
+    }
+   ]
+  },
+  {
+   "id": "cavac",
+   "name": "Centres d’aide aux victimes d’actes criminels",
+   "type": "organization",
+   "aliases": [
+    "CAVAC"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Féminicide présumé en Estrie | « On ne peut pas utiliser le bracelet antirapprochement pour remettre n’importe qui en liberté »",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-30/feminicide-presume-en-estrie/on-ne-peut-pas-utiliser-le-bracelet-antirapprochement-pour-remettre-n-importe-qui-en-liberte.php"
     }
    ]
   },
@@ -23157,6 +23386,23 @@
    ]
   },
   {
+   "id": "creg",
+   "name": "Conseil régional de l’environnement de la Gaspésie",
+   "type": "organization",
+   "aliases": [
+    "CREG",
+    "Conseil régional en environnement de la Gaspésie"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Cinq choses à surveiller en environnement en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2307606/environnement-protection-saumon-caribou-gaspesie-murdochville-2027"
+    }
+   ]
+  },
+  {
    "id": "constant-awashish",
    "name": "Constant Awashish",
    "type": "person",
@@ -23580,6 +23826,20 @@
      "date": "2026-11-12",
      "headline": "Quatre parcs éoliens n’entreront pas en service le 1er décembre comme prévu",
      "url": "https://www.ledevoir.com/actualites/environnement/1024211/quatre-parcs-eoliens-entreront-pas-service-1er-decembre-comme-prevu"
+    }
+   ]
+  },
+  {
+   "id": "ekos-research",
+   "name": "EKOS Research",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
     }
    ]
   },
@@ -24218,6 +24478,20 @@
    ]
   },
   {
+   "id": "gaspe-energies",
+   "name": "Gaspé Énergies Inc.",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
    "id": "gaetan-drouin",
    "name": "Gaétan Drouin",
    "type": "person",
@@ -24611,6 +24885,22 @@
      "date": "2026-11-04",
      "headline": "RPA : des services aux aînés menacés par des retards en immigration",
      "url": "https://ici.radio-canada.ca/nouvelle/2297892/residence-aines-travail-etrangers-delais-immigration-ottawa"
+    }
+   ]
+  },
+  {
+   "id": "ivac",
+   "name": "Indemnisation des victimes d’actes criminels",
+   "type": "organization",
+   "aliases": [
+    "IVAC"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Féminicide présumé en Estrie | « On ne peut pas utiliser le bracelet antirapprochement pour remettre n’importe qui en liberté »",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-30/feminicide-presume-en-estrie/on-ne-peut-pas-utiliser-le-bracelet-antirapprochement-pour-remettre-n-importe-qui-en-liberte.php"
     }
    ]
   },
@@ -27035,22 +27325,6 @@
    ]
   },
   {
-   "id": "metaux-osisko",
-   "name": "Métaux Osisko",
-   "type": "organization",
-   "aliases": [
-    "Osisko Metals"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-02",
-     "headline": "« Impuissant » face à Osisko, le maire de Murdochville démissionne",
-     "url": "https://ici.radio-canada.ca/article/info/2304369/metaux-osisko-demenagement-maisons-murdochville"
-    }
-   ]
-  },
-  {
    "id": "nancy-blanchette",
    "name": "Nancy Blanchette",
    "type": "person",
@@ -27300,6 +27574,20 @@
      "date": "2026-11-07",
      "headline": "Le lanceur d’alerte congédié par la CAQ veut devenir journaliste",
      "url": "https://ici.radio-canada.ca/nouvelle/2298922/lanceur-alerte-journaliste-congres-fpjq"
+    }
+   ]
+  },
+  {
+   "id": "orckestra",
+   "name": "Orckestra",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Incident de cybersécurité : le site web de la SQDC est en panne depuis 3 jours",
+     "url": "https://ici.radio-canada.ca/article/info/2310510/sqdc-cybersecurite-panne-web"
     }
    ]
   },
@@ -27843,6 +28131,34 @@
      "date": "2026-11-12",
      "headline": "Vers un décret pour le projet Horne 5 de Falco?",
      "url": "https://ici.radio-canada.ca/article/info/2299975/mine-rouyn-noranda-falco-horne5"
+    }
+   ]
+  },
+  {
+   "id": "ressources-utica",
+   "name": "Ressources Utica Inc.",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
+   "id": "retraite-quebec",
+   "name": "Retraite Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Voici 10 changements au Québec en 2027",
+     "url": "https://www.noovo.info/nouvelles/societe/article/voici-10-changements-au-quebec-en-2027/"
     }
    ]
   },
@@ -28454,6 +28770,22 @@
    ]
   },
   {
+   "id": "questerre",
+   "name": "Société d’Énergie Questerre",
+   "type": "organization",
+   "aliases": [
+    "Questerre"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
    "id": "volta-canada",
    "name": "Solutions énergétiques Volta Canada",
    "type": "organization",
@@ -28830,6 +29162,20 @@
    ]
   },
   {
+   "id": "mediagrif",
+   "name": "Technologies Interactives Mediagrif",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Incident de cybersécurité : le site web de la SQDC est en panne depuis 3 jours",
+     "url": "https://ici.radio-canada.ca/article/info/2310510/sqdc-cybersecurite-panne-web"
+    }
+   ]
+  },
+  {
    "id": "techsol-marine",
    "name": "Techsol Marine",
    "type": "organization",
@@ -28960,6 +29306,52 @@
      "date": "2026-11-30",
      "headline": "La baisse d'impôt promise par le PQ remise en question",
      "url": "https://www.tvanouvelles.ca/2026/11/27/la-baisse-dimpot-promise-par-le-pq-remise-en-question"
+    }
+   ]
+  },
+  {
+   "id": "universite-quebec",
+   "name": "Université du Québec",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "La construction d’un nouveau pavillon de 30 M$ à l’UQAT va bon train",
+     "url": "https://ici.radio-canada.ca/article/info/2307873/universite-uqat-construction-pavillon-sante"
+    }
+   ]
+  },
+  {
+   "id": "uqat",
+   "name": "Université du Québec en Abitibi-Témiscamingue",
+   "type": "organization",
+   "aliases": [
+    "UQAT"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "La construction d’un nouveau pavillon de 30 M$ à l’UQAT va bon train",
+     "url": "https://ici.radio-canada.ca/article/info/2307873/universite-uqat-construction-pavillon-sante"
+    }
+   ]
+  },
+  {
+   "id": "uqar",
+   "name": "Université du Québec à Rimouski",
+   "type": "organization",
+   "aliases": [
+    "UQAR"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Des drones marins conçus à Rimouski pour prévenir la détérioration des infrastructures",
+     "url": "https://ici.radio-canada.ca/article/info/2299917/maritime-uqar-drone-marin-rimouski"
     }
    ]
   },
@@ -31104,6 +31496,88 @@
    ]
   },
   {
+   "source": "assemblee-nationale",
+   "target": "pq",
+   "weight": 15,
+   "stories": [
+    {
+     "date": "2026-10-28",
+     "headline": "Crise de l’itinérance – Une feuille de route pour Paul St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/crise-de-l-itinerance/une-feuille-de-route-pour-paul-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-11-02",
+     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
+     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Reconnaissance de Québec solidaire : rien n’a été déterminé, dit le PQ",
+     "url": "https://ici.radio-canada.ca/article/info/2300353/quebec-solidaire-parti-reconnu-parlement"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "La CAQ appuie la demande de reconnaissance de QS comme groupe parlementaire",
+     "url": "https://ici.radio-canada.ca/article/info/2301179/caq-appuie-reconnaissance-qs-groupe-parlementaire-politique"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
+     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
+    },
+    {
+     "date": "2026-11-20",
+     "headline": "Assemblée nationale – Les députés nouvellement élus n’ont pas tous suivi la formation sur l’éthique",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-19/assemblee-nationale/les-deputes-nouvellement-elus-n-ont-pas-tous-suivi-la-formation-sur-l-ethique.php"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
+     "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-03",
+     "headline": "Discours d’ouverture du premier ministre – Un État « efficace » et centré sur « l’essentiel », promet St-Pierre Plamondon",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/discours-d-ouverture-du-premier-ministre/un-etat-efficace-et-centre-sur-l-essentiel-promet-st-pierre-plamondon.php"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
+     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
+    }
+   ]
+  },
+  {
    "source": "pcq",
    "target": "qs",
    "weight": 15,
@@ -31264,83 +31738,6 @@
      "date": "2026-12-21",
      "headline": "Griffintown park project on hold due to Montreal budget cuts",
      "url": "https://www.ctvnews.ca/montreal/article/griffintown-park-project-on-hold-due-to-montreal-budget-cuts/"
-    }
-   ]
-  },
-  {
-   "source": "assemblee-nationale",
-   "target": "pq",
-   "weight": 14,
-   "stories": [
-    {
-     "date": "2026-10-28",
-     "headline": "Crise de l’itinérance – Une feuille de route pour Paul St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-10-28/crise-de-l-itinerance/une-feuille-de-route-pour-paul-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-11-02",
-     "headline": "Le PQ démantèle le ministère de la Cybersécurité et du Numérique",
-     "url": "https://ici.radio-canada.ca/nouvelle/2297473/pq-demante-ministere-cybersecurite-numerique"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Reconnaissance de Québec solidaire : rien n’a été déterminé, dit le PQ",
-     "url": "https://ici.radio-canada.ca/article/info/2300353/quebec-solidaire-parti-reconnu-parlement"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "La CAQ appuie la demande de reconnaissance de QS comme groupe parlementaire",
-     "url": "https://ici.radio-canada.ca/article/info/2301179/caq-appuie-reconnaissance-qs-groupe-parlementaire-politique"
-    },
-    {
-     "date": "2026-11-18",
-     "headline": "Québec Solidaire says other parties want to 'cancel' it, play hardball with official status",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-solidaire-official-party-status-national-assembly-9.7425382"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Éric Duhaime accuse QS de verser « des larmes de crocodile »",
-     "url": "https://ici.radio-canada.ca/article/info/2301544/quebec-solidaire-reconnaissance-parti-conservateur"
-    },
-    {
-     "date": "2026-11-20",
-     "headline": "Assemblée nationale – Les députés nouvellement élus n’ont pas tous suivi la formation sur l’éthique",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-19/assemblee-nationale/les-deputes-nouvellement-elus-n-ont-pas-tous-suivi-la-formation-sur-l-ethique.php"
-    },
-    {
-     "date": "2026-11-25",
-     "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
-     "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-03",
-     "headline": "Discours d’ouverture du premier ministre – Un État « efficace » et centré sur « l’essentiel », promet St-Pierre Plamondon",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/discours-d-ouverture-du-premier-ministre/un-etat-efficace-et-centre-sur-l-essentiel-promet-st-pierre-plamondon.php"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Le gouvernement péquiste dépose un projet de loi pour geler le salaire des députés",
-     "url": "https://ici.radio-canada.ca/article/info/2304833/salaire-deputes-dirigeants-geles-pq"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
     }
    ]
   },
@@ -33801,6 +34198,48 @@
    ]
   },
   {
+   "source": "cour-appel-quebec",
+   "target": "pq",
+   "weight": 7,
+   "stories": [
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
+     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
+    }
+   ]
+  },
+  {
    "source": "cour-superieure",
    "target": "lawrence-david",
    "weight": 7,
@@ -34380,6 +34819,43 @@
   },
   {
    "source": "assemblee-nationale",
+   "target": "cour-appel-quebec",
+   "weight": 6,
+   "stories": [
+    {
+     "date": "2026-11-24",
+     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
+     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
+    },
+    {
+     "date": "2026-11-29",
+     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
+     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
+     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
+    }
+   ]
+  },
+  {
+   "source": "assemblee-nationale",
    "target": "cour-superieure",
    "weight": 6,
    "stories": [
@@ -34708,43 +35184,6 @@
      "date": "2026-12-24",
      "headline": "Négociations pour le renouvellement des ententes collectives des ressources intermédiaires et de type familial - Québec annonce une entente de principe avec l'ARIHQ qui vise les ressources intermédiaires d'hébergement",
      "url": "https://www.quebec.ca/nouvelles/actualites/details/negociations-pour-le-renouvellement-des-ententes-collectives-des-ressources-intermediaires-et-de-type-familial-quebec-annonce-une-entente-de-principe-avec-larihq-qui-vise-les-ressources-intermediaires-dhebergement-73647"
-    }
-   ]
-  },
-  {
-   "source": "cour-appel-quebec",
-   "target": "pq",
-   "weight": 6,
-   "stories": [
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Le gouvernement du Québec compte prolonger le moratoire sur les rénovictions",
-     "url": "https://ici.radio-canada.ca/article/info/2304166/projet-loi-quebec-interdiction-renovictions-logement"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
-    },
-    {
-     "date": "2026-12-18",
-     "headline": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
-     "url": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq"
     }
    ]
   },
@@ -35287,38 +35726,6 @@
      "date": "2026-11-25",
      "headline": "Québec solidaire devient la troisième opposition en acceptant un budget amputé de plus de 50%",
      "url": "https://www.noovo.info/nouvelles/politique/article/quebec-solidaire-devient-la-troisieme-opposition-en-acceptant-un-budget-ampute-de-plus-de-50/"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "La Cour d’appel rétablit temporairement le caractère facultatif du serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2304020/la-cour-dappel-retablit-temporairement-le-caractere-facultatif-du-serment-au-roi"
-    }
-   ]
-  },
-  {
-   "source": "assemblee-nationale",
-   "target": "cour-appel-quebec",
-   "weight": 5,
-   "stories": [
-    {
-     "date": "2026-11-24",
-     "headline": "Jugement sur le serment au roi – La rentrée de l’Assemblée nationale compromise ?",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-11-24/jugement-sur-le-serment-au-roi/la-rentree-de-l-assemblee-nationale-compromise.php"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Serment au roi : la décision concernant la reprise des travaux parlementaires rendue lundi",
-     "url": "https://ici.radio-canada.ca/article/info/2303601/serment-roi-assemble-nationale-cour-appel"
-    },
-    {
-     "date": "2026-11-29",
-     "headline": "« Abolissons la monarchie! », lancent des manifestants contre le serment au roi",
-     "url": "https://ici.radio-canada.ca/article/info/2303795/serment-roi-depute-assemble-nationale"
-    },
-    {
-     "date": "2026-11-30",
-     "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
-     "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
     },
     {
      "date": "2026-12-01",
@@ -39295,6 +39702,28 @@
   },
   {
    "source": "cour-superieure",
+   "target": "procureur-general-quebec",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-12-03",
+     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
+     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
+    },
+    {
+     "date": "2026-12-15",
+     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
    "target": "qs",
    "weight": 3,
    "stories": [
@@ -40834,6 +41263,28 @@
    ]
   },
   {
+   "source": "mtmd",
+   "target": "pq",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Rapport accablant: PSPP devrait abandonner deux promesses de grands projets routiers pour financer le réseau qui se dégrade",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/rapport-accablant-pspp-devrait-abandonner-deux-promesses-de-grands-projets-routiers-pour-financer-le-reseau-qui-se-degrade"
+    },
+    {
+     "date": "2026-12-29",
+     "headline": "Quand l’avenir de Gatineau dépend de Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2308551/bilan-financement-quebec-ville-gatineau"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Voici 10 changements au Québec en 2027",
+     "url": "https://www.noovo.info/nouvelles/societe/article/voici-10-changements-au-quebec-en-2027/"
+    }
+   ]
+  },
+  {
    "source": "natalie-bisaillon",
    "target": "unifor",
    "weight": 3,
@@ -41204,6 +41655,28 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
+    }
+   ]
+  },
+  {
+   "source": "pq",
+   "target": "revenu-quebec",
+   "weight": 3,
+   "stories": [
+    {
+     "date": "2026-12-01",
+     "headline": "La gestion de la TPS retirée au Québec? Le Canada impose une enquête de crédit aux fonctionnaires québécois",
+     "url": "https://www.tvanouvelles.ca/2026/12/01/la-gestion-de-la-tps-retiree-au-quebec-le-canada-impose-une-enquete-de-credit-aux-fonctionnaires-quebecois"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "Voici 10 changements au Québec en 2027",
+     "url": "https://www.noovo.info/nouvelles/societe/article/voici-10-changements-au-quebec-en-2027/"
     }
    ]
   },
@@ -44253,23 +44726,6 @@
   },
   {
    "source": "cour-superieure",
-   "target": "procureur-general-quebec",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-12-03",
-     "headline": "Quebec urged to drop legal fight after court upholds ruling on disability pension cuts",
-     "url": "https://www.cbc.ca/news/canada/montreal/legal-fight-pensions-quebec-9.7445363"
-    },
-    {
-     "date": "2026-12-15",
-     "headline": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440"
-    }
-   ]
-  },
-  {
-   "source": "cour-superieure",
    "target": "regie-energie",
    "weight": 2,
    "stories": [
@@ -45765,6 +46221,23 @@
    ]
   },
   {
+   "source": "hydro-quebec",
+   "target": "ville-trois-rivieres",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-30",
+     "headline": "Foyers privés d’électricité | Hydro-Québec espère rétablir le service dans la majorité des secteurs d’ici 17 h",
+     "url": "https://www.lapresse.ca/actualites/2026-12-30/foyers-prives-d-electricite/hydro-quebec-espere-retablir-le-service-dans-la-majorite-des-secteurs-d-ici-17-h.php"
+    },
+    {
+     "date": "2026-12-31",
+     "headline": "L’électricité de retour en Mauricie et au Centre-du-Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2310566/retour-electricite-mauricie-centre-du-quebec"
+    }
+   ]
+  },
+  {
    "source": "hydro-sherbrooke",
    "target": "keel",
    "weight": 2,
@@ -47245,23 +47718,6 @@
   },
   {
    "source": "mtmd",
-   "target": "pq",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Rapport accablant: PSPP devrait abandonner deux promesses de grands projets routiers pour financer le réseau qui se dégrade",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/rapport-accablant-pspp-devrait-abandonner-deux-promesses-de-grands-projets-routiers-pour-financer-le-reseau-qui-se-degrade"
-    },
-    {
-     "date": "2026-12-29",
-     "headline": "Quand l’avenir de Gatineau dépend de Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2308551/bilan-financement-quebec-ville-gatineau"
-    }
-   ]
-  },
-  {
-   "source": "mtmd",
    "target": "pspp",
    "weight": 2,
    "stories": [
@@ -47750,23 +48206,6 @@
      "date": "2026-10-23",
      "headline": "Le PQ concède la victoire aux conservateurs dans Champlain",
      "url": "https://ici.radio-canada.ca/nouvelle/2295200/pq-champlain-election-conservateur"
-    }
-   ]
-  },
-  {
-   "source": "pq",
-   "target": "revenu-quebec",
-   "weight": 2,
-   "stories": [
-    {
-     "date": "2026-12-01",
-     "headline": "La gestion de la TPS retirée au Québec? Le Canada impose une enquête de crédit aux fonctionnaires québécois",
-     "url": "https://www.tvanouvelles.ca/2026/12/01/la-gestion-de-la-tps-retiree-au-quebec-le-canada-impose-une-enquete-de-credit-aux-fonctionnaires-quebecois"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
-     "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
     }
    ]
   },
@@ -53330,6 +53769,18 @@
   },
   {
    "source": "assemblee-nationale",
+   "target": "association-etudes-canadiennes",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
+    }
+   ]
+  },
+  {
+   "source": "assemblee-nationale",
    "target": "cai",
    "weight": 1,
    "stories": [
@@ -53445,6 +53896,18 @@
      "date": "2026-12-12",
      "headline": "Une autre démission à la Commission de la représentation électorale",
      "url": "https://ici.radio-canada.ca/article/info/2306712/commission-representation-electorale-autre-demission"
+    }
+   ]
+  },
+  {
+   "source": "assemblee-nationale",
+   "target": "ekos-research",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
     }
    ]
   },
@@ -53925,6 +54388,42 @@
      "date": "2026-10-28",
      "headline": "Sommet Canada-Union européenne – Carney réplique à St-Pierre Plamondon : « C’est sa décision de laisser une chaise vide encore »",
      "url": "https://www.lapresse.ca/actualites/politique/2026-10-27/sommet-canada-union-europeenne/carney-replique-a-st-pierre-plamondon-c-est-sa-decision-de-laisser-une-chaise-vide-encore.php"
+    }
+   ]
+  },
+  {
+   "source": "association-etudes-canadiennes",
+   "target": "cour-appel-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
+    }
+   ]
+  },
+  {
+   "source": "association-etudes-canadiennes",
+   "target": "ekos-research",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
+    }
+   ]
+  },
+  {
+   "source": "association-etudes-canadiennes",
+   "target": "pq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
     }
    ]
   },
@@ -58369,6 +58868,18 @@
    ]
   },
   {
+   "source": "cavac",
+   "target": "ivac",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Féminicide présumé en Estrie | « On ne peut pas utiliser le bracelet antirapprochement pour remettre n’importe qui en liberté »",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-30/feminicide-presume-en-estrie/on-ne-peut-pas-utiliser-le-bracelet-antirapprochement-pour-remettre-n-importe-qui-en-liberte.php"
+    }
+   ]
+  },
+  {
    "source": "cciq",
    "target": "pq",
    "weight": 1,
@@ -59985,6 +60496,18 @@
      "date": "2026-12-22",
      "headline": "COVID-19 et influenza : vers un pic des hospitalisations pendant les Fêtes",
      "url": "https://ici.radio-canada.ca/article/info/2308884/sante-quebec-maladies-urgences-fetes"
+    }
+   ]
+  },
+  {
+   "source": "cidco",
+   "target": "uqar",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Des drones marins conçus à Rimouski pour prévenir la détérioration des infrastructures",
+     "url": "https://ici.radio-canada.ca/article/info/2299917/maritime-uqar-drone-marin-rimouski"
     }
    ]
   },
@@ -62594,6 +63117,18 @@
   },
   {
    "source": "cour-appel-quebec",
+   "target": "ekos-research",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
+    }
+   ]
+  },
+  {
+   "source": "cour-appel-quebec",
    "target": "fiq",
    "weight": 1,
    "stories": [
@@ -63038,6 +63573,18 @@
   },
   {
    "source": "cour-superieure",
+   "target": "gaspe-energies",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
    "target": "investissement-quebec",
    "weight": 1,
    "stories": [
@@ -63158,6 +63705,18 @@
   },
   {
    "source": "cour-superieure",
+   "target": "meie",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
    "target": "mohawk-council-kahnawake",
    "weight": 1,
    "stories": [
@@ -63225,6 +63784,30 @@
      "date": "2026-11-09",
      "headline": "Dépouillement dans Vachon : le PLQ conteste les résultats en cour",
      "url": "https://ici.radio-canada.ca/nouvelle/2299267/contestation-elections-vachon-depouillement-plq-"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
+   "target": "questerre",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
+   "source": "cour-superieure",
+   "target": "ressources-utica",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
     }
    ]
   },
@@ -63789,6 +64372,18 @@
      "date": "2026-12-14",
      "headline": "Budget à Montréal : le Programme d’acquisition des milieux naturels disparaît complètement",
      "url": "https://ici.radio-canada.ca/article/info/2306674/budget-montreal-programme-milieux-naturels-proteges"
+    }
+   ]
+  },
+  {
+   "source": "creg",
+   "target": "metaux-osisko",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Cinq choses à surveiller en environnement en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2307606/environnement-protection-saumon-caribou-gaspesie-murdochville-2027"
     }
    ]
   },
@@ -66309,6 +66904,18 @@
      "date": "2026-11-04",
      "headline": "L’élargissement de la consigne pourrait encore être reporté",
      "url": "https://www.journaldequebec.com/2026/11/06/lelargissement-de-la-consigne-pourrait-encore-etre-reporte"
+    }
+   ]
+  },
+  {
+   "source": "ekos-research",
+   "target": "pq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
     }
    ]
   },
@@ -70405,6 +71012,54 @@
    ]
   },
   {
+   "source": "gaspe-energies",
+   "target": "meie",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
+   "source": "gaspe-energies",
+   "target": "procureur-general-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
+   "source": "gaspe-energies",
+   "target": "questerre",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
+   "source": "gaspe-energies",
+   "target": "ressources-utica",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
    "source": "gatineau-ensemble",
    "target": "mtmd",
    "weight": 1,
@@ -72405,18 +73060,6 @@
      "date": "2026-11-06",
      "headline": "Équiterre exige un moratoire sur les centres de données",
      "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
-    }
-   ]
-  },
-  {
-   "source": "hydro-quebec",
-   "target": "ville-trois-rivieres",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-30",
-     "headline": "Foyers privés d’électricité | Hydro-Québec espère rétablir le service dans la majorité des secteurs d’ici 17 h",
-     "url": "https://www.lapresse.ca/actualites/2026-12-30/foyers-prives-d-electricite/hydro-quebec-espere-retablir-le-service-dans-la-majorite-des-secteurs-d-ici-17-h.php"
     }
    ]
   },
@@ -79081,6 +79724,30 @@
    ]
   },
   {
+   "source": "mediagrif",
+   "target": "orckestra",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Incident de cybersécurité : le site web de la SQDC est en panne depuis 3 jours",
+     "url": "https://ici.radio-canada.ca/article/info/2310510/sqdc-cybersecurite-panne-web"
+    }
+   ]
+  },
+  {
+   "source": "mediagrif",
+   "target": "sqdc",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Incident de cybersécurité : le site web de la SQDC est en panne depuis 3 jours",
+     "url": "https://ici.radio-canada.ca/article/info/2310510/sqdc-cybersecurite-panne-web"
+    }
+   ]
+  },
+  {
    "source": "meganne-perry-melancon",
    "target": "mtmd",
    "weight": 1,
@@ -79202,6 +79869,18 @@
   },
   {
    "source": "meie",
+   "target": "procureur-general-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
+   "source": "meie",
    "target": "promotion-saguenay",
    "weight": 1,
    "stories": [
@@ -79214,6 +79893,18 @@
   },
   {
    "source": "meie",
+   "target": "questerre",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
+   "source": "meie",
    "target": "reseau-allege-quebec",
    "weight": 1,
    "stories": [
@@ -79221,6 +79912,18 @@
      "date": "2026-11-23",
      "headline": "Un autre projet de la filière batterie en difficulté au Québec",
      "url": "https://ici.radio-canada.ca/article/info/2302413/filiere-batterie-reseau-allege-quebec"
+    }
+   ]
+  },
+  {
+   "source": "meie",
+   "target": "ressources-utica",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
     }
    ]
   },
@@ -80438,6 +81141,30 @@
   },
   {
    "source": "mtmd",
+   "target": "retraite-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Voici 10 changements au Québec en 2027",
+     "url": "https://www.noovo.info/nouvelles/societe/article/voici-10-changements-au-quebec-en-2027/"
+    }
+   ]
+  },
+  {
+   "source": "mtmd",
+   "target": "revenu-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Voici 10 changements au Québec en 2027",
+     "url": "https://www.noovo.info/nouvelles/societe/article/voici-10-changements-au-quebec-en-2027/"
+    }
+   ]
+  },
+  {
+   "source": "mtmd",
    "target": "saaq",
    "weight": 1,
    "stories": [
@@ -81445,6 +82172,18 @@
    ]
   },
   {
+   "source": "orckestra",
+   "target": "sqdc",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Incident de cybersécurité : le site web de la SQDC est en panne depuis 3 jours",
+     "url": "https://ici.radio-canada.ca/article/info/2310510/sqdc-cybersecurite-panne-web"
+    }
+   ]
+  },
+  {
    "source": "paccar",
    "target": "stephane-paquet",
    "weight": 1,
@@ -82394,6 +83133,18 @@
   },
   {
    "source": "pq",
+   "target": "retraite-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Voici 10 changements au Québec en 2027",
+     "url": "https://www.noovo.info/nouvelles/societe/article/voici-10-changements-au-quebec-en-2027/"
+    }
+   ]
+  },
+  {
+   "source": "pq",
    "target": "robert-gagne",
    "weight": 1,
    "stories": [
@@ -82593,6 +83344,30 @@
      "date": "2026-12-02",
      "headline": "Une firme externe confirme l’ampleur de la crise à la Commission d’accès à l’information",
      "url": "https://ici.radio-canada.ca/article/info/2304221/commission-acces-information-climat-travail"
+    }
+   ]
+  },
+  {
+   "source": "procureur-general-quebec",
+   "target": "questerre",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
+   "source": "procureur-general-quebec",
+   "target": "ressources-utica",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
     }
    ]
   },
@@ -83173,6 +83948,18 @@
    ]
   },
   {
+   "source": "questerre",
+   "target": "ressources-utica",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Prolongation de 120 jours de la médiation dans le cadre des procédures au Québec",
+     "url": "https://www.lesoleil.com/communiques-de-presse/2026/12/31/prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE/"
+    }
+   ]
+  },
+  {
    "source": "racj",
    "target": "sebastien-dastous",
    "weight": 1,
@@ -83433,6 +84220,18 @@
      "date": "2026-10-28",
      "headline": "Des aînés dans l’incertitude : leur résidence délabrée fermera dans 1 an",
      "url": "https://ici.radio-canada.ca/nouvelle/2296248/residence-aines-val-dor-vetuste-demenagement"
+    }
+   ]
+  },
+  {
+   "source": "retraite-quebec",
+   "target": "revenu-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "Voici 10 changements au Québec en 2027",
+     "url": "https://www.noovo.info/nouvelles/societe/article/voici-10-changements-au-quebec-en-2027/"
     }
    ]
   },
@@ -85005,6 +85804,18 @@
      "date": "2026-12-22",
      "headline": "Infrastructures municipales: qui paie après un bris d’aqueduc?",
      "url": "https://www.ledroit.com/actualites/le-fil-des-coops/2026/12/22/qui-paie-apres-un-bris-daqueduc-la-cour-supreme-pourrait-trancher-JMWB5CAYK5AA5DPY5F6EED6MI4/"
+    }
+   ]
+  },
+  {
+   "source": "universite-quebec",
+   "target": "uqat",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2026-12-31",
+     "headline": "La construction d’un nouveau pavillon de 30 M$ à l’UQAT va bon train",
+     "url": "https://ici.radio-canada.ca/article/info/2307873/universite-uqat-construction-pavillon-sante"
     }
    ]
   },

@@ -4707,7 +4707,8 @@
       "name": "Procureur général du Québec",
       "type": "organization",
       "aliases": [
-        "attorney general"
+        "attorney general",
+        "procureure générale du Québec"
       ]
     },
     "richard-deschamps": {
@@ -5508,6 +5509,98 @@
       "name": "Chambre des notaires du Québec",
       "type": "organization",
       "aliases": []
+    },
+    "orckestra": {
+      "name": "Orckestra",
+      "type": "organization",
+      "aliases": []
+    },
+    "mediagrif": {
+      "name": "Technologies Interactives Mediagrif",
+      "type": "organization",
+      "aliases": []
+    },
+    "retraite-quebec": {
+      "name": "Retraite Québec",
+      "type": "organization",
+      "aliases": []
+    },
+    "uqat": {
+      "name": "Université du Québec en Abitibi-Témiscamingue",
+      "type": "organization",
+      "aliases": [
+        "UQAT"
+      ]
+    },
+    "universite-quebec": {
+      "name": "Université du Québec",
+      "type": "organization",
+      "aliases": []
+    },
+    "cidco": {
+      "name": "Centre interdisciplinaire de développement en cartographie des océans",
+      "type": "organization",
+      "aliases": [
+        "CIDCO"
+      ]
+    },
+    "uqar": {
+      "name": "Université du Québec à Rimouski",
+      "type": "organization",
+      "aliases": [
+        "UQAR"
+      ]
+    },
+    "questerre": {
+      "name": "Société d’Énergie Questerre",
+      "type": "organization",
+      "aliases": [
+        "Questerre"
+      ]
+    },
+    "ressources-utica": {
+      "name": "Ressources Utica Inc.",
+      "type": "organization",
+      "aliases": []
+    },
+    "gaspe-energies": {
+      "name": "Gaspé Énergies Inc.",
+      "type": "organization",
+      "aliases": []
+    },
+    "creg": {
+      "name": "Conseil régional de l’environnement de la Gaspésie",
+      "type": "organization",
+      "aliases": [
+        "CREG",
+        "Conseil régional en environnement de la Gaspésie"
+      ]
+    },
+    "ekos-research": {
+      "name": "EKOS Research",
+      "type": "organization",
+      "aliases": []
+    },
+    "association-etudes-canadiennes": {
+      "name": "Association d’études canadiennes",
+      "type": "organization",
+      "aliases": [
+        "AEC"
+      ]
+    },
+    "cavac": {
+      "name": "Centres d’aide aux victimes d’actes criminels",
+      "type": "organization",
+      "aliases": [
+        "CAVAC"
+      ]
+    },
+    "ivac": {
+      "name": "Indemnisation des victimes d’actes criminels",
+      "type": "organization",
+      "aliases": [
+        "IVAC"
+      ]
     }
   },
   "stories": [
@@ -13501,6 +13594,105 @@
         "cour-du-quebec",
         "barreau-quebec",
         "chambre-notaires-quebec"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "2310510/sqdc-cybersecurite-panne-web",
+      "entities": [
+        "sqdc",
+        "orckestra",
+        "mediagrif"
+      ],
+      "dossiers": [
+        "it-procurement"
+      ]
+    },
+    {
+      "match": "2310566/retour-electricite-mauricie-centre-du-quebec",
+      "entities": [
+        "hydro-quebec",
+        "ville-trois-rivieres"
+      ],
+      "dossiers": [
+        "hydro-quebec"
+      ]
+    },
+    {
+      "match": "voici-10-changements-au-quebec-en-2027",
+      "entities": [
+        "revenu-quebec",
+        "retraite-quebec",
+        "pq",
+        "mtmd"
+      ],
+      "dossiers": [
+        "pq-transition"
+      ]
+    },
+    {
+      "match": "2307873/universite-uqat-construction-pavillon-sante",
+      "entities": [
+        "uqat",
+        "universite-quebec"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "2299917/maritime-uqar-drone-marin-rimouski",
+      "entities": [
+        "cidco",
+        "uqar"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "prolongation-de-120-jours-de-la-mediation-dans-le-cadre-des-procedures-au-quebec-D5M7CJMKORGTTMBHPMQGBCDELE",
+      "entities": [
+        "questerre",
+        "procureur-general-quebec",
+        "meie",
+        "cour-superieure",
+        "ressources-utica",
+        "gaspe-energies"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "2307606/environnement-protection-saumon-caribou-gaspesie-murdochville-2027",
+      "entities": [
+        "creg",
+        "metaux-osisko"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "2310503/bloc-operatoire-hopital-sainteannedesmonts-fermeture",
+      "entities": [
+        "sante-quebec-gaspesie"
+      ],
+      "dossiers": [
+        "sante-quebec"
+      ]
+    },
+    {
+      "match": "le-serment-au-peuple-soutenu-par-71-des-canadiens.php",
+      "entities": [
+        "ekos-research",
+        "association-etudes-canadiennes",
+        "cour-appel-quebec",
+        "assemblee-nationale",
+        "pq"
+      ],
+      "dossiers": [
+        "oath-king"
+      ]
+    },
+    {
+      "match": "on-ne-peut-pas-utiliser-le-bracelet-antirapprochement-pour-remettre-n-importe-qui-en-liberte.php",
+      "entities": [
+        "cavac",
+        "ivac"
       ],
       "dossiers": []
     }

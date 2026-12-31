@@ -36,7 +36,8 @@ FR_MONTHS = ["janvier","février","mars","avril","mai","juin","juillet","août",
 EN_MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 
 # Per-day topic tags (only when clearly applicable): it-digital, crown-corporations, procurement
-TAGS = {"2026-12-30": ["crown-corporations", "procurement"],
+TAGS = {"2026-12-31": ["it-digital", "crown-corporations"],
+        "2026-12-30": ["crown-corporations", "procurement"],
         "2026-12-29": ["crown-corporations"],
         "2026-12-28": ["procurement", "crown-corporations"],
         "2026-12-27": ["procurement"],
@@ -109,6 +110,7 @@ TAGS = {"2026-12-30": ["crown-corporations", "procurement"],
         "2026-12-10": ["it-digital", "crown-corporations"]}
 # Per-day one-line summary, (FR, EN), written only from that day's stories
 SUMMARY = {
+ "2026-12-31": ("La SQDC suspend son site après un incident de cybersécurité chez un fournisseur; plusieurs mesures gouvernementales changent en 2027; un sondage mesure l’appui au serment au peuple.", "The SQDC suspends its website after a cybersecurity incident at a supplier; several government measures change in 2027; a poll measures support for an oath to the people."),
  "2026-12-30": ("La réhabilitation du chemin de fer Québec Central coûte plus cher que prévu; une MRC résilie un contrat et l’attribue à une autre entreprise; Santé Québec ne précise pas où manquent des ambulanciers.", "Rehabilitating the Québec Central railway costs more than planned; an RCM terminates a contract and awards it to another company; Santé Québec does not say where paramedics are lacking."),
  "2026-12-29": ("Hydro-Québec explique des crédits imprévus accordés à des entreprises; Gatineau attend le financement de Québec; la tempête prive de courant plus de 100 000 clients.", "Hydro-Québec explains unexpected credits given to businesses; Gatineau awaits funding from Quebec; the storm leaves more than 100,000 customers without power."),
  "2026-12-28": ("La SQI cherche l’entrepreneur du nouveau palais de justice de Rouyn-Noranda; la SAAQ met en garde contre de faux textos de contraventions; la SQ connaît une année record de dossiers de meurtre.", "The SQI seeks a contractor for Rouyn-Noranda’s new courthouse; the SAAQ warns of fake traffic-ticket texts; the SQ has a record year for murder files."),
