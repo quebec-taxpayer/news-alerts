@@ -971,6 +971,28 @@
      "source_type": "media",
      "post": "2026-12-31",
      "background": false
+    },
+    {
+     "date": "2026-12-31",
+     "en": "Radio-Canada reports that Hydro-Québec’s residential rates will rise provisionally by 3% on April 1, 2027, pending the Régie de l’énergie’s decision on the increases requested by Hydro-Québec.",
+     "fr": "Radio-Canada rapporte que les tarifs résidentiels d’Hydro-Québec augmenteront provisoirement de 3 % le 1er avril 2027, en attendant la décision de la Régie de l’énergie sur les augmentations demandées par Hydro-Québec.",
+     "source_title": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "source_outlet": "Radio-Canada",
+     "source_url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles",
+     "source_type": "media",
+     "post": "2027-01-01",
+     "background": false
+    },
+    {
+     "date": "2027-01-01",
+     "en": "Radio-Canada reports that Hydro-Québec plans to be active on the Côte-Nord in 2027, including by installing a third turbine at the Sainte-Marguerite 3 generating station.",
+     "fr": "Radio-Canada rapporte qu’Hydro-Québec prévoit être active sur la Côte-Nord en 2027, notamment en installant une troisième turbine à la centrale Sainte-Marguerite 3.",
+     "source_title": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "source_outlet": "Radio-Canada",
+     "source_url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027",
+     "source_type": "media",
+     "post": "2027-01-01",
+     "background": false
     }
    ],
    "tldr": {
@@ -983,8 +1005,8 @@
      "fr": "Hydro-Québec appartient au public. Ses tarifs, ses employés et ses services en ligne touchent presque tous les foyers."
     },
     "now": {
-     "en": "On Dec. 22, Hydro-Québec reported paying $148.6M in credits under its GDP Engagement option last winter, more than expected because of the wording of its rates. After a winter storm on Dec. 29, Radio-Canada reported on Dec. 31 that power was back almost everywhere in Mauricie and fully back in Centre-du-Québec. The proposed rate hikes for data centres were still before the Régie de l’énergie in mid-December.",
-     "fr": "Le 22 décembre, Hydro-Québec a rapporté avoir versé 148,6 M$ en crédits dans le cadre de son option GDP Engagement l’hiver dernier, soit plus que prévu en raison de la formulation de ses tarifs. Après une tempête hivernale le 29 décembre, Radio-Canada a rapporté le 31 décembre que le courant était revenu presque partout en Mauricie et partout au Centre-du-Québec. Les hausses de tarifs proposées pour les centres de données étaient encore devant la Régie de l’énergie à la mi-décembre."
+     "en": "On Dec. 31, Radio-Canada reported that power was back almost everywhere in Mauricie and fully back in Centre-du-Québec after a winter storm. It also reported that residential rates will rise provisionally on April 1, 2027, while Hydro-Québec waits for the energy regulator’s decision. On Jan. 1, Radio-Canada reported that Hydro-Québec plans to add a third turbine at the Sainte-Marguerite 3 station.",
+     "fr": "Le 31 décembre, Radio-Canada a rapporté que le courant était revenu presque partout en Mauricie et partout au Centre-du-Québec après une tempête hivernale. Radio-Canada a aussi rapporté que les tarifs résidentiels augmenteront provisoirement le 1er avril 2027, pendant qu’Hydro-Québec attend la décision de la Régie de l’énergie. Le 1er janvier, Radio-Canada a rapporté qu’Hydro-Québec prévoit ajouter une troisième turbine à la centrale Sainte-Marguerite 3."
     },
     "en": "In December, filings showed Hydro-Québec’s dual-energy deal with Énergir had converted only 7,296 customers out of 178,000 while costing ratepayers $2.2 million in 2025, and the CPTAQ threatened a fourth wind project from Hydro-Québec’s 2023 tender.",
     "fr": "En décembre, des données ont montré que l’entente de biénergie avec Énergir n’a converti que 7296 clients sur 178 000 au coût de 2,2 millions en 2025 pour les abonnés, tandis que la CPTAQ menace un quatrième projet éolien de l’appel d’offres de 2023."
@@ -2305,7 +2327,9 @@
     "sante-quebec-gaspesie",
     "dessercom",
     "csn",
-    "amuq"
+    "amuq",
+    "sante-quebec-abitibi",
+    "sante-quebec-monteregie-ouest"
    ],
    "events": [
     {
@@ -2737,6 +2761,17 @@
      "background": false
     },
     {
+     "date": "2026-12-29",
+     "en": "Santé Québec issues an urgent appeal for a foster family to take in two siblings under five with special needs in Montérégie, and says the need for foster families for children with special needs is growing.",
+     "fr": "Santé Québec lance un appel urgent pour trouver une famille d’accueil à deux enfants d’une même famille, âgés de moins de cinq ans et ayant des besoins particuliers, en Montérégie, et indique que le besoin de familles d’accueil pour les enfants ayant des besoins particuliers augmente.",
+     "source_title": "Quebec needs more foster families for children with special needs",
+     "source_outlet": "Global News",
+     "source_url": "https://globalnews.ca/news/12211256/quebec-foster-families-special-needs/",
+     "source_type": "media",
+     "post": "2027-01-01",
+     "background": false
+    },
+    {
      "date": "2026-12-30",
      "en": "Radio-Canada reports that Santé Québec acknowledges a significant number of unfilled paramedic shifts in Abitibi-Témiscamingue over the holidays, without saying how many or where; disruptions were reported online between Dec. 23 and 29.",
      "fr": "Radio-Canada rapporte que Santé Québec reconnaît qu’un nombre significatif de quarts d’ambulanciers ne sont pas comblés en Abitibi-Témiscamingue pendant les Fêtes, sans dire combien ni où; des bris de service ont été signalés en ligne entre le 23 et le 29 décembre.",
@@ -2768,6 +2803,17 @@
      "source_type": "media",
      "post": "2026-12-31",
      "background": false
+    },
+    {
+     "date": "2026-12-31",
+     "en": "Santé Québec Abitibi-Témiscamingue announces that the delivery service at Amos Hospital will close from Jan. 4 to Jan. 8, 2027, because of a shortage of medical staff, Radio-Canada reports.",
+     "fr": "Santé Québec Abitibi-Témiscamingue annonce que le service d’accouchement de l’Hôpital d’Amos fermera du 4 au 8 janvier 2027 en raison d’un manque d’effectifs médicaux, rapporte Radio-Canada.",
+     "source_title": "Pas d’accouchements à l’Hôpital d’Amos pendant quatre jours",
+     "source_outlet": "Radio-Canada",
+     "source_url": "https://ici.radio-canada.ca/article/info/2310622/sante-quebec-abitibi-service-accouchement",
+     "source_type": "media",
+     "post": "2027-01-01",
+     "background": false
     }
    ],
    "tldr": {
@@ -2780,8 +2826,8 @@
      "fr": "Santé Québec est l’employeur du personnel du réseau : tout changement touche la gestion des hôpitaux et des cliniques."
     },
     "now": {
-     "en": "The operating room at the Sainte-Anne-des-Monts hospital closed on Dec. 31 because of a nursing shortage, until the morning of Jan. 4, Radio-Canada reported. On Dec. 30, Radio-Canada reported many unfilled paramedic shifts in Abitibi-Témiscamingue and ongoing interruptions to obstetrics services in Gaspésie.",
-     "fr": "Le bloc opératoire de l’hôpital de Sainte-Anne-des-Monts a fermé le 31 décembre en raison d’une pénurie de personnel infirmier, jusqu’au matin du 4 janvier, a rapporté Radio-Canada. Le 30 décembre, Radio-Canada a rapporté un nombre significatif de quarts d’ambulanciers non comblés en Abitibi-Témiscamingue et des interruptions du service d’obstétrique en Gaspésie."
+     "en": "On Dec. 31, Santé Québec announced that the delivery service at Amos Hospital will close from Jan. 4 to 8 because of a shortage of medical staff. The operating room at the Sainte-Anne-des-Monts hospital closed on Dec. 31 because of a nursing shortage, until the morning of Jan. 4. On Dec. 29, Santé Québec appealed for a foster family for two young children with special needs in Montérégie.",
+     "fr": "Le 31 décembre, Santé Québec a annoncé que le service d’accouchement de l’Hôpital d’Amos fermera du 4 au 8 janvier en raison d’un manque d’effectifs médicaux. Le bloc opératoire de l’hôpital de Sainte-Anne-des-Monts a fermé le 31 décembre en raison d’une pénurie de personnel infirmier, jusqu’au matin du 4 janvier. Le 29 décembre, Santé Québec a fait appel à une famille d’accueil pour deux jeunes enfants ayant des besoins particuliers en Montérégie."
     },
     "en": "Since Dec. 8, Santé Québec has rolled out its AI virtual assistant Oriento province-wide on the 811 helpline to reduce nurses’ note-taking time.",
     "fr": "Depuis le 8 décembre, Santé Québec a déployé son assistant virtuel IA Oriento partout au Québec sur la ligne 811 pour réduire la prise de notes des infirmières."
@@ -3074,7 +3120,9 @@
     "alex-boissonneault",
     "banques-alimentaires-quebec",
     "revenu-quebec",
-    "retraite-quebec"
+    "retraite-quebec",
+    "saaq",
+    "regie-energie"
    ],
    "events": [
     {
@@ -3976,6 +4024,17 @@
      "source_type": "media",
      "post": "2026-12-31",
      "background": false
+    },
+    {
+     "date": "2026-12-31",
+     "en": "Radio-Canada reports that in 2027 the government and public bodies will no longer be required to keep annual increases to their fees below 3%; the Plamondon government kept that limit only for tuition and childcare fees.",
+     "fr": "Radio-Canada rapporte qu’en 2027, le gouvernement et les organismes publics ne seront plus tenus de limiter à moins de 3 % par an la hausse de leurs tarifs; le gouvernement Plamondon n’a maintenu cette limite que pour les droits de scolarité et les frais de garde.",
+     "source_title": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "source_outlet": "Radio-Canada",
+     "source_url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles",
+     "source_type": "media",
+     "post": "2027-01-01",
+     "background": false
     }
    ],
    "tldr": {
@@ -3988,8 +4047,8 @@
      "fr": "Ces choix décident qui dirige les services publics. Selon une analyse, 1,6 G$ par année doit être retranché de la masse salariale de l’État."
     },
     "now": {
-     "en": "The PQ minority government won 60 of 127 seats in October 2026. On Dec. 28, CBC reported that the government can pass laws with the support of any one of the three opposition parties. On Dec. 31, Noovo Info reported that the government is extending the Roulez vert electric-vehicle subsidy starting Jan. 1, 2027.",
-     "fr": "Le gouvernement minoritaire du PQ a remporté 60 des 127 sièges en octobre 2026. Le 28 décembre, CBC a rapporté que le gouvernement peut faire adopter des lois avec l’appui de n’importe lequel des trois partis d’opposition. Le 31 décembre, Noovo Info a rapporté que le gouvernement prolonge la subvention Roulez vert pour les véhicules électriques à compter du 1er janvier 2027."
+     "en": "The PQ minority government won 60 of 127 seats in October 2026. On Dec. 31, Noovo Info reported that the government is extending the Roulez vert electric-vehicle subsidy starting Jan. 1, 2027. The same day, Radio-Canada reported that in 2027 the government and public bodies will generally no longer have to keep increases to their fees below 3% a year.",
+     "fr": "Le gouvernement minoritaire du PQ a remporté 60 des 127 sièges en octobre 2026. Le 31 décembre, Noovo Info a rapporté que le gouvernement prolonge la subvention Roulez vert pour les véhicules électriques à compter du 1er janvier 2027. Le même jour, Radio-Canada a rapporté qu’en 2027, le gouvernement et les organismes publics ne seront généralement plus tenus de limiter à moins de 3 % par an la hausse de leurs tarifs."
     },
     "en": "On Dec. 18, Premier St-Pierre Plamondon suspended AI and Digital Minister Delegate Anne Nguyen and asked the Chief Electoral Officer to investigate her résumé; the government also renewed its 3% tuition and public-fee cap for another year, and the D’Astous commission wrapped up 2026 hearings ahead of first recommendations in January.",
     "fr": "Le 18 décembre, le premier ministre St-Pierre Plamondon a suspendu la ministre déléguée à l’IA et au Numérique, Anne Nguyen, et demandé au DGEQ d’enquêter sur son CV; Québec a aussi reconduit d’un an son plafond de 3 % sur les droits de scolarité et tarifs publics, et la commission D’Astous a conclu ses auditions de 2026 avant ses premières recommandations en janvier."
@@ -6292,6 +6351,17 @@
      "source_type": "media",
      "post": "2026-11-23",
      "background": false
+    },
+    {
+     "date": "2027-01-01",
+     "en": "Radio-Canada reports that employees of the Outardes sawmill will return to the plant in January after lengthy negotiations, but that the mill could close again as early as this spring without a long-term agreement.",
+     "fr": "Radio-Canada rapporte que les employés de la scierie des Outardes retourneront à l’usine en janvier après de longues négociations, mais que l’usine pourrait refermer dès le printemps sans entente à long terme.",
+     "source_title": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "source_outlet": "Radio-Canada",
+     "source_url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027",
+     "source_type": "media",
+     "post": "2027-01-01",
+     "background": false
     }
    ],
    "tldr": {
@@ -6304,8 +6374,8 @@
      "fr": "Quelque 115 personnes y travaillent encore. L’entreprise attendait des autorisations pour couper du bois plus près de la scierie afin de réduire ses coûts."
     },
     "now": {
-     "en": "Boisaco says it has reached an agreement with Domtar on access to wood closer to the mill; Unifor says this is only a temporary solution. Criticized by local elected officials, the forestry minister’s office says it set up a crisis cell and will soon present a plan to reform the forestry regime.",
-     "fr": "Boisaco affirme s’être entendue avec Domtar sur l’accès à du bois plus près de la scierie; Unifor rappelle que ce n’est qu’une solution temporaire. Critiqué par des élus locaux, le cabinet de la ministre des Forêts dit avoir mis sur pied une cellule de crise et présentera prochainement un plan de réforme du régime forestier."
+     "en": "Domtar announced the indefinite closure of the Outardes sawmill on Nov. 13, 2026. On Jan. 1, 2027, Radio-Canada reported that employees will return to the plant in January after lengthy negotiations. Without a long-term agreement with Quebec, the mill could close again as early as this spring.",
+     "fr": "Domtar a annoncé la fermeture pour une durée indéterminée de la scierie des Outardes le 13 novembre 2026. Le 1er janvier 2027, Radio-Canada a rapporté que les employés retourneront à l’usine en janvier après de longues négociations. Sans entente à long terme avec Québec, l’usine pourrait refermer dès le printemps."
     }
    }
   },

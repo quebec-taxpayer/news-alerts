@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T15:35:13Z",
+ "generated": "2027-01-01T15:34:06Z",
  "note": "An edge means two names were mentioned in the same news story. It implies no relationship, wrongdoing or involvement.",
- "story_count": 706,
+ "story_count": 715,
  "days": {
   "2026-10-21": {
    "post": "/2026/10/21/digest/",
@@ -7332,6 +7332,87 @@
      ]
     }
    ]
+  },
+  "2027-01-01": {
+   "post": "/2027/01/01/digest/",
+   "stories": [
+    {
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles",
+     "entities": [
+      "energir",
+      "hydro-quebec",
+      "pspp",
+      "regie-energie",
+      "saaq"
+     ]
+    },
+    {
+     "headline": "Le communautaire réclame un fonds d’urgence de 360 M$",
+     "url": "https://www.courrierfrontenac.qc.ca/actualites/le-communautaire-reclame-un-fonds-durgence-de-360-m/",
+     "entities": [
+      "communautaire-a-boutte",
+      "rq-aca"
+     ]
+    },
+    {
+     "headline": "Le Superstar II effectue sa première traversée entre Cap-aux-Meules et Souris",
+     "url": "https://ici.radio-canada.ca/article/info/2310586/remplacement-superstar-navire-iles-madeleine",
+     "entities": [
+      "ctma"
+     ]
+    },
+    {
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027",
+     "entities": [
+      "gouv-canada",
+      "hy2gen",
+      "hydro-quebec",
+      "innergex",
+      "kino-aski-lng",
+      "mrc-manicouagan",
+      "pessamit"
+     ]
+    },
+    {
+     "headline": "Menace de tarifs douaniers à 50 %: une situation « invivable » chez Cabico",
+     "url": "https://ici.radio-canada.ca/article/info/2310652/tarifs-douaniers-cabico-alain-ouzilleau",
+     "entities": [
+      "cabico"
+     ]
+    },
+    {
+     "headline": "Assurance-médicaments: des experts jugent nécessaire de revoir le régime québécois",
+     "url": "https://www.noovo.info/fils-de-presse/article/assurance-medicaments-des-experts-jugent-necessaire-de-revoir-le-regime-quebecois/",
+     "entities": [
+      "ramq"
+     ]
+    },
+    {
+     "headline": "Pas d’accouchements à l’Hôpital d’Amos pendant quatre jours",
+     "url": "https://ici.radio-canada.ca/article/info/2310622/sante-quebec-abitibi-service-accouchement",
+     "entities": [
+      "sante-quebec-abitibi"
+     ]
+    },
+    {
+     "headline": "Quebec needs more foster families for children with special needs",
+     "url": "https://globalnews.ca/news/12211256/quebec-foster-families-special-needs/",
+     "entities": [
+      "sante-quebec",
+      "sante-quebec-monteregie-ouest"
+     ]
+    },
+    {
+     "headline": "Le parc marin du Saguenay–Saint-Laurent officiellement agrandi : une avancée importante pour la protection du fleuve",
+     "url": "https://www.lemanic.ca/2026/12/31/le-parc-marin-du-saguenay-saint-laurent-officiellement-agrandi-une-avancee-importante-pour-la-protection-du-fleuve/",
+     "entities": [
+      "gouv-canada",
+      "parc-marin-saguenay"
+     ]
+    }
+   ]
   }
  },
  "nodes": [
@@ -7343,7 +7424,7 @@
     "PSPP",
     "St-Pierre Plamondon"
    ],
-   "mentions": 138,
+   "mentions": 139,
    "stories": [
     {
      "date": "2026-10-21",
@@ -8034,6 +8115,11 @@
      "date": "2026-12-29",
      "headline": "Carney demeure le politicien le plus populaire au Québec, mais Duhaime fait un bond spectaculaire",
      "url": "https://www.noovo.info/nouvelles/politique/article/carney-demeure-le-politicien-le-plus-populaire-au-quebec-mais-duhaime-fait-un-bond-spectaculaire/"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
     }
    ]
   },
@@ -8527,7 +8613,7 @@
    "aliases": [
     "HQ"
    ],
-   "mentions": 72,
+   "mentions": 74,
    "stories": [
     {
      "date": "2026-10-21",
@@ -8888,6 +8974,16 @@
      "date": "2026-12-31",
      "headline": "L’électricité de retour en Mauricie et au Centre-du-Québec",
      "url": "https://ici.radio-canada.ca/article/info/2310566/retour-electricite-mauricie-centre-du-quebec"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
     }
    ]
   },
@@ -8896,7 +8992,7 @@
    "name": "Santé Québec",
    "type": "organization",
    "aliases": [],
-   "mentions": 52,
+   "mentions": 53,
    "stories": [
     {
      "date": "2026-10-21",
@@ -9157,6 +9253,11 @@
      "date": "2026-12-30",
      "headline": "Les urgences du Québec devraient connaître leur pic d’achalandage dans les prochains jours",
      "url": "https://ici.radio-canada.ca/article/info/2310340/urgences-quebec-achalandage-civiere-congestion-hopitaux"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Quebec needs more foster families for children with special needs",
+     "url": "https://globalnews.ca/news/12211256/quebec-foster-families-special-needs/"
     }
    ]
   },
@@ -12065,6 +12166,102 @@
    ]
   },
   {
+   "id": "saaq",
+   "name": "Société de l’assurance automobile du Québec",
+   "type": "organization",
+   "aliases": [
+    "SAAQ"
+   ],
+   "mentions": 17,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
+    },
+    {
+     "date": "2026-10-25",
+     "headline": "Maintenant armés, les contrôleurs routiers reprennent progressivement les patrouilles",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295065/controleurs-routiers-arme-routes-infraction"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
+    },
+    {
+     "date": "2026-11-12",
+     "headline": "Une ex-employée et deux complices accusés de vol de données de la SAAQ",
+     "url": "https://www.noovo.info/nouvelles/justice/article/une-ex-employee-et-deux-complices-accuses-de-vol-de-donnees-de-la-saaq/"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
+     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Fiasco SAAQclic: la firme d’une consultante exclue des contrats publics pour cinq ans",
+     "url": "https://www.tvanouvelles.ca/2026/11/17/fiasco-saaqclic--loulou--bannie-des-contrats-publics-pour-cinq-ans"
+    },
+    {
+     "date": "2026-11-19",
+     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
+    },
+    {
+     "date": "2026-12-07",
+     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
+     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Un ex-employé de la SAAQ accusé d’avoir exfiltré des données confidentielles",
+     "url": "https://www.noovo.info/nouvelles/patrouille/article/un-ex-employe-de-la-saaq-accuse-davoir-exfiltre-des-donnees-confidentielles"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "À défaut de s’entendre avec la SAAQ, Waterloo ferme son point de service",
+     "url": "https://www.lavoixdelest.ca/actualites/actualites-locales/2026/12/16/a-defaut-de-sentendre-avec-la-saaq-waterloo-ferme-son-point-de-service-NLG55PZNY5H2BATHQYKUAZGNAM/"
+    },
+    {
+     "date": "2026-12-22",
+     "headline": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
+     "url": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "La SAAQ met en garde la population contre de fausses contraventions par texto",
+     "url": "https://www.lapresse.ca/actualites/2026-12-23/la-saaq-met-en-garde-la-population-contre-de-fausses-contraventions-par-texto.php"
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Élargissement de la 55: l’appel d’offres enfin lancé",
+     "url": "https://www.lenouvelliste.ca/actualites/actualites-locales/2026/12/23/elargissement-de-la-55-lappel-doffres-enfin-lance-AQTAB4F3C5AALAWHP2L266DVX4/"
+    },
+    {
+     "date": "2026-12-28",
+     "headline": "Fausses contraventions par texto : la SAAQ met en garde contre une nouvelle vague de tentative de fraude",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/fausses-contraventions-par-texto-la-saaq-met-en-garde-contre-une-nouvelle-vague-de-tentative-de-fraude-73648"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
+    }
+   ]
+  },
+  {
    "id": "ville-quebec",
    "name": "Ville de Québec",
    "type": "organization",
@@ -12252,93 +12449,94 @@
    ]
   },
   {
-   "id": "saaq",
-   "name": "Société de l’assurance automobile du Québec",
+   "id": "regie-energie",
+   "name": "Régie de l’énergie",
    "type": "organization",
    "aliases": [
-    "SAAQ"
+    "Régie de l'énergie",
+    "Régie"
    ],
    "mentions": 16,
    "stories": [
     {
-     "date": "2026-10-22",
-     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
+     "date": "2026-10-21",
+     "headline": "Hydro-Québec accusée de vouloir vendre aux enchères l’électricité",
+     "url": "https://ici.radio-canada.ca/nouvelle/2292422/centres-donnees-tarif-electricite-hydro-quebec-encheres"
     },
     {
-     "date": "2026-10-25",
-     "headline": "Maintenant armés, les contrôleurs routiers reprennent progressivement les patrouilles",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295065/controleurs-routiers-arme-routes-infraction"
+     "date": "2026-10-24",
+     "headline": "Fini le gaz américain chez Énergir",
+     "url": "https://www.journaldequebec.com/2026/10/23/fini-le-gaz-americain-chez-energir"
     },
     {
      "date": "2026-10-27",
-     "headline": "Véhicules lourds et sécurité : les proches de Tanya et Eliott veulent « faire leur part »",
-     "url": "https://ici.radio-canada.ca/nouvelle/2295938/camions-lourds-tanya-eliott-lalonde-audiences-publiques-coroner"
+     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
+     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
     },
     {
-     "date": "2026-11-12",
-     "headline": "Une ex-employée et deux complices accusés de vol de données de la SAAQ",
-     "url": "https://www.noovo.info/nouvelles/justice/article/une-ex-employee-et-deux-complices-accuses-de-vol-de-donnees-de-la-saaq/"
+     "date": "2026-11-03",
+     "headline": "Hausse de production | Hydro-Québec manque de jus",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-03/hausse-de-production/hydro-quebec-manque-de-jus.php"
     },
     {
-     "date": "2026-11-14",
-     "headline": "Il aurait fraudé des clients de la SAAQ pour des dizaines de milliers de dollars",
-     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/11/13/il-aurait-fraude-des-clients-de-la-saaq-pour-des-dizaines-de-milliers-de-dollars-7OWCZITUD5DKNB5IYUVBHKA64Q/"
+     "date": "2026-11-05",
+     "headline": "Hydro-Québec to sell part of New York power line to Kahnawà:ke",
+     "url": "https://www.cbc.ca/news/canada/montreal/hydro-quebec-to-sell-part-of-new-york-power-line-to-kahnawa-ke-9.7410211"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Équiterre exige un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
     },
     {
      "date": "2026-11-17",
-     "headline": "Fiasco SAAQclic: la firme d’une consultante exclue des contrats publics pour cinq ans",
-     "url": "https://www.tvanouvelles.ca/2026/11/17/fiasco-saaqclic--loulou--bannie-des-contrats-publics-pour-cinq-ans"
-    },
-    {
-     "date": "2026-11-19",
-     "headline": "Montérégie – Les contrôleurs routiers commencent à patrouiller armés sur les routes",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-18/monteregie/les-controleurs-routiers-commencent-a-patrouiller-armes-sur-les-routes.php"
-    },
-    {
-     "date": "2026-12-07",
-     "headline": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
-     "url": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette"
+     "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
+     "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
     },
     {
      "date": "2026-12-08",
-     "headline": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
-     "url": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi"
+     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
+     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
+     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
     },
     {
      "date": "2026-12-11",
-     "headline": "Un ex-employé de la SAAQ accusé d’avoir exfiltré des données confidentielles",
-     "url": "https://www.noovo.info/nouvelles/patrouille/article/un-ex-employe-de-la-saaq-accuse-davoir-exfiltre-des-donnees-confidentielles"
+     "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
     },
     {
-     "date": "2026-12-21",
-     "headline": "À défaut de s’entendre avec la SAAQ, Waterloo ferme son point de service",
-     "url": "https://www.lavoixdelest.ca/actualites/actualites-locales/2026/12/16/a-defaut-de-sentendre-avec-la-saaq-waterloo-ferme-son-point-de-service-NLG55PZNY5H2BATHQYKUAZGNAM/"
+     "date": "2026-12-14",
+     "headline": "Daniel Côté dénonce un écart « injustifiable » de 25 ¢/L en Gaspésie",
+     "url": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Hydro-Québec lance un dernier appel pour les centres de données",
+     "url": "https://www.noovo.info/nouvelles/economie/article/hydro-quebec-lance-un-dernier-appel-pour-les-centres-de-donnees/"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Google demande à la Régie de rejeter la hausse des tarifs pour les centres de données",
+     "url": "https://ici.radio-canada.ca/article/info/2307983/google-regie-energie-centre-donnees"
     },
     {
      "date": "2026-12-22",
-     "headline": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
-     "url": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres"
+     "headline": "Centres de données: les distributeurs municipaux s’opposent aux hausses «par principe»",
+     "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/21/centres-de-donnees-les-distributeurs-municipaux-sopposent-aux-hausses-par-principe-5C2JVSBLIRCGZDMFLS6B5PYCPA/"
     },
     {
-     "date": "2026-12-23",
-     "headline": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
-     "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+     "date": "2026-12-29",
+     "headline": "Suivi administratif de la décision D-2025-119 pour l’hiver 2025-2026",
+     "url": "https://www.regie-energie.qc.ca/storage/app/media/Suivis/Suivi%20D-2025-119/suivi-d-2025-119-hiver2025-2026-optionsgdp-engagement-et-latitude.pdf"
     },
     {
-     "date": "2026-12-24",
-     "headline": "La SAAQ met en garde la population contre de fausses contraventions par texto",
-     "url": "https://www.lapresse.ca/actualites/2026-12-23/la-saaq-met-en-garde-la-population-contre-de-fausses-contraventions-par-texto.php"
-    },
-    {
-     "date": "2026-12-24",
-     "headline": "Élargissement de la 55: l’appel d’offres enfin lancé",
-     "url": "https://www.lenouvelliste.ca/actualites/actualites-locales/2026/12/23/elargissement-de-la-55-lappel-doffres-enfin-lance-AQTAB4F3C5AALAWHP2L266DVX4/"
-    },
-    {
-     "date": "2026-12-28",
-     "headline": "Fausses contraventions par texto : la SAAQ met en garde contre une nouvelle vague de tentative de fraude",
-     "url": "https://www.quebec.ca/nouvelles/actualites/details/fausses-contraventions-par-texto-la-saaq-met-en-garde-contre-une-nouvelle-vague-de-tentative-de-fraude-73648"
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
     }
    ]
   },
@@ -12426,93 +12624,6 @@
      "date": "2026-12-31",
      "headline": "Monarchie au Canada | Le « serment au peuple » soutenu par 71 % des Canadiens",
      "url": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php"
-    }
-   ]
-  },
-  {
-   "id": "regie-energie",
-   "name": "Régie de l’énergie",
-   "type": "organization",
-   "aliases": [
-    "Régie de l'énergie",
-    "Régie"
-   ],
-   "mentions": 15,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Hydro-Québec accusée de vouloir vendre aux enchères l’électricité",
-     "url": "https://ici.radio-canada.ca/nouvelle/2292422/centres-donnees-tarif-electricite-hydro-quebec-encheres"
-    },
-    {
-     "date": "2026-10-24",
-     "headline": "Fini le gaz américain chez Énergir",
-     "url": "https://www.journaldequebec.com/2026/10/23/fini-le-gaz-americain-chez-energir"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
-     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Hausse de production | Hydro-Québec manque de jus",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-03/hausse-de-production/hydro-quebec-manque-de-jus.php"
-    },
-    {
-     "date": "2026-11-05",
-     "headline": "Hydro-Québec to sell part of New York power line to Kahnawà:ke",
-     "url": "https://www.cbc.ca/news/canada/montreal/hydro-quebec-to-sell-part-of-new-york-power-line-to-kahnawa-ke-9.7410211"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Équiterre exige un moratoire sur les centres de données",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
-     "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
-     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
-     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "Daniel Côté dénonce un écart « injustifiable » de 25 ¢/L en Gaspésie",
-     "url": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts"
-    },
-    {
-     "date": "2026-12-16",
-     "headline": "Hydro-Québec lance un dernier appel pour les centres de données",
-     "url": "https://www.noovo.info/nouvelles/economie/article/hydro-quebec-lance-un-dernier-appel-pour-les-centres-de-donnees/"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Google demande à la Régie de rejeter la hausse des tarifs pour les centres de données",
-     "url": "https://ici.radio-canada.ca/article/info/2307983/google-regie-energie-centre-donnees"
-    },
-    {
-     "date": "2026-12-22",
-     "headline": "Centres de données: les distributeurs municipaux s’opposent aux hausses «par principe»",
-     "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/21/centres-de-donnees-les-distributeurs-municipaux-sopposent-aux-hausses-par-principe-5C2JVSBLIRCGZDMFLS6B5PYCPA/"
-    },
-    {
-     "date": "2026-12-29",
-     "headline": "Suivi administratif de la décision D-2025-119 pour l’hiver 2025-2026",
-     "url": "https://www.regie-energie.qc.ca/storage/app/media/Suivis/Suivi%20D-2025-119/suivi-d-2025-119-hiver2025-2026-optionsgdp-engagement-et-latitude.pdf"
     }
    ]
   },
@@ -14979,6 +15090,53 @@
    ]
   },
   {
+   "id": "gouv-canada",
+   "name": "Gouvernement du Canada",
+   "type": "organization",
+   "aliases": [
+    "Ottawa",
+    "gouvernement fédéral"
+   ],
+   "mentions": 7,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Ottawa prête 193 millions à deux géants de l’aluminium",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-24/ottawa-prete-193-millions-a-deux-geants-de-l-aluminium.php"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
+     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
+    },
+    {
+     "date": "2026-11-22",
+     "headline": "Programme d’échange étudiant – Le Québec veut être le seul maître d’œuvre du chantier Erasmus+",
+     "url": "https://www.lapresse.ca/actualites/education/2026-11-22/programme-d-echange-etudiant/le-quebec-veut-etre-le-seul-maitre-d-oeuvre-du-chantier-erasmus.php"
+    },
+    {
+     "date": "2026-12-21",
+     "headline": "Ottawa octroie une somme de 125 M$ à la compagnie ArcelorMittal",
+     "url": "https://ici.radio-canada.ca/article/info/2308631/arcelormittal-financement-federal-port-cartier"
+    },
+    {
+     "date": "2026-12-26",
+     "headline": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+     "url": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Le parc marin du Saguenay–Saint-Laurent officiellement agrandi : une avancée importante pour la protection du fleuve",
+     "url": "https://www.lemanic.ca/2026/12/31/le-parc-marin-du-saguenay-saint-laurent-officiellement-agrandi-une-avancee-importante-pour-la-protection-du-fleuve/"
+    }
+   ]
+  },
+  {
    "id": "manon-jeannotte",
    "name": "Manon Jeannotte",
    "type": "person",
@@ -16320,42 +16478,6 @@
    ]
   },
   {
-   "id": "gouv-canada",
-   "name": "Gouvernement du Canada",
-   "type": "organization",
-   "aliases": [
-    "Ottawa"
-   ],
-   "mentions": 5,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Ottawa prête 193 millions à deux géants de l’aluminium",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-24/ottawa-prete-193-millions-a-deux-geants-de-l-aluminium.php"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
-     "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
-    },
-    {
-     "date": "2026-11-22",
-     "headline": "Programme d’échange étudiant – Le Québec veut être le seul maître d’œuvre du chantier Erasmus+",
-     "url": "https://www.lapresse.ca/actualites/education/2026-11-22/programme-d-echange-etudiant/le-quebec-veut-etre-le-seul-maitre-d-oeuvre-du-chantier-erasmus.php"
-    },
-    {
-     "date": "2026-12-21",
-     "headline": "Ottawa octroie une somme de 125 M$ à la compagnie ArcelorMittal",
-     "url": "https://ici.radio-canada.ca/article/info/2308631/arcelormittal-financement-federal-port-cartier"
-    },
-    {
-     "date": "2026-12-26",
-     "headline": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
-     "url": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026"
-    }
-   ]
-  },
-  {
    "id": "ian-demers",
    "name": "Ian Demers",
    "type": "person",
@@ -16386,6 +16508,40 @@
      "date": "2026-11-30",
      "headline": "Serment au roi : la décision de la Cour d’appel ne tranchera pas sur le fond",
      "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+    }
+   ]
+  },
+  {
+   "id": "innergex",
+   "name": "Innergex",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
+     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Éolien: les opposants durcissent le ton",
+     "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/12/eolien-les-opposants-durcissent-le-ton-G2HWJ347RZFNJKOUJ54WWAPQEQ/"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
     }
    ]
   },
@@ -16817,6 +16973,40 @@
    ]
   },
   {
+   "id": "energir",
+   "name": "Énergir",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 5,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Fini le gaz américain chez Énergir",
+     "url": "https://www.journaldequebec.com/2026/10/23/fini-le-gaz-americain-chez-energir"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
+     "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
+     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    },
+    {
+     "date": "2026-12-18",
+     "headline": "Entente sur la biénergie entre Hydro-Québec et Énergir – Des résultats médiocres et un coût élevé",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-17/entente-sur-la-bienergie-entre-hydro-quebec-et-energir/des-resultats-mediocres-et-un-cout-eleve.php"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
+    }
+   ]
+  },
+  {
    "id": "ariane-mignolet",
    "name": "Ariane Mignolet",
    "type": "person",
@@ -17236,35 +17426,6 @@
    ]
   },
   {
-   "id": "innergex",
-   "name": "Innergex",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
-     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Des terres publiques «alléchantes» pour l’éolien",
-     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Éolien: les opposants durcissent le ton",
-     "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/12/eolien-les-opposants-durcissent-le-ton-G2HWJ347RZFNJKOUJ54WWAPQEQ/"
-    }
-   ]
-  },
-  {
    "id": "nathalie-roy",
    "name": "Nathalie Roy",
    "type": "person",
@@ -17353,6 +17514,37 @@
      "date": "2026-12-03",
      "headline": "Rapport annuel 2025-2026 — Intégrité publique : un recours croissant aux mécanismes de divulgation",
      "url": "https://protecteurducitoyen.qc.ca/fr/nouvelles/communiques/rapport-annuel-2025-2026-integrite-publique-recours-croissant-mecanismes-divulgation"
+    }
+   ]
+  },
+  {
+   "id": "ramq",
+   "name": "Régie de l’assurance maladie du Québec",
+   "type": "organization",
+   "aliases": [
+    "RAMQ"
+   ],
+   "mentions": 4,
+   "stories": [
+    {
+     "date": "2026-11-12",
+     "headline": "Santé Québec annule un projet pilote de chirurgies au privé",
+     "url": "https://ici.radio-canada.ca/article/info/2299993/sante-quebec-cms-prive-chirurgies-oerthopediques"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "GMF : un rendez-vous en inscription collective coûte deux fois plus cher, note la VGQ",
+     "url": "https://ici.radio-canada.ca/article/info/2304999/rapport-verificatrice-generale-quebec-gmf"
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "Quebec medical billing website still shut down a week after cyberattack",
+     "url": "https://montrealgazette.com/news/health/quebec-medical-billing-website-still-shut-down-a-week-after-cyberattack/"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Assurance-médicaments: des experts jugent nécessaire de revoir le régime québécois",
+     "url": "https://www.noovo.info/fils-de-presse/article/assurance-medicaments-des-experts-jugent-necessaire-de-revoir-le-regime-quebecois/"
     }
    ]
   },
@@ -17626,35 +17818,6 @@
      "date": "2026-12-31",
      "headline": "L’électricité de retour en Mauricie et au Centre-du-Québec",
      "url": "https://ici.radio-canada.ca/article/info/2310566/retour-electricite-mauricie-centre-du-quebec"
-    }
-   ]
-  },
-  {
-   "id": "energir",
-   "name": "Énergir",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 4,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Fini le gaz américain chez Énergir",
-     "url": "https://www.journaldequebec.com/2026/10/23/fini-le-gaz-americain-chez-energir"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
-     "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
-     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
-    },
-    {
-     "date": "2026-12-18",
-     "headline": "Entente sur la biénergie entre Hydro-Québec et Énergir – Des résultats médiocres et un coût élevé",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-17/entente-sur-la-bienergie-entre-hydro-quebec-et-energir/des-resultats-mediocres-et-un-cout-eleve.php"
     }
    ]
   },
@@ -18005,6 +18168,32 @@
      "date": "2026-12-11",
      "headline": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
      "url": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen"
+    }
+   ]
+  },
+  {
+   "id": "pessamit",
+   "name": "Conseil des Innus de Pessamit",
+   "type": "organization",
+   "aliases": [
+    "Pessamit"
+   ],
+   "mentions": 3,
+   "stories": [
+    {
+     "date": "2026-12-12",
+     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
+     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+    },
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
     }
    ]
   },
@@ -18741,32 +18930,6 @@
      "date": "2026-12-15",
      "headline": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
      "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
-    }
-   ]
-  },
-  {
-   "id": "ramq",
-   "name": "Régie de l’assurance maladie du Québec",
-   "type": "organization",
-   "aliases": [
-    "RAMQ"
-   ],
-   "mentions": 3,
-   "stories": [
-    {
-     "date": "2026-11-12",
-     "headline": "Santé Québec annule un projet pilote de chirurgies au privé",
-     "url": "https://ici.radio-canada.ca/article/info/2299993/sante-quebec-cms-prive-chirurgies-oerthopediques"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "GMF : un rendez-vous en inscription collective coûte deux fois plus cher, note la VGQ",
-     "url": "https://ici.radio-canada.ca/article/info/2304999/rapport-verificatrice-generale-quebec-gmf"
-    },
-    {
-     "date": "2026-12-23",
-     "headline": "Quebec medical billing website still shut down a week after cyberattack",
-     "url": "https://montrealgazette.com/news/health/quebec-medical-billing-website-still-shut-down-a-week-after-cyberattack/"
     }
    ]
   },
@@ -19648,27 +19811,6 @@
      "date": "2026-12-16",
      "headline": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
      "url": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161"
-    }
-   ]
-  },
-  {
-   "id": "pessamit",
-   "name": "Conseil des Innus de Pessamit",
-   "type": "organization",
-   "aliases": [
-    "Pessamit"
-   ],
-   "mentions": 2,
-   "stories": [
-    {
-     "date": "2026-12-12",
-     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
-     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
-    },
-    {
-     "date": "2026-12-14",
-     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
-     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
     }
    ]
   },
@@ -20555,6 +20697,27 @@
    ]
   },
   {
+   "id": "kino-aski-lng",
+   "name": "Kino Aski LNG",
+   "type": "organization",
+   "aliases": [
+    "Kino Aski"
+   ],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
    "id": "lgs",
    "name": "LGS (filiale d’IBM)",
    "type": "organization",
@@ -20634,6 +20797,25 @@
      "date": "2026-12-13",
      "headline": "Éolien: les opposants durcissent le ton",
      "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/12/eolien-les-opposants-durcissent-le-ton-G2HWJ347RZFNJKOUJ54WWAPQEQ/"
+    }
+   ]
+  },
+  {
+   "id": "mrc-manicouagan",
+   "name": "MRC de Manicouagan",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 2,
+   "stories": [
+    {
+     "date": "2026-12-12",
+     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
+     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
     }
    ]
   },
@@ -22572,6 +22754,20 @@
    ]
   },
   {
+   "id": "cabico",
+   "name": "Cabico",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Menace de tarifs douaniers à 50 %: une situation « invivable » chez Cabico",
+     "url": "https://ici.radio-canada.ca/article/info/2310652/tarifs-douaniers-cabico-alain-ouzilleau"
+    }
+   ]
+  },
+  {
    "id": "cadence",
    "name": "Cadence",
    "type": "organization",
@@ -23415,6 +23611,22 @@
      "date": "2026-12-14",
      "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
      "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    }
+   ]
+  },
+  {
+   "id": "ctma",
+   "name": "Coopérative de transport maritime et aérien",
+   "type": "organization",
+   "aliases": [
+    "CTMA"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Le Superstar II effectue sa première traversée entre Cap-aux-Meules et Souris",
+     "url": "https://ici.radio-canada.ca/article/info/2310586/remplacement-superstar-navire-iles-madeleine"
     }
    ]
   },
@@ -24738,6 +24950,20 @@
    ]
   },
   {
+   "id": "hy2gen",
+   "name": "Hy2gen",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
    "id": "hydrolux",
    "name": "Hydrolux",
    "type": "organization",
@@ -25752,22 +25978,6 @@
    ]
   },
   {
-   "id": "kino-aski-lng",
-   "name": "Kino Aski LNG",
-   "type": "organization",
-   "aliases": [
-    "Kino Aski"
-   ],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-14",
-     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
-     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
-    }
-   ]
-  },
-  {
    "id": "kokou-nouwozan-langueh",
    "name": "Kokou Nouwozan Langueh",
    "type": "person",
@@ -25884,6 +26094,20 @@
      "date": "2026-12-02",
      "headline": "Un dépanneur de Saint-Félix-de-Valois condamné pour fraude fiscale",
      "url": "https://www.journaldemontreal.com/2026/12/01/un-depanneur-de-saint-felix-condamne-pour-fraude-fiscale"
+    }
+   ]
+  },
+  {
+   "id": "communautaire-a-boutte",
+   "name": "Le communautaire à boutte",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Le communautaire réclame un fonds d’urgence de 360 M$",
+     "url": "https://www.courrierfrontenac.qc.ca/actualites/le-communautaire-reclame-un-fonds-durgence-de-360-m/"
     }
    ]
   },
@@ -26299,20 +26523,6 @@
      "date": "2026-12-30",
      "headline": "La Haute-Gatineau choisit Enviro Connexions pour valoriser les débris de construction",
      "url": "https://www.chga.fm/la-haute-gatineau-choisit-enviro-connexions-pour-valoriser-les-debris-de-construction/"
-    }
-   ]
-  },
-  {
-   "id": "mrc-manicouagan",
-   "name": "MRC de Manicouagan",
-   "type": "organization",
-   "aliases": [],
-   "mentions": 1,
-   "stories": [
-    {
-     "date": "2026-12-12",
-     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
-     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
     }
    ]
   },
@@ -27641,6 +27851,23 @@
    ]
   },
   {
+   "id": "parc-marin-saguenay",
+   "name": "Parc marin du Saguenay-Saint-Laurent",
+   "type": "organization",
+   "aliases": [
+    "Parc marin du Saguenay–Saint-Laurent",
+    "Parc marin du Saguenay-Saint-Laurent"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Le parc marin du Saguenay–Saint-Laurent officiellement agrandi : une avancée importante pour la protection du fleuve",
+     "url": "https://www.lemanic.ca/2026/12/31/le-parc-marin-du-saguenay-saint-laurent-officiellement-agrandi-une-avancee-importante-pour-la-protection-du-fleuve/"
+    }
+   ]
+  },
+  {
    "id": "parcs-canada",
    "name": "Parcs Canada",
    "type": "organization",
@@ -28311,6 +28538,22 @@
    ]
   },
   {
+   "id": "rq-aca",
+   "name": "Réseau québécois de l’action communautaire autonome",
+   "type": "organization",
+   "aliases": [
+    "RQ-ACA"
+   ],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Le communautaire réclame un fonds d’urgence de 360 M$",
+     "url": "https://www.courrierfrontenac.qc.ca/actualites/le-communautaire-reclame-un-fonds-durgence-de-360-m/"
+    }
+   ]
+  },
+  {
    "id": "rqoh",
    "name": "Réseau québécois des OSBL d’habitation",
    "type": "organization",
@@ -28434,6 +28677,20 @@
    ]
   },
   {
+   "id": "sante-quebec-abitibi",
+   "name": "Santé Québec Abitibi-Témiscamingue",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Pas d’accouchements à l’Hôpital d’Amos pendant quatre jours",
+     "url": "https://ici.radio-canada.ca/article/info/2310622/sante-quebec-abitibi-service-accouchement"
+    }
+   ]
+  },
+  {
    "id": "sante-quebec-mcq",
    "name": "Santé Québec Mauricie-et-Centre-du-Québec",
    "type": "organization",
@@ -28460,6 +28717,20 @@
      "date": "2026-11-29",
      "headline": "Hôpital Pierre-Boucher – Les vestiaires des employés et la buanderie bientôt aménagés pour accueillir des cliniques",
      "url": "https://www.lapresse.ca/actualites/sante/2026-11-29/hopital-pierre-boucher/les-vestiaires-des-employes-et-la-buanderie-bientot-amenages-pour-accueillir-des-cliniques.php"
+    }
+   ]
+  },
+  {
+   "id": "sante-quebec-monteregie-ouest",
+   "name": "Santé Québec Montérégie-Ouest",
+   "type": "organization",
+   "aliases": [],
+   "mentions": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quebec needs more foster families for children with special needs",
+     "url": "https://globalnews.ca/news/12211256/quebec-foster-families-special-needs/"
     }
    ]
   },
@@ -32400,6 +32671,140 @@
    ]
   },
   {
+   "source": "hydro-quebec",
+   "target": "pspp",
+   "weight": 12,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
+     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
+    },
+    {
+     "date": "2026-10-31",
+     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
+     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Équiterre exige un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    },
+    {
+     "date": "2026-11-14",
+     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
+     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
+     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
+    },
+    {
+     "date": "2026-11-28",
+     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
+     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
+    },
+    {
+     "date": "2026-12-01",
+     "headline": "Un tracé d'Hydro-Québec fait monter la tension dans Brome-Missisquoi",
+     "url": "https://www.tvanouvelles.ca/2026/12/01/un-trace-dhydro-quebec-fait-monter-la-tension-dans-brome-missisquoi"
+    },
+    {
+     "date": "2026-12-04",
+     "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
+     "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Churchill Falls : le nouvel accord ne servirait toujours pas les intérêts de T.-N.-L.",
+     "url": "https://ici.radio-canada.ca/article/info/2305778/nouvelle-enetente-churchill-falls-rapport-experts-insatisfaits"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
+     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
+    },
+    {
+     "date": "2026-12-25",
+     "headline": "La Nation innue rappelle à PSPP qu’il n’est « pas maître chez nous »",
+     "url": "https://ici.radio-canada.ca/article/autochtones/2309224/nation-innue-devise-quebec-plamondon"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
+   "target": "regie-energie",
+   "weight": 12,
+   "stories": [
+    {
+     "date": "2026-10-21",
+     "headline": "Hydro-Québec accusée de vouloir vendre aux enchères l’électricité",
+     "url": "https://ici.radio-canada.ca/nouvelle/2292422/centres-donnees-tarif-electricite-hydro-quebec-encheres"
+    },
+    {
+     "date": "2026-10-27",
+     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
+     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    },
+    {
+     "date": "2026-11-03",
+     "headline": "Hausse de production | Hydro-Québec manque de jus",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-03/hausse-de-production/hydro-quebec-manque-de-jus.php"
+    },
+    {
+     "date": "2026-11-05",
+     "headline": "Hydro-Québec to sell part of New York power line to Kahnawà:ke",
+     "url": "https://www.cbc.ca/news/canada/montreal/hydro-quebec-to-sell-part-of-new-york-power-line-to-kahnawa-ke-9.7410211"
+    },
+    {
+     "date": "2026-11-06",
+     "headline": "Équiterre exige un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
+     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
+    },
+    {
+     "date": "2026-12-11",
+     "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
+    },
+    {
+     "date": "2026-12-16",
+     "headline": "Hydro-Québec lance un dernier appel pour les centres de données",
+     "url": "https://www.noovo.info/nouvelles/economie/article/hydro-quebec-lance-un-dernier-appel-pour-les-centres-de-donnees/"
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Google demande à la Régie de rejeter la hausse des tarifs pour les centres de données",
+     "url": "https://ici.radio-canada.ca/article/info/2307983/google-regie-energie-centre-donnees"
+    },
+    {
+     "date": "2026-12-22",
+     "headline": "Centres de données: les distributeurs municipaux s’opposent aux hausses «par principe»",
+     "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/21/centres-de-donnees-les-distributeurs-municipaux-sopposent-aux-hausses-par-principe-5C2JVSBLIRCGZDMFLS6B5PYCPA/"
+    },
+    {
+     "date": "2026-12-29",
+     "headline": "Suivi administratif de la décision D-2025-119 pour l’hiver 2025-2026",
+     "url": "https://www.regie-energie.qc.ca/storage/app/media/Suivis/Suivi%20D-2025-119/suivi-d-2025-119-hiver2025-2026-optionsgdp-engagement-et-latitude.pdf"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
+    }
+   ]
+  },
+  {
    "source": "marie-karlynn-laflamme",
    "target": "sante-quebec",
    "weight": 12,
@@ -32726,130 +33131,6 @@
      "date": "2026-12-12",
      "headline": "St-Pierre Plamondon veut s’attaquer aux effets négatifs de la commission Charbonneau",
      "url": "https://www.ledevoir.com/politique/quebec/1032092/st-pierre-plamondon-veut-attaquer-effets-negatifs-commission-charbonneau"
-    }
-   ]
-  },
-  {
-   "source": "hydro-quebec",
-   "target": "pspp",
-   "weight": 11,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Qui sont les nouveaux ministres: voici ceux qui s'occuperont de votre portefeuille",
-     "url": "https://www.tvanouvelles.ca/2026/10/24/qui-sont-les-nouveaux-ministres-voici-ceux-qui-soccuperont-de-votre-portefeuille"
-    },
-    {
-     "date": "2026-10-31",
-     "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
-     "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Équiterre exige un moratoire sur les centres de données",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
-    },
-    {
-     "date": "2026-11-14",
-     "headline": "Entente sur Churchill Falls – Le contrat n’est pas « scellé dans le béton », affirme le ministre Paquet",
-     "url": "https://www.lapresse.ca/affaires/2026-11-14/entente-sur-churchill-falls/le-contrat-n-est-pas-scelle-dans-le-beton-affirme-le-ministre-paquet.php"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Churchil Falls : Québec n’a pas demandé de renégocier l’accord, dit Wakeham",
-     "url": "https://ici.radio-canada.ca/article/info/2301203/churchill-falls-quebec-renegocier-wakeham"
-    },
-    {
-     "date": "2026-11-28",
-     "headline": "Churchill Falls : Québec veut un audit, T.-N.-L. refuse de renégocier",
-     "url": "https://ici.radio-canada.ca/article/info/2303469/churchill-falls-wakeham-tnl-negociation-pspp"
-    },
-    {
-     "date": "2026-12-01",
-     "headline": "Un tracé d'Hydro-Québec fait monter la tension dans Brome-Missisquoi",
-     "url": "https://www.tvanouvelles.ca/2026/12/01/un-trace-dhydro-quebec-fait-monter-la-tension-dans-brome-missisquoi"
-    },
-    {
-     "date": "2026-12-04",
-     "headline": "Churchill Falls : Wakeham et PSPP vont se rencontrer à Toronto",
-     "url": "https://ici.radio-canada.ca/article/info/2304987/churchill-falls-wakeham-pspp"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Churchill Falls : le nouvel accord ne servirait toujours pas les intérêts de T.-N.-L.",
-     "url": "https://ici.radio-canada.ca/article/info/2305778/nouvelle-enetente-churchill-falls-rapport-experts-insatisfaits"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "Québec impute aux oppositions la hausse de salaire des dirigeants d’Hydro",
-     "url": "https://www.ledevoir.com/politique/quebec/1031999/quebec-impute-oppositions-hausse-salaire-dirigeants-hydro"
-    },
-    {
-     "date": "2026-12-25",
-     "headline": "La Nation innue rappelle à PSPP qu’il n’est « pas maître chez nous »",
-     "url": "https://ici.radio-canada.ca/article/autochtones/2309224/nation-innue-devise-quebec-plamondon"
-    }
-   ]
-  },
-  {
-   "source": "hydro-quebec",
-   "target": "regie-energie",
-   "weight": 11,
-   "stories": [
-    {
-     "date": "2026-10-21",
-     "headline": "Hydro-Québec accusée de vouloir vendre aux enchères l’électricité",
-     "url": "https://ici.radio-canada.ca/nouvelle/2292422/centres-donnees-tarif-electricite-hydro-quebec-encheres"
-    },
-    {
-     "date": "2026-10-27",
-     "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
-     "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
-    },
-    {
-     "date": "2026-11-03",
-     "headline": "Hausse de production | Hydro-Québec manque de jus",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-11-03/hausse-de-production/hydro-quebec-manque-de-jus.php"
-    },
-    {
-     "date": "2026-11-05",
-     "headline": "Hydro-Québec to sell part of New York power line to Kahnawà:ke",
-     "url": "https://www.cbc.ca/news/canada/montreal/hydro-quebec-to-sell-part-of-new-york-power-line-to-kahnawa-ke-9.7410211"
-    },
-    {
-     "date": "2026-11-06",
-     "headline": "Équiterre exige un moratoire sur les centres de données",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
-    },
-    {
-     "date": "2026-12-08",
-     "headline": "Les centres de données québécois se disent menacés par une forte hausse des tarifs d’électricité",
-     "url": "https://www.ledevoir.com/economie/techno/1030844/centres-donnees-quebecois-disent-menaces-forte-hausse-tarifs-electricite"
-    },
-    {
-     "date": "2026-12-11",
-     "headline": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
-    },
-    {
-     "date": "2026-12-16",
-     "headline": "Hydro-Québec lance un dernier appel pour les centres de données",
-     "url": "https://www.noovo.info/nouvelles/economie/article/hydro-quebec-lance-un-dernier-appel-pour-les-centres-de-donnees/"
-    },
-    {
-     "date": "2026-12-17",
-     "headline": "Google demande à la Régie de rejeter la hausse des tarifs pour les centres de données",
-     "url": "https://ici.radio-canada.ca/article/info/2307983/google-regie-energie-centre-donnees"
-    },
-    {
-     "date": "2026-12-22",
-     "headline": "Centres de données: les distributeurs municipaux s’opposent aux hausses «par principe»",
-     "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/21/centres-de-donnees-les-distributeurs-municipaux-sopposent-aux-hausses-par-principe-5C2JVSBLIRCGZDMFLS6B5PYCPA/"
-    },
-    {
-     "date": "2026-12-29",
-     "headline": "Suivi administratif de la décision D-2025-119 pour l’hiver 2025-2026",
-     "url": "https://www.regie-energie.qc.ca/storage/app/media/Suivis/Suivi%20D-2025-119/suivi-d-2025-119-hiver2025-2026-optionsgdp-engagement-et-latitude.pdf"
     }
    ]
   },
@@ -37672,6 +37953,33 @@
    ]
   },
   {
+   "source": "energir",
+   "target": "regie-energie",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Fini le gaz américain chez Énergir",
+     "url": "https://www.journaldequebec.com/2026/10/23/fini-le-gaz-americain-chez-energir"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
+     "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
+     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
+    }
+   ]
+  },
+  {
    "source": "ericka-alneus",
    "target": "ville-montreal",
    "weight": 4,
@@ -37884,6 +38192,33 @@
      "date": "2026-12-06",
      "headline": "Crise au SPVM : Québec dit avoir confiance en l’observatrice spéciale",
      "url": "https://ici.radio-canada.ca/article/info/2305207/crise-spvm-quebec-confiance-observatrice-speciale"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
+   "target": "innergex",
+   "weight": 4,
+   "stories": [
+    {
+     "date": "2026-10-24",
+     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
+     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
+    },
+    {
+     "date": "2026-12-12",
+     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
+     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+    },
+    {
+     "date": "2026-12-13",
+     "headline": "Des terres publiques «alléchantes» pour l’éolien",
+     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
     }
    ]
   },
@@ -39921,28 +40256,6 @@
    ]
   },
   {
-   "source": "energir",
-   "target": "regie-energie",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Fini le gaz américain chez Énergir",
-     "url": "https://www.journaldequebec.com/2026/10/23/fini-le-gaz-americain-chez-energir"
-    },
-    {
-     "date": "2026-11-17",
-     "headline": "Énergir met sur pause tout nouveau branchement au gaz naturel en Abitibi",
-     "url": "https://ici.radio-canada.ca/article/info/2301177/energir-gaz-naturel-pipeline-mines"
-    },
-    {
-     "date": "2026-12-10",
-     "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
-     "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
-    }
-   ]
-  },
-  {
    "source": "ensemble-montreal",
    "target": "ericka-alneus",
    "weight": 3,
@@ -40291,28 +40604,6 @@
      "date": "2026-11-08",
      "headline": "Fady Dagher visé par des plaintes internes, le ministre de la Sécurité intérieure réagit",
      "url": "https://ici.radio-canada.ca/nouvelle/2298956/fady-dagher-plaintes-spvm"
-    }
-   ]
-  },
-  {
-   "source": "hydro-quebec",
-   "target": "innergex",
-   "weight": 3,
-   "stories": [
-    {
-     "date": "2026-10-24",
-     "headline": "Projet de parc éolien: vent de discorde dans la MRC de Coaticook",
-     "url": "https://www.tvanouvelles.ca/2026/10/23/projet-de-parc-eolien-vent-de-discorde-dans-la-mrc-de-coaticook"
-    },
-    {
-     "date": "2026-12-12",
-     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
-     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
-    },
-    {
-     "date": "2026-12-13",
-     "headline": "Des terres publiques «alléchantes» pour l’éolien",
-     "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
     }
    ]
   },
@@ -45099,6 +45390,23 @@
    ]
   },
   {
+   "source": "energir",
+   "target": "hydro-quebec",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-18",
+     "headline": "Entente sur la biénergie entre Hydro-Québec et Énergir – Des résultats médiocres et un coût élevé",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-17/entente-sur-la-bienergie-entre-hydro-quebec-et-energir/des-resultats-mediocres-et-un-cout-eleve.php"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
+    }
+   ]
+  },
+  {
    "source": "ensemble-montreal",
    "target": "ville-montreal",
    "weight": 2,
@@ -46154,6 +46462,23 @@
   },
   {
    "source": "hydro-quebec",
+   "target": "mrc-manicouagan",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-12",
+     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
+     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
    "target": "pcq",
    "weight": 2,
    "stories": [
@@ -46171,6 +46496,23 @@
   },
   {
    "source": "hydro-quebec",
+   "target": "pessamit",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-12",
+     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
+     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
    "target": "pierre-fitzgibbon",
    "weight": 2,
    "stories": [
@@ -46183,6 +46525,23 @@
      "date": "2026-11-23",
      "headline": "Un autre projet de la filière batterie en difficulté au Québec",
      "url": "https://ici.radio-canada.ca/article/info/2302413/filiere-batterie-reseau-allege-quebec"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
+   "target": "saaq",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-10-22",
+     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
     }
    ]
   },
@@ -46353,6 +46712,40 @@
      "date": "2026-12-13",
      "headline": "Éolien: les opposants durcissent le ton",
      "url": "https://www.lesoleil.com/actualites/le-fil-des-coops/2026/12/12/eolien-les-opposants-durcissent-le-ton-G2HWJ347RZFNJKOUJ54WWAPQEQ/"
+    }
+   ]
+  },
+  {
+   "source": "innergex",
+   "target": "mrc-manicouagan",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-12",
+     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
+     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
+   "source": "innergex",
+   "target": "pessamit",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-12",
+     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
+     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
     }
    ]
   },
@@ -46812,6 +47205,23 @@
      "date": "2026-10-27",
      "headline": "Tarif plus élevé pour l’électricité des centres de données – La stratégie du gouvernement démolie en cour",
      "url": "https://www.lapresse.ca/affaires/2026-10-26/tarif-plus-eleve-pour-l-electricite-des-centres-de-donnees/la-strategie-du-gouvernement-demolie-en-cour.php"
+    }
+   ]
+  },
+  {
+   "source": "kino-aski-lng",
+   "target": "pessamit",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-14",
+     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
     }
    ]
   },
@@ -47649,6 +48059,23 @@
    ]
   },
   {
+   "source": "mrc-manicouagan",
+   "target": "pessamit",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-12",
+     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
+     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
    "source": "mrnf",
    "target": "unifor",
    "weight": 2,
@@ -48381,6 +48808,23 @@
   },
   {
    "source": "pspp",
+   "target": "regie-energie",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-11-06",
+     "headline": "Équiterre exige un moratoire sur les centres de données",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
+    }
+   ]
+  },
+  {
+   "source": "pspp",
    "target": "rio-tinto",
    "weight": 2,
    "stories": [
@@ -48393,6 +48837,23 @@
      "date": "2026-12-17",
      "headline": "Filière batterie québécoise – Rio Tinto se distancie de Nemaska Lithium",
      "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-15/filiere-batterie-quebecoise/rio-tinto-se-distancie-de-nemaska-lithium.php"
+    }
+   ]
+  },
+  {
+   "source": "pspp",
+   "target": "saaq",
+   "weight": 2,
+   "stories": [
+    {
+     "date": "2026-12-22",
+     "headline": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
+     "url": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres"
+    },
+    {
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
     }
    ]
   },
@@ -61748,6 +62209,18 @@
    ]
   },
   {
+   "source": "communautaire-a-boutte",
+   "target": "rq-aca",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Le communautaire réclame un fonds d’urgence de 360 M$",
+     "url": "https://www.courrierfrontenac.qc.ca/actualites/le-communautaire-reclame-un-fonds-durgence-de-360-m/"
+    }
+   ]
+  },
+  {
    "source": "conseil-executif",
    "target": "daniel-pare",
    "weight": 1,
@@ -67581,18 +68054,6 @@
   },
   {
    "source": "energir",
-   "target": "hydro-quebec",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-18",
-     "headline": "Entente sur la biénergie entre Hydro-Québec et Énergir – Des résultats médiocres et un coût élevé",
-     "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-17/entente-sur-la-bienergie-entre-hydro-quebec-et-energir/des-resultats-mediocres-et-un-cout-eleve.php"
-    }
-   ]
-  },
-  {
-   "source": "energir",
    "target": "mtmd",
    "weight": 1,
    "stories": [
@@ -67600,6 +68061,30 @@
      "date": "2026-12-10",
      "headline": "TES Canada reconnaît que le marché des camions à hydrogène est «à risque»",
      "url": "https://www.ledevoir.com/actualites/environnement/1031399/tes-canada-reconnait-marche-camions-hydrogene-est-risque"
+    }
+   ]
+  },
+  {
+   "source": "energir",
+   "target": "pspp",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
+    }
+   ]
+  },
+  {
+   "source": "energir",
+   "target": "saaq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
     }
    ]
   },
@@ -71577,6 +72062,42 @@
   },
   {
    "source": "gouv-canada",
+   "target": "hy2gen",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
+   "source": "gouv-canada",
+   "target": "hydro-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
+   "source": "gouv-canada",
+   "target": "innergex",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
+   "source": "gouv-canada",
    "target": "jean-simard",
    "weight": 1,
    "stories": [
@@ -71584,6 +72105,18 @@
      "date": "2026-10-24",
      "headline": "Ottawa prête 193 millions à deux géants de l’aluminium",
      "url": "https://www.lapresse.ca/affaires/entreprises/2026-10-24/ottawa-prete-193-millions-a-deux-geants-de-l-aluminium.php"
+    }
+   ]
+  },
+  {
+   "source": "gouv-canada",
+   "target": "kino-aski-lng",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
     }
    ]
   },
@@ -71601,6 +72134,18 @@
   },
   {
    "source": "gouv-canada",
+   "target": "mrc-manicouagan",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
+   "source": "gouv-canada",
    "target": "nicolas-marceau",
    "weight": 1,
    "stories": [
@@ -71608,6 +72153,30 @@
      "date": "2026-11-06",
      "headline": "Quebec government pans federal budget while mayors praise funding to fight homelessness",
      "url": "https://www.cbc.ca/news/canada/montreal/quebec-government-pans-federal-budget-9.7411598"
+    }
+   ]
+  },
+  {
+   "source": "gouv-canada",
+   "target": "parc-marin-saguenay",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Le parc marin du Saguenay–Saint-Laurent officiellement agrandi : une avancée importante pour la protection du fleuve",
+     "url": "https://www.lemanic.ca/2026/12/31/le-parc-marin-du-saguenay-saint-laurent-officiellement-agrandi-une-avancee-importante-pour-la-protection-du-fleuve/"
+    }
+   ]
+  },
+  {
+   "source": "gouv-canada",
+   "target": "pessamit",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
     }
    ]
   },
@@ -72608,6 +73177,66 @@
    ]
   },
   {
+   "source": "hy2gen",
+   "target": "hydro-quebec",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
+   "source": "hy2gen",
+   "target": "innergex",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
+   "source": "hy2gen",
+   "target": "kino-aski-lng",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
+   "source": "hy2gen",
+   "target": "mrc-manicouagan",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
+   "source": "hy2gen",
+   "target": "pessamit",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
+    }
+   ]
+  },
+  {
    "source": "hydro-quebec",
    "target": "hydro-sherbrooke",
    "weight": 1,
@@ -72676,6 +73305,18 @@
      "date": "2026-10-31",
      "headline": "T.-N.-L.: l’accord de Churchill Falls ne peut être renégocié, dit Wakeham",
      "url": "https://lactualite.com/actualites/t-n-l-laccord-de-churchill-falls-ne-peut-etre-renegocie-dit-wakeham/"
+    }
+   ]
+  },
+  {
+   "source": "hydro-quebec",
+   "target": "kino-aski-lng",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
     }
    ]
   },
@@ -72813,18 +73454,6 @@
   },
   {
    "source": "hydro-quebec",
-   "target": "mrc-manicouagan",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-12",
-     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
-     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
-    }
-   ]
-  },
-  {
-   "source": "hydro-quebec",
    "target": "mrnf",
    "weight": 1,
    "stories": [
@@ -72897,18 +73526,6 @@
   },
   {
    "source": "hydro-quebec",
-   "target": "pessamit",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-12",
-     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
-     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
-    }
-   ]
-  },
-  {
-   "source": "hydro-quebec",
    "target": "promotion-saguenay",
    "weight": 1,
    "stories": [
@@ -72964,18 +73581,6 @@
      "date": "2026-12-01",
      "headline": "Un tracé d'Hydro-Québec fait monter la tension dans Brome-Missisquoi",
      "url": "https://www.tvanouvelles.ca/2026/12/01/un-trace-dhydro-quebec-fait-monter-la-tension-dans-brome-missisquoi"
-    }
-   ]
-  },
-  {
-   "source": "hydro-quebec",
-   "target": "saaq",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-10-22",
-     "headline": "Faille informatique mondiale : la SAQ, la STM et la SAAQ verrouillent leurs sites",
-     "url": "https://ici.radio-canada.ca/nouvelle/2294700/panne-site-web-php"
     }
    ]
   },
@@ -73401,13 +74006,13 @@
   },
   {
    "source": "innergex",
-   "target": "mrc-manicouagan",
+   "target": "kino-aski-lng",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-12-12",
-     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
-     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
     }
    ]
   },
@@ -73420,18 +74025,6 @@
      "date": "2026-12-13",
      "headline": "Des terres publiques «alléchantes» pour l’éolien",
      "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/12/des-terres-publiques-allechantes-pour-leolien-NC5FXO2KWVC23NPS3N4PFRVRS4/"
-    }
-   ]
-  },
-  {
-   "source": "innergex",
-   "target": "pessamit",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-12",
-     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
-     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
     }
    ]
   },
@@ -76245,13 +76838,13 @@
   },
   {
    "source": "kino-aski-lng",
-   "target": "pessamit",
+   "target": "mrc-manicouagan",
    "weight": 1,
    "stories": [
     {
-     "date": "2026-12-14",
-     "headline": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
-     "url": "https://globalnews.ca/news/12191517/kino-aski-lng/"
+     "date": "2027-01-01",
+     "headline": "Quatre grands dossiers à surveiller sur la Côte-Nord en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2309038/sujets-actualite-cote-nord-2027"
     }
    ]
   },
@@ -80780,18 +81373,6 @@
    ]
   },
   {
-   "source": "mrc-manicouagan",
-   "target": "pessamit",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-12",
-     "headline": "De 40 M$ à 60 M$ pour agrandir le poste aux Outardes",
-     "url": "https://ici.radio-canada.ca/article/info/2306746/poste-outardes-hydro-quebec"
-    }
-   ]
-  },
-  {
    "source": "mrc-vallee-gatineau",
    "target": "wrp-canada",
    "weight": 1,
@@ -83481,18 +84062,6 @@
   },
   {
    "source": "pspp",
-   "target": "regie-energie",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-11-06",
-     "headline": "Équiterre exige un moratoire sur les centres de données",
-     "url": "https://ici.radio-canada.ca/nouvelle/2298576/centres-donnees-equiterre-moratoire-quebec"
-    }
-   ]
-  },
-  {
-   "source": "pspp",
    "target": "renee-amilcar",
    "weight": 1,
    "stories": [
@@ -83524,18 +84093,6 @@
      "date": "2026-12-01",
      "headline": "Un tracé d'Hydro-Québec fait monter la tension dans Brome-Missisquoi",
      "url": "https://www.tvanouvelles.ca/2026/12/01/un-trace-dhydro-quebec-fait-monter-la-tension-dans-brome-missisquoi"
-    }
-   ]
-  },
-  {
-   "source": "pspp",
-   "target": "saaq",
-   "weight": 1,
-   "stories": [
-    {
-     "date": "2026-12-22",
-     "headline": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
-     "url": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres"
     }
    ]
   },
@@ -84100,6 +84657,18 @@
      "date": "2026-10-26",
      "headline": "Un entrepreneur perd sa licence pour « extrême négligence »",
      "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-10-26/construction/un-entrepreneur-perd-sa-licence-pour-extreme-negligence.php"
+    }
+   ]
+  },
+  {
+   "source": "regie-energie",
+   "target": "saaq",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+     "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
     }
    ]
   },
@@ -84676,6 +85245,18 @@
      "date": "2026-12-25",
      "headline": "Le service d’urgence de Nicolet réduit à l’approche des Fêtes",
      "url": "https://ici.radio-canada.ca/article/info/2309093/urgence-nicolet-service-reduit-fetes"
+    }
+   ]
+  },
+  {
+   "source": "sante-quebec",
+   "target": "sante-quebec-monteregie-ouest",
+   "weight": 1,
+   "stories": [
+    {
+     "date": "2027-01-01",
+     "headline": "Quebec needs more foster families for children with special needs",
+     "url": "https://globalnews.ca/news/12211256/quebec-foster-families-special-needs/"
     }
    ]
   },

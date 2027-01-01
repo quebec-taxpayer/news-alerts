@@ -714,7 +714,8 @@
       "name": "Gouvernement du Canada",
       "type": "organization",
       "aliases": [
-        "Ottawa"
+        "Ottawa",
+        "gouvernement fédéral"
       ]
     },
     "rio-tinto": {
@@ -5600,6 +5601,53 @@
       "type": "organization",
       "aliases": [
         "IVAC"
+      ]
+    },
+    "communautaire-a-boutte": {
+      "name": "Le communautaire à boutte",
+      "type": "organization",
+      "aliases": []
+    },
+    "rq-aca": {
+      "name": "Réseau québécois de l’action communautaire autonome",
+      "type": "organization",
+      "aliases": [
+        "RQ-ACA"
+      ]
+    },
+    "ctma": {
+      "name": "Coopérative de transport maritime et aérien",
+      "type": "organization",
+      "aliases": [
+        "CTMA"
+      ]
+    },
+    "hy2gen": {
+      "name": "Hy2gen",
+      "type": "organization",
+      "aliases": []
+    },
+    "cabico": {
+      "name": "Cabico",
+      "type": "organization",
+      "aliases": []
+    },
+    "sante-quebec-abitibi": {
+      "name": "Santé Québec Abitibi-Témiscamingue",
+      "type": "organization",
+      "aliases": []
+    },
+    "sante-quebec-monteregie-ouest": {
+      "name": "Santé Québec Montérégie-Ouest",
+      "type": "organization",
+      "aliases": []
+    },
+    "parc-marin-saguenay": {
+      "name": "Parc marin du Saguenay-Saint-Laurent",
+      "type": "organization",
+      "aliases": [
+        "Parc marin du Saguenay–Saint-Laurent",
+        "Parc marin du Saguenay-Saint-Laurent"
       ]
     }
   },
@@ -13693,6 +13741,92 @@
       "entities": [
         "cavac",
         "ivac"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "assurance-medicaments-des-experts-jugent-necessaire-de-revoir-le-regime-quebecois",
+      "entities": [
+        "ramq"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "2307462/portefeuille-changements-2027-finances-personnelles",
+      "entities": [
+        "pspp",
+        "saaq",
+        "hydro-quebec",
+        "energir",
+        "regie-energie"
+      ],
+      "dossiers": [
+        "pq-transition",
+        "hydro-quebec"
+      ]
+    },
+    {
+      "match": "le-communautaire-reclame-un-fonds-durgence-de-360-m",
+      "entities": [
+        "communautaire-a-boutte",
+        "rq-aca"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "2310586/remplacement-superstar-navire-iles-madeleine",
+      "entities": [
+        "ctma"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "2309038/sujets-actualite-cote-nord-2027",
+      "entities": [
+        "hy2gen",
+        "pessamit",
+        "innergex",
+        "mrc-manicouagan",
+        "kino-aski-lng",
+        "gouv-canada",
+        "hydro-quebec"
+      ],
+      "dossiers": [
+        "domtar-outardes",
+        "hydro-quebec"
+      ]
+    },
+    {
+      "match": "2310652/tarifs-douaniers-cabico-alain-ouzilleau",
+      "entities": [
+        "cabico"
+      ],
+      "dossiers": []
+    },
+    {
+      "match": "2310622/sante-quebec-abitibi-service-accouchement",
+      "entities": [
+        "sante-quebec-abitibi"
+      ],
+      "dossiers": [
+        "sante-quebec"
+      ]
+    },
+    {
+      "match": "quebec-foster-families-special-needs",
+      "entities": [
+        "sante-quebec-monteregie-ouest",
+        "sante-quebec"
+      ],
+      "dossiers": [
+        "sante-quebec"
+      ]
+    },
+    {
+      "match": "le-parc-marin-du-saguenay-saint-laurent-officiellement-agrandi-une-avancee-importante-pour-la-protection-du-fleuve",
+      "entities": [
+        "gouv-canada",
+        "parc-marin-saguenay"
       ],
       "dossiers": []
     }
